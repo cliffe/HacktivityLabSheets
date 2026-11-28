@@ -273,11 +273,11 @@ The usual measure is **accuracy**: the fraction of test examples for which the p
 
 * `x_local_test` and `y_local_test` are the last 4,000 examples (positions 16,000 onwards), which are kept back as your test set.
 * `scale` divides every pixel value by 255, so that it lies between 0 and 1. Neural networks train better with small numbers.
-* `train_model` builds the network, layer by layer, then calls `model.fit` to train it for 4 epochs, in batches of 64, using only the first 16,000 examples.
+* `train_model` first sets a random seed, so that training again on the same data gives the same result. It then builds the network, layer by layer, and calls `model.fit` to train it for 4 epochs, in batches of 64, using only the first 16,000 examples.
 * `predictions` asks a trained model for its probabilities, and uses `.argmax(axis=1)` to turn them into one predicted digit for each image.
 * The last three lines train a model on the clean data, and print its accuracy on your test set.
 
-\==action: Run the cell in section 2.== It takes a minute or so. While it runs, you will see one line for each epoch, showing the model's accuracy and loss on the training data. Watch the accuracy rise and the loss fall from one epoch to the next, as the weights improve.
+\==action: Run the cell in section 2.== It takes about half a minute. While it runs, you will see one line for each epoch, showing the model's accuracy and loss on the training data. Watch the accuracy rise and the loss fall from one epoch to the next, as the weights improve.
 
 > Question: What accuracy did your model reach on clean data? This is your **baseline**: keep a note of it, so that you can compare your poisoned models with it.
 
@@ -339,9 +339,9 @@ The notebook gives you a way to check your attack before you submit it. The cell
 
 > Hackerbot: Change labels so that the retrained model misreads one digit as another, within a limit on how many labels you may change.
 
-\==action: Complete section 3 of the notebook.== Use the cell after it to check your result, then ==action: run the save cell, and say 'ready'== to Hackerbot. Hackerbot retrains the model on your labels, which takes a minute or two, so wait for its reply.
+\==action: Complete section 3 of the notebook.== Use the cell after it to check your result, then ==action: run the save cell, and say 'ready'== to Hackerbot. Hackerbot retrains the model on your labels, which takes about a minute, sometimes longer. You don't need to wait for it: read on while it works, and look back at the chat for its reply. If you would rather read something else, OWASP's short page on [data poisoning](https://owasp.org/www-project-machine-learning-security-top-10/docs/ML02_2023-Data_Poisoning_Attack) describes the same kind of attack on a spam filter, like the one at the start of this lab.
 
-> Note: Hackerbot uses its own hidden test images, so its figures will be a little different from yours.
+> Note: Hackerbot trains on all 20,000 examples, not only the first 16,000, and tests the model on its own hidden images, so its figures will be a little different from yours.
 
 Don't forget to ==action: save and submit any flags!==
 
@@ -432,7 +432,7 @@ You now have everything that section 4 of the notebook asks for: setting pixels 
 
 > Hackerbot: Plant a backdoor using the trigger Hackerbot gives you, within a limit on the number of training examples you may alter.
 
-\==action: Complete section 4 of the notebook.== Check the picture of your trigger, then use the training cell to measure your clean accuracy and attack success rate. When you are satisfied, ==action: run the save cell, and say 'ready'== to Hackerbot.
+\==action: Complete section 4 of the notebook.== Check the picture of your trigger, then use the training cell to measure your clean accuracy and attack success rate. When you are satisfied, ==action: run the save cell, and say 'ready'== to Hackerbot. This check also takes a minute or more, so read on while Hackerbot works.
 
 Don't forget to ==action: save and submit any flags!==
 
@@ -450,7 +450,7 @@ The catch is that every poisoned example gives the model one more lesson that th
 
 > Hackerbot: Plant the same backdoor, altering far fewer training examples.
 
-\==action: Use section 5 of the notebook== to plant the backdoor again within Hackerbot's new limit. When you are satisfied, ==action: run the save cell in section 4, and say 'ready'== to Hackerbot.
+\==action: Use section 5 of the notebook== to plant the backdoor again within Hackerbot's new limit. When you are satisfied, ==action: run the save cell in section 4, and say 'ready'== to Hackerbot. While it checks your attack, read the next section, on defences.
 
 Don't forget to ==action: save and submit any flags!==
 
@@ -516,5 +516,7 @@ Gu, T., Dolan-Gavitt, B. and Garg, S. (2017) 'BadNets: Identifying Vulnerabiliti
 LeCun, Y., Bottou, L., Bengio, Y. and Haffner, P. (1998) 'Gradient-Based Learning Applied to Document Recognition', *Proceedings of the IEEE*, 86(11), pp. 2278-2324.
 
 Liu, K., Dolan-Gavitt, B. and Garg, S. (2018) 'Fine-Pruning: Defending Against Backdooring Attacks on Deep Neural Networks', *International Symposium on Research in Attacks, Intrusions, and Defenses*.
+
+OWASP (2023) 'ML02:2023 Data Poisoning Attack', *OWASP Machine Learning Security Top Ten*. Available at: https://owasp.org/www-project-machine-learning-security-top-10/docs/ML02_2023-Data_Poisoning_Attack
 
 Wang, B., Yao, Y., Shan, S., Li, H., Viswanath, B., Zheng, H. and Zhao, B.Y. (2019) 'Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks', *IEEE Symposium on Security and Privacy*.
