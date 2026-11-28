@@ -450,7 +450,7 @@ The catch is that every poisoned example gives the model one more lesson that th
 
 > Hackerbot: Plant the same backdoor, altering far fewer training examples.
 
-\==action: Use section 5 of the notebook== to plant the backdoor again within Hackerbot's new limit. When you are satisfied, ==action: run the save cell in section 4, and say 'ready'== to Hackerbot. While it checks your attack, read the next section, on defences.
+\==action: Use section 5 of the notebook== to plant the backdoor again within Hackerbot's new limit. When you are satisfied, ==action: run the save cell in section 4, and say 'ready'== to Hackerbot.
 
 Don't forget to ==action: save and submit any flags!==
 
