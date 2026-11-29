@@ -858,7 +858,7 @@ In the debrief she asks seven questions about your decisions, and gives a short 
 
 The closing credits list what happened to each patient, each safety claim, each notification and the restore. ==action: Note them down before they finish==: you will need them for the exercises.
 
-The credits also show "Strong calls: n of 7" for the debrief questions, and name your weakest call. Your score is for completing the work. The tally shows how strong your calls were.
+The credits also show "Strong calls: n of 7" for the debrief questions (out of 6 or 5 if Priya skips a question that did not apply to your run), and name your weakest call. Your score is for completing the work. The tally shows how strong your calls were.
 
 </details>
 
