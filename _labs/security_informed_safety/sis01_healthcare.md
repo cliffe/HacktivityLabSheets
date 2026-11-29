@@ -858,6 +858,8 @@ In the debrief she asks seven questions about your decisions, and gives a short 
 
 The closing credits list what happened to each patient, each safety claim, each notification and the restore. ==action: Note them down before they finish==: you will need them for the exercises.
 
+The credits also show "Strong calls: n of 7" for the debrief questions, and name your weakest call. Your score is for completing the work. The tally shows how strong your calls were.
+
 </details>
 
 ### What the Consoles and People Are Telling You {#error-messages}
