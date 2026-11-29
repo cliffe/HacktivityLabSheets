@@ -1,6 +1,6 @@
 ---
 title: "Fooling a Machine Learning Model"
-author: ["Thomas Shaw"]
+author: ["Thomas Shaw", "Hossein Abroshan", "Syed Waquas", "Mohammad Abdul Mughni"]
 license: "CC BY-SA 4.0"
 description: "Learn how a machine learning model makes its decisions, then make a deployed digit reader give wrong answers: first with ordinary rotations and shifts, then with the fast gradient sign method, and finally with projected gradient descent to force the answer you choose."
 overview: |

@@ -1,6 +1,6 @@
 ---
 title: "Poisoning Data and Planting Backdoors"
-author: ["Thomas Shaw"]
+author: ["Thomas Shaw", "Hossein Abroshan", "Syed Waquas", "Mohammad Abdul Mughni"]
 license: "CC BY-SA 4.0"
 description: "Learn how a machine learning model learns from examples, then attack one through its training data: flip labels so that it makes a chosen mistake, and plant a hidden trigger that makes it obey you while it continues to look healthy."
 overview: |

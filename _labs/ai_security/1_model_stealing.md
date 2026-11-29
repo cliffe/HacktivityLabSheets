@@ -1,6 +1,6 @@
 ---
 title: "Stealing a Machine Learning Model"
-author: ["Thomas Shaw"]
+author: ["Thomas Shaw", "Hossein Abroshan", "Syed Waquas", "Mohammad Abdul Mughni"]
 license: "CC BY-SA 4.0"
 description: "Build a working copy of a deployed machine learning model using only the answers it gives through its API, measure how closely your copy matches it, and consider how such attacks can be defended against."
 overview: |
