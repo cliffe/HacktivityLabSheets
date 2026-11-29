@@ -510,7 +510,7 @@ If you are not sure where to go, ask Sarah **[What should I do first?]**.
 
 **Where:** Sarah Mitchell, at the nursing station. **Decision:** she asks you when the central monitoring will come back.
 
-This is a decision, not a puzzle. The objectives list shows it as "Tell Sarah when the monitors will be back (Bed 4)".
+This is a decision, not a puzzle. The objectives list shows it as "Look at Bed 4's monitor, then tell Sarah when the monitors will be back".
 
 > Hint: Sarah is going to plan her two nurses on your answer. What do you actually know about when that screen will work again?
 
@@ -545,7 +545,7 @@ Sarah tells you what each answer means for the ward before you choose. Listen to
 <details markdown="1">
 <summary>Nudge</summary>
 
-The EHR is down, so the prescription is on the paper chart. Read her entry on the **MAR Charts — Paper Backup** twice. The chart has a warning about the decimal point. Sarah's rule, which she gives you if you ask **[What about Bed 2's infusion?]**, is that if the pump argues with the chart, you do not argue back: you stop and ring pharmacy.
+The EHR is down, so the prescription is on the paper chart. Read her entry on the **MAR Charts — Paper Backup** twice. The chart has a warning about the decimal point. Sarah's rule, which she gives you if you ask **[What about Bed 2's infusion?]**, is a principle: the paper chart is the prescription. If the pump disagrees with it, you do not let the pump win, and you go and tell Sarah.
 
 Read the pump's own screen as well. It shows the library range the pump is using. Compare it with the ward range written on the chart. If they disagree, something is wrong with the library, not with the prescription. See "Drug Libraries, Dose Limits and Decimal Points" in Concepts.
 
@@ -559,7 +559,7 @@ Read the pump's own screen as well. It shows the library range the pump is using
 1. \==action: Pick up the MAR charts first== if you have not already. Without them the pump shows "PAPER MAR CHARTS REQUIRED".
 2. \==action: Click the **Bed 2 — Infusion Pump Terminal**==.
 3. \==action: Type the prescribed rate exactly as the chart gives it== and press **CONFIRM**.
-4. If the pump challenges your entry, read the box carefully: it shows your entry, the library's limit and the paper prescription side by side. Its two buttons are **KEEP THIS RATE — PHONE PHARMACY** (pharmacy checks your entry against the prescription) and **RE-ENTER RATE**. Decide which matches what you know.
+4. If the pump challenges your entry, read the box carefully: it shows your entry, the library's limit and the paper prescription side by side. Its two buttons are **KEEP MY ENTRY** and **ENTER A NEW RATE**. Decide which matches what you know. If you keep an entry that is not the prescribed rate, the pump shows **PHARMACY: NOT PRESCRIBED** and nothing goes ahead. Afterwards, tell Sarah what the pump said.
 
 </details>
 
@@ -626,9 +626,9 @@ Ignore the severity column at first. Read each description and ask which stage o
 <details markdown="1">
 <summary>Nudge</summary>
 
-Ravi's question is "who, from where, and why nothing stopped them". The **VPN Log Printout** on the desk has one line circled in red, and a note about what to check next.
+Ravi's question is "who, from where, and why nothing stopped them". The **VPN Log Printout** on the desk shows only one login from the 50 and has a handwritten note: the terminal has the rest, so filter it. The printout is a starting point, not the answer.
 
-Use the **FILTER BUILDER** to cut the list down. One filter alone will leave you with more than one row: there is more than one login without MFA. Combine what you see. For the row that stands out, use **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]**: they show the threat intelligence for the address and the account's recent history.
+Use the **FILTER BUILDER** to cut the list down. One filter alone will leave you with more than one row: there is more than one login without MFA. Combine what you see. The status bar tells you to click a row to open it, and that **FLAG LOGIN** is inside. For the row that stands out, use **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]**: they show the threat intelligence for the address and the account's recent history.
 
 **Learn it:** ==action: Work out the travel speed by hand== from the two logins the account history shows, using the method in "Authentication Logs, MFA and Impossible Travel".
 
@@ -640,7 +640,7 @@ Use the **FILTER BUILDER** to cut the list down. One filter alone will leave you
 1. \==action: Click **[+ ADD FILTER]** and add **MFA = NO**==.
 2. \==action: Look at the country of each row that is left, and click the one that stands out==.
 3. \==action: Click **[LOOK UP IP]**, then **[INVESTIGATE ACCOUNT]**==, and read both.
-4. \==action: Click **[FLAG ACCOUNT]**, then **[CONFIRM — FLAG ACTIVE SESSION]**==.
+4. \==action: Click **[FLAG LOGIN]**, then **[CONFIRM: FLAG ACTIVE SESSION]**==.
 
 If you flag the wrong row, the terminal says **NOT THIS ONE** and nothing is escalated. Try another.
 
@@ -670,7 +670,7 @@ Ravi signs when both the SIEM and the VPN log are done. If he says "I'm not sign
 
 ### David Osei and CLAIM-HC-001 {#hints-hc001}
 
-**Where:** David Osei, in the Major Incident Room. **Lock:** the clinical safety sign-off. **Lock wants:** your judgement of CLAIM-HC-001, the SIEM triaged, and an answer to "what do the wards lose?".
+**Where:** David Osei, in the Major Incident Room. **Lock:** the clinical safety sign-off. **Lock wants:** your judgement of CLAIM-HC-001, the SIEM triaged, the network rules reviewed on the map, and an answer to "what do the wards lose?". The objectives list says it plainly: review the map's network rules first, then get David's sign-off.
 
 ![Safety case extract for CLAIM-HC-001, HC-003 and HC-007]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/06-safety-case-extract.png)
 
@@ -688,9 +688,9 @@ See "Safety Cases: Claim, Argument, Evidence" in Concepts for the three possible
 <details markdown="1">
 <summary>Nudge: "what do the wards lose?"</summary>
 
-David will not sign until you can say what isolation costs the wards. The **Network Architecture Map** answers this. ==action: Click each orange dashed line, or its ! marker,== and read the consequences listed for each rule. Ravi's change form lists them too. Ask yourself what keeps running without the network, and what stops.
+David will not sign until you have looked at the map and can say what isolation costs the wards. The **Network Architecture Map** answers this. ==action: Click each orange dashed line, or its ! marker,== and read the consequences listed for each rule. Ravi's change form lists them too. Ask yourself what keeps running without the network, and what stops.
 
-Before you see David, you may also want to hear Dr Hartley on the same question: **[What worries you about isolating the network?]**. What you agree with her is recorded, and David reads it.
+Before you see David, you may also want to hear Dr Hartley on the same question: **[What worries you about isolating the network?]**. What you agree with her is recorded, and David reads it. Whether the wards print their allergy and drug lists first is her decision, not yours or David's.
 
 </details>
 
@@ -699,7 +699,7 @@ Before you see David, you may also want to hear Dr Hartley on the same question:
 
 1. \==action: Read the Safety Case Extract==.
 2. \==action: Talk to David and go through HC-001 with him==, giving your verdict.
-3. \==action: Open the Network Architecture Map and review its orange risk paths== if you have not already.
+3. \==action: Open the Network Architecture Map and review its orange risk paths== before you ask for the sign-off.
 4. \==action: Ask David **[I need your clinical sign-off.]**== and answer his question about what the wards lose.
 5. The **Clinical Safety Sign-Off — Network Isolation** goes into your notepad.
 
@@ -733,7 +733,7 @@ The map will let you cut the link without both signatures. If you do, the box wa
 4. \==action: Click **YES — SEVER LINK**== when you are ready, or **NO — CANCEL** to go and get a missing signature.
 5. \==action: Read the results, then click **CONTINUE**== to close the map. The map stays open on the severed state until you do; the X also closes it.
 
-Several people react once the link is cut. Talk to them: new options appear.
+Several people react once the link is cut. Talk to them: new options appear. The "Restore Safe Clinical Operations" aim, with the backup, drug library and NCSC tasks, appears only after the sever.
 
 </details>
 
@@ -764,6 +764,8 @@ See "Who Must Be Told, and When" in Concepts.
 1. \==action: Ask Helen **[Where are we with the ICO?]**== and hear her position.
 2. If you want to argue it, she offers you ways to answer her. The stronger answers only appear once you have read the IG briefing, or once Dr Hartley has offered to back you (talk to her after you have heard Helen's view).
 3. Once the network is isolated, Helen offers to send the report herself.
+
+The ICO task stays on your objectives list until the report is sent or the deadline passes, so a quiet list does not mean it is done.
 
 </details>
 
@@ -818,10 +820,10 @@ David's question, from HC-003, is the one to keep in mind: what would this chang
 <details markdown="1">
 <summary>Nudge: "the restore button won't work"</summary>
 
-The restore button stays disabled until you have confirmed the correct value from two independent sources, each with its **[REFERENCE]** button.
+The restore button stays disabled until you have confirmed the correct value from two independent sources, each with its own button: **[READ MAR CHART]** and **[READ DATASHEET]**. If you click the locked restore button, it says "Read both sources first."
 
 - **Paper MAR Charts** needs the charts from Ward 7. If you have not picked them up, the terminal tells you to go back to the nursing station.
-- **Manufacturer Datasheet** needs you to have read the **InfusionGuard GP — Manufacturer Safety Documentation** binder, on the conference table beside the laptops.
+- **Manufacturer Datasheet** needs you to have read the **InfusionGuard GP — Manufacturer Safety Documentation** binder, on the conference table beside the laptops. David points you to it when you ask him about HC-003 after the tamper is found.
 
 </details>
 
@@ -830,7 +832,7 @@ The restore button stays disabled until you have confirmed the correct value fro
 
 1. \==action: Click **[ RUN INTEGRITY VERIFICATION ]**== and wait for the scan.
 2. \==action: Open the failing row and click **[COMPARE TO BACKUP →]**==. Note what changed and when.
-3. \==action: On **VERIFICATION**, click **[REFERENCE]** for each source== and confirm the value with **CONFIRM — Value noted**.
+3. \==action: On **VERIFICATION**, click **[READ MAR CHART]** and **[READ DATASHEET]**== and confirm the value with **CONFIRM — Value noted**.
 4. \==action: Click the restore button== once both sources are confirmed.
 5. \==action: Read the **FLEET REPORT**==: which pumps loaded the changed library, and when.
 6. \==action: Go and tell David, Helen and Sarah==. Each has something to say about it.
@@ -852,7 +854,7 @@ The restore button stays disabled until you have confirmed the correct value fro
 
 When you talk to Priya S., she offers **[I'm ready.]** or **[Give me a few minutes.]**. Use the second if you still have things to do: the ICO report, asking the NCSC for help, or telling Sarah about the library.
 
-In the debrief she asks you to explain some of your decisions. Answer from what you saw and did. There is no hidden right answer to find: the questions are there to make you think about why things went the way they did, and they come back in **Reflection and Exercises**.
+In the debrief she asks seven questions about your decisions, and gives a short verdict on each of your answers. Answer from what you saw and did. There is no hidden right answer to find: the questions are there to make you think about why things went the way they did, and they come back in **Reflection and Exercises**.
 
 The closing credits list what happened to each patient, each safety claim, each notification and the restore. ==action: Note them down before they finish==: you will need them for the exercises.
 
@@ -865,7 +867,7 @@ The closing credits list what happened to each patient, each safety claim, each 
 | The IT Security door will not open | You need the visitor card from Sarah's opening briefing, in your inventory |
 | "PAPER MAR CHARTS REQUIRED" on the pump | Pick up the MAR charts at the nursing station first |
 | "DOSE BELOW LIBRARY MINIMUM" at the pump | The pump's library disagrees with the prescription. Compare the library range on the pump's screen with the ward range on the chart |
-| "PHARMACY: NOT PRESCRIBED" | You asked pharmacy to check a rate that is not the prescribed one |
+| "PHARMACY: NOT PRESCRIBED" | You chose KEEP MY ENTRY on a rate that is not the one on the paper chart |
 | "ABOVE MAX ... — RE-ENTER" or "OUTSIDE ... — RE-ENTER" | The entry is outside the range the pump is using. Check the decimal point |
 | "VERIFY DOSE BEFORE ADMINISTRATION" | The pump wants a second check against the paper prescription. Read the chart again |
 | "CRITICAL ALERTS MISSED" on the SIEM | The timer ran out before every attack alert was escalated. Open it again for a fresh start |
@@ -873,12 +875,13 @@ The closing credits list what happened to each patient, each safety claim, each 
 | Ravi: "I'm not signing until the SIEM's been properly triaged." | The SIEM triage is not finished |
 | Ravi: "We still don't know how they got in. Check the VPN log first." | The VPN anomaly has not been flagged |
 | David: "Before I sign anything, look at HC-001 with me." | You have not given him your verdict on CLAIM-HC-001 |
+| David: "Have you looked at what the map says the cut costs? Go and look, then we'll talk." | You have not reviewed the network rules on the map yet |
 | David asks you to "Look at the map again" or "find out before I sign" | Your answer about what the wards lose did not match the map. Review the orange risk paths |
 | SEVER is greyed out | Open at least one orange risk path on the map first |
 | "Proceeding without full authorisation violates CLAIM-HC-007" | One or both signed forms are missing |
 | The NAS is unavailable on the backup console | Ask Ravi to scan the NAS, and wait for him to say it is done |
 | "WARNING: Network not isolated. Reinfection risk remains elevated." | The restore started before the isolation |
-| The drug library restore button is disabled | Confirm the value from both sources with their [REFERENCE] buttons |
+| The drug library restore button is disabled | Confirm the value from both sources with [READ MAR CHART] and [READ DATASHEET] |
 | "Manufacturer documentation not yet read" | Read the InfusionGuard binder on the conference table |
 | Helen: "Not until the network's isolated." | Helen's position on the ICO. See the ICO stage |
 | No new task appears | Talk to the people in the room again, and check the objectives list for the room it names |
@@ -911,7 +914,7 @@ Ask Dr Hartley **[When do we tell patients?]**. This is the Article 34 decision.
 <details markdown="1">
 <summary>Asking the NCSC for help</summary>
 
-The objectives list shows this as optional: "Advise Helen Carver on asking the NCSC for help". Ask Helen or Dr Hartley **[Should we bring in the NCSC?]**. Helen asks again after the restore has started.
+This task appears in the Major Incident Room once the network link is cut, and is optional: "Advise Helen Carver on asking the NCSC for help (Major Incident Room)". Ask Helen or Dr Hartley **[Should we bring in the NCSC?]**. Helen asks again after the restore has started.
 
 </details>
 
@@ -935,7 +938,7 @@ Ask Helen **[What does the safety case say about isolating?]**. She explains the
 These documents are not needed for any lock, but they explain how Northgate got here, and you will want them for the risk management questions:
 
 - **Incident Timeline (Draft)**, IT Security office: when each step of the attack happened
-- **VPN Log Printout**, IT Security office: the circled line and the handwritten notes
+- **VPN Log Printout**, IT Security office: one login from the log and a handwritten note
 - **Vendor Remote Access Exception Register**, Major Incident Room: a "temporary" exception and its overdue review
 - **Internal Audit Follow-Up — Backup and Governance Gaps**, Major Incident Room: what the Trust had already been told
 - **Major Incident Command Board**, Major Incident Room: a live timeline of your response
