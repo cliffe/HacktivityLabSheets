@@ -68,6 +68,16 @@ A few things are useful to know before you start:
 
 > Tip: When this sheet shows some Python code, type it into a scratch cell and run it. Typing it yourself, rather than only reading it, is the quickest way to learn what it does.
 
+\==action: Before you run anything, add these lines to the top of the notebook's first code cell:==
+
+```python
+import os
+for key in ["http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"]:
+    os.environ.pop(key, None)
+```
+
+> Note: The desktop VM is set up to send web traffic through a proxy, in case the lab network is connected to the internet. The hackerbot_server is on your own lab network, so the notebook needs to reach it directly, and these lines turn the proxy off for the notebook. Because they are in the first cell, they run again whenever you restart the kernel and run the cells from the top. If a cell that talks to the model fails with a proxy or connection error, check that you added them and ran that cell.
+
 {% include hackerbot-intro.md role="retrain the model on your data and test the result" chat="hello" %}
 
 ## What is machine learning? {#what-is-machine-learning}

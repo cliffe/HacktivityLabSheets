@@ -59,6 +59,16 @@ The hackerbot_server runs both Hackerbot and the model you will attack. The VM n
 
 > Tip: To run a notebook cell, click on it and press Shift and Enter together. Run the cells in order, from the top.
 
+\==action: Before you run anything, add these lines to the top of the notebook's first code cell:==
+
+```python
+import os
+for key in ["http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"]:
+    os.environ.pop(key, None)
+```
+
+> Note: The desktop VM is set up to send web traffic through a proxy, in case the lab network is connected to the internet. The hackerbot_server is on your own lab network, so the notebook needs to reach it directly, and these lines turn the proxy off for the notebook. Because they are in the first cell, they run again whenever you restart the kernel and run the cells from the top. If a cell that talks to the model fails with a proxy or connection error, check that you added them and ran that cell.
+
 {% include hackerbot-intro.md role="check your stolen model" chat="hello" %}
 
 ## Finding out about the target {#finding-out-about-the-target}
