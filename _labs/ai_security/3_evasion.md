@@ -201,6 +201,8 @@ Adversarial examples work in the physical world too. Eykholt et al. (2018) place
 
 Using adversarial examples against a model that is already trained and deployed is called an **evasion attack**, because the attacker evades the model's correct decision. Think of malware altered so that a detector classes it as safe, or spam reworded so that a filter delivers it. An evasion attack doesn't need any access to the model's training, only the ability to choose what is shown to it.
 
+For optional reading, OWASP's short page on [input manipulation attacks](https://owasp.org/www-project-machine-learning-security-top-10/docs/ML01_2023-Input_Manipulation_Attack) describes this kind of attack. Its first example is an image classifier tricked into reading a picture of a cat as a dog, much as you will fool a digit reader in this lab.
+
 Why should this be possible at all? A useful way to picture a classifier is as a map. Every possible image is a point on the map, and the model divides the map into ten regions, one for each digit. The lines between the regions are called **decision boundaries**. The training images lie well inside the right regions, but the model was never shown most of the map, and the boundaries can lie surprisingly close to ordinary images in some directions. An attacker's job is to find a short path, from where the image is, across the nearest boundary.
 
 An attack that simply makes the model wrong is called **untargeted**. An attack that makes it give one particular wrong answer, chosen by the attacker, is called **targeted**. You will do both in this lab.
@@ -249,6 +251,8 @@ You can also make a loop print only the results you are interested in, using `if
 > Hackerbot: Find a rotation and a shift, within the limits, that make the model misread the digit.
 
 \==action: Complete the second cell in section 2 of the notebook==, setting `angle`, `shift_x` and `shift_y` to a combination that works, and run it to check the result. When the model has misread the digit, ==action: run the save cell, then say 'ready'== to Hackerbot.
+
+> Note: The save cells write to your home directory (`~/evasion_transform.json`, `~/evasion_fgsm.npy` and `~/evasion_pgd.npy`), not to the `lab` directory that the notebook works in.
 
 Don't forget to ==action: save and submit any flags!==
 
@@ -441,6 +445,8 @@ Goodfellow, I.J., Shlens, J. and Szegedy, C. (2015) 'Explaining and Harnessing A
 LeCun, Y., Bottou, L., Bengio, Y. and Haffner, P. (1998) 'Gradient-Based Learning Applied to Document Recognition', *Proceedings of the IEEE*, 86(11), pp. 2278-2324.
 
 Madry, A., Makelov, A., Schmidt, L., Tsipras, D. and Vladu, A. (2018) 'Towards Deep Learning Models Resistant to Adversarial Attacks', *International Conference on Learning Representations*.
+
+OWASP (2023) 'ML01:2023 Input Manipulation Attack', *OWASP Machine Learning Security Top Ten*. Available at: https://owasp.org/www-project-machine-learning-security-top-10/docs/ML01_2023-Input_Manipulation_Attack
 
 Pierazzi, F., Pendlebury, F., Cortellazzi, J. and Cavallaro, L. (2020) 'Intriguing Properties of Adversarial ML Attacks in the Problem Space', *IEEE Symposium on Security and Privacy*.
 
