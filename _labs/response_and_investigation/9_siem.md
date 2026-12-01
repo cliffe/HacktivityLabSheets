@@ -1,15 +1,15 @@
 ---
 title: "Log management, Security Information and Event Management (SIEM), and Elastic (ELK) Stack"
-author: ["Z. Cliffe Schreuders"]
+author: ["Z. Cliffe Schreuders", "Thomas Shaw"]
 license: "CC BY-SA 4.0"
-description: "Learn Linux logging with journald and syslog, then centralise and visualise security events using the Elastic (ELK) Stack as a SIEM, and use it to track down Hackerbot's changes."
+description: "Learn Linux logging with journald and syslog, then use the Elastic (ELK) Stack as a SIEM to investigate an attack on your desktop, write and tune a detection rule, and finish a SOAR playbook that responds automatically."
 overview: |
-  This lab provides an overview of logging and security information and event management (SIEM) concepts, with an emphasis on the context of Linux systems. Logging is an important aspect of system administration and security, enabling the monitoring of system events and providing insight into system activities. The lab covers the fundamentals of logging, including the systemd journal and traditional syslog, and introduces the Elastic (ELK) Stack as a SIEM solution. It also explores the usage of Auditbeat to monitor system audit information and highlights the role of a Security Operations Centre (SOC) in managing and responding to security incidents.
+  This lab covers logging and security information and event management (SIEM), with an emphasis on Linux systems. Logging is a core part of system administration and security: logs record what happened on a system, and they are often the main evidence available when investigating a security incident. The lab starts with the fundamentals, the systemd journal and traditional syslog, and shows why logs kept only on the machine that wrote them cannot be trusted once an attacker has control of it.
 
-  In this lab, you will learn how to use various logging tools and commands, such as journalctl and syslog, to access and analyse system logs. You will gain practical experience in configuring logging rules, using regular expressions to filter log data, and exploring log rotation for efficient log management. Additionally, you will set up Auditbeat to monitor system activities and visualise the collected data using Elastic Stack. By the end of the lab, you will have a foundation in log management and SIEM, and be equipped to improve the security and monitoring capabilities of Linux systems.
+  The second part of the lab uses the Elastic (ELK) Stack as a SIEM. You will configure Auditbeat to collect audit events from your desktop, search and visualise them in Kibana, and then use the SIEM to investigate a complete attack, from an SSH brute force through privilege escalation, persistence and data theft to the attacker covering their tracks. You will then move from investigating after the event to detecting it as it happens, by writing and tuning a detection rule, and finally to responding automatically, by finishing a security orchestration, automation and response (SOAR) playbook that blocks an attacker and opens a case.
 
   This is a Hackerbot lab. Work through the lab sheet, then when prompted interact with Hackerbot.
-tags: ["logging", "syslog", "journald", "systemd", "siem", "elastic", "elk", "kibana", "auditbeat", "logrotate", "regex", "hackerbot"]
+tags: ["logging", "syslog", "journald", "systemd", "siem", "soar", "elastic", "elk", "kibana", "auditbeat", "detection-rules", "incident-response", "hackerbot"]
 categories: ["response_and_investigation"]
 type: ["ctf-lab", "hackerbot-lab", "lab-sheet"]
 difficulty: "intermediate"
@@ -22,13 +22,16 @@ cybok:
     keywords: ["system and kernel logs", "Syslog", "Linux Journal and SystemD", "EVENTS - LOGGING", "LOG FILES - CENTRALIZED LOGGING", "LOG FILES - EVENT SOURCE CONFIGURATION", "LOGGING AND AUDITING OF CHANGES", "MONITORING - INTEGRITY", "AuditBeat"]
   - ka: "SOIM"
     topic: "Analyse: Analysis Methods"
-    keywords: ["contribution of SIEM to analysis and detection", "EVENTS - ANALYSIS"]
+    keywords: ["contribution of SIEM to analysis and detection", "EVENTS - ANALYSIS", "misuse detection"]
   - ka: "SOIM"
     topic: "Plan: Security Information and Event Management"
     keywords: ["data collection", "alert correlation", "LOG FILES - INCIDENT RESPONSE", "MONITORING - INCIDENT RESPONSE"]
   - ka: "SOIM"
     topic: "Execute: Mitigation and Countermeasures"
-    keywords: ["SIEM platforms and countermeasures", "SECURITY INFORMATION AND EVENT MANAGEMENT (SIEM)", "Configuring Elastic Stack for centralised logging and SIEM"]
+    keywords: ["SIEM platforms and countermeasures", "SOAR: Security Orchestration, Automation and Response", "SECURITY INFORMATION AND EVENT MANAGEMENT (SIEM)", "Configuring Elastic Stack for centralised logging and SIEM"]
+  - ka: "SOIM"
+    topic: "Knowledge: Intelligence and Analytics"
+    keywords: ["cyber-threat intelligence", "information sharing"]
 ---
 
 ## Getting started {#getting-started}
@@ -50,548 +53,348 @@ All of these VMs need to be running to complete the lab.
 - User: ==edit: your username, given to you when you claimed the VMs==
 - Password: `tiaspbiqe2r` (**t**his **i**s **a** **s**ecure **p**assword **b**ut **i**s **q**uite **e**asy **2** **r**emember)
 
-You won't log in to the hackerbot_server, but the VM needs to be running to complete the lab.
+The same username and password also log you in to Kibana, the SIEM's web interface, later in the lab.
 
 > Tip: If you are not sure of your username, ==action: open a terminal and run `whoami`==.
 
-### Note the IP address of your siem_management VM {#note-the-ip-address}
+### Note the IP addresses of your VMs {#note-the-ip-addresses}
 
-Kibana, the web interface to Elastic Stack, runs on the siem_management VM. You will need its IP address.
+You will need the IP addresses of both the desktop and the siem_management VMs.
 
-\==VM: On the siem_management VM==, ==action: open a terminal and run:==
+\==VM: On each of the desktop and siem_management VMs==, ==action: open a terminal and run:==
 
 ```bash
 ip -4 -o a s
 ```
 
-> Note: Note the IP address — this is your **siem_management IP address**. Kibana listens on port 5601, so its address is `http://<siem_management IP address>:5601`. Firefox on that VM is already set to open it for you.
+> Note: Ignore the `lo` interface (127.0.0.1). Write down the other address on each VM: these are your **desktop IP address** and your **siem_management IP address**. Kibana runs on the siem_management VM on port 5601, so its address is `http://<siem_management IP address>:5601`.
 
-{% include hackerbot-intro.md role="attack your system, and task you with tracking down what changed using a SIEM" chat="full" %}
+{% include hackerbot-intro.md role="attack your desktop, and task you with investigating, detecting and responding to the attack using a SIEM" chat="full" %}
+
+# Part 1: Logging on a Linux system {#part-1}
 
 ## An introduction to logging and systemd {#an-introduction-to-logging-and-systemd}
 
-Until relatively recently, most Linux systems used text based log files for everything. This has changed due to the introduction of systemd. Systemd is a suite of tools responsible for starting and managing a system and its services. It replaces the old init system and does much more.
+Most Linux systems used to keep all of their logs as text files. The introduction of systemd changed this: systemd is a suite of tools that starts and manages a Linux system and its services, replacing the older init system, and it includes its own logging service.
 
-Systemd provides a system for collecting and monitoring logs called **journal**. The journald daemon handles all messages produced by the kernel, services, and so on, and stores them together in a binary format that can be quickly manipulated.
-
-The `journalctl` command is provided to manipulate and interrogate the logs. The `systemctl` command is provided to enable a systemd controlled machine to manage services.
+That logging service is the **journal**. The journald daemon collects the messages produced by the kernel, by services and by programs, and stores them together in a binary format that can be searched and filtered quickly. The `journalctl` command queries the journal, and the `systemctl` command manages the services that systemd runs.
 
 ## Journald basics {#journald-basics}
 
 \==VM: On the desktop VM:==
 
-The `journalctl` command searches and manipulates the journal log files that are managed and updated by journald. ==action: View the whole of the log contents:==
+\==action: View the whole of the journal:==
 
 ```bash
 sudo journalctl
 ```
 
-You should have noticed that journald displayed all the log information using the `less` pager. The paging facility can be disabled using the `--no-pager` switch. You may need this if you want to send the output of `journalctl` to a file or another process.
+The output is shown in the `less` pager (use the arrow keys and Page Up/Page Down, and press "q" to quit). The `--no-pager` switch turns the pager off, which you need when sending the output to a file or to another command.
 
-\==action: Use the `--no-pager` switch to send the contents to a file, and view the file size:==
+\==action: Save the journal to a file, and check its size:==
 
 ```bash
 sudo journalctl --no-pager > journalroot.txt
 ls -lh journalroot.txt
 ```
 
-You may have noticed that the contents of the logs are displayed with the earliest date first and the most recent last. This can be reversed using the `-r` or `--reverse` switches:
+The journal is listed oldest first. ==action: Show the newest first, then just the 20 most recent entries:==
 
 ```bash
 sudo journalctl -r
-```
-
-Another useful switch is `-n` or `--lines=`, where we can tell journalctl to list the n most recent messages. ==action: List the 20 most recent messages:==
-
-```bash
 sudo journalctl -n 20
 ```
 
-A time range can be used to reduce the amount of information displayed. ==action: List all log information generated today== (since 00:00:00):
+A time range reduces what is displayed. ==action: Try each of these:==
 
 ```bash
 sudo journalctl --since today
+sudo journalctl --since "2 hours ago"
+sudo journalctl --since yesterday --until today
 ```
 
-\==action: Display all the log information generated yesterday and today== (from yesterday at 00:00:00 until now):
-
-```bash
-sudo journalctl --since yesterday
-```
-
-\==action: Display all the log information generated on a specific day:==
-
-```bash
-sudo journalctl --since "2016-09-18 00:00:00" --until "2016-09-18 23:59:59"
-```
-
-> Tip: ==edit: Adjust the date to suit your data== if required to get output.
-
-\==action: Display all the log information generated this boot:==
-
-```bash
-sudo journalctl -b
-```
-
-\==action: Display all the log information generated in the last boot:==
-
-```bash
-sudo journalctl -b -1
-```
-
-> Note: You may find that the system is not currently configured to store a persistent journal, but it is worth being aware of the functionality.
-
-\==action: List every time the machine was booted:==
+The journal also records which boot each entry came from. ==action: List the boots the journal knows about, then show entries from the current boot and the previous one:==
 
 ```bash
 sudo journalctl --list-boots
+sudo journalctl -b
+sudo journalctl -b -1
 ```
 
-\==action: List all the log entries for a particular service:==
+\==action: Show the entries for one service, and for that service today:==
 
 ```bash
 sudo journalctl -u ssh
-```
-
-\==action: Filter log entries by service and a time range:==
-
-```bash
 sudo journalctl -u ssh --since today
 ```
 
-\==action: Use the `-k` or `--dmesg` switches to find log messages about the kernel:==
+\==action: Show the kernel's messages (the same as `dmesg`):==
 
 ```bash
 sudo journalctl -k
 ```
 
-\==action: Display kernel log messages from a previous boot:==
-
-```bash
-sudo journalctl -k -b -2
-```
-
-Journalctl can list all messages generated by a process id number. ==action: Use `ps` or `ps aux` to find a process on your system, then find any messages generated by that process:==
-
-```bash
-sudo journalctl _PID=<your process id number>
-```
-
-Journal entries can be filtered by message priority. ==action: List all error messages since the system was last booted:==
+Entries can be filtered by priority. ==action: List the error messages from this boot:==
 
 ```bash
 sudo journalctl -p err -b
 ```
 
-> Tip: If you get no error messages, try the above command without the `-b` to show all logged error messages on the system.
+> Tip: If you get no error messages, try the command again without `-b` to show the errors from every boot the journal holds.
 
-The following priorities may be used to filter in place of "err". The priority number can also be used after the `-p` switch.
+The priorities, from most to least severe, are 0 emerg, 1 alert, 2 crit, 3 err, 4 warning, 5 notice, 6 info and 7 debug. Either the name or the number can follow `-p`.
 
-- 0: emerg
-- 1: alert
-- 2: crit
-- 3: err
-- 4: warning
-- 5: notice
-- 6: info
-- 7: debug
-
-You can also revert to the old methods of searching log files, by using journalctl to list the full log contents and piping the output to other commands such as `grep`.
-
-\==action: List all the attempts to gain root privileges:==
-
-```bash
-sudo journalctl --no-pager | grep "root"
-```
-
-\==action: Open a new Konsole tab, and run any command using sudo, typing the wrong password 3 times.==
-
-\==action: List just the failed attempts to gain root privileges:==
+The journal's output can also be searched with the usual text tools. ==action: Open a new terminal tab, and run any command with sudo, typing the wrong password three times.== Then ==action: find the failed attempts:==
 
 ```bash
 sudo journalctl --no-pager | grep "incorrect password attempts"
 ```
 
-It is sometimes very helpful to use the `-f` or `--follow` switches, which show only the most recent journal entries, and continuously print new entries as they are added to the journal.
+The `-f` (follow) switch shows the most recent entries and then waits, printing new entries as they arrive. ==action: Run:==
 
 ```bash
 sudo journalctl -f
 ```
 
-\==action: Open another terminal and run sudo with any command== to generate some log messages, for example:
-
-```bash
-sudo ls
-```
-
-In the terminal where `journalctl -f` is running, ==action: press Ctrl+Z to quit== (Help: Ctrl+C if this fails).
+\==action: In another terminal tab, run a command with sudo== (for example `sudo ls`) and watch the entries appear. When you are done, ==action: press Ctrl+C in the `journalctl -f` tab to stop it.==
 
 ## Syslog basics {#syslog-basics}
 
-Syslog uses the traditional method of storing log messages in separate log files. Syslog is still used today on many legacy systems, and on modern Linux systems that interact with legacy systems. A popular version of syslog is called rsyslog, and can be used alongside journald on modern systems.
+Syslog is the traditional Unix logging system, which writes messages to separate text files according to rules in its configuration. Rsyslog is a widely used version of syslog, and on Debian it runs alongside journald: journald passes each message on to rsyslog, which writes it to the text files in `/var/log`.
 
-\==action: Check the rsyslog service:==
+\==action: Check that the rsyslog service is running:==
 
 ```bash
 sudo systemctl status rsyslog
 ```
 
-\==action: Open a terminal console== (such as Konsole from KDEMenu → System → Terminal → Konsole).
-
-Start by having a look at the logs that are available on a Unix/Linux system. These are typically stored in `/var/log`.
-
-\==action: List the various log files:==
+\==action: List the log files:==
 
 ```bash
 ls /var/log
-ls /var/log/*/*
 ```
 
-Have a look through the various files present, and try to identify the purpose of as many as possible. You may wish to open these using `sudo less /var/log/`... followed by a filename.
-
-> Tip: Try typing `less /var/log/` then, without pressing enter, press TAB twice. This will list all the files in /var/log that you could complete the command argument with.
-
-Depending on the version of Unix or distribution of Linux you are using, and the system's configuration, there will be slightly different log files present. Most Unix systems will have a `/var/log/messages` file (or `/var/log/syslog`), which is the main location for various logs received by Syslog (and newer Syslog replacements such as Rsyslog). Syslog-like loggers are one of the most commonly deployed log mechanisms.
-
-> Note: You should notice a journal directory that is used to hold the files maintained by the journald service. Journald will rotate (compress and archive) old data as instructed in its configuration file. Journald has been deliberately designed to work in parallel with syslog on the same system until the transition to journald is complete.
-
-\==action: View the contents of your messages log file:==
+\==action: Look through a few of the files, and try to work out what each one is for:==
 
 ```bash
-sudo less /var/log/messages
+sudo less /var/log/syslog
+sudo less /var/log/auth.log
 ```
 
-> Note: Press "q" to exit, when you are done.
+> Tip: Type `sudo less /var/log/` and then, without pressing Enter, press Tab twice. The shell lists every file you could complete the command with.
 
-Depending on how long your system has been running for (and, as you will soon see, how long ago the logs were rotated), this log file may be very long, with many various kinds of events recorded. Obviously not all of these logs describe security events; however, these logs can be very useful when troubleshooting many kinds of system behaviour, including when investigating a security breach.
+Which files exist depends on the distribution and its configuration. On Debian, `/var/log/syslog` is the general catch-all log (other distributions call it `/var/log/messages`), and `/var/log/auth.log` holds authentication and authorisation events: logins, `sudo` and `su`, and SSH. The `journal` directory holds journald's own files.
 
-Using your own judgement, ==action: attempt to find security relevant details within your messages log file.==
-
-As an example, one of my own older `/var/log/messages` files contains the lines:
+Each syslog line has the same shape. For example:
 
 ```
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: Setting up rules from /etc/sysconfig/SuSEfirewall2 ...
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: using default zone 'ext' for interface vmnet1
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: using default zone 'ext' for interface vmnet8
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: Firewall rules successfully set
-Jan 21 17:16:26 linux-leedsbeckett pppd[32076]: Script /etc/ppp/ip-down finished (pid 342), status = 0x0
-Jan 21 17:16:26 linux-leedsbeckett pppd[32076]: Exit.
+2026-12-01T10:14:22.481530+00:00 desktop sshd[1834]: Accepted password for alice from 10.0.0.5 port 51122 ssh2
 ```
 
-This activity was triggered when I disabled the VPN I was using, which triggered a reload of the firewall rules.
+The line starts with a timestamp, followed by the name of the computer (`desktop`), the name of the program that sent the message, with its process ID in brackets (`sshd[1834]`), and finally the message itself.
 
-As is typical, each Syslog entry starts with a timestamp: for example, "Jan 21 17:16:26". This is followed by the name of the computer, in my case "linux-leedsbeckett". The next part is the name of the service that sent the log event. In the above example this includes logs sent by "SuSEfirewall2" and "pppd". In the case of pppd, a process id (pid) is also included. Following this is the actual log event (message) that was sent to Syslog.
+\==action: Find some security-relevant events in `/var/log/auth.log`==, such as your failed `sudo` attempts from earlier.
 
 ## Watching for file changes {#watching-for-file-changes}
 
-Since keeping an eye on log files is a common security and sys-admin task, it is worth exploring a few methods.
+Keeping an eye on log files is a common task, and there are a few ways to do it.
 
-`tail` is a command that prints the last few lines of a text file:
-
-```bash
-sudo tail /var/log/user.log
-```
-
-A simple method of keeping an eye on a file is to follow the end of a text file. ==action: Run:==
+\==action: Print the last few lines of a log, then follow the end of it as new lines are written:==
 
 ```bash
-sudo tail -f /var/log/user.log
+sudo tail /var/log/syslog
+sudo tail -f /var/log/syslog
 ```
 
-This will block waiting for input, and when new lines are added, they will be displayed.
+\==action: Press Ctrl+C to stop following.== The `less` pager can do the same: ==action: run `sudo less /var/log/syslog` and press Shift+F==, then Ctrl+C and "q" to exit.
 
-Similarly, the `less` program can "follow" the end of a file. ==action: Run:==
+## Writing to syslog from the command line {#writing-to-syslog}
 
-```bash
-sudo less /var/log/user.log
-```
-
-Then ==action: press Shift+F.==
-
-> Note: Press Ctrl-C, then Q, to exit when you are done.
-
-Another useful technique is to watch for changes in the output of a command using `watch`. ==action: Run:==
-
-```bash
-watch -d ls -la /var/log/user.log
-```
-
-> Note: Press Ctrl-C to exit when you are done.
-
-This will continuously display the output of the `ls` command, and highlight any changes, such as if the file size changes because new entries are logged.
-
-## Writing to Syslog from the command line {#writing-to-syslog}
-
-It is important to realise that most local programs (that is, programs running on your computer) can send messages to the Syslog daemon to log.
-
-\==action: From the shell prompt run:==
+Any local program can send a message to syslog, and so can you. ==action: Run:==
 
 ```bash
 logger Hello, world!
+sudo tail /var/log/syslog
 ```
 
-Now, ==action: have another look at the end of your user.log file.== You will find your message, as reported by your username.
-
-Any program can decide how to name its Syslog entries.
+Your message appears at the end of the log, under your username. A program can choose the name its entries appear under. ==action: Run this, replacing *your-name*:==
 
 ```bash
-logger -t some-program Hello, World!
+logger -t your-name-program Hello, world!
+sudo tail /var/log/syslog
 ```
 
-> Note: ==edit: Replace "some-program" with something including your name==, for example `logger -t cliffes-program Hello, World!`
+This means log entries cannot simply be trusted: anyone who can run commands on the system can write entries that look as though they came from another program.
 
-As this implies, you can not necessarily trust all log entries, since an attacker on your system could craft their own log entries, to make them look like they are coming from other programs on your system.
-
-## Understanding Syslog {#understanding-syslog}
-
-Not all Syslog messages end up in `/var/log/messages`.
-
-\==action: Run:==
+Each syslog message has a priority, made up of a **facility** (the kind of program that sent it, such as `auth`, `user` or `daemon`) and a **level** (from `emerg` down to `debug`, as for the journal). See `man logger` for the full lists. ==action: Send a message with the `user` facility and the `info` level:==
 
 ```bash
-logger -t user.info Doing something interesting!
-```
-
-Events logged by "user.\*" end up logged to `/var/log/user.log`. ==action: You will find your new message here:==
-
-```bash
+logger -p user.info Doing something interesting!
 sudo tail /var/log/user.log
 ```
 
-Also, emergencies and warnings are treated differently.
+Messages with the `user` facility also go to `/var/log/user.log`.
 
-Each Syslog event has a priority, which is made up of a facility (auth, user, and so on), and a level (alert, crit, and so on). See `man logger` for a list of facilities and levels.
+> Note: You may see `qemu-ga` lines in `user.log` every few minutes. That is the virtualisation guest agent checking in, and you can ignore it.
 
-\==action: Run this to generate an emergency event:==
+\==action: Send an emergency message:==
 
 ```bash
 logger -p user.emerg Oh no!
 ```
 
-This message will typically be sent to *every* terminal, and will generally even generate a popup notification.
+Emergency messages are sent to every logged-in user's terminal, so this one appears in your terminal windows.
 
-## Writing Syslog configuration rules {#writing-syslog-configuration-rules}
+## Writing syslog configuration rules {#writing-syslog-configuration-rules}
 
-The behaviour is configured in `/etc/rsyslog.conf` (or `/etc/syslog`, depending on the version of Syslog you are using).
-
-\==action: Open the Syslog configuration file for editing:==
+Rsyslog's rules are in `/etc/rsyslog.conf` (and any files in `/etc/rsyslog.d/`). ==action: Open the configuration:==
 
 ```bash
 sudo vi /etc/rsyslog.conf
 ```
 
-> Note: Editing using vi involves pressing "i" to insert/edit text, then Esc, then ":wq" to write changes and quit.
+> Note: In vi, press "i" to insert and edit text, then Esc, then type ":wq" and Enter to write the changes and quit.
 
-Read through the configuration file, to understand how the behaviour is configured. Try to understand how the logs are sent to virtual terminal 10 (as you previously accessed via Ctrl-Alt-F10).
+\==action: Read the RULES section== and work out where `auth` messages and emergency messages are sent.
 
-\==action: Add a rule that sends all messages from the program "mymonitor" to /var/log/mymonitor==, by adding these lines:
+\==action: Add a rule that sends all messages from the program "mymonitor" to `/var/log/mymonitor`==, by adding these lines at the end of the file:
 
 ```
 if ($programname == 'mymonitor') \
 then    /var/log/mymonitor
 ```
 
-\==action: Restart Syslog so that it re-reads its configuration:==
+\==action: Check the configuration, restart rsyslog, and test your rule:==
 
 ```bash
+sudo rsyslogd -N1
 sudo systemctl restart rsyslog
-```
-
-\==action: Write to Syslog to test your new rule:==
-
-```bash
-sudo logger -t mymonitor Hello, World!
-```
-
-\==action: Check that it has written to your new log file:==
-
-```bash
+logger -t mymonitor Hello, world!
 sudo tail /var/log/mymonitor
 ```
 
-> Log Book Question: Use what you have learned to add a rule so that any sudo command generates a message to all users (which would typically be sent on terminals and as a popup notification). Hint: look at how the existing emergency messages rule works, and combine that method of output with the rule above, modified to be triggered by sudo. Remember to reload Syslog.
+> Log Book Question: Add a rule so that any sudo command sends a message to all logged-in users (as the emergency rule does). Hint: look at how the existing emergency rule sends its output, and combine that with a rule like the one above that matches the program `sudo`. Remember to restart rsyslog, and record your rule and its effect.
 
-\==warning: Remove the rule you added above, before continuing.==
+\==warning: Remove the rules you added above, and restart rsyslog, before continuing.==
 
-## Regular expressions (refresher) {#regular-expressions}
+<details markdown="1">
+<summary>Regular expressions refresher (optional)</summary>
 
-As you have seen, log files can be large and detailed. Looking for the details you are interested in can be tedious. Use of regular expressions (also known as regexp or regex) can be very helpful, and make this much easier — they can help you to cut through the noise.
+Log files are long, and regular expressions (regex) help you cut through them. A regex is a pattern that describes some text; tools such as `grep`, `sed`, `awk` and `less` all accept them.
 
-A regex is a pattern describing some text. A regex can be used to filter for matching text, or capture parts of matching text. There are lots of tools that accept regex patterns, such as the Unix commands `grep`, `awk`, `sed`, `less`, and `vi`. Regex are a powerful way of processing text, and as such regex are available in most programming languages, to make processing text much easier. (Programming languages such as Perl have regex as a core component of the language, while others such as C, Java, C#, and C++ have libraries that can provide regex processing.)
-
-For the sake of explanation, the following examples show how regex can be used to search log files.
-
-As mentioned earlier, my messages log file includes:
-
-```
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: Setting up rules from /etc/sysconfig/SuSEfirewall2 ...
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: using default zone 'ext' for interface vmnet1
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: using default zone 'ext' for interface vmnet8
-Jan 21 16:52:22 linux-leedsbeckett SuSEfirewall2: Firewall rules successfully set
-Jan 21 17:16:26 linux-leedsbeckett pppd[32076]: Script /etc/ppp/ip-down finished (pid 342), status = 0x0
-Jan 21 17:16:26 linux-leedsbeckett pppd[32076]: Exit.
-```
-
-The simplest form of regex can search for standard characters, so the following regex:
-
-```
-leedsbeckett
-```
-
-would find matches in all of those lines. We can see this in action by using `grep`, which is a standard Unix command that searches through files for lines containing matches to a regex. The `--color` argument asks grep to highlight in colour the part of the lines that match.
-
-> Note: Don't run this exact command yourself. On my computer I could search for the text "leedsbeckett" with `sudo grep --color 'leedsbeckett' /var/log/messages`, and the output would include the lines described above.
-
-\==action: Try searching through your own log file, for matches to a specific query. Run:==
+The simplest regex is plain text. ==action: Find the kernel's lines in the syslog:==
 
 ```bash
-sudo grep --color 'kernel' /var/log/messages
+sudo grep --color 'kernel' /var/log/syslog
 ```
 
-The above should output all of the log entries that were sent by the kernel.
-
-If we want to find something more complicated, we can use *regex special characters* to create patterns that match multiple texts. ==action: Run:==
+Special characters make patterns that match more than one string. ==action: Find the `su` and `sudo` lines in `auth.log`:==
 
 ```bash
-sudo grep --color 'sudo:\\|su:' /var/log/auth.log
+sudo grep --color 'sudo:\|su:' /var/log/auth.log
+sudo grep --color -E 'sudo:|su:' /var/log/auth.log
 ```
 
-> Tip: If at this point you see a long list of messages sent to the screen, you likely forgot to remove the Syslog rule you created earlier.
+Both commands do the same thing. The pipe character means "or". In grep's default (basic) syntax it needs a backslash before it to have that meaning; with `-E` (extended syntax) it works without one, as in most other regex tools.
 
-> Tip: Some versions of grep do not enable regex by default, so you either need to use the `-E` flag or use `egrep` instead.
-
-This will show all of the log entries created by a user attempting a `su` or `sudo`. This would be a security sensitive action that would be worth checking for.
-
-This is achieved by the use of the "|" (pipe) character, which describes *alternative* patterns. Note that (somewhat confusingly) grep required a "\\" (the escape character) before the special character. Usually it is the other way around, where special characters always have their special meaning ***unless*** they are escaped.
-
-Another way of searching for the same thing would be:
+Another way of matching both `su:` and `sudo:`:
 
 ```bash
-sudo grep --color 'su\(do\)*:' /var/log/messages
+sudo grep --color 'su\(do\)*:' /var/log/auth.log
 ```
 
-This works by grouping with "( )" (parentheses); the "\*" character states that the preceding group must appear zero-or-more times. So "su" or "sudo" both match the above regex.
+The brackets group `do`, and `*` lets the group appear zero or more times. The common special characters are:
 
-These special characters are used to state how many times the preceding "atom" (section) occurs:
+- `*` zero or more of the previous item; `+` one or more; `?` zero or one
+- `{n}` exactly n times, and `{n,m}` between n and m times
+- `[a-z]` any one character in the range; `.` any character
+- `^` the start of the line; `$` the end of the line
 
-- `*`: zero or more
-- `+`: one or more
-- `?`: zero or one
-- `{n}`: n times: for example, `a{2}` would match `aa`
-- `{n,m}`: min n, max m times
-
-Some other special characters:
-
-- `[a-z]`: a range of characters (defined in the square brackets), in this case any *one* lowercase character
-- `.`: any character
-- `\|`: as in the example above, allows alternative values to match
-
-Note that there are a few subtle varieties of regex (as we have seen, grep requires escape slashes before certain special characters), but for the most part the above rules apply.
-
-\==action: Run:==
+\==action: Work out what this matches, and check you understand each part:==
 
 ```bash
-sudo grep --color 'su\(do\)*:.*USER=root.*grep' /var/log/messages
+sudo grep --color 'sudo:.*USER=root.*COMMAND=.*ls' /var/log/auth.log
 ```
 
-Figure out what the above is matching, and make sure you understand how every section of the above regex works.
+> Log Book Question: Write a grep command that finds the lines in `/var/log/syslog` sent by the kernel this afternoon (from 12:00 onwards) today. Hint: look at the format of the timestamp at the start of each line.
 
-You can also do all kinds of neat tricks such as matching repeating text (using backreferences), and changing how "greedy" your matches are.
-
-There are plenty of good tutorials available. You can learn more about regex matching from sources such as `man grep`, and http://gnosis.cx/publish/programming/regular_expressions.html
-
-> Log Book Question: Using what you have learned, write a grep command that performs a regex on /var/log/messages for log entries sent by the kernel. Once that is working, extend your regex to only match log events sent in the afternoon (12:00) today (hint: consider the date).
+</details>
 
 ## Logrotate {#logrotate}
 
-A busy server may have a very large number of log entries. For this reason Unix has a `logrotate` tool, which moves old log events into a separate file, and compresses them so that they take up less space.
-
-Logrotate typically runs daily, and as such a script for running logrotate may be present in:
+A busy system writes a great many log lines, so old logs are rotated: the `logrotate` tool renames the current file, starts a new one and compresses older ones. Debian runs it once a day from a systemd timer, using the rules in `/etc/logrotate.d/`. ==action: Look at the timer and the rsyslog rules, then force a rotation and see the result:==
 
 ```bash
-ls /etc/cron.daily/
+systemctl list-timers logrotate.timer
+cat /etc/logrotate.d/rsyslog
+sudo logrotate -f /etc/logrotate.d/rsyslog
+ls /var/log/syslog*
 ```
 
-> Note: Note the presence of a logrotate script.
+## Central logging, and why it matters {#central-logging}
 
-\==action: Open /etc/logrotate.conf:==
+Everything so far has been stored on the computer that wrote it. That is a problem once an attacker has control of that computer: with root access they can edit or delete the logs that record what they did. If each system also sends its logs to a central server as they are written, the attacker would need to break into that server as well to remove the evidence. Central logging also makes logs from many systems easier to search and monitor together, which is why the security of the log server matters so much.
+
+Rsyslog can forward messages to another syslog server, and the agents you will meet in Part 2 do the same job for a SIEM. For correlation across systems to work, the systems' clocks also need to agree (normally kept in step with NTP); otherwise events from different machines appear in the wrong order, and a timeline of an attack becomes unreliable.
+
+### Covering tracks {#covering-tracks}
+
+Here is how easily local logs can be changed. \==VM: On the desktop VM==, ==action: log a message, then check it is there:==
 
 ```bash
-sudo less /etc/logrotate.conf
+logger -t evil-tool "Attacker was here"
+sudo grep evil-tool /var/log/syslog
 ```
 
-As you can see, this file refers to the `/etc/logrotate.d` directory, which contains rules for managing logs. Press "Q" to quit less.
-
-\==action: Look at the logrotate configuration for syslog:==
+Now, acting as an attacker with root, ==action: remove the line from the log:==
 
 ```bash
-less /etc/logrotate.d/rsyslog
+sudo sh -c 'grep -v evil-tool /var/log/syslog > /tmp/clean; cat /tmp/clean > /var/log/syslog; rm /tmp/clean'
+sudo grep evil-tool /var/log/syslog
 ```
 
-\==action: Check whether there are any compressed messages files on your system:==
+The line has gone from the file. Writing the filtered lines back over the original (rather than replacing the file, as `sed -i` would) keeps the file that rsyslog has open, so logging carries on and nothing else looks wrong.
 
-```bash
-ls /var/log/messages*
-```
+> Question: Run `sudo journalctl -t evil-tool`. Is the message still in the journal? What would an attacker need to do to remove it from there too?
 
-If you only see the file `/var/log/messages`, then ==action: force logrotate to happen now:==
+Your desktop already sends its logs to the SIEM. In Part 2 you will see whether this message is still there.
 
-```bash
-sudo /usr/sbin/logrotate -f /etc/logrotate.d/rsyslog
-```
-
-Now ==action: try `ls /var/log/messages*` again.==
-
-Depending on how long your system has been running, you will probably notice the presence of many compressed log files over time.
-
-\==action: Figure out how to decompress one of the previous log files, and inspect its contents.==
-
-## Network logging {#network-logging}
-
-Note that it is not uncommon for a Syslog log file (such as `/var/log/messages`) to contain entries originating from other systems on the network. There are many benefits of logging to a central server: if an attacker compromises one of the systems (so long as the computer that has been broken into is not the log server!), they cannot delete or alter existing logs; also, it simplifies log management and monitoring if the various logs can be accessed from a central location. Consequently the security of the log server becomes increasingly important.
-
-One of the benefits of logging to a remote system is that you have a backup of your logs, since they will be recorded on both machines. It is also wise to maintain a separate backup, in case both systems are compromised. Also, note that a spool can be configured, so that if there are network problems a system sending log messages will re-attempt to send them.
+# Part 2: SIEM, detection and response {#part-2}
 
 ## Security information and event management (SIEM) {#siem}
 
-Security information and event management (SIEM) systems provide valuable points of centralisation, analysis, and management of large amounts of data about a network of systems.
-
-A SIEM system collects and aggregates data from servers (such as web, email, ftp, logs), network devices (proxies, routers), security devices (firewalls, IDS, DLP, vulnerability scanners), and workstations (antimalware, logs).
-
-A SIEM will typically provide dashboard views and ways of querying all this data (either manually or generating reports) to get a picture of the state of your network.
-
-Many SIEM systems also integrate detection of threats or anomalies in behaviour, using rule sets and/or machine learning.
-
-Some provide a way of managing and tracking response to incidents.
+A security information and event management (SIEM) system collects, stores and analyses large amounts of data from across a network. It gathers events from servers (system, web, email and other application logs), network devices (proxies, routers), security devices (firewalls, intrusion detection systems, data loss prevention, vulnerability scanners) and workstations (antimalware, system logs).
 
 ![An overview of the data sources a SIEM collects from][siem-overview]
 
 Image source: https://www.splunk.com/en_us/data-insider/what-is-siem.html
 
+A SIEM provides dashboards and ways of querying all of this data, manually or as scheduled reports, so that analysts can see what is happening across their systems. Most SIEMs also run **detection rules** over the incoming events, raising an **alert** when a rule matches, and many provide a way of tracking the response to each incident as a **case**.
+
 ## Security Operations Centre (SOC) and SIEM {#soc-and-siem}
 
-A (well implemented) SIEM provides a comprehensive view of the state of your systems, and is an important component of a Security Operations Centre (SOC), where Cyber Security staff can monitor and respond to incidents.
+A Security Operations Centre (SOC) is the team, and the processes, that monitor an organisation's systems and respond to incidents, and the SIEM is its main tool. Many SOCs work in tiers: tier 1 analysts **triage** incoming alerts, deciding quickly whether each one is real and how urgent it is; tier 2 analysts investigate confirmed incidents in depth; and tier 3 analysts hunt for threats that no rule has caught yet. Smaller organisations often outsource this to a managed service, sometimes called SOC-as-a-Service (SOCaaS), which receives their logs and responds on their behalf. A good provider tunes its rules to each customer, although standard rule sets are usually applied at first.
 
-The National Cyber Security Centre publishes a list of recommended security monitoring requirements: https://www.ncsc.gov.uk/files/NCSC_SOC_Feeds.pdf
+The NCSC publishes guidance on which data sources a SOC should collect: https://www.ncsc.gov.uk/files/NCSC_SOC_Feeds.pdf
 
-Many smaller organisations out-source SOC, to a remote team and service — sometimes referred to as SOC-as-a-Service (SOCaaS). In this case you set up your devices to forward critical information to the remote service for a remote outside team to monitor, and be available to deal with incidents when they occur. A good outsourced SOC will cater rulesets to unique business or organisational needs, although standard rulesets are often applied in the first instance.
+Two problems shape much of a SOC's work. The first is **alert fatigue**: a rule that alerts too often, mostly on harmless activity (false positives), trains analysts to ignore it, and the real attack is then missed among the noise. The second is speed: an attacker can move from first access to causing damage in minutes, faster than a person can read the alert. **Security orchestration, automation and response (SOAR)** tools address the second problem by running **playbooks**, scripted responses that enrich an alert with further information, decide what to do and act (for example by blocking an address), escalating to a person only when needed.
+
+Related tools collect data at the endpoints themselves. Endpoint detection and response (EDR) agents watch processes, files and network connections on each workstation or server and can act there (for example by stopping a process); extended detection and response (XDR) combines endpoint, network and cloud data in one product. Both feed into, or overlap with, the SIEM.
 
 ## Elastic (ELK) Stack as a SIEM {#elastic-stack-as-a-siem}
 
-The core of a SIEM solution is the ability to collect, aggregate, and analyse a huge amount of data, in the form of event logs and other status information.
+The Elastic (ELK) Stack is a popular open source search and analytics platform, which can be used as the base of a SIEM. Other products fill the same role, such as Splunk, and some are more ready-made SIEM solutions (such as Wazuh, which is itself built on a fork of the Elastic Stack).
 
-Elastic (ELK) Stack is open source, and one of the most popular search and analytics platforms, and can be used as the backbone of a SIEM solution; although other similar solutions exist (such as Splunk), including some that are more out-of-the-box ready SIEM solutions (such as Wazuh, which itself is based on Elastic Stack).
+The core parts of the Elastic Stack are:
 
-The core technologies that make up Elastic Stack are:
-
-- Elasticsearch — search and analysis engine
-- Logstash — server-side collection point for all kinds of data, such as logs
-- Kibana — dashboard, visualisation, and query web interface
-- Beats — various agents, which run on devices, feeding data to Logstash
+- Beats: agents that run on each computer and send data, such as audit events (Auditbeat) and log files (Filebeat)
+- Logstash: a server-side pipeline that receives the data, parses it into fields and passes it on
+- Elasticsearch: the search and analytics engine that stores the data
+- Kibana: the web interface for searching, visualising and managing the data, including the Security app
 
 ![The components of the Elastic Stack][elastic-stack-components]
 
-Elastic Stack has security features, including incident response management.
+Kibana's Security app adds SIEM features: detection rules, alerts, timelines for investigations, and cases.
 
 ![Elastic Security detections view][elastic-security-1]
 
@@ -601,97 +404,70 @@ Elastic Stack has security features, including incident response management.
 
 Image source: https://www.elastic.co/siem/
 
-Many organisations make use of Elastic Stack as a SIEM, including Barclays' Cyber Security and defence platform.
+In this lab, the **desktop** VM runs Auditbeat (audit events and file integrity) and Filebeat (it ships `/var/log/auth.log` and `/var/log/syslog`). Both send to Logstash on the **siem_management** VM, which also runs Elasticsearch and Kibana. Logstash parses the SSH lines from `auth.log` into separate fields, such as the user name and the client's address, so that they can be searched and counted.
 
-As an introduction to ELK, in this lab we will look at how to centralise data sources, such as logs and security events, and query them (without the Security module, which you can explore further if you are interested).
+## Logging in to Kibana {#logging-in-to-kibana}
 
-## Using Auditbeat to ship system audit information {#using-auditbeat}
+\==VM: On the siem_management VM==, Firefox opens Kibana for you once Kibana has started, which takes a few minutes after the VM boots.
 
-Auditbeat can be installed on servers and workstations to monitor the activities of users and processes. Auditbeat can detect changes to and access of critical and sensitive files, including programs and configurations.
+> Tip: If Firefox shows "Unable to connect", Kibana is still starting: wait a minute, then click "Try Again". Use the siem_management IP address in the address bar, not `localhost`: Kibana only listens on the VM's network address.
 
-Auditbeat can feed those events to Logstash in real time.
+\==action: Log in to Kibana with your username and password== (the same as your VM login). If Kibana asks, ==action: click "Explore on my own".==
 
-Auditbeat has modules for feeding/shipping various kinds of data:
+### Index patterns {#index-patterns}
 
-- Auditd: this is Linux specific, using the Linux Audit Framework kernel feature to monitor activity
-- System: monitors processes running, packages installed, users changing passwords
-- File Integrity: detect file content changing
+Kibana needs an **index pattern** to know which data to search. Logstash writes Auditbeat's events to indices named `auditbeat-` followed by the date, and Filebeat's log lines to `filebeat-` indices.
 
-\==VM: On the desktop VM==, ==action: run:==
+\==action: Click the menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Stack Management", then "Index Patterns", then "Create index pattern".==
+
+![The Kibana navigation menu][kibana-menu]
+
+The wizard has two steps:
+
+1. ==action: Enter `auditbeat-*` as the index pattern name, then click "Next step".==
+2. ==action: Choose `@timestamp` as the time field, then click "Create index pattern".==
+
+![Creating an index pattern in Kibana][kibana-create-index-pattern]
+
+\==action: Create a second index pattern, `filebeat-*`, in the same way.==
+
+### Discover {#discover}
+
+\==action: Open the menu, then "Discover".== Choose an index pattern from the drop-down list at the top left. Discover lists the events in the selected time range (the last 15 minutes by default; change it with the date picker at the top right), with a histogram of when they happened.
+
+\==action: Explore the events:== click on the histogram to zoom in, and expand an event to see all of its fields. Click a field name in the left-hand list to see its most common values, and add a field as a column with the "add" button that appears next to it.
+
+The search bar takes **KQL** (Kibana Query Language) queries, such as `event.action : "executed"`, `user.name : root` or `message : *evil-tool*`. Combine terms with `and`, `or` and `not`.
+
+\==action: Select the `filebeat-*` index pattern, set the time range to "Today", and search for the message you deleted from the desktop's syslog:==
+
+```
+message : *evil-tool*
+```
+
+> Question: The line is gone from `/var/log/syslog` on the desktop, but is it in the SIEM? What does this mean for an attacker who wants to hide what they have done?
+
+## Collecting audit events with Auditbeat {#using-auditbeat}
+
+Auditbeat monitors the activity of users and processes. Its **auditd** module uses the Linux kernel's audit framework, which reports system calls and file accesses that match audit rules; its **file_integrity** module records hashes of files as they change; and its **system** module (not used here) reports on processes, packages and logins.
+
+\==VM: On the desktop VM==, ==action: look at Auditbeat's configuration:==
 
 ```bash
 sudo less /etc/auditbeat/auditbeat.yml
 ```
 
-> Note: Note that the auditd module is loaded, and looking for config files.
+> Note: The auditd module loads its rules from the `.conf` files in `/etc/auditbeat/audit.rules.d/`, which starts empty. The file_integrity module is already set up to watch `/etc` and everything below it.
 
-\==action: Create a rule file:==
+### Audit rules {#audit-rules}
 
-```bash
-sudo vi /etc/auditbeat/audit.rules.d/monitor.conf
-```
-
-\==action: Add a rule to the file to monitor for any change directly in the /etc/ directory:==
-
-```
--w /etc/ -p wa -k config_change
-```
-
-\==action: Save and exit vi.==
-
-\==action: Reload auditbeat:==
-
-```bash
-sudo service auditbeat restart
-sudo service auditbeat status
-```
-
-\==action: Create a file /etc/test, and add some content.==
-
-> Tip: `sudo vi /etc/test`
-
-\==VM: On the siem_management VM:==
-
-\==action: Open Firefox, and view the Kibana page== (`http://<siem_management IP address>:5601`, the IP address of the siem_management VM itself).
-
-\==action: Click "Explore on my own".==
-
-\==action: Click the Hamburger Menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Discover".==
-
-![The Kibana navigation menu][kibana-menu]
-
-\==action: Click "Create index pattern".==
-
-\==action: Enter:==
-
-- Name: `auditbeat*`
-- Timestamp field: `@timestamp`
-
-![Creating an index pattern in Kibana][kibana-create-index-pattern]
-
-\==action: Click "Create index pattern".==
-
-\==action: Click the Hamburger Menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Discover".==
-
-You will be presented with a view of all the audit messages that have been collected.
-
-\==action: Navigate through the page.==
-
-\==action: Experiment by clicking on items in the timeline graph, and expanding the details below.==
-
-\==VM: On the desktop VM==, ==action: edit or create some more files in /etc/.==
-
-\==VM: On the siem_management VM==, ==action: refresh, and view the audit messages.==
-
-### Monitoring identity and access {#monitoring-identity-and-access}
-
-\==VM: On the desktop VM==, ==action: edit the audit rules:==
+\==action: Create a rules file:==
 
 ```bash
 sudo vi /etc/auditbeat/audit.rules.d/monitor.conf
 ```
 
-\==action: **Above** the existing rule, add some rules to monitor for identity related activity:==
+\==action: Add these rules to watch for changes to identity files:==
 
 ```
 -w /etc/group -p wa -k identity
@@ -700,129 +476,344 @@ sudo vi /etc/auditbeat/audit.rules.d/monitor.conf
 -w /etc/shadow -p rwa -k identity
 ```
 
-> Note: The format for these rules is `-w`, the file or directory to monitor, followed by `-p` for monitoring access with specific permissions (read, write, append), and `-k` to specify the key used to group these audit logs together.
+> Note: `-w` watches a file or directory, `-p` gives the kinds of access to record (r read, w write, x execute, a attribute change), and `-k` sets a key, a label you can search for in the SIEM.
 
-\==action: Also add:==
+\==action: Add rules that record failed attempts to open files, such as a user trying to read a file they have no permission for:==
 
 ```
-# Unauthorized access attempts to files (unsuccessful).
--a always,exit -F arch=b32 -S open,creat,truncate,ftruncate,openat,open_by_handle_at -F exit=-EACCES -F auid>=1000 -F auid!=4294967295 -F key=access
--a always,exit -F arch=b32 -S open,creat,truncate,ftruncate,openat,open_by_handle_at -F exit=-EPERM -F auid>=1000 -F auid!=4294967295 -F key=access
 -a always,exit -F arch=b64 -S open,truncate,ftruncate,creat,openat,open_by_handle_at -F exit=-EACCES -F auid>=1000 -F auid!=4294967295 -F key=access
 -a always,exit -F arch=b64 -S open,truncate,ftruncate,creat,openat,open_by_handle_at -F exit=-EPERM -F auid>=1000 -F auid!=4294967295 -F key=access
 ```
 
-> Note: `-a` specifies to monitor system calls, and in this case any failed access attempts will be logged, such as a user trying to access files they do not have permission to access.
+> Note: `-a always,exit` records a system call when it returns. These rules match the file-opening system calls (`-S`) that failed with "access denied" or "not permitted", made by real users (`auid`, the login user ID, is 1000 or more, and not the "unset" value).
 
-\==action: Also add:==
+\==action: Add a rule that records every program that is run:==
 
 ```
-# Executions.
 -a always,exit -F arch=b64 -S execve,execveat -k exec
-
-# External access (warning: these can be expensive to audit).
--a always,exit -F arch=b64 -S accept,bind,connect -F key=external-access
 ```
 
-\==action: Reload auditbeat:==
+\==warning: Put the exec rule in this one file only.== Auditbeat refuses to start if the same rule appears twice, in one file or across files.
+
+\==action: Save the file, restart Auditbeat, and check that it loaded your rules:==
 
 ```bash
-sudo service auditbeat restart
-sudo service auditbeat status
+sudo systemctl restart auditbeat
+sudo systemctl status auditbeat
+sudo auditbeat show auditd-rules
 ```
 
-> Note: Restarting auditbeat can take a while (a few minutes).
+> Note: Restarting Auditbeat can take a minute. If it fails to start, run `sudo journalctl -u auditbeat -n 30` to see why: a typing mistake in a rule, or a duplicate rule, is the usual cause.
 
-\==action: Generate some audit logs:==
+> Tip: Recording every connection (`-S accept,bind,connect`) is also possible, but on a busy system it produces a very large number of events. Choosing what to collect is a balance between visibility and cost, and real deployments tune their rules carefully.
+
+\==action: Generate some audit events:==
 
 - Run some commands
-- Attempt to access files you are not authorised to access, without sudo
-- Read the shadow file (using sudo)
-- Try using sudo and enter incorrect passwords (all 3 times)
+- Try to read a file you are not allowed to, without sudo (such as `cat /etc/shadow`)
+- Read the shadow file with sudo
+- Create a file in `/etc` with sudo (such as `sudo vi /etc/test`), then edit it again
 
-### Visualising the data {#visualising-the-data}
+\==VM: On the siem_management VM==, in Discover with the `auditbeat-*` index pattern, ==action: find your events.== Try searching for `tags : identity`, `tags : access`, `event.action : "executed"` and `event.module : file_integrity`, and expand an event of each kind.
 
-\==VM: On the siem_management VM==, in the Discover view, ==action: navigate through your audit logs.==
+> Tip: For file integrity events, look at the `file.path` and `file.hash.sha1` fields. Each time the file changes, a new event records its new hash.
 
-\==action: Click the Hamburger Menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Dashboard".==
+### The same address in three places {#raw-and-parsed-fields}
 
-![The Kibana navigation menu][kibana-menu]
+A value buried in a line of text can be found with a text search, but the SIEM cannot count or group it reliably until it has been parsed into a field of its own.
 
-It is helpful to visualise the audit data to make sense of what is happening in your logs.
-
-\==action: Click "Create new dashboard", then "Create visualisation".==
-
-\==action: Create a chart displaying an overview of the hosts that are being logged:== select the field `agent.hostname.keyword` and drag it onto the chart, then set the chart type from the dropdown to "Pie".
-
-\==action: Click "Save and return"== (top right).
-
-\==action: Create a chart displaying an overview of the types of events being logged:== select the field `event.category.keyword` and drag it onto the chart, then set the chart type from the dropdown to "Pie".
-
-\==action: Click "Save and return"== (top right).
-
-\==action: Experiment by dropping more than one field, and by applying filters.==
-
-> Log Book Question: Design a helpful dashboard with a number of visualisations that highlight the security related events we have started to log. Show a screenshot of your dashboard, and document how and why you selected those fields and visualisation approaches.
-
-### File integrity monitoring {#file-integrity-monitoring}
-
-\==VM: On the desktop VM==, ==action: run:==
+\==VM: On the siem_management VM==, ==action: try to log in to the desktop over SSH as a user that does not exist, getting the password wrong three times:==
 
 ```bash
-sudo vi /etc/auditbeat/auditbeat.yml
+ssh nosuchuser@<desktop IP address>
 ```
 
-\==action: Add these lines to the end of the file== (exactly as is, including spacing):
+> Note: Answer "yes" if SSH asks whether to trust the host key, then type any wrong password three times.
 
-```yaml
-auditbeat.modules:
-- module: file_integrity
-  paths:
-  - /bin
-  - /usr/bin
-  - /sbin
-  - /usr/sbin
-  - /etc
-```
+\==action: In Discover, find these attempts in both index patterns.== In `filebeat-*`, the raw `auth.log` line is in the `message` field, and Logstash has also parsed the address into `source.ip` and the user name into `user.name`. In `auditbeat-*`, the audit framework's own events carry the address in `auditd.data.addr`, which Logstash also copies into `source.ip`.
 
-\==action: Restart the auditbeat service.==
+\==action: Search for `source.ip : <siem_management IP address>` in each index pattern, and compare the number of events== found by each.
 
-\==action: Edit some files, and view the hashes as they are automatically logged.==
+> Log Book Question: The same three wrong passwords produce a different number of events in each source. How many did each record, and why might they differ? Which would you count to find out how many passwords an attacker tried?
 
-## Hackerbot {#hackerbot}
+## Visualising the data {#visualising-the-data}
 
-Once you have completed the above Elastic Stack tasks (with events being logged to Elastic Stack), interact with **Hackerbot**.
+\==action: Open the menu, then "Dashboard", then "Create new dashboard".==
 
-> Tip: You have to add rules to recursively monitor directories.
+\==action: Click "Create new", and choose "Lens".== Make a chart of the hosts being logged: ==action: drag the field `agent.hostname` onto the chart, and change the chart type to "Pie".== ==action: Click "Save and return"== (top right).
+
+\==action: Add a second chart in the same way, of `event.category`.==
+
+\==action: Experiment by adding more than one field, and by applying filters.==
+
+> Log Book Question: Design a dashboard with a number of visualisations that show the security events you are now collecting. Take a screenshot of it, and explain which fields and chart types you chose and why.
+
+## Investigation: following an attack through the SIEM {#investigation}
+
+Hackerbot is about to attack your desktop. The attack follows a typical intrusion: it guesses its way into an account over SSH, escalates to root, makes sure it can get back in, steals some data, and finally covers its tracks. Each `ready` moves the attack on one stage. After each stage, use Kibana to answer Hackerbot's question.
+
+> Note: Before you start, make sure the exec rule is loaded (`sudo auditbeat show auditd-rules` on the desktop lists `execve`). Hackerbot checks, and will not start without it.
+
+Some tips for investigating in Kibana:
+
+- Set the time range to cover the attack (for example "Last 1 hour"), and refresh after each stage: events take a few seconds to arrive.
+- Use the attacker's address and the account name as filters as soon as you know them. Clicking the magnifying glass icon next to a field value in an expanded event adds it as a filter.
+- Add useful fields as columns, such as `user.name`, `source.ip`, `event.action`, `process.executable`, `process.args` and `message`.
+- Auditbeat's `executed` events record each program run and its arguments; its `authenticated` and `logged-in` events record logins; Filebeat's `message` field has the raw log lines.
+
+> Tip: The answers differ for every student and every build. Answer Hackerbot with `answer` followed by your answer, for example `answer bob 10.0.0.5`.
 
 #### Hackerbot Attack #1 {#hackerbot-attack-1}
 
 You can skip the bot to here, by saying **goto 1**.
 
-> Hackerbot: Configure Elastic Stack to monitor /etc/ recursively for changes, then let the attack happen. Use Kibana to work out which config file was altered, and find the flag that was written into it.
+> Hackerbot: An attacker brute forces an account on your desktop over SSH. Find which account was broken into, and from which address.
 
 When you are ready for the bot to run the attack, ==action: say 'ready'== to Hackerbot.
 
-There is a quiz to complete: once you have identified the file, ==action: answer with "answer *the full path of the file*"==.
+> Note: Answer with the username and the IP address, separated by a space.
 
-Don't forget to ==action: save and submit any flags!==
+#### Hackerbot Attack #2 {#hackerbot-attack-2}
 
-## Additional challenges {#additional-challenges}
+You can skip the bot to here, by saying **goto 2**.
 
-If you want to build on these skills and concepts further, here are some additional (unmarked) challenges for you to attempt:
+> Hackerbot: The attacker logs back in to look around. Meanwhile, look back at the brute force: how many wrong passwords did they try before getting in?
 
-- Configure filebeat to send changes to /var/log/messages to the siem_management VM. Here is a good resource: https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-installation-configuration.html
-- Configure the siem_management VM to enable the xpack Security module, and explore creating incident detection rules (note that this requires changes to the way the ELK server is configured, and could take some considerable effort and self-directed troubleshooting).
+\==action: Say 'ready'== to Hackerbot.
+
+> Note: Count login attempts, not audit events. SSH writes one `Failed password` line to `auth.log` for each wrong password, but the audit framework can record more than one event for a single attempt (as you saw in "The same address in three places").
+
+#### Hackerbot Attack #3 {#hackerbot-attack-3}
+
+You can skip the bot to here, by saying **goto 3**.
+
+> Hackerbot: The compromised account may run one program as root with sudo, which is enough for the attacker to run anything they like as root. Which program did they use?
+
+\==action: Say 'ready'== to Hackerbot.
+
+> Note: Answer with the program's name (such as `vim`), not `sudo` itself.
+
+<details markdown="1">
+<summary>Hint</summary>
+
+Look at the `executed` events from the attacker's session, in time order. A program run through sudo appears with `sudo` before it in `process.args`, and the commands it then runs as root appear with `user.name` root shortly after.
+
+</details>
+
+#### Hackerbot Attack #4 {#hackerbot-attack-4}
+
+You can skip the bot to here, by saying **goto 4**.
+
+> Hackerbot: Now root, the attacker makes sure they can get back in even if the stolen password is changed. Find the account they created.
+
+\==action: Say 'ready'== to Hackerbot.
+
+> Tip: Your `identity` audit rules, the `executed` events and the file integrity events for `/etc/passwd` all record this in different ways.
+
+#### Hackerbot Attack #5 {#hackerbot-attack-5}
+
+You can skip the bot to here, by saying **goto 5**.
+
+> Hackerbot: The attacker packs up some files to steal, then deletes the archive. Find the name of the archive.
+
+\==action: Say 'ready'== to Hackerbot.
+
+> Note: The archive no longer exists on the desktop, so you will not find it on the disk. The SIEM recorded the commands that created and removed it.
+
+#### Hackerbot Attack #6 {#hackerbot-attack-6}
+
+You can skip the bot to here, by saying **goto 6**.
+
+> Hackerbot: The attacker covers their tracks on the desktop. Find out which program they used to remove their lines from `auth.log`.
+
+Before you say `ready`, ==action: search `auth.log` on the desktop for the attacker's IP address, and note how many lines you find:==
+
+```bash
+sudo grep -c <attacker IP address> /var/log/auth.log
+```
+
+\==action: Say 'ready'== to Hackerbot, wait a minute, then ==action: run the same search again.==
+
+> Question: What does the desktop's own log now say about the attack? What does the SIEM still hold?
+
+## Detection: alerting as it happens {#detection}
+
+Answering questions after the event is too slow: by the time anyone looks, the attacker has finished. A detection rule runs a query on a schedule and raises an alert as soon as it matches, so the SOC can respond while the attack is still under way.
+
+The Security app keeps its alerts in an index of its own. ==action: Open the menu, then "Security", then "Detections".== Opening it for the first time sets up that index.
+
+> Note: In Kibana 7.10 the Security app calls the results of detection rules "alerts", and some of its API calls still call them "signals". They are the same thing.
+
+### Writing a threshold rule {#threshold-rule}
+
+A brute force is many failed logins from one address in a short time. A **threshold** rule counts the events matching a query, grouped by a field, and alerts when any group reaches the threshold.
+
+\==action: On the Detections page, click "Manage detection rules", then "Create new rule".== The rule has four steps.
+
+1. **Define rule.** ==action: Select the "Threshold" rule type.== Keep the default index patterns (they include `auditbeat-*` and `filebeat-*`). For the **custom query**, write a KQL query that matches only failed SSH logins in the parsed `auth.log` lines: Logstash tags each SSH line it parses with `sshd_parsed`, and sets `event.outcome` to `failure` or `success`. ==action: Set the threshold field to `source.ip`, and the threshold to 5.== Click "Continue".
+2. **About rule.** ==action: Give the rule a name and a description== (for example, "SSH brute force"), and choose a severity and risk score. Click "Continue".
+3. **Schedule rule.** ==action: Set "Runs every" to 1 minute, and "Additional look-back time" to 2 minutes==, so that the rule checks often and does not miss events that arrive late. Click "Continue".
+4. **Rule actions.** ==action: Click "Create & activate rule".==
+
+> Tip: Test your query in Discover (in `filebeat-*`) before you use it in the rule. It should find your failed `nosuchuser` logins from earlier and nothing else.
+
+> Note: This rule counts the parsed `auth.log` lines: one per wrong password, plus one `Invalid user` line per connection when the account does not exist. A rule over the audit events would also work, but it counts differently, so its threshold would mean something else. Choose one source for each rule, and know what it counts.
+
+#### Hackerbot Attack #7 {#hackerbot-attack-7}
+
+You can skip the bot to here, by saying **goto 7**.
+
+> Hackerbot: Create a detection rule that alerts when one address fails to log in over SSH 5 or more times. Hackerbot launches a brute force from a new address, then checks the SIEM for your alert.
+
+\==action: Say 'ready'== to launch the attack. Then ==action: watch the Alerts table on the Detections page==, and once your rule has had time to run (a minute or two), ==action: say 'ready' again.==
+
+### Tuning out a false positive {#tuning}
+
+A rule that alerts on harmless activity is a **false positive**, and a rule that produces many of them gets ignored. Tuning a rule means narrowing it so that it stops alerting on known, harmless activity while still catching the attack: if you narrow it too far, it stops catching real attacks as well (a **false negative**).
+
+#### Hackerbot Attack #8 {#hackerbot-attack-8}
+
+You can skip the bot to here, by saying **goto 8**.
+
+> Hackerbot: An administrator often mistypes their password when logging in to the desktop over SSH, and your rule alerts on it. Tune the rule so it ignores those mistakes but still catches attackers.
+
+\==action: Say 'ready'== to run both the administrator's mistakes and a new attack. A minute or two later, ==action: say 'ready' again==, and Hackerbot reports which of them your rule alerted on. ==action: Look at the alerts your rule raised, and work out what is different about the administrator's attempts.==
+
+\==action: Edit your rule== (on the rule's page, click "Edit rule settings") to exclude the administrator's mistakes. Then, as before, ==action: say 'ready'== to run both again, and ==action: say 'ready' once more a minute or two later== for Hackerbot to check.
+
+<details markdown="1">
+<summary>Hint</summary>
+
+Compare the `source.ip` and `user.name` of the administrator's alerts with the attacker's. KQL's `and not` excludes matching events from the query.
+
+</details>
+
+> Log Book Question: You could exclude the administrator's mistakes by their user name or by the address they log in from. Which did you choose? What could an attacker do with each choice, and which is safer?
+
+## Response: a SOAR playbook {#response-soar}
+
+A detection rule tells you an attack is happening, but someone still has to act. A SOAR playbook automates that response. Yours will run on the siem_management VM and, for each address with open alerts:
+
+1. **Enrich**: look the address up in a threat intelligence list.
+2. **Decide**: block it, ignore it, or ask the analyst.
+3. **Contain**: block the address on the desktop's firewall.
+4. **Record**: mark the alerts as in progress (or closed, if the activity is expected) and open a case in Kibana.
+
+Steps 1 to 3 are left for you to finish; the rest is provided.
+
+### The starter playbook {#starter-playbook}
+
+\==VM: On the siem_management VM==, ==action: look at the files in `~/soar`:==
+
+```bash
+cd ~/soar
+ls -l
+less threat_intel.csv
+less playbook.py
+```
+
+- `playbook.py` is the playbook. The functions you write are at the top, under "The parts you write"; the helpers below them talk to Kibana's API and to the desktop.
+- `threat_intel.csv` is a threat intelligence list: each row gives an address (the indicator), a verdict (`malicious`, `suspicious`, `authorised` or `benign`), where the information came from, and a note.
+- `soar_key` is the private key the playbook uses to log in to the desktop over SSH.
+
+\==action: Run the playbook in dry-run mode:==
+
+```bash
+./playbook.py --dry-run
+```
+
+It asks for your Kibana password (the same as your VM password), fetches the open alerts, and stops at the first unfinished part. It changes nothing until you have finished all three.
+
+### Finishing the playbook {#finishing-the-playbook}
+
+\==action: Edit `playbook.py`== (for example with `vi playbook.py`) and replace each `raise NotImplementedError(...)` line with your code. Each function's description (the text in triple quotes) explains what it receives and what it must return.
+
+**TODO 1, `enrich(ip, intel)`.** `intel` is a Python dictionary built from `threat_intel.csv`, mapping each address to its row. Return the row for `ip`, or `None` if the list does not mention it.
+
+**TODO 2, `decide(ip, intel_row)`.** Return `'block'` for an address the list says is malicious, `'ignore'` for one it says is authorised (such as the organisation's own vulnerability scanner), and `'ask'` for anything else, including an address the list does not know. `intel_row` is whatever `enrich()` returned, so it may be `None`.
+
+**TODO 3, `contain(ip)`.** Block `ip` on the desktop, and return `True` if that worked. The helper `run_on_desktop(args)` runs one command on the desktop as the `soar` user, and returns a pair `(ok, output)`. The `soar` user may run `/usr/sbin/iptables` as root with `sudo -n`, and nothing else.
+
+<details markdown="1">
+<summary>Hint for TODO 3</summary>
+
+An iptables rule that drops all traffic from an address is inserted (`-I`) into the `INPUT` chain, matches the source address (`-s`), and jumps (`-j`) to `DROP`. Pass the command to `run_on_desktop()` as a list of separate words, starting with `'sudo', '-n', '/usr/sbin/iptables'`.
+
+</details>
+
+\==action: Run `./playbook.py --dry-run` again after each TODO== to check your progress. Python reports any mistakes with the line number.
+
+> Tip: To see what your playbook blocked, run `sudo iptables -L INPUT -n --line-numbers` on the desktop. To remove a block, run `sudo iptables -D INPUT <line number>`. If you block an address that Hackerbot's earlier attacks use, those attacks will fail until you remove it.
+
+### Running it against a live attack {#running-the-playbook}
+
+#### Hackerbot Attack #9 {#hackerbot-attack-9}
+
+You can skip the bot to here, by saying **goto 9**.
+
+> Hackerbot: Finish the playbook. Hackerbot launches two brute forces at your desktop; your playbook must block the malicious one, leave the authorised scanner alone, and record what it did.
+
+Your detection rule from attack 7 must be enabled, because the playbook acts on its alerts.
+
+1. ==action: Say 'ready'== to launch the attacks.
+2. ==action: Wait until your rule's alerts for the new addresses appear== on the Detections page (a minute or two).
+3. ==action: Run your playbook== (without `--dry-run`):
+
+    ```bash
+    ./playbook.py
+    ```
+
+4. ==action: Say 'ready' again== for Hackerbot to check.
+
+> Note: The playbook may also find open alerts from earlier attacks, for addresses that are not in the threat intelligence list, and ask you whether to block them. Think before you answer. One of them may be your own desktop's address, from the administrator's mistakes in attack 8: blocking it on the desktop would do no harm here, but an automatic playbook blocking an organisation's own systems is a common and damaging mistake.
+
+\==action: Open the menu, then "Security", then "Cases"==, and read the case your playbook opened.
+
+> Log Book Question: Your playbook blocks addresses on the threat intelligence list automatically, but asks a person about everything else. What could go wrong if it blocked every address that triggered the rule? Consider shared addresses (many users behind one NAT gateway), spoofed or borrowed addresses, and an attacker who deliberately fails to log in from an administrator's address.
+
+### The SOAR server holds the keys {#soar-keys}
+
+To act on the desktop, your playbook logs in with an SSH key. A real SOAR platform holds credentials for firewalls, servers, directories and cloud accounts across the whole organisation, which makes it a very attractive target: an attacker who controls it can act everywhere it can. The desktop limits what this key can do.
+
+\==VM: On the desktop VM==, ==action: look at how the `soar` account is restricted:==
+
+```bash
+sudo cat /home/soar/.ssh/authorized_keys
+sudo cat /etc/sudoers.d/secgen-soar
+```
+
+> Log Book Question: List each restriction on the `soar` account (look at the options before the key, and at the sudo rule), and explain what each one prevents. What could an attacker still do with the key if they stole it from the siem_management VM?
+
+## Wrap-up {#wrap-up}
+
+You have written one detection rule by hand. Elastic also provides hundreds of prebuilt rules (on the "Manage detection rules" page, "Load Elastic prebuilt rules and timeline templates"), each written for the fields a particular Beat or integration produces, and most SOCs start from a library like this and tune it. **Sigma** is a vendor-neutral format for detection rules, which can be converted into queries for many SIEMs, including Elastic; its public rule repository is a good place to see how others detect common attacks: https://github.com/SigmaHQ/sigma
+
+### Further challenges {#further-challenges}
+
+If you want to build on these skills further, here are some unmarked challenges:
+
+- Write a detection rule over the audit events that alerts when a new account is created, and test it with `sudo useradd`.
+- Extend your playbook to remove a block after a set time, and think about whether that is a good idea.
+- Load Elastic's prebuilt rules. Which of them can fire on the data you are collecting, and why do the others never fire?
 
 ## Conclusion {#conclusion}
 
-In this lab you have experienced and learned a lot about:
+In this lab you have learned:
 
-- How log events are generated, processed and stored (especially on Linux systems, using Journal and Syslog).
-- Practised some regular expressions.
-- How audit information can be centralised, using a search stack such as Elastic Stack.
-- Started to get familiar with the advantages of SIEM systems, and how they can be configured to collect important security events (including changes to files, attempts to access resources, user identity changes, and network connections), to present meaningful views and visualisations of what's happening across systems.
+- How log events are generated, processed and stored on Linux systems, using journald and syslog.
+- Why logs kept only on the computer that wrote them cannot be trusted after an attack, and how central logging addresses this.
+- How a SIEM such as the Elastic Stack collects, parses and stores audit events and logs, and why parsed fields matter.
+- How to investigate an attack through a SIEM, stage by stage, even after the attacker has removed the local evidence.
+- How to write a detection rule, and tune it to avoid false positives without missing real attacks.
+- How a SOAR playbook enriches, decides, contains and records, and the risks of automated response.
 
 Well done! That's it for now!
 
-[siem-overview]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/siem-overview\.png [elastic-stack-components]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-stack-components.png [elastic-security-1]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-1.png [elastic-security-2]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-2.png [elastic-security-3]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-3.png [kibana-hamburger-menu]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-hamburger-menu.png [kibana-menu]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-menu.png [kibana-create-index-pattern]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-create-index-pattern.png
+[siem-overview]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/siem-overview.png
+[elastic-stack-components]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-stack-components.png
+[elastic-security-1]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-1.png
+[elastic-security-2]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-2.png
+[elastic-security-3]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/elastic-security-3.png
+[kibana-hamburger-menu]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-hamburger-menu.png
+[kibana-menu]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-menu.png
+[kibana-create-index-pattern]: {{ site.baseurl }}/assets/images/response_and_investigation/9_siem/kibana-create-index-pattern.png
