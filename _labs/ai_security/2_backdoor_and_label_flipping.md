@@ -357,6 +357,8 @@ The notebook gives you a way to check your attack before you submit it. The cell
 
 \==action: Complete section 3 of the notebook.== Use the cell after it to check your result, then ==action: run the save cell, and say 'ready'== to Hackerbot. Hackerbot retrains the model on your labels, which takes about a minute, sometimes longer. You don't need to wait for it: read on while it works, and look back at the chat for its reply. If you would rather read something else, OWASP's short page on [data poisoning](https://owasp.org/www-project-machine-learning-security-top-10/docs/ML02_2023-Data_Poisoning_Attack) describes the same kind of attack on a spam filter, like the one at the start of this lab.
 
+> Note: The save cells write to your home directory (`~/poisoned_labels.npy` and `~/poisoned_dataset.npz`), not to the `lab` directory that the notebook works in.
+
 > Note: Hackerbot trains on all 20,000 examples, not only the first 16,000, and tests the model on its own hidden images, so its figures will be a little different from yours.
 
 Don't forget to ==action: save and submit any flags!==
@@ -466,7 +468,9 @@ The catch is that every poisoned example gives the model one more lesson that th
 
 > Hackerbot: Plant the same backdoor, altering far fewer training examples.
 
-\==action: Use section 5 of the notebook== to plant the backdoor again within Hackerbot's new limit. When you are satisfied, ==action: run the save cell in section 4, and say 'ready'== to Hackerbot.
+\==action: In section 4 of the notebook, lower `NUM_POISON` to Hackerbot's new limit, then run the cells again from that one, ending with the save cell==, and say 'ready' to Hackerbot.
+
+> Note: The cell where you set `NUM_POISON` starts from clean copies of the data, so re-running it throws away your changes from the last attack.
 
 Don't forget to ==action: save and submit any flags!==
 
