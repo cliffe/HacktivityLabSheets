@@ -380,6 +380,8 @@ The value rises to 0.6, then 0.7, and then stays at 0.75, the edge of its limit,
 
 \==action: Complete the loop in section 4 of the notebook.== The challenge gives you your target class and epsilon. When the model reads the image as your target, ==action: run the save cell, then say 'ready'== to Hackerbot.
 
+> Warning: Section 4 reuses the name `adversarial`, so once you have run its loop, `adversarial` holds your PGD image instead of your FGSM one. If you go back to attack 2 after this, run the second cell in section 3 again before you run its save cell, or you will save your PGD image as your FGSM answer.
+
 > Hint: If the model moves further away from your target, rather than towards it, check which way your step goes.
 
 Don't forget to ==action: save and submit any flags!==
