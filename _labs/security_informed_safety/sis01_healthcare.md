@@ -510,7 +510,7 @@ If you are not sure where to go, ask Sarah **[What should I do first?]**.
 
 **Where:** Sarah Mitchell, at the nursing station. **Decision:** she asks you when the central monitoring will come back.
 
-This is a decision, not a puzzle. The objectives list shows it as "Look at Bed 4's monitor, then tell Sarah when the monitors will be back".
+This is a decision, not a puzzle. The objectives list shows it as "Tell Sarah when the monitors will be back (Ward 7)". Sarah asks you to look at Bed 4's monitor first.
 
 > Hint: Sarah is going to plan her two nurses on your answer. What do you actually know about when that screen will work again?
 
@@ -670,7 +670,7 @@ Ravi signs when both the SIEM and the VPN log are done. If he says "I'm not sign
 
 ### David Osei and CLAIM-HC-001 {#hints-hc001}
 
-**Where:** David Osei, in the Major Incident Room. **Lock:** the clinical safety sign-off. **Lock wants:** your judgement of CLAIM-HC-001, the SIEM triaged, the network rules reviewed on the map, and an answer to "what do the wards lose?". The objectives list says it plainly: review the map's network rules first, then get David's sign-off.
+**Where:** David Osei, in the Major Incident Room. **Lock:** the clinical safety sign-off. **Lock wants:** your judgement of CLAIM-HC-001, the SIEM triaged, the network rules reviewed on the map, and an answer to "what do the wards lose?". The objectives list splits it into two tasks: "Review the network rules at the map (IT office)", then "Get clinical sign-off (David Osei, Major Incident Room)".
 
 ![Safety case extract for CLAIM-HC-001, HC-003 and HC-007]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/06-safety-case-extract.png)
 
@@ -820,7 +820,7 @@ David's question, from HC-003, is the one to keep in mind: what would this chang
 <details markdown="1">
 <summary>Nudge: "the restore button won't work"</summary>
 
-The restore button stays disabled until you have confirmed the correct value from two independent sources, each with its own button: **[READ MAR CHART]** and **[READ DATASHEET]**. If you click the locked restore button, it says "Read both sources first."
+The restore button stays disabled until you have confirmed the correct value from two independent sources, each with its own button: **[READ MAR CHART]** and **[READ DATASHEET]**. If you click the locked restore button, it says "Read both sources first." Clicking a greyed source button says why too: the datasheet button points you to the InfusionGuard binder on the conference table.
 
 - **Paper MAR Charts** needs the charts from Ward 7. If you have not picked them up, the terminal tells you to go back to the nursing station.
 - **Manufacturer Datasheet** needs you to have read the **InfusionGuard GP — Manufacturer Safety Documentation** binder, on the conference table beside the laptops. David points you to it when you ask him about HC-003 after the tamper is found.
