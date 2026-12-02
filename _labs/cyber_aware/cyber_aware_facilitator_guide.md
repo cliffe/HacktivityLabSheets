@@ -4,7 +4,7 @@ author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
 description: "For the people who run Cyber Aware with their staff: training leads, HR and L&D teams, and IT managers. How the course runs, what each episode covers and roughly how long it takes, what the before-and-after checks measure, what you can and cannot change in Hacktivity, how reporting works, and what the course does and does not yet offer for accessibility."
 overview: |
-  Cyber Aware is a security-awareness course made of short, browser-based episodes. Each one is set at a fictional company. In most episodes the learner first sees how a scam is put together, from the attacker's side, on an authorised exercise. Then they swap seats and sort the messages, calls, pages or visitors that arrive, and a debrief explains every answer. A short check before and after a course shows what changed.
+  Cyber Aware is a security-awareness course made of short, browser-based episodes. Each one is set at a fictional company. In most episodes the learner first sees how a scam is put together, from the attacker's side, on a training exercise. Then they swap seats and sort the messages, calls, pages or visitors that arrive, and a debrief explains every answer. A short check before and after a course shows what changed.
 
   This guide is for organisers deciding whether and how to run it. You do not need a security background. It covers the course flow, the episodes, the checks, your controls in Hacktivity, reporting and accessibility, and ends with a checklist for launch. It does not give puzzle answers: the episodes explain themselves as learners play.
 tags: ["security-awareness", "cyber-aware", "phishing", "social-engineering", "facilitator-guide", "organisers", "break-escape", "game-based-learning"]
@@ -27,7 +27,7 @@ You run training for a team or an organisation and you are thinking of using Cyb
 
 Most awareness training tells people what to look out for. Cyber Aware shows them how the trick is made first.
 
-In a typical episode the learner joins an authorised exercise at a fictional company. They look at what the company has made public, then put together one message, call or page the way a criminal would: picking a believable reason to get in touch, borrowing someone's authority, adding a little time pressure. The episode then shows what that gets the attacker. Only after that does the learner sit in the target's seat and meet the same kind of attack in a normal working day.
+In a typical episode the learner joins a training exercise at a fictional company. They look at what the company has made public, then put together one message, call or page the way a criminal would: picking a believable reason to get in touch, borrowing someone's authority, adding a little time pressure. The episode then shows what that gets the attacker. Only after that does the learner sit in the target's seat and meet the same kind of attack in a normal working day.
 
 Why do it this way round:
 
@@ -115,8 +115,8 @@ Five fictional companies host the episodes: Brightwell Foods, Tarrowby Logistics
 | E9 | Passwords and password managers | Tarrowby Logistics | All staff | Sees how public details and a reused password open accounts, then defends their own account | ~15 min | ~8 min |
 | E10 | Fake downloads and checks | Quayholt Insurance | All staff | Builds a fake "verify you are human" check, then sorts a morning of web pages, prompts and downloads | ~15 min | ~8 min |
 | E11 | Misdirected data | Carrholme Services | All staff | Consequence episode: a busy morning's choices about personal data, and where they led | ~15 min | ~8 min |
-| E12 | Visitors and tailgating | Merrin & Sallow Architects | All staff | As the red team in a courier's hi-vis, tries the front desk, then covers reception | ~15 min | ~8 min |
-| E13 | The AI assistant | Brightwell Foods | All staff | As the red team, writes a supplier brief for the firm's AI assistant, then works beside the assistant | ~15 min | ~8 min |
+| E12 | Visitors and tailgating | Merrin & Sallow Architects | All staff | As the attacker, in a courier's hi-vis, tries the front desk, then covers reception | ~15 min | ~8 min |
+| E13 | The AI assistant | Brightwell Foods | All staff | As the attacker, writes a supplier brief for the firm's AI assistant, then works beside the assistant | ~15 min | ~8 min |
 | E14 | Social media and oversharing | Merrin & Sallow Architects | All staff | Finds what one colleague's public posts give away, then sorts a feed and an inbox | ~15 min | ~8 min |
 | E15 | Shadow IT | Tarrowby Logistics | All staff | Consequence episode: shortcuts under a Friday deadline, and where they led | ~15 min | ~8 min |
 | E16 | Insider risk | Quayholt Insurance | All staff | Consequence episode: a leaver's last week, and how to raise a concern as facts, not a verdict | ~15 min | ~8 min |
