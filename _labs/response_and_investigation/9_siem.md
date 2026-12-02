@@ -765,6 +765,8 @@ Your detection rule from attack 7 must be enabled, because the playbook acts on 
 
 4. ==action: Say 'ready' again== for Hackerbot to check.
 
+> Note: Your rule runs every minute and looks back three minutes, so it can raise a new alert for the attacker after your playbook has run. Hackerbot doesn't hold that against you. It is one reason real playbooks run on a schedule rather than once by hand.
+
 > Note: The playbook may also find open alerts from earlier attacks, for addresses that are not in the threat intelligence list, and ask you whether to block them. Think before you answer. One of them may be your own desktop's address, from the administrator's mistakes in attack 8: blocking it on the desktop would do no harm here, but an automatic playbook blocking an organisation's own systems is a common and damaging mistake.
 
 \==action: Open the menu, then "Security", then "Cases"==, and read the case your playbook opened.
