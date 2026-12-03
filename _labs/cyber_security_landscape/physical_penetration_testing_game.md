@@ -323,7 +323,7 @@ Click the **BadUSB (keystroke injector)** in your inventory and choose **Drop he
 <details markdown="1">
 <summary>Nudge: tailgating behind Len</summary>
 
-Put the courier hi-vis on first (click it in your kit and choose **Put on**): in it, staff read you as a delivery and hold the badge door for you. Then wait a few steps to the right of the records door, by the ledger shelves. Len Okafor comes round about every 17 seconds. When the door opens for him, walk in behind him. If he turns away, that is staff not badging in with a stranger at their shoulder; step back by the shelves and let him come round again.
+Put the courier hi-vis on first (click it in your kit and choose **Put on**): in it, staff read you as a delivery and stop turning you back, so you can slip in behind Len on his badge read. Then wait a few steps to the right of the records door, by the ledger shelves. Len Okafor comes round about every 17 seconds. When the door opens for him, walk in behind him. If he turns away, that is staff not badging in with a stranger at their shoulder; step back by the shelves and let him come round again.
 
 </details>
 
@@ -449,7 +449,7 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 | Chris's screen shows a padlock | She is signed in and locked; you cannot use her session, and the keylogger has not caught her yet. Wait for her to leave and come back |
 | "No password captured yet" on the keylogger | It is planted and recording, but Chris has not returned and unlocked since you planted it |
 | Len turns away from the records door | Staff do not badge in with a stranger at their shoulder; step back by the ledger shelves and wait for him to come round |
-| Len turns you back at the records door | You are not wearing the courier hi-vis; put it on and he reads you as a delivery and holds the door |
+| Len turns you back at the records door | You are not wearing the courier hi-vis; put it on and he reads you as a delivery and stops challenging you, so you can walk in behind him on his badge read |
 | The cloned badge is accepted but you did not follow Len | That is the point: the clone opens the door on its own, and it stays open a few seconds after a read |
 | The managed wall port refuses the drop box | Port security or 802.1X refusing an unknown device; that is the control working. Use a live unmanaged port |
 | The voice or guest port's view lists almost nothing | Segmentation: that VLAN reaches the phones or nothing. The data VLAN is the one that reaches the office machines |
