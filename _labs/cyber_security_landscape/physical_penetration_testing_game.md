@@ -98,7 +98,7 @@ Walking into an office and plugging a device into its network is a criminal offe
 - who the point of contact is and how to reach them;
 - what you do when challenged, and what you do if something goes wrong.
 
-Ledgerwell's board goes further than many, because the client wants to see the consequences: a captured password may be used to sign in to Ledgerwell's own PCs as that member of staff. That line is on the board on purpose. It stops at Ledgerwell's own systems: a saved password for the finance portal, webmail or the bank is out of scope, because those suppliers signed nothing. Your work is only as lawful as the signature behind it.
+Ledgerwell's board goes further than many, because the client wants to see the consequences: a captured password may be used to sign in to Ledgerwell's own PCs as that member of staff. That line is on the board on purpose. It stops at Ledgerwell's own systems. Signing in to a supplier's finance portal, webmail or the bank with a saved password is out of scope, because those suppliers signed nothing; you can note that the saved logins were readable, and no more. Trying a password you found on Ledgerwell's own PCs is in scope, because Ledgerwell signed for those. Your work is only as lawful as the signature behind it.
 
 Two laws sit behind the wireless stage. Jamming radio is an offence under the **Wireless Telegraphy Act 2006**, and sending forced disconnects can count as interference, so a real test avoids it or works in a shielded lab. The game only simulates the disconnect that knocks a laptop onto the rogue network. Joining a network with a key you were not given permission to use can again be a Computer Misuse Act offence.
 
@@ -124,7 +124,7 @@ That is the point worth holding on to. A screen lock protects an unlocked sessio
 
 ### Unlocked sessions and the clean desk {#clean-desk}
 
-The desk next to Chris's belongs to Melanie Pierce, and it teaches the opposite habit. Melanie steps away for coffee without locking her screen. Anyone who sits down is already her, with no password needed: whatever is saved in the session (her browser's saved logins, for example) is shown to whoever is sitting there, because being signed in is enough. A keylogger took a planted device and a wait; an unlocked screen takes nothing.
+The desk next to Chris's belongs to Melanie Pierce, and it teaches the opposite habit. Melanie steps away for coffee without locking her screen. Anyone who sits down is already her, with no password needed: whatever is saved in the session (her browser's saved logins, for example) is shown to whoever is sitting there, because being signed in is enough. Melanie's saved logins list two suppliers' sites, which are out of scope to sign in to, and a note about what a saved password is still worth (see [Password reuse](#reuse)). A keylogger took a planted device and a wait; an unlocked screen takes nothing.
 
 The same family of failures is the **clean desk**: an ID badge left on an empty desk, a printout left in the tray, a combination written on a card near the safe. Each is a secret left in the open. The control is a habit (lock the screen every time you stand up, never leave a badge or sensitive paper out) with an automatic policy as the backstop for the day someone forgets.
 
@@ -205,7 +205,7 @@ A port is only as useful as the VLAN it is patched to. The comms cupboard's patc
 
 ### Password reuse: one secret, many doors {#reuse}
 
-The findings join up through a habit almost everyone has. Chris's front-of-house account also administers the badge system, so her captured password, reached through the drop box or over the staff Wi-Fi, signs in to the door controller's admin page. Two small gaps (a live port and one password, or one shared Wi-Fi key and one password) make one large one. A single captured credential is rarely one account; it is every account and system that credential opens. The controls that break the chain are unique passwords (so one capture opens one thing) and a **second factor** on every sign-in, especially for anything that administers access.
+The findings join up through a habit almost everyone has. Chris's front-of-house account also administers the badge system, so her captured password, reached through the drop box or over the staff Wi-Fi, signs in to the door controller's admin page. Two small gaps (a live port and one password, or one shared Wi-Fi key and one password) make one large one. A single captured credential is rarely one account; it is every account and system that credential opens. Reuse also works across the client's boundary. A password saved for a supplier's site is often the same one the person types to sign in to their own PC. A tester who finds a saved password does not try it on the supplier's site, which the authorisation does not cover. They try it only against the client's own systems that the rules of engagement name, such as a shared hot-desk PC that accepts any staff account. If it works, the finding is that a breach at any supplier, however far from the client, opens the client's desk. The controls that break the chain are unique passwords (so one capture opens one thing) and a **second factor** on every sign-in, especially for anything that administers access.
 
 > Question: Chris's password was captured at a keyboard but ended up opening the door controller. Name the point in that chain where reuse did the damage, and one control for the person and one for the organisation that each break it.
 
@@ -460,12 +460,37 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 
 ## Optional Side Content {#optional}
 
-The engagement finishes on the four core beats, but the floor is full of optional findings, each its own small lesson. Open the ones you are curious about.
+The engagement finishes on the four core beats, but the floor is full of optional findings, each its own small lesson (Melanie's saved logins, below, include a password reuse finding). Open the ones you are curious about.
 
 <details markdown="1">
 <summary>Compare the desks: Melanie's unlocked screen</summary>
 
 When a coffee cup shows over Melanie Pierce's head she is away for a minute. Try **Melanie's PC** (staff_pc_2), next to Chris's. Chris locked her screen; Melanie did not, so you are straight into her session with its saved logins, no password or device needed. The lesson is in [Unlocked sessions and the clean desk](#clean-desk). To make her step away when it suits you, rather than waiting on the coffee cup, see [Office life: a need you can create](#office-life).
+
+**Optional finding: password reuse.** The saved logins file lists two suppliers' sites, a finance portal and webmail. Signing in to either is out of scope (Ledgerwell does not run them), so record that they were readable and leave them. The file also carries a note about what a saved password is still worth. See [Password reuse](#reuse).
+
+> Hint: A saved password is a guess you have not tried yet. Which of Ledgerwell's own machines would accept a staff account, and does the rules of engagement board let you try it there?
+
+<details markdown="1">
+<summary>Nudge: reading the file and choosing where to try it</summary>
+
+Read the saved logins file closely, including the note at the end. The two supplier sites are out of scope, so you do not sign in to them. Ledgerwell's own PCs are in scope for captured passwords, and one of them takes any staff account.
+
+**Learn it:** ==action: Before you try anything, find the line on the Rules of Engagement board that covers captured passwords== and say which of the file's passwords you are allowed to use, and where.
+
+</details>
+
+<details markdown="1">
+<summary>Steps</summary>
+
+1. \==action: Open the saved logins file on **Melanie's PC** while she is away== and read each entry and the note.
+2. \==action: Take the password saved for the finance portal== (do not sign in to the portal) and note it on your **Harvested Credentials** tablet if the game offers it.
+3. \==action: Go to the **Hot desk PC** and sign in as Melanie== with that password.
+4. \==action: Add the finding to your report==: the same password serves a supplier and her Windows account.
+
+</details>
+
+The webmail password is different from her Windows one, so it gets you nothing on Ledgerwell's PCs and stays out of scope.
 </details>
 
 <details markdown="1">
@@ -538,7 +563,7 @@ Work through these after you finish.
 
 > Question: Explain, in your own words, what Ledgerwell's signed Rules of Engagement protect, for the tester and for the client. Pick three methods that were in scope and three that were out, and say why each line is drawn where it is.
 
-> Question: The board lists using a captured password on Ledgerwell's own PCs as in scope, but a saved password for the finance portal or webmail as out of scope. Explain the distinction and why it matters legally.
+> Question: The board lists using a captured password on Ledgerwell's own PCs as in scope, but signing in to the finance portal or webmail with a saved password as out of scope. Explain the distinction and why it matters legally.
 
 > Action: Write a one-page rules-of-engagement outline for a physical penetration test of a small office. Cover the rooms and methods in and out of scope, the point of contact, the challenge rule, what happens to anything you capture, and how findings are reported without naming individuals. Map each point to something you saw in the game.
 
@@ -561,6 +586,8 @@ Work through these after you finish.
 ### 4. From Findings to Fixes {#q-defend}
 
 > Question: For three findings in the engagement, state the gap, the control you would recommend, and one control that sounds sensible but misses the point, with your reason.
+
+> Question: Melanie's saved supplier password also signed in to her Windows account. Say who could cause that breach without ever entering Ledgerwell, why trying it on Ledgerwell's PC was in scope while trying it on the supplier's site was not, and which two controls break the chain.
 
 > Question: Chris's one password opened a keyboard and then the door controller. Trace that chain and name the single control that, added once, would have broken it in the most places.
 
