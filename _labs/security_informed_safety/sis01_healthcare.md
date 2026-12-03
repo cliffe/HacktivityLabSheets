@@ -332,7 +332,7 @@ Security-informed safety adds one question to every claim: what if someone is tr
 
 > Question: In the made-up example above, what would you need to see before you would accept the claim?
 
-To learn more in the game, read the **Safety Case Extract (CLAIM-HC-001, HC-003, HC-007)** on the table in the Major Incident Room, and ask David Osei **[Walk me through HC-001.]**. The [Information Pack](/HacktivityLabSheets/labs/security_informed_safety/sis01-healthcare-information-pack/) has the full Northgate safety case, including its Goal Structuring Notation (GSN) diagram and defeaters.
+To learn more in the game, read the **Safety Case Extract (CLAIM-HC-001, HC-003, HC-007)** on the table in the Major Incident Room, and ask David Osei **[Take me through the network safety claim, HC-001.]**. The [Information Pack](/HacktivityLabSheets/labs/security_informed_safety/sis01-healthcare-information-pack/) has the full Northgate safety case, including its Goal Structuring Notation (GSN) diagram and defeaters.
 
 ### Segmentation, Isolation and What It Costs {#concept-isolation}
 
@@ -395,7 +395,7 @@ A mismatch tells you that something changed, not what the right value is. Before
 
 > Question: Why is a backup copy of the library not enough on its own to prove the correct value? What would an attacker who had been inside for weeks have been able to change?
 
-To learn more in the game, ask Sarah **[What about the infusion pumps?]**, read the **MAR Charts — Paper Backup** and the **InfusionGuard GP — Manufacturer Safety Documentation** binder, and once the pharmacist is on the ward ask him **[So if the pump flags it, we just override?]**. David's **[What does HC-003 say?]** explains the claim that should have stopped this.
+To learn more in the game, ask Sarah **[What about the infusion pumps?]**, read the **MAR Charts — Paper Backup** and the **InfusionGuard GP — Manufacturer Safety Documentation** binder, and once the pharmacist is on the ward ask him **[So if the pump flags it, we just override?]**. David's **[What does the drug library safety claim, HC-003, say?]** explains the claim that should have stopped this.
 
 ### Backup and Recovery: RPO, RTO and Reinfection {#concept-backup}
 
