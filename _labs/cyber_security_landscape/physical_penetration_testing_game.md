@@ -484,7 +484,7 @@ Read the saved logins file closely, including the note at the end. The two suppl
 <summary>Steps</summary>
 
 1. \==action: Open the saved logins file on **Melanie's PC** while she is away== and read each entry and the note.
-2. \==action: Take the password saved for the finance portal== (do not sign in to the portal) and note it on your **Harvested Credentials** tablet if the game offers it.
+2. \==action: Take the password saved for the finance portal== (do not sign in to the portal).
 3. \==action: Go to the **Hot desk PC** and sign in as Melanie== with that password.
 4. \==action: Add the finding to your report==: the same password serves a supplier and her Windows account.
 
