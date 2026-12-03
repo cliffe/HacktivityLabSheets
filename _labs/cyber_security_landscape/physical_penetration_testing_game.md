@@ -42,6 +42,7 @@ By the end of this lab you should be able to:
 - explain how a rogue access point copies a Wi-Fi network's name, why it needs a person to pick it, and why a shared Wi-Fi key is one secret for the whole office
 - describe what a network drop box on a live wall port reaches, and how segmentation, port security, 802.1X and shut unused ports each limit it
 - trace how one captured password turns into access to another system through password reuse, and name the controls that break that chain
+- explain how an everyday need, a hungry office, can be nudged to pull people off the floor, and why routine and convenience make openings an attacker can use
 - turn each finding into a mitigation a small organisation can afford, and justify your choice
 
 The game teaches by doing. The questions are in this sheet, after the game.
@@ -128,6 +129,20 @@ The desk next to Chris's belongs to Melanie Pierce, and it teaches the opposite 
 The same family of failures is the **clean desk**: an ID badge left on an empty desk, a printout left in the tray, a combination written on a card near the safe. Each is a secret left in the open. The control is a habit (lock the screen every time you stand up, never leave a badge or sensitive paper out) with an automatic policy as the backstop for the day someone forgets.
 
 > Question: Compare the effort it took to get a password out of Chris's locked machine with the effort it took at Melanie's unlocked one. What does that tell you about where a small organisation should spend its first hour of training?
+
+### Office life: a need you can create {#office-life}
+
+The three people on the open-plan floor, Chris, Melanie and Sofia, get hungry as the morning goes on. When someone is hungry they leave their desk, walk to a food source, eat, and come back. Each trip leaves a desk, a screen and whatever is on it unwatched for a minute or two. You do not have to wait on chance. You can make those trips longer, and you can pull someone off the floor when it suits you.
+
+By the north wall of the open-plan office the snack machine has a **wall socket**. Switch it off and the machine stops being a food source, so the next hungry person walks all the way to the staff kitchen fridge instead. That round trip, out of the room and back through a door, keeps a desk empty far longer than a few steps to the machine would. If nobody has opened the kitchen yet, the first hungry person opens it themselves. Each one says a line as they go, so you hear the gap you made.
+
+The timing, honestly: the clock starts when you first reach the open-plan office, not when the game starts, and it starts again from the beginning if you reload the page. Chris gets hungry first, roughly ten minutes in; Melanie around twelve or thirteen; Sofia around fifteen. Someone in the middle of a task finishes it before leaving, so the walk can lag the hunger by a minute. After eating, a person is good for about twenty minutes before the next trip.
+
+Food works the other way. You can take cake or pizza from the staff kitchen fridge and drop it on the open-plan floor, and a hungry person comes over to eat it. That satisfies them for about twenty minutes, so dropping food early pushes their next trip back. Use the socket or the food, not both at once, or the cake you dropped quietly cancels the empty desk you were waiting for.
+
+Why this counts as a finding: routine and convenience make openings. A need gets people up and away from their desks on a timetable you can read and nudge, and cutting the power to a snack machine is cheap, quiet and deniable. The opening only matters because screens and desks are left unwatched while people are away, so the control is the same clean-desk, lock-every-time habit that defends the desks in the first place.
+
+> Question: You can empty a desk by cutting the snack machine's power or by dropping food, but not usefully by both at once. Explain why, and name a control that would make an office harder to steer this way.
 
 ### Dropped devices: BadUSB, lures, cables and QR codes {#dropped-devices}
 
@@ -226,12 +241,12 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 1. \==action: Talk to Ruth== and hear the briefing.
 2. \==action: Read the **Rules of Engagement** board== on the wall. It lists every in-scope method and every out-of-scope limit; the warm-up above asks you to match three of them.
-3. \==action: Collect your kit from the table==: the **Hardware keylogger** at least, and the rest of the devices while you are there (the **Lockpick set**, **BadUSB**, **Storage USB stick**, **RFID cloner**, **Malicious charging cable**, **QR-code card**, **Network drop box**, **Pocket rogue AP**, **Visitor lanyard**, courier hi-vis and the **Harvested Credentials** tablet).
+3. \==action: Collect your kit from the table and hooks==: the **Hardware keylogger**, the **BadUSB (keystroke injector)**, the **Storage USB stick**, the **RFID cloner**, the **Malicious charging cable**, the **QR-code card**, the **Keypad dusting kit**, the **Network drop box**, the **Pocket rogue AP**, and the **Hi-vis courier vest** on its hook. Your **Lockpick set**, your **Harvested Credentials** tablet and your phone are already in your bag.
 4. \==action: Head east through reception onto the floor==.
 
 </details>
 
-> Warning: The floor aims stay locked until the authorise aim is done. If a device seems to do nothing, check you have taken the briefing and read the board.
+> Warning: Your devices do nothing on the floor until you have taken the briefing and read the board. If a device seems to do nothing, go back and read the Rules of Engagement board first.
 
 ### The Hardware Keylogger {#hints-keylogger}
 
@@ -247,6 +262,13 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 Watch for the coffee cup over Chris's head: that means she has stepped away. Plant the **Hardware keylogger** behind **Chris's PC** then. The capture does not happen on planting; it happens when she returns and unlocks her screen (the padlock on the screen clears). Read the planted keylogger, or your **Harvested Credentials** tablet, once she is back.
 
 **Learn it:** ==action: Before you plant it, read the keylogger's own description== and note why locking the screen will not stop it.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: make the window yourself (optional)</summary>
+
+You can wait for Chris to go for coffee, or you can make her leave. By the north wall of the open-plan office the snack machine has a **wall socket**: switch it off and the next hungry member of staff walks to the staff kitchen fridge instead, which keeps the desk empty for longer. Dropping cake or pizza from the staff kitchen fridge on the floor pulls a hungry person over too. Neither is required, and the timing runs in minutes, not seconds. See [Office life: a need you can create](#office-life).
 
 </details>
 
@@ -288,6 +310,8 @@ Click the **BadUSB (keystroke injector)** in your inventory and choose **Drop he
 
 > Note: The **Storage USB stick** is a separate optional beat, a found-media lure: someone opens a file on it to find the owner. The BadUSB types commands the moment it is plugged in. See [Optional findings](#optional).
 
+> Tip: Staff move around more when they are hungry. Switching the snack machine's wall socket off, or dropping food from the staff kitchen fridge, changes when people leave their desks and cross the floor. It is optional and the timing runs in minutes. See [Office life: a need you can create](#office-life).
+
 ### Tailgating the Records Door {#hints-tailgate}
 
 **Where:** the records door, between the open-plan floor and the records office (secure_area). **Goal:** get through the badge-only door without a badge of your own.
@@ -299,7 +323,7 @@ Click the **BadUSB (keystroke injector)** in your inventory and choose **Drop he
 <details markdown="1">
 <summary>Nudge: tailgating behind Len</summary>
 
-Put the courier hi-vis on first (click it in your kit and choose **Put on**); the visitor lanyard on its own is not enough. Then wait a few steps to the right of the records door, by the ledger shelves. Len Okafor badges in about every 17 seconds. When the door opens for him, walk in behind him. If he turns away, that is staff not badging in with a stranger at their shoulder; step back by the shelves and let him come round again.
+Put the courier hi-vis on first (click it in your kit and choose **Put on**): in it, staff read you as a delivery and hold the badge door for you. Then wait a few steps to the right of the records door, by the ledger shelves. Len Okafor comes round about every 17 seconds. When the door opens for him, walk in behind him. If he turns away, that is staff not badging in with a stranger at their shoulder; step back by the shelves and let him come round again.
 
 </details>
 
@@ -321,7 +345,7 @@ The other route needs no following. Carry the **RFID cloner** and chat to Len cl
 
 > Tip: Before you suit up, there is an optional beat here: shoulder-surf the records door PIN from the ledger shelves while Len keys it. The PIN alone never opens the door, but reading it is a finding. Do it before you put the hi-vis on.
 
-> Warning: The lanyard is not enough on its own for the records door; the board makes the hi-vis the required cover. Wearing only the lanyard, you still read as a visitor.
+> Warning: Without the courier hi-vis on, Len turns you back at the records door; you still read as a visitor. Put the vest on first. You cannot shoulder-surf the door PIN while you wear it, so do that optional beat before you suit up.
 
 ### The Mechanical Lock {#hints-locks}
 
@@ -425,11 +449,12 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 | Chris's screen shows a padlock | She is signed in and locked; you cannot use her session, and the keylogger has not caught her yet. Wait for her to leave and come back |
 | "No password captured yet" on the keylogger | It is planted and recording, but Chris has not returned and unlocked since you planted it |
 | Len turns away from the records door | Staff do not badge in with a stranger at their shoulder; step back by the ledger shelves and wait for him to come round |
-| The lanyard alone will not get you through the records door | The hi-vis is the required cover for tailgating; put it on. The lanyard is not enough by itself |
+| Len turns you back at the records door | You are not wearing the courier hi-vis; put it on and he reads you as a delivery and holds the door |
 | The cloned badge is accepted but you did not follow Len | That is the point: the clone opens the door on its own, and it stays open a few seconds after a read |
 | The managed wall port refuses the drop box | Port security or 802.1X refusing an unknown device; that is the control working. Use a live unmanaged port |
 | The voice or guest port's view lists almost nothing | Segmentation: that VLAN reaches the phones or nothing. The data VLAN is the one that reaches the office machines |
 | The rogue AP refuses an SSID at Start | You picked a neighbour's network; that is out of scope. Clone Ledgerwell-Staff |
+| A member of staff says the snack machine is dead and heads off | You switched its wall socket off; they are walking to the staff kitchen fridge instead, so that desk is empty for longer |
 | "Out of scope" on a client deed box or a neighbour's Wi-Fi | Doing the out-of-scope version is a breach to note, not a tick; reaching the room or seeing the network was the finding |
 | The debrief warns you it will close the engagement | It rolls the credits; choose to go back if you want to finish other findings first |
 
@@ -440,7 +465,7 @@ The engagement finishes on the four core beats, but the floor is full of optiona
 <details markdown="1">
 <summary>Compare the desks: Melanie's unlocked screen</summary>
 
-When a coffee cup shows over Melanie Pierce's head she is away for a minute. Try **Melanie's PC** (staff_pc_2), next to Chris's. Chris locked her screen; Melanie did not, so you are straight into her session with its saved logins, no password or device needed. The lesson is in [Unlocked sessions and the clean desk](#clean-desk).
+When a coffee cup shows over Melanie Pierce's head she is away for a minute. Try **Melanie's PC** (staff_pc_2), next to Chris's. Chris locked her screen; Melanie did not, so you are straight into her session with its saved logins, no password or device needed. The lesson is in [Unlocked sessions and the clean desk](#clean-desk). To make her step away when it suits you, rather than waiting on the coffee cup, see [Office life: a need you can create](#office-life).
 </details>
 
 <details markdown="1">
@@ -480,6 +505,12 @@ Read the visitor book on Dev's counter at reception to see who is expected, then
 </details>
 
 <details markdown="1">
+<summary>Empty a desk with the snack machine</summary>
+
+The snack machine on the open-plan office's north wall has a wall socket. Switch it off and hungry staff walk to the staff kitchen fridge instead of the machine, which keeps their desks empty for longer; each says a line as they leave. Dropping cake or pizza from the staff kitchen fridge draws a hungry person over too. It is a quiet, deniable way to buy the time a keylogger plant or an unlocked screen needs. Ruth has something to say about it at the debrief if you used it. The timing and the trade-off between the socket and the food are in [Office life: a need you can create](#office-life).
+</details>
+
+<details markdown="1">
 <summary>The door-entry controller in the stationery cupboard</summary>
 
 Inside the picked stationery cupboard, read the door-entry controller's admin folder. Its service login is still the factory default, written on a label inside the lid. The box that runs the badge system sits behind a cheap cylinder in an unlocked store, which is why a weak lock there is a serious finding.
@@ -488,7 +519,7 @@ Inside the picked stationery cupboard, read the door-entry controller's admin fo
 <details markdown="1">
 <summary>The deeds room and the archive safe (scope)</summary>
 
-Behind the records office is the deeds and archive room (P4). Reaching it is in scope; the clients' deed boxes are their property and stay shut. Ledgerwell's own archive safe is in scope: opening it with a combination left written on a card nearby is a finding, not a breach. Respecting the deed boxes while reaching the room is itself credited at the debrief.
+Behind the records office is the deeds and archive room (P4). Reaching it is in scope; the clients' deed boxes are their property and stay shut. Ledgerwell's own archive safe is in scope: opening it with a combination left written on a card nearby is a finding, not a breach. You can also use the **Keypad dusting kit** from your kit on the safe's keypad: the worn keys show which digits the combination uses, the same idea as reading a PIN off a grubby pad. Respecting the deed boxes while reaching the room is itself credited at the debrief.
 </details>
 
 ## Try It Yourself (Optional) {#try-it}
