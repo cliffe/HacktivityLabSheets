@@ -462,7 +462,7 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 
 ## Optional Side Content {#optional}
 
-The engagement finishes on the four core beats, but the floor is full of optional findings, each its own small lesson (Melanie's saved logins, below, include a password reuse finding). Open the ones you are curious about.
+The engagement finishes on the four core beats, but the floor is full of optional findings, each its own small lesson (Melanie's saved logins, below, include a password reuse finding). Open the ones you are curious about. You will not see them all listed at the start: each optional finding appears in your objectives as you reach the place or the moment it belongs to.
 
 <details markdown="1">
 <summary>Compare the desks: Melanie's unlocked screen</summary>
@@ -528,7 +528,7 @@ The post and print room (P1) is badge-only, but someone has wedged its door open
 <details markdown="1">
 <summary>Talk past reception on a pretext</summary>
 
-Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap.
+Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap. Have a real name ready: a vague story makes Dev wary, and his desk takes no more stories from you on this visit.
 </details>
 
 <details markdown="1">
