@@ -560,7 +560,6 @@ ssh nosuchuser@<desktop IP address>
 
 \==action: Search for `source.ip : <siem_management IP address>` in each index pattern, and compare the number of events== found by each.
 
-> Log Book Question: The same three wrong passwords produce a different number of events in each source. How many did each record, and why might they differ? Which would you count to find out how many passwords an attacker tried?
 
 ## Visualising the data {#visualising-the-data}
 
@@ -734,10 +733,7 @@ Steps 1 to 3 are left for you to finish; the rest is provided.
 \==VM: On the siem_management VM==, ==action: look at the files in `~/soar`:==
 
 ```bash
-cd ~/soar
-ls -l
-less threat_intel.csv
-less playbook.py
+ls -l ~/soar
 ```
 
 - `playbook.py` is the playbook. The functions you write are at the top, under "The parts you write"; the helpers below them talk to Kibana's API and to the desktop.
@@ -799,20 +795,6 @@ Your detection rule from attack 7 must be enabled, because the playbook acts on 
 
 \==action: Open the menu, then "Security", then "Cases"==, and read the case your playbook opened.
 
-> Log Book Question: Your playbook blocks addresses on the threat intelligence list automatically, but asks a person about everything else. What could go wrong if it blocked every address that triggered the rule? Consider shared addresses (many users behind one NAT gateway), spoofed or borrowed addresses, and an attacker who deliberately fails to log in from an administrator's address.
-
-### The SOAR server holds the keys {#soar-keys}
-
-To act on the desktop, your playbook logs in with an SSH key. A real SOAR platform holds credentials for firewalls, servers, directories and cloud accounts across the whole organisation, which makes it a very attractive target: an attacker who controls it can act everywhere it can. The desktop limits what this key can do.
-
-\==VM: On the desktop VM==, ==action: look at how the `soar` account is restricted:==
-
-```bash
-sudo cat /home/soar/.ssh/authorized_keys
-sudo cat /etc/sudoers.d/secgen-soar
-```
-
-> Log Book Question: List each restriction on the `soar` account (look at the options before the key, and at the sudo rule), and explain what each one prevents. What could an attacker still do with the key if they stole it from the siem_management VM?
 
 ## Wrap-up {#wrap-up}
 
