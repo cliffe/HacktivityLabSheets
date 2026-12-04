@@ -320,18 +320,24 @@ sudo grep --color 'sudo:.*USER=root.*COMMAND=.*ls' /var/log/auth.log
 
 ## Logrotate {#logrotate}
 
-A busy system writes a great many log lines, so old logs are rotated: the `logrotate` tool renames the current file, starts a new one and compresses older ones. Debian runs it once a day from a systemd timer, using the rules in `/etc/logrotate.d/`. ==action: Look at the timer and the rsyslog rules, then force a rotation and see the result:==
+A busy system writes a great many log lines, so old logs are rotated: the `logrotate` tool renames the current file, starts a new one and compresses older ones. Debian runs it once a day from a systemd timer, using the rules in `/etc/logrotate.d/`. ==action: Look at the timer and the rsyslog rules:==
+
+
 
 ```bash
 systemctl list-timers logrotate.timer
 cat /etc/logrotate.d/rsyslog
+```
+
+==action: now force a rotation and see the result:==
+```bash
 sudo logrotate -f /etc/logrotate.d/rsyslog
 ls /var/log/syslog*
 ```
 
 ## Central logging, and why it matters {#central-logging}
 
-Everything so far has been stored on the computer that wrote it. That is a problem once an attacker has control of that computer: with root access they can edit or delete the logs that record what they did. If each system also sends its logs to a central server as they are written, the attacker would need to break into that server as well to remove the evidence. Central logging also makes logs from many systems easier to search and monitor together, which is why the security of the log server matters so much.
+All logs we've encountered so far have been stored on the system that wrote them. That is a problem once an attacker has control of that computer: with root access they can edit or delete the logs that record what they did. If each system also sends its logs to a central server as they are written, the attacker would need to break into that server as well to remove the evidence. Central logging also makes logs from many systems easier to search and monitor together, which is why the security of the log server matters so much.
 
 Rsyslog can forward messages to another syslog server, and the agents you will meet in Part 2 do the same job for a SIEM. For correlation across systems to work, the systems' clocks also need to agree (normally kept in step with NTP); otherwise events from different machines appear in the wrong order, and a timeline of an attack becomes unreliable.
 
@@ -346,12 +352,32 @@ sudo grep evil-tool /var/log/syslog
 
 Now, acting as an attacker with root, ==action: remove the line from the log:==
 
+Now, acting as an attacker with root, ==action: remove the line from the log:==
+
 ```bash
-sudo sh -c 'grep -v evil-tool /var/log/syslog > /tmp/clean; cat /tmp/clean > /var/log/syslog; rm /tmp/clean'
+# become root so the redirections below can write to /var/log/syslog
+sudo -i
+
+# grep -v prints every line that does NOT match, giving a copy of the
+# log with the evil-tool line(s) stripped out
+grep -v evil-tool /var/log/syslog > /tmp/clean
+
+# overwrite the log in place with that filtered copy; the > truncates and
+# rewrites the SAME file rather than creating a new one
+cat /tmp/clean > /var/log/syslog
+
+# clean up the temp file, then drop back to the normal user
+rm /tmp/clean
+exit
+```
+
+Now ==action: confirm the line is gone:==
+
+```bash
 sudo grep evil-tool /var/log/syslog
 ```
 
-The line has gone from the file. Writing the filtered lines back over the original (rather than replacing the file, as `sed -i` would) keeps the file that rsyslog has open, so logging carries on and nothing else looks wrong.
+The line has gone from the file. The key step is `grep -v`, which inverts the usual match: instead of printing the lines containing `evil-tool`, it prints everything *except* them, giving a copy of the log with the attacker's entry removed. Writing that filtered copy back with `cat > file` overwrites the log in place rather than replacing it (as `sed -i` would), which keeps the same file open that rsyslog is already writing to, so logging carries on and nothing else looks wrong.
 
 > Question: Run `sudo journalctl -t evil-tool`. Is the message still in the journal? What would an attacker need to do to remove it from there too?
 
@@ -373,7 +399,7 @@ A SIEM provides dashboards and ways of querying all of this data, manually or as
 
 A Security Operations Centre (SOC) is the team, and the processes, that monitor an organisation's systems and respond to incidents, and the SIEM is its main tool. Many SOCs work in tiers: tier 1 analysts **triage** incoming alerts, deciding quickly whether each one is real and how urgent it is; tier 2 analysts investigate confirmed incidents in depth; and tier 3 analysts hunt for threats that no rule has caught yet. Smaller organisations often outsource this to a managed service, sometimes called SOC-as-a-Service (SOCaaS), which receives their logs and responds on their behalf. A good provider tunes its rules to each customer, although standard rule sets are usually applied at first.
 
-The NCSC publishes guidance on which data sources a SOC should collect: https://www.ncsc.gov.uk/files/NCSC_SOC_Feeds.pdf
+The NCSC publishes guidance on which data sources a SOC should collect: https://www.ncsc.gov.uk/collection/building-a-security-operations-centre/onboarding-systems-and-log-sources
 
 Two problems shape much of a SOC's work. The first is **alert fatigue**: a rule that alerts too often, mostly on harmless activity (false positives), trains analysts to ignore it, and the real attack is then missed among the noise. The second is speed: an attacker can move from first access to causing damage in minutes, faster than a person can read the alert. **Security orchestration, automation and response (SOAR)** tools address the second problem by running **playbooks**, scripted responses that enrich an alert with further information, decide what to do and act (for example by blocking an address), escalating to a person only when needed.
 
@@ -408,7 +434,7 @@ In this lab, the **desktop** VM runs Auditbeat (audit events and file integrity)
 
 \==VM: On the siem_management VM==, Firefox opens Kibana for you once Kibana has started, which takes a few minutes after the VM boots.
 
-> Tip: If Firefox shows "Unable to connect", Kibana is still starting: wait a minute, then click "Try Again". Use the siem_management IP address in the address bar, not `localhost`: Kibana only listens on the VM's network address.
+> Tip: If Firefox shows "Unable to connect", Kibana is still starting: wait a minute, then click "Try Again". Use the siem_management IP address in the address bar, not `localhost`: Kibana only listens on the VM's network address, at port 5601 (so, http://10.x.x.2:5601).
 
 \==action: Log in to Kibana with your username and password== (the same as your VM login). If Kibana asks, ==action: click "Explore on my own".==
 
@@ -416,7 +442,7 @@ In this lab, the **desktop** VM runs Auditbeat (audit events and file integrity)
 
 Kibana needs an **index pattern** to know which data to search. Logstash writes Auditbeat's events to indices named `auditbeat-` followed by the date, and Filebeat's log lines to `filebeat-` indices.
 
-\==action: Click the menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Stack Management", then "Index Patterns", then "Create index pattern".==
+\==action: Click the menu== (![Kibana hamburger menu icon][kibana-hamburger-menu]) ==action: then "Stack Management", then under "Kibana" choose "Index Patterns", then click "Create index pattern".==
 
 ![The Kibana navigation menu][kibana-menu]
 
@@ -433,14 +459,14 @@ The wizard has two steps:
 
 \==action: Open the menu, then "Discover".== Choose an index pattern from the drop-down list at the top left. Discover lists the events in the selected time range (the last 15 minutes by default; change it with the date picker at the top right), with a histogram of when they happened.
 
-\==action: Explore the events:== click on the histogram to zoom in, and expand an event to see all of its fields. Click a field name in the left-hand list to see its most common values, and add a field as a column with the "add" button that appears next to it.
+\==action: Explore the events:== set the start time to some point before you booted the VM then click on the histogram to zoom in, and expand an event to see all of its fields. Click a field name in the left-hand list to see its most common values, and add a field as a column with the "add" button that appears next to it.
 
-The search bar takes **KQL** (Kibana Query Language) queries, such as `event.action : "executed"`, `user.name : root` or `message : *evil-tool*`. Combine terms with `and`, `or` and `not`.
+The search bar takes **KQL** (Kibana Query Language) queries, such as `event.action : "executed"`, `user.name : root` or `message.keyword : *evil-tool*`. Combine terms with `and`, `or` and `not`.
 
 \==action: Select the `filebeat-*` index pattern, set the time range to "Today", and search for the message you deleted from the desktop's syslog:==
 
 ```
-message : *evil-tool*
+message.keyword: *evil-tool*
 ```
 
 > Question: The line is gone from `/var/log/syslog` on the desktop, but is it in the SIEM? What does this mean for an attacker who wants to hide what they have done?
@@ -498,6 +524,8 @@ sudo vi /etc/auditbeat/audit.rules.d/monitor.conf
 ```bash
 sudo systemctl restart auditbeat
 sudo systemctl status auditbeat
+
+# wait for approx 10 seconds then check the rules have loaded correctly
 sudo auditbeat show auditd-rules
 ```
 
@@ -538,11 +566,13 @@ ssh nosuchuser@<desktop IP address>
 
 \==action: Open the menu, then "Dashboard", then "Create new dashboard".==
 
-\==action: Click "Create new", and choose "Lens".== Make a chart of the hosts being logged: ==action: drag the field `agent.hostname` onto the chart, and change the chart type to "Pie".== ==action: Click "Save and return"== (top right).
+\==action: Click "Create new", and choose "Lens".== Make a chart of the hosts being logged: ==action: drag the field `agent.hostname.keyword` onto the chart, and change the chart type to "Pie".== ==action: Click the "Save" button (top right), add a title, then "Save and return"==.
 
 \==action: Add a second chart in the same way, of `event.category`.==
 
 \==action: Experiment by adding more than one field, and by applying filters.==
+
+\==action: Click the "Save" button (top right) and add a title to save your dashboard.==.
 
 > Log Book Question: Design a dashboard with a number of visualisations that show the security events you are now collecting. Take a screenshot of it, and explain which fields and chart types you chose and why.
 
