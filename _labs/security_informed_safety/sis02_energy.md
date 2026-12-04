@@ -157,6 +157,10 @@ The game is a top-down 2D exploration scenario. You move around the SCADA contro
 
 There are three rooms. You start in the **SCADA control room**. **Battery Hall 1** is through the north door (Helen's badge opens it), and the **engineering workshop** is through the east door. The workshop needs the **Engineering Workshop RFID Key**, which is in the **Duty Officer Desk** drawers in the control room.
 
+![Battery Hall 1, the rack rows and the hall's main floor]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/00-battery-hall-overview.png)
+
+*Battery Hall 1 as you first see it, through the north door.*
+
 > Tip: The **Albion Site Phone** is in your inventory from the start. Click it to message Marcus Webb and Tom Hadley. A number on the phone means a new message has come in. Marcus and Tom answer in text, and each conversation is a list of options you click.
 
 > Tip: Helen stays at her desk, but she keeps an eye on the plant and radios you when something changes. Her radio messages pop up on screen as she speaks them. Read them: they often tell you what has just opened up. If you miss one, go and ask her **[What next?]**.
