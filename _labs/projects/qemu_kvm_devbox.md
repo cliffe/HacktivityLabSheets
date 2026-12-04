@@ -9,12 +9,8 @@ overview: |
   This sheet shows how to check that the environment works, start a target, and type into the target from a short Ruby script.
 tags: ["qemu", "kvm", "qmp", "usb", "hid", "badusb", "ruby", "virtualisation"]
 categories: ["projects"]
-type: ["lab-sheet"]
+type: ["hints-and-tips"]
 difficulty: "advanced"
-cybok:
-  - ka: "OSV"
-    topic: "Role of Operating Systems"
-    keywords: ["virtualisation", "hypervisors"]
 ---
 
 ## Introduction {#introduction}
@@ -177,8 +173,6 @@ ruby qmp-type.rb ~/targets/t1/qmp.sock
 
 The script prints `{"return"=>{}}` twice, once for the plug and once for the unplug, and the first terminal prints `hello`. ==action: Run `sudo dmesg` in the target== and look at its last lines to see the other side of it: a `New USB device found, idVendor=0627, idProduct=0001` line when the keyboard was plugged in, and `USB disconnect` when it was removed. Rebooting the target brings its login prompt back.
 
-> Question: What would a defender on the target be able to see from those `dmesg` lines, and which of them would differ for a real Rubber Ducky?
-
 ## Things to know before building on this {#things-to-know}
 
 The figures below come from reading QEMU's source code, not from measurement, so treat them as predictions; measuring them against a real Rubber Ducky is part of the project's evaluation.
@@ -190,14 +184,4 @@ The figures below come from reading QEMU's source code, not from measurement, so
 * **Release what you press.** Whilst the keyboard is plugged in, it receives every key event QEMU handles for that target. Release any held keys and unplug the keyboard before your program exits, including when it is interrupted, or a stuck Shift or Ctrl affects whoever uses the target next.
 * **QMP has no password.** Anyone who can open a QMP socket controls that VM completely. Keep the sockets as Unix sockets in your home directory rather than switching them to TCP.
 
-> Note: There is no Windows target image on this VM. QMP works the same way whatever the guest runs, but testing against Windows needs a separate arrangement with your supervisor.
-
-## Where next {#where-next}
-
-At this point you have:
-
-* checked that KVM and QMP hot-plugging work on the devbox VM;
-* started a disposable Debian target and logged in to it;
-* plugged a USB keyboard into the target, typed a line on it and unplugged it, from Ruby, and seen each step from inside the target.
-
-> Tip: Well done! The script above already contains the injector's three operations; your project plan sets out what to build around them, starting with a DuckyScript compiler that can be tested without any VM.
+> Note: There is no Windows target image on this VM. QMP works the same way whatever the guest runs.
