@@ -64,10 +64,10 @@ You will need the IP addresses of both the desktop and the siem_management VMs.
 \==VM: On each of the desktop and siem_management VMs==, ==action: open a terminal and run:==
 
 ```bash
-ip -4 -o a s
+hostname -I
 ```
 
-> Note: Ignore the `lo` interface (127.0.0.1). Write down the other address on each VM: these are your **desktop IP address** and your **siem_management IP address**. Kibana runs on the siem_management VM on port 5601, so its address is `http://<siem_management IP address>:5601`.
+> Make a note of the IP addresses of each VM
 
 {% include hackerbot-intro.md role="attack your desktop, and task you with investigating, detecting and responding to the attack using a SIEM" chat="full" %}
 
@@ -243,7 +243,7 @@ Messages with the `user` facility also go to `/var/log/user.log`.
 logger -p user.emerg Oh no!
 ```
 
-Emergency messages are sent to every logged-in user's terminal, so this one appears in your terminal windows.
+Emergency messages are sent to every logged-in user's terminal. Many desktop environments also send them to a popup window.
 
 ## Writing syslog configuration rules {#writing-syslog-configuration-rules}
 
@@ -315,8 +315,6 @@ The brackets group `do`, and `*` lets the group appear zero or more times. The c
 ```bash
 sudo grep --color 'sudo:.*USER=root.*COMMAND=.*ls' /var/log/auth.log
 ```
-
-> Log Book Question: Write a grep command that finds the lines in `/var/log/syslog` sent by the kernel this afternoon (from 12:00 onwards) today. Hint: look at the format of the timestamp at the start of each line.
 
 </details>
 
