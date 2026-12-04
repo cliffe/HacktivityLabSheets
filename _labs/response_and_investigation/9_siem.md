@@ -67,7 +67,7 @@ You will need the IP addresses of both the desktop and the siem_management VMs.
 hostname -I
 ```
 
-> Make a note of the IP addresses of each VM
+> Note: Make a note of the IP address of each VM.
 
 {% include hackerbot-intro.md role="attack your desktop, and task you with investigating, detecting and responding to the attack using a SIEM" chat="full" %}
 
@@ -352,8 +352,6 @@ sudo grep evil-tool /var/log/syslog
 
 Now, acting as an attacker with root, ==action: remove the line from the log:==
 
-Now, acting as an attacker with root, ==action: remove the line from the log:==
-
 ```bash
 # become root so the redirections below can write to /var/log/syslog
 sudo -i
@@ -571,7 +569,7 @@ ssh nosuchuser@<desktop IP address>
 
 \==action: Experiment by adding more than one field, and by applying filters.==
 
-\==action: Click the "Save" button (top right) and add a title to save your dashboard.==.
+\==action: Click the "Save" button (top right) and add a title to save your dashboard.==
 
 > Log Book Question: Design a dashboard with a number of visualisations that show the security events you are now collecting. Take a screenshot of it, and explain which fields and chart types you chose and why.
 
@@ -682,7 +680,7 @@ A brute force is many failed logins from one address in a short time. A **thresh
 3. **Schedule rule.** ==action: Set "Runs every" to 1 minute, and "Additional look-back time" to 2 minutes==, so that the rule checks often and does not miss events that arrive late. Click "Continue".
 4. **Rule actions.** ==action: Leave the default of no action, and click "Create & activate rule".==
 
-> Tip: Test your query in Discover (in `filebeat-*`) before you use it in the rule. It should find your failed `nosuchuser` logins from earlier and nothing else.
+> Tip: Test your query in Discover (in `filebeat-*`) before you use it in the rule. It should find your failed `nosuchuser` logins from earlier and the attacker's failed logins from attack 1, and no successful logins.
 
 > Note: This rule counts the parsed `auth.log` lines: one per wrong password, plus one `Invalid user` line per connection when the account does not exist. A rule over the audit events would also work, but it counts differently, so its threshold would mean something else. Choose one source for each rule, and know what it counts.
 
@@ -733,7 +731,8 @@ Steps 1 to 3 are left for you to finish; the rest is provided.
 \==VM: On the siem_management VM==, ==action: look at the files in `~/soar`:==
 
 ```bash
-ls -l ~/soar
+cd ~/soar
+ls -l
 ```
 
 - `playbook.py` is the playbook. The functions you write are at the top, under "The parts you write"; the helpers below them talk to Kibana's API and to the desktop.
