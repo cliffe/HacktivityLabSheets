@@ -681,7 +681,7 @@ A brute force is many failed logins from one address in a short time. A **thresh
 1. **Define rule.** ==action: Select the "Threshold" rule type.== Keep the default index patterns (they include `auditbeat-*` and `filebeat-*`). For the **custom query**, write a KQL query that matches only failed SSH logins in the parsed `auth.log` lines: Logstash tags each SSH line it parses with `sshd_parsed`, and sets `event.outcome` to `failure` or `success`. ==action: Set the threshold field to `source.ip`, and the threshold to 5.== Click "Continue".
 2. **About rule.** ==action: Give the rule a name and a description== (for example, "SSH brute force"), and choose a severity and risk score. Click "Continue".
 3. **Schedule rule.** ==action: Set "Runs every" to 1 minute, and "Additional look-back time" to 2 minutes==, so that the rule checks often and does not miss events that arrive late. Click "Continue".
-4. **Rule actions.** ==action: Click "Create & activate rule".==
+4. **Rule actions.** ==action: Leave the default of no action, and click "Create & activate rule".==
 
 > Tip: Test your query in Discover (in `filebeat-*`) before you use it in the rule. It should find your failed `nosuchuser` logins from earlier and nothing else.
 
