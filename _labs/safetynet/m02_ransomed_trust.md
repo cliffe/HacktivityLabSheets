@@ -2,11 +2,11 @@
 title: "Ransomed Trust (Break Escape Mission 2)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "Play a browser-based crisis-response mission to learn how access works when the system that grants it is down: talk, borrow or pick your way through a hospital, deduce PINs from a lock that talks back, read a note hidden in ROT13, work out who inside held the door open, pull a hijacked pump off the network before a patient pays for it, and decide how the wards recover."
+description: "Play a browser-based crisis-response mission to learn how access works when the system that grants it is down: talk, borrow or pick your way through a hospital, deduce PINs from a lock that talks back, read a note hidden in ROT13, work out who inside held the door open, pull a hijacked device off the network before a patient pays for it, and decide how the wards recover."
 overview: |
   A hospital's computers have been encrypted, and the system that issues every badge and door permission went down with them. Nobody in the building can grant you access to anything. Every door is now a person, a mechanical key, or a pick. Ransomed Trust asks you to work out which, one door at a time, while forty-seven patients are on backup power.
 
-  You play a SAFETYNET agent booked in as an emergency security consultant at St. Catherine's Regional. That booking buys you a paper badge and nothing else. Your handler, Agent HaX, talks to you by phone. You win over a night receptionist for a key, earn the trust of the IT administrator who warned the board seven times, get past a security officer who has stopped believing your cover story, and open a store-room safe that someone left on a default code. Along the way you work out who inside the hospital helped the attackers. Late in the night the attacker reaches out of the network and into a ward, and you have three minutes to find the one device they are using. Then you choose how St. Catherine's recovers, what that costs, and what the world gets to read about it.
+  You play a SAFETYNET agent booked in as an emergency security consultant at St. Catherine's Regional. That booking buys you a paper badge and nothing else. Your handler, Agent HaX, talks to you by phone. You win over a night receptionist for a key, earn the trust of the IT administrator who warned the board seven times, get past a security officer who has stopped believing your cover story, and open a store-room safe that someone left on a default code. Along the way you work out who inside the hospital helped the attackers. Late in the night the attacker reaches out of the network and into a ward, and you have three minutes to find what they are using. Then you choose how St. Catherine's recovers, what that costs, and what the world gets to read about it.
 
   This sheet gets you started, explains the ideas behind each lock with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to a full recipe. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The work on the hospital's backup server has its own companion sheet. There are moral choices and more than one ending, and every way of recovering has a cost the game shows you before you commit. The hints help you understand what you hold, not which choice to make.
 tags: ["medical-devices", "network-isolation", "social-engineering", "lockpicking", "physical-security", "pin-codes", "information-leakage", "rot13", "cyberchef", "encoding", "ransomware", "incident-response", "insider-threat", "break-escape"]
@@ -50,7 +50,7 @@ By the end of this lab you should be able to:
 - explain why a hospital can lose every badge reader at once, and what is left to open a door (people, mechanical keys, an offline reader, a pick)
 - describe how a pretext and a vouching colleague work as credentials, and why trust is something an attacker can earn or spend
 - explain how a pin-tumbler lock gives itself away to a patient lockpicker
-- spot a default or reused secret (a founding year, a name plus a year, a note on a monitor) and say why it is weak
+- spot a default or reused secret (a date everyone remembers, a name plus a year, a note on a monitor) and say why it is weak
 - show how a lock that reports "how close you got" leaks its code, and work through the deductions by hand
 - recognise ROT13, Base64 and hex on sight, decode each, and say why none of them is a form of security
 - say what a busy room teaches an attacker: staff who do not challenge a stranger, equipment and passes left lying about, and paper that fills the gap when the IT fails
@@ -114,7 +114,7 @@ Most of the hospital's people stay where the story needs them. Two night workers
 | Ernesto Bautista, night porter | Night Handover room (east table) | Waits there for radio calls. Breaks at the boiler, the water cooler and the microwave |
 | Hodan Warsame, night domestic | Night Handover room (centre table) | The same, and joins Ernesto at the boiler and the cooler |
 
-Ernesto and Hodan get up about two seconds after you walk into the Night Handover room, meet at the boiler on the north wall and talk for about fifty seconds, then go back to their seats. After that they take a break about every five or six minutes of game time, or sooner when you come out of Dr. Kim's office or arrive from the ward. A pass through the room is only a few seconds, so stay a moment if you want to hear them. They talk only to each other, and only when you are in the room.
+Ernesto and Hodan get up about two seconds after you walk into the Night Handover room, meet at the boiler on the north wall and talk for about fifty seconds, then go back to their seats. After that they take a break every few minutes of game time, or sooner when you come out of Dr. Kim's office or arrive from the ward. A pass through the room is only a few seconds, so stay a moment if you want to hear them. They talk only to each other, and only when you are in the room.
 
 ### Warm-up: Your First CyberChef Recipe {#warm-up}
 
@@ -181,18 +181,18 @@ To learn more in game, open your phone and choose **[Send me a field guide.]** t
 
 ### Defaults, Reused Secrets and Institutional Dates {#weak-secrets}
 
-Most of the PIN pads and passwords here are weak because of what is behind them, not how they are built. People reuse what they already remember: a family name and a year, the organisation's name, the year the building opened. Organisations do the same. A safe is set to the founding year because everyone can remember it, and then it is never changed.
+Most of the PIN pads and passwords here are weak because of what is behind them, not how they are built. People reuse what they already remember: a family name and a year, the organisation's name, the year the building opened. Organisations do the same. A safe is set to something everyone can remember, and then it is never changed.
 
 | What you notice | What to try |
 | --- | --- |
 | A note on a monitor listing "embarrassing" passwords | Each one on the screen the note is stuck to |
-| A code everyone could recite (a founding year, an anniversary) | That date as four digits |
+| A code everyone could recite (an anniversary, a date on a wall) | That date as four digits |
 | A diary entry reminding someone to change a code | The code written beside the reminder |
 | Complaints about a code in an audit list or on a notice board | The thing the complaint says it is set to |
 
 Shared and reused credentials are the same problem at scale. One password used across several systems means the weakest of them decides the strength of all of them.
 
-> Question: A passage in an audit list says a safe's keypad is "still set to the hospital founding year" and that this has been flagged at three audits. Why do you think nobody fixed it, and what would a better process look like?
+> Question: A passage in an audit list says a safe's keypad has never been reset and that this has been flagged at three audits. Why do you think nobody fixed it, and what would a better process look like?
 
 ### A Lock That Talks Back {#oracle}
 
@@ -264,7 +264,7 @@ The reasoning is one you can check yourself. List every person who could have do
 
 ### Devices on the Network {#devices}
 
-Modern hospital equipment is networked. Infusion pumps, ventilators and monitors report to a central system, and some of them take commands from it. That helps the staff, and it gives an attacker who is already inside the network a route to the bedside. The attack on Ward 3 works this way: a pump that should run at the rate on the patient's chart is told to run at a different one.
+Modern hospital equipment is networked. Infusion pumps, ventilators and monitors report to a central system, and some of them take commands from it. That helps the staff, and it gives an attacker who is already inside the network a route to the bedside. The attack on Ward 3 works this way: a device that should run at the rate on the patient's chart is told to run at a different one.
 
 Three ideas let you reason about it.
 
@@ -272,7 +272,7 @@ Three ideas let you reason about it.
 
 **An independent source of truth.** A bedside monitor that reads straight from the patient's leads is not on the network, so the attacker cannot touch what it says. A paper chart does the same job for the prescription. When the networked screens and the local ones disagree, believe the local ones, and the disagreement tells you which device to look at.
 
-**An unlogged connection.** Gary logs every change to his comms cabinet, and one lead into it is not in his log. A connection nobody can account for is where an attacker is likely to be.
+**An unlogged connection.** A network log is only useful if it is complete. A connection nobody can account for is where an attacker is likely to be.
 
 > Question: Pulling the network lead from the wrong pump does not harm that patient, yet the game treats it as a cost. What does the wrong guess cost the ward, and why does a real hospital care about that as much as the pump itself?
 
@@ -409,7 +409,7 @@ Walking out without the card costs nothing and starts nothing. He is still there
 <details markdown="1">
 <summary>Nudge: when the card changes hands</summary>
 
-Getting the card is what burns your cover. While you are still in Gary's office, his radio crackles: security control is asking about a visitor with no booking on record. Gary hears it, works it out and says "That'll be you, then." Agent HaX texts at once to say your booking has been pulled, and sends a second message when you walk into the Night Handover room. Nothing has gone wrong. This is the moment the mission changes shape: from here nobody can check you, so everybody can disprove you. The Val stage covers what to do about it.
+Getting the card is what burns your cover. If you stay talking after the card changes hands, his radio crackles: security control is asking about a visitor with no booking on record. Gary hears it, works it out and says "That'll be you, then." Agent HaX texts at once to say your booking has been pulled, and sends a second message when you walk into the Night Handover room. Nothing has gone wrong. This is the moment the mission changes shape: from here nobody can check you, so everybody can disprove you. The Val stage covers what to do about it.
 
 </details>
 
@@ -653,7 +653,7 @@ The badge number you compare against comes from Ghost's operational log, which i
 2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge (SC-2208), and an Estates note on it says "Still no G. REEVES on this".
 3. \==action: Open the Boardroom keypad with 0417==, the code in Dr. Kim's Desk Diary, and read the Night Security Post Log. It has the badge SC-4471 standing the comms post.
 4. \==action: Match that badge to Ghost's log== once the server work gives you the number. SC-4471 is Graham Reeves, who is not on the rota but was on the post.
-5. \==action: Open your phone and choose "I know whose badge SC-4471 is."== (it appears once the number is found), pick Graham Reeves, then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person (that option needs the post log read as well).
+5. \==action: Open your phone and choose "I know whose badge SC-4471 is."== (it appears once the number is found), pick Graham Reeves (his name appears once you have met him or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person (that option needs the post log read as well).
 
 </details>
 
@@ -661,7 +661,7 @@ The badge number you compare against comes from Ghost's operational log, which i
 
 ### Ghost Reaches the Ward: Ward 3 {#hints-ward3}
 
-**Where:** the Patient Ward (Ward 3), with the IT Department as a second way in. **When:** straight after you hand in Ghost's operational log at the drop-site. **Goal:** find the one pump Ghost has taken and get it off the network before the three-minute clock on screen runs out.
+**Where:** the Patient Ward (Ward 3), and one other room. **When:** straight after you hand in Ghost's operational log at the drop-site. **Goal:** find the device Ghost has taken and get it off the network before the three-minute clock on screen runs out.
 
 > Hint: Ghost has just shown they can reach the bedside. The lights in the ward have gone to emergency power and a clock labelled WARD 3 PUMP is running. Which device on that ward is on the network, and which one is hurting somebody?
 
@@ -693,7 +693,7 @@ If you are stuck, ask HaX **[Ghost says one of the Ward 3 pumps is theirs. Where
 
 </details>
 
-> Warning: While the ward emergency is live, the Recovery Console will not accept a restore and the press relay is on hold. If you pulled the Port 17 lead before the strike began, you cut Ghost off in time and the pump is never hijacked, which the credits note as "cut before they used it".
+> Warning: While the ward emergency is live, the Recovery Console will not accept a restore and the press relay is on hold. If you cut Ghost off at the source before the strike began, the device is never hijacked, which the credits note as "cut before they used it".
 
 ### The Planted Network Device and Ghost's Offer {#hints-ghost}
 
@@ -706,7 +706,7 @@ If you are stuck, ask HaX **[Ghost says one of the Ward 3 pumps is theirs. Where
 
 Once you have made progress on the backup server, HaX points you at the device in the IT Department if you have not already taken it. Pick it up and Ghost starts talking to you on its text screen. If you take it late, Ghost greets you with "You found it at last. I've been sending you messages for a while."
 
-Ghost speaks to you three times in all. Twice at the Hospital Recovery Console (the first time you touch it once you hold a verified restore manifest, and again if you said you needed time to think), and once more through the device. Each is a chance to hear the terms and answer. The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Communications Terminal.
+Ghost speaks to you three times in all. Twice at the Hospital Recovery Console (the first time you touch it once you hold a verified restore manifest, and again if you said you needed time to think), and once more through the device. The first plays the terms; the later two let you give your answer. The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Communications Terminal.
 
 The offer does not come during the Ward 3 emergency. It waits until the ward is safe.
 
@@ -744,7 +744,7 @@ Pick a route and the console shows what it costs before you confirm, so read the
 - **Both key sets.** About four hours, nothing paid, and it needs the escrow keys and the ENTROPY key material together.
 - **Ghost's keys.** Under an hour and free, but only if you took Ghost's offer. Ghost keeps a way into the network, and you owe them a publication.
 
-Refusing to pay is not a single choice, it is whichever of the other routes you can actually reach. A short while after you decide, Ghost calls to talk about what you chose, and a minute later Nurse Raval reports what the choice did to the ward. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
+Refusing to pay is not a single choice, it is whichever of the other routes you can actually reach. A short while after you decide, Ghost texts to say they want a word about it (about 12 seconds after a payment, about 36 seconds after any other route). Open the text to hear them out. A minute later Sister Doyle says what the choice did to Bay B (nobody speaks if you have knocked her out), and the ops board in the ward changes. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
 
 </details>
 
@@ -764,11 +764,11 @@ Refusing to pay is not a single choice, it is whichever of the other routes you 
 
 ### The Communications Terminal and the Debrief {#hints-finale}
 
-**Where:** the **Hospital Communications Terminal** in the Boardroom. **Goal:** the last decision, and the debrief with HaX. What you choose is your decision. No ending is a failure, and these hints help you understand what you hold, not pick for you.
+**Where:** the **Hospital Communications Terminal** in the Boardroom. **Goal:** the last decision, and the debrief with HaX. What you choose is your decision.
 
 ![The HQ debrief with Agent HaX after reporting in]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/32-hq-debrief.png)
 
-> Hint: The terminal in the Boardroom decides what the public gets to read about tonight. It stays locked until the server work is done and the hospital has chosen how to recover, and while there is an emergency on Ward 3 it shows OUTGOING RELAY ON HOLD. The Boardroom door itself is a four-digit keypad. You may already have opened it for the post log: the code is in **Dr. Kim's Desk Diary** in the CTO Office (she will not say it aloud). If you are lost, ask HaX **[Remind me where we are.]**
+> Hint: The terminal in the Boardroom decides what the public gets to read about tonight. It stays locked until the server work is done and the hospital has chosen how to recover, and while there is an emergency on Ward 3 it shows OUTGOING RELAY ON HOLD. The Boardroom door itself is a four-digit keypad. You may already have opened it for the post log. If you have not, someone in the building keeps a note of it. If you are lost, ask HaX **[Remind me where we are.]**
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -830,8 +830,8 @@ After you decide, ==action: finish anything you still want to read, then take th
 | Nobody is at the boiler and you hear nothing | Both are between breaks, sitting at their tables. Breaks come every few minutes, and you hear them only while you are in the room |
 | A box titled "Before the mission ends" appears | Optional tasks are still open. End the mission now, or Keep going and use the End the mission button on the objectives panel later |
 | The console says "Ward 3 first" | The Ward 3 emergency is still live. Find and isolate the pump, then come back |
-| The Communications Terminal says OUTGOING RELAY ON HOLD | Ward 3 is in the middle of an emergency. It opens again once the ward is stable |
-| The Bed 2 pump dock only shows "nothing wrong with it" | The strike has not started, or it has finished. The pump is only on Ghost's rate during the three minutes |
+| The Communications Terminal says OUTGOING RELAY ON HOLD | Ward 3 is in an emergency, or you have not yet chosen how to recover. It opens once the ward is stable and the choice is made |
+| A pump dock only shows "nothing wrong with it" | The strike has not started, or it has finished. A pump is only on Ghost's rate during the three minutes |
 | The Communications Terminal will not open | The server work is not finished, or you have not yet chosen a recovery option |
 
 ## Optional Side Content {#optional}
@@ -957,7 +957,7 @@ Work through these after you finish. Use your own run: the server challenge was 
 
 ### 2. Secrets, Oracles and Encoding {#q-secrets}
 
-> Question: Gary's sticky note, the founding-year safe and the boardroom code in Dr. Kim's diary all failed in the same way. What is the common weakness, and what single change would have helped most?
+> Question: Gary's sticky note, the safe that was never reset and the boardroom code on a note all failed in the same way. What is the common weakness, and what single change would have helped most?
 
 > Question: The PIN Cracker needed only a handful of guesses to find a four-digit code. What did it tell you each time that a plain keypad would not, and how would you design a keypad so that it could not be used like this?
 
