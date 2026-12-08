@@ -68,7 +68,7 @@ The game gives you four flags. You submit each one at the SAFETYNET Drop-Site Te
 2. \==action: Log in if the desktop asks you to==, using the login on the console's sticky note. This sheet does not repeat it.
 3. \==action: Open a shell== and check that you can reach the target with `ping -c 1 172.16.0.3`.
 
-> Tip: The end of Stage 4 is a natural stopping point for a 60-minute class. The ProFTPD backdoor is the longest stage, so it can start the next session.
+> Tip: The end of Stage 3 is a natural stopping point for a 60-minute class. The ProFTPD backdoor is the longest stage, so it can start the next session.
 
 > Warning: The target is a different machine from Kali. Commands you run on Kali do not change the backup server, and commands you run on the backup server only work once you have logged in to it.
 
@@ -200,7 +200,7 @@ The address and the server's software version are in the IT department's notes a
 <details markdown="1">
 <summary>Nudge</summary>
 
-Connect with the anonymous account and list the folder. There is one file, a notice from the backup server. It names the software version, the public folders and a restricted folder on the server. Read it all the way to the end: the flag follows the notice, and below that is a block of encoded text you will need in Stage 4. The notice gives you the next target.
+Connect with the anonymous account and list the folder. There is one file, a notice from the backup server. It names the software version, the snapshot catalogue and a restricted folder on the server, `/root/.ghost_ops/`, that Gary flagged as not his. The flag follows the notice. Nothing in the file is encoded. The restricted folder is your next target, and you reach it once you have root (Stage 4).
 
 **To learn more in game:** ask Agent HaX for the reconnaissance guide. It covers scanning and reading a service before you attack it. The published copy is at [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/).
 
@@ -247,38 +247,9 @@ Hydra can also test the three candidates for you. Make a short file with one can
 
 > Warning: The most common failure is trying one candidate many times. There are only three candidates, so move to the next one after the first refusal.
 
-### Stage 4: The Encoded Operational Log (flag 4) {#hints-vm-log}
+### Stage 4: The ProFTPD Backdoor (flag 2, and root) {#hints-vm-proftpd}
 
-**Where:** the Kali shell, then the Drop-Site Terminal. **Goal:** recover Ghost's encoded operational log over anonymous FTP and decode it.
-
-> Hint: You already have the log. It is the encoded block at the end of the notice file from Stage 2. What tool turns encoded text back into readable text?
-
-<details markdown="1">
-<summary>Nudge</summary>
-
-Use the notice file you downloaded over anonymous FTP in Stage 2; no root is needed. Below the notice and its plain flag is a block of encoded text. That block is Ghost's operational log. Paste only that block into CyberChef and decode it. The flag is inside the decoded text, not in the encoded text.
-
-**Learn it:** ==action: Before you use CyberChef, look at the characters in the file.== Are they all letters? Is there a regular pattern? Note your guess, then try the recipe.
-
-**To learn more in game:** ask Agent HaX for the CyberChef guide. It covers the tool, the common recipes and how to test one. The published copy is at [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/).
-
-</details>
-
-<details markdown="1">
-<summary>Recipe</summary>
-
-1. \==action: Open the notice file from Stage 2== (or `get` it again over anonymous FTP) and copy the encoded block below the notice and its flag.
-2. \==action: Open CyberChef== and paste the encoded block into **Input**.
-3. \==action: Try the **Magic** operation==, or add the decoding operation that matches the pattern you noted.
-4. \==action: Copy the flag from the decoded text== and submit it at the SAFETYNET Drop-Site Terminal.
-
-</details>
-
-> Warning: The flag is in the output, not the input. If the output is still unreadable, the recipe is wrong. Try a different decoding operation rather than reading more into the encoded text.
-
-### Stage 5: The ProFTPD Backdoor (flag 2, and root) {#hints-vm-proftpd}
-
-**Where:** the Kali shell, then Metasploit. **Goal:** use the backdoor in the ProFTPD version named in the notice, and submit the flag from the root-only deployment log.
+**Where:** the Kali shell, then Metasploit. **Goal:** use the backdoor in the ProFTPD version named in the notice to get root, and submit the flag from Ghost's root-only deployment log.
 
 > Hint: The version in the banner is the same as the version in the notice. Metasploit has a module for that exact version and that kind of weakness.
 
@@ -286,6 +257,8 @@ Use the notice file you downloaded over anonymous FTP in Stage 2; no root is nee
 <summary>Nudge</summary>
 
 Start Metasploit and search for `proftpd`. Pick the module whose name describes a backdoor, not one for a different version. Then set the target and your own address. The callback address is the Kali box (172.16.0.2), not the target. Read the options with `show options` before you run anything.
+
+Once you have root, look in Ghost's hidden folder on the server, `/root/.ghost_ops/`. It holds three files: the equipment deployment log, which carries this stage's flag; an encoded operational log for Stage 5; and Ghost's invoice from the people who sold him the exploit.
 
 **Learn it:** ==action: Before you run the exploit, read every option in `show options` and say what each one does.== If a value is blank, set it. If a value is wrong, the session will not open.
 
@@ -302,13 +275,42 @@ Start Metasploit and search for `proftpd`. Pick the module whose name describes 
 4. \==action: Set the target==: `set RHOST 172.16.0.3`, and the port the service uses.
 5. \==action: Set the callback address to the Kali box==: `set LHOST 172.16.0.2`, and a free port for `LPORT`.
 6. \==action: Run the exploit== with `exploit`. Then run `whoami` in the new session. It should show root.
-7. \==action: Read the root-only deployment log== and submit its flag at the SAFETYNET Drop-Site Terminal. The log is a file directly in `/root`, and its name is generated for your game, so list the folder with `ls -la /root` rather than guessing a path.
+7. \==action: List Ghost's folder== with `ls -la /root/.ghost_ops/`, read the equipment deployment log with `cat`, and submit its flag at the SAFETYNET Drop-Site Terminal.
 
 </details>
 
 > Warning: If you see `Exploit completed, but no session was created.`, the listener and the payload do not match, or `LHOST` is set to the target's address. Check the two values in `show options` before you run it again.
 
 **Optional check before you use the backdoor:** ==action: Run `sudo -l` as gary== and note what it shows. If it shows nothing you can use, the backdoor is the route to root.
+
+### Stage 5: The Encoded Operational Log (flag 4) {#hints-vm-log}
+
+**Where:** the root shell from Stage 4, then CyberChef. **Goal:** recover Ghost's encoded operational log from his root-only folder and decode it.
+
+> Hint: You reached Ghost's folder as root in Stage 4. One of the files there is not plain text. What tool turns encoded text back into readable text?
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Ghost's folder, `/root/.ghost_ops/`, holds a file that reads as scrambled characters, not as English. That is his operational log, encoded. You need root to read it, which the ProFTPD backdoor in Stage 4 gave you. Read it over your root shell, then paste only that block into CyberChef and decode it. The flag is inside the decoded text, on the line that follows `LOCKBOX CODE:`.
+
+**Learn it:** ==action: Before you use CyberChef, look at the characters in the file.== Are they all letters? Is there a regular pattern? Note your guess, then try the recipe.
+
+**To learn more in game:** ask Agent HaX for the CyberChef guide. It covers the tool, the common recipes and how to test one. The published copy is at [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/).
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Read the encoded operational log== in Ghost's folder with `cat /root/.ghost_ops/operational_log` over the root shell, and copy the encoded block.
+2. \==action: Open CyberChef== and paste the encoded block into **Input**.
+3. \==action: Try the **Magic** operation==, or add the decoding operation that matches the pattern you noted.
+4. \==action: Copy the flag from the decoded text==, which follows `LOCKBOX CODE:`, and submit it at the SAFETYNET Drop-Site Terminal.
+
+</details>
+
+> Warning: The flag is in the output, not the input. If the output is still unreadable, the recipe is wrong. Try a different decoding operation rather than reading more into the encoded text.
 
 ### Stage 6: Back to the Game {#hints-vm-finish}
 
