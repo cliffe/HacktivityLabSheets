@@ -399,7 +399,7 @@ The web price list is the odd one out. Sable moved it off ROT13 onto her own shi
 <details markdown="1">
 <summary>Nudge: getting past him</summary>
 
-Terry patrols a short loop. He stands at his post facing the office door, then walks west with his back to it and stands a while before coming back. Watch the loop and move while he is facing away. If he does challenge you, you can give a cover story, pay him off, or tell him you are SAFETYNET, but each of those means he knows your face and you lose any claim to a clean night. If he believes your cover story, the debrief and the credits still record that you lied to the guard and were believed. The pay-off option is marked **[(Offer him something.) ...]**, so you can see it is a bribe before you pick it.
+Terry patrols a short loop. He stands at his post facing the office door, then walks west with his back to it and stands a while before coming back. Watch the loop and move while he is facing away. If he does challenge you, you can give a cover story, pay him off, or tell him you are SAFETYNET, but each of those means he knows your face and you lose any claim to a clean night. If he believes your cover story, the debrief and the credits record that he went to check with Sterling (or, if you reach her before he can, that you lied to him and were believed). The pay-off option is marked **[(Offer him something.) ...]**, so you can see it is a bribe before you pick it.
 
 </details>
 
@@ -468,7 +468,7 @@ The chain: whiteboard (ROT13) tells you where → Sterling's computer (password 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read and ROT13-decode the server-room whiteboard==.
 2. \==action: Unlock Sterling's computer and open the unsent email to the night team==.
@@ -507,7 +507,7 @@ The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 fi
 
 Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
 
-Each choice shows in the building. Protected, he phones SAFETYNET, takes his coat and walks out to the car. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, the lamp in his office dims and he stays at his phone. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
+Each choice shows in the building. Protected, he phones SAFETYNET, takes his coat and walks out to the car. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, the lamp in his office dims and he stays put. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
 
 </details>
 
