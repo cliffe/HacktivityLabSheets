@@ -93,6 +93,8 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Warning: Save the cloned card. The read is not kept until you press Save in the cloner; close it early and you have to read the card again.
 
+> Tip: Two clocks can appear on screen at night, labelled **NEXT HOSPITAL SALE** and **STERLING LEAVING**. They only count while you are free to act (they hold while you are in a conversation or on the VM terminal), and neither one blocks you from finishing. They tell you what is at stake, not how to play it.
+
 ### Who Is in the Building, and When {#who-is-around}
 
 The building is not empty by day, and the people in it are not frozen at their posts.
@@ -102,7 +104,7 @@ The building is not empty by day, and the people in it are not frozen at their p
 | Afternoon, reception | **Ffion Rees** at the desk | Stays at the desk all day. She is your badge source, and she is back at the desk when you return at night |
 | Afternoon, reception and hallway | **Zainab Hussain** (a field engineer working from the sofa) and **Yusuf Demir** (a senior consultant waiting for a late client, in the club chair) | Ordinary WhiteHat staff who know nothing about Zero Day. They sit, then take coffee at the reception coffee station and water at the hallway cooler, and chat while they do it |
 | Afternoon, conference room | **Victoria Sterling** | Waits for you; her card is the second clone |
-| Night | **Terry Mott** (guard), **Danny Foster** (consultant), and Ffion for one question | Zainab and Yusuf have gone home. They disappear the moment Sterling's card is saved, while you are still in the conference room, so you never watch them leave |
+| Night | **Terry Mott** (guard), **Danny Foster** (consultant), and Ffion for one question | Zainab and Yusuf have gone home (Terry can also walk out of the wing and back, see **The Guard**). They disappear the moment Sterling's card is saved, while you are still in the conference room, so you never watch them leave |
 
 Zainab and Yusuf do not carry cards or keys, and nothing they say or do opens a door for you. They are there to make the afternoon feel like a real office, and to show you what people do when nobody is checking. If you attack either of them, or knock out Ffion, the coffee station and the cooler stop working for the rest of the day and the laptop in reception is shut, so the openings below close; the debrief and credits record it.
 
@@ -201,7 +203,7 @@ To recover it: From Base64 gives `Tevq svefg` (still scrambled), then ROT13 give
 
 A password policy is only as strong as the weakest way around it. The common failure is a reset to a predictable house default that the user never changes, with a reminder left where anyone can read it.
 
-Sterling's office computer was reset to a default built from two public facts: her surname, and the year the firm was founded. The helpdesk slip stuck to her monitor spells out the format; the founding year is on the plaque in reception (and HaX mentions it in the briefing). Put the two together and you have the password. The lock is case-sensitive, so match the capital letters exactly.
+Sterling's office computer was reset to a default built from two public facts: her surname, and the year the firm was founded. The helpdesk slip stuck to her monitor spells out the format; the founding year is on the plaque in reception, and Ffion will tell you if you ask about the firm. Put the two together and you have the password. The lock is case-sensitive, so match the capital letters exactly.
 
 > Question: The helpdesk slip tells an attacker the exact format of the password. Even if Sterling had picked a strong, random password instead, what one habit in this office would still have undone it?
 
@@ -234,7 +236,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 Talk to Ffion Rees and sign in for your visitor badge. The conference-room door off the main hallway is a staff card reader, and a visitor badge will not open it. Your RFID cloner can copy her **Staff Access Badge** from arm's length while you chat. The clone option appears once the cloner has been explained to you (in the briefing, or when you ask HaX about cloning) or after you have tried the reader once.
 
-**Learn it:** ==action: Try the conference-room reader first with just your visitor badge== so you see it refuse, then go back to Ffion. The option to lean in and copy her badge is on her menu, and the optional **copy the staff badge** task shows in your objectives.
+**Learn it:** ==action: Try the conference-room reader first with just your visitor badge== so you see it refuse, then go back to Ffion. The option to lean in and copy her badge is on her menu (she takes a call as you sign in and says she will buzz you through, but does not), and the optional **copy the staff badge** task shows in your objectives.
 
 **To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**.
 
@@ -244,7 +246,7 @@ Talk to Ffion Rees and sign in for your visitor badge. The conference-room door 
 <summary>Steps</summary>
 
 1. \==action: Talk to Ffion Rees and sign in== to get your visitor badge.
-2. \==action: Choose **[Lean in by her lanyard and let the cloner read her badge.]**== (after the briefing's cloner explanation, trying the reader, or asking HaX about cloning).
+2. \==action: Choose **[Lean in and let the cloner read her badge.]**== (after the briefing's cloner explanation, trying the reader, or asking HaX about cloning).
 3. \==action: In the cloner, read the badge, run the dictionary attack, and press Save==.
 4. \==action: Emulate the saved Staff Access Badge at the conference-room reader== to open the door. The main objective (a way past the reader) completes when the door opens, not when you press Save.
 
@@ -328,7 +330,7 @@ Ask her about the training lab on the whiteboard. Going to the board puts you ne
 
 Finish anything you want to do by day first (there is little). When you walk into the main hallway, a short scene plays: you leave with the afternoon's visitors and come back at eleven that night. From here on the building is shut, a guard is on patrol, and the server room and offices are the job.
 
-The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's card is saved, and the laptop in reception reads as lid shut, left for the night. The coffee station and cooler are unattended. Ffion is back at the desk "for her charger", and when you speak to her she asks whether Sterling is expecting you this late. Your answer is read back in the credits. It does not change the way through.
+The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's card is saved, and the laptop in reception reads as lid shut, left for the night. The coffee station and cooler are unattended. Ffion is back at the desk "for her charger", and when you speak to her she asks whether Sterling is expecting you this late. Your answer is read back in the credits. It does not change the way through. A few seconds after the night scene HaX also texts that a SAFETYNET car is parked on the square and will tell you what it sees at the building's front doors.
 
 </details>
 
@@ -365,7 +367,7 @@ The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's ca
 
 Take the CyberChef workstation, then paste each encoded thing into Input and add the matching operation. Scrambled words with normal spacing are ROT13; mixed-case letters, digits, `+`/`/` and maybe `=` are Base64; pairs of `0`–`9` and `a`–`f` are hex. The drive from Sterling's desk is two layers (Base64 over ROT13), so run From Base64 first, then ROT13.
 
-The web price list is the odd one out. Sable moved it off ROT13 onto her own shift, a different number of places. HaX and the runbook both say the number is in her mail: it is in the unsent email on Sterling's computer, the same one that carries the wall-safe code. So do the office stage first. ROT13 is only a shift of 13, and the CyberChef operation lets you set the amount, so a shift of any size needs only its number. With no number you can still try them all: a letter shift has only 25 possible keys, and the **ROT13 Brute Force** operation lists every one so you can pick the line that reads as English. The whiteboard and the Training Lab Runbook both point at it.
+The web price list is the odd one out. Sable moved it off ROT13 onto her own shift, a different number of places. HaX and the runbook both say the number is in her mail: it is in the unsent email on Sterling's computer, the same one that carries the wall-safe code. So do the office stage first. ROT13 is only a shift of 13, and the CyberChef operation lets you set the amount, so a shift of any size needs only its number. With no number you can still try them all: a letter shift has only 25 possible keys, and the **ROT13 Brute Force** operation lists every one so you can pick the line that reads as English. The Training Lab Runbook and the CyberChef workstation both point at it.
 
 **Learn it:** ==action: Decode the first word of the whiteboard note by hand==, shifting each letter back 13, then check it in CyberChef. ==action: Then run **ROT13 Brute Force** on the same note== and find the 13 line among the 25.
 
@@ -402,6 +404,15 @@ Terry patrols a short loop. He stands at his post facing the office door, then w
 </details>
 
 <details markdown="1">
+<summary>Nudge: what a lie or a confession sets moving</summary>
+
+Lying to Terry about Sterling, or telling him you are SAFETYNET, does not end the matter. He says he will go and speak to her and leaves the wing, so you get about twenty seconds of empty corridor. Then Sterling is alerted: HaX texts that a car has pulled up at the front, and Terry walks back in. A lie is challenged again on sight ("She sent nobody"); if you told him who you work for he comes back with a short excuse and you are not challenged a second time. Running from him in a confrontation also alerts her, because he radios her by name as he chases. Tackling him, waiting, bribing him or never meeting him does not.
+
+An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you can stop the lies from becoming alerts, you keep both the time and the quiet.
+
+</details>
+
+<details markdown="1">
 <summary>Nudge: picking a lock near him</summary>
 
 Sterling's office is a key lock, so you need the pick kit, and picking takes time out in the open. If the guard sees the pick in your hands he does not stop at talking: he turns hostile and you are in a fight. The game checks his line of sight once, at the moment the pick starts, so start the pick only once he has turned away.
@@ -423,7 +434,7 @@ Sterling's office is a key lock, so you need the pick kit, and picking takes tim
 <details markdown="1">
 <summary>Nudge</summary>
 
-Pick the office door. The helpdesk slip on the monitor says the password was reset to the house default: her surname plus the year the firm was founded. The founding year is on the plaque in reception (and HaX said it in the briefing). Put them together, matching the capital letter. On the computer you will find the client roster, stored as raw hex, and an unsent email you will want for the safe. That email also gives the shift number for the web price list, so read it all the way through.
+Pick the office door. The helpdesk slip on the monitor says the password was reset to the house default: her surname plus the year the firm was founded. The founding year is on the plaque in reception, and Ffion will tell you if you ask about the firm. Put them together, matching the capital letter. On the computer you will find the client roster, stored as raw hex, and an unsent email you will want for the safe. That email also gives the shift number for the web price list, so read it all the way through.
 
 **Learn it:** ==action: Read the plaque in reception for the year== if you have not already, then combine it with the surname from the slip.
 
@@ -496,12 +507,23 @@ The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 fi
 
 Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
 
+Each choice shows in the building. Protected, he phones SAFETYNET, takes his coat and walks out to the car. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, the lamp in his office dims and he stays at his phone. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: the next hospital (the sale clock)</summary>
+
+When the FTP flag goes in, HaX tells you the next hospital sells tonight and that whoever drew the survey has the site list. The **NEXT HOSPITAL SALE** clock then runs for twenty minutes. The server-room market board shows the lot and changes with the outcome. Danny's list of nine sites stops the sale: ask him for it in his scene, or protect him and he phones it in himself. If the clock runs out first, the board reads SOLD, HaX tells you at once, and the list can only get that hospital patched afterwards. If Danny is knocked out there is no list. The debrief and credits record which of these happened. Nothing else in the mission depends on the clock.
+
 </details>
 
 <details markdown="1">
 <summary>Nudge: Victoria Sterling</summary>
 
 Once all four flags are in, HaX tells you she is ready and the confrontation opens; before that she is on a call with her back to the door and you back out. When you face her you can offer her a deal in exchange for the Architect's comms (this needs the Phase 2 drive from her desk as leverage), arrest her, or let her go now you have the evidence. While something optional is still open (the whiteboard, the client roster, Danny, or the drive once you have found it) there is also **[Not yet. There's something I want to finish first.]**: it closes the conversation without choosing, and when you speak to her again you go straight back to the decision. Once nothing optional is left it no longer appears. Reloading the game while she is waiting for your answer also puts you back at the decision. Use it to read or collect anything you have left. Reading the transaction log and the catalogue first gives you more to put to her. Each path reaches an ending, and the debrief and credits reflect what you did and who you protected.
+
+If Terry has alerted her and the **STERLING LEAVING** clock (eight minutes) runs out before you settle her, she has left. HaX texts that the car saw her go, the conference room is empty, and her fate is "escaped". You can still finish Danny and the paper, then choose **[I'm done in here. Bring me in.]**; the debrief says you were too slow, not that she beat you in a conversation. Settling her fate by any route stops the clock.
 
 </details>
 
@@ -519,7 +541,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 
 </details>
 
-After you decide, ==action: finish anything you still want to read, then choose **[I'm done in here. Bring me in.]** in HaX's thread, answer **[Bring me in.]** and **[On my way.]** on the call, and hear the debrief==. If optional objectives are still open, the game asks before you commit, both at Sterling's final choice and at the bring-in; **Keep going** puts you back at the same choices (or leaves the call open, and you hang up to carry on).
+After you decide, ==action: finish anything you still want to read, then choose **[I'm done in here. Bring me in.]** in HaX's thread, answer **[Bring me in.]** and **[On my way.]** on the call, and hear the debrief==. If optional objectives are still open, the game asks before you commit, both at Sterling's final choice and at the bring-in; **Keep going** puts you back at the same choices (or leaves the call open, and you hang up to carry on). The debrief is followed by the credits.
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
@@ -538,6 +560,9 @@ After you decide, ==action: finish anything you still want to read, then choose 
 | The wall safe rejects a four-digit code | The code is from the decoded unsent email, not the founding year |
 | The confrontation will not open | You do not have all four flags in yet; the distcc flag is usually the missing one |
 | The guard turns hostile | He saw the pick in your hands; start a pick only when his back is turned |
+| Terry walks out of the wing and later comes back | You lied about Sterling or told him you are SAFETYNET, and he went to speak to her. HaX's car text tells you she has been alerted |
+| The market board reads SOLD, or LOT WITHDRAWN | SOLD: the sale clock ran out. LOT WITHDRAWN: Danny's site list reached SAFETYNET first |
+| The conference room is empty at night | The **STERLING LEAVING** clock ran out. Finish up, then ring HaX to be brought in |
 | The game asks whether you want to keep going before Sterling's choice or the bring-in | Optional objectives are still open; **Keep going** returns you to the choices, so read or collect what is left first |
 
 ## Optional Side Content {#optional}
