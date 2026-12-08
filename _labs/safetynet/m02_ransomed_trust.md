@@ -67,7 +67,7 @@ The game teaches by doing. The questions are in this sheet, after the game.
 
 The work on the hospital's backup server (the Kali Console, the Drop-Site Terminal and the flags) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/), so you can play the rest without it.
 
-> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** ever spells out a code or a name, so leave those closed until you have tried.
+> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** gives exact steps, and none of them prints a code or a name, so leave those closed until you have tried.
 
 ## Getting Started {#getting-started}
 
@@ -323,7 +323,7 @@ Bernie Nwosu is the night coordinator, and she holds every mechanical override k
 1. \==action: Read the Crisis Protocol Notice and the Reception Desk Visitor Log==.
 2. \==action: Talk to Bernie Nwosu== and answer in your own way. She signs you into her log.
 3. \==action: Take the IT Department Override Key== if she gives it. If she does not, pick the IT door or return with Kim's badge.
-4. \==action: Head through the ward vestibule, the ward approach and the Patient Ward==, then along the Ward Link to the Main Corridor.
+4. \==action: Head through the Ward Vestibule, the Ward Approach and the Patient Ward==, then along the Ward Link to the Main Corridor.
 
 </details>
 
@@ -497,7 +497,7 @@ Ways past her:
 - a real hospital pass, blank and without a name. One that Gary or Sister Doyle hands you themselves is checked by radio with them, and passes. Once your booking has been pulled, both have a line for it ("Someone's pulled my booking with security" for Gary, "Security think I was never booked in" for Doyle). Gary needs you to have earned some goodwill and says no once if you have not, and Doyle only agrees if you have already shown real care for the patients. A contractor pass you simply picked up (the wrapped one in the Night Handover room, or Gary's from the floor) needs a story that fits it: Val asks what you are doing with an IT pass, and only "IT sent me for the server room reader" fits. A wrong story costs you goodwill, and she will not hear a second story for that pass. An agency pass (the Bank Staff Lanyard) that you take from Sister Doyle by force is refused
 - somebody she trusts vouching for you: Bernie will put her own name against you, but only if she trusts you
 - Dr. Kim's countersigned badge: Val radios Dr. Kim, who confirms her own signature. If Kim has been knocked out, Val gets static and cannot clear you
-- earning it by how you have treated Val yourself, which takes a good deal of goodwill (picking her door in front of her spends it)
+- earning it by how you have treated Val yourself, which takes a good deal of goodwill (picking her door in front of her costs you some of it)
 - picking her door while she is walking away from it
 - force, which Val will answer
 
@@ -625,7 +625,7 @@ Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one 
 
 > Warning: Opening the lockbox arms the Ward 3 strike a few seconds later, so do not open it with something half-finished that you cannot leave.
 
-### Who Sold Ghost This Hospital: The Zero Day Thread {#hints-zeroday}
+### Who Sold Ghost This Hospital: The Seller Thread {#hints-seller}
 
 **Where:** the briefing, the Boardroom, your phone, and the second flag from the backup server. **Goal:** the aim **Who Sold Ghost This Hospital**, which starts as you arrive at the hospital. Its one task is **Find who sold Ghost the way in**.
 
@@ -658,7 +658,7 @@ The sales letter in **Dr. Kim's Safe** is a separate thing (see Optional Side Co
 
 ### The Emergency Store Safe {#hints-safe}
 
-**Where:** **Emergency Storage**, off the east side of the Patient Ward. **Lock:** the **PIN-Locked Safe** (a four-digit PIN). **Goal:** the **Offline Keys**.
+**Where:** **Emergency Store**, off the east side of the Patient Ward. **Lock:** the **PIN-Locked Safe** (a four-digit PIN). **Goal:** the **Offline Keys**.
 
 ![The four-digit PIN keypad on the emergency store safe]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/06-safe-pin-pad.png)
 
@@ -690,7 +690,7 @@ If you cannot find the code, there is a second route. Behind the rack in the Ser
 <summary>Recipe</summary>
 
 1. \==action: Read the Estates Audit Snag List and the Hospital Founding Plaque==.
-2. \==action: Go to Emergency Storage and enter the four-digit code on the PIN-Locked Safe==.
+2. \==action: Go to Emergency Store and enter the four-digit code on the PIN-Locked Safe==.
 3. \==action: Take the Offline Keys==.
 
 </details>
@@ -812,7 +812,7 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The console lists three slots: the **Verified restore manifest**, the **Offline keys** and the **Attacker's key drive**, each shown as loaded or missing. It will not restore anything without the manifest, which is the restore point it can trust and comes from the server work. The escrow keys come from the Emergency Storage safe. The attacker's key drive is in the **ENTROPY Lockbox** inside the rack, which opens on the fourth flag from the server work.
+The console lists three slots: the **Verified restore manifest**, the **Offline keys** and the **Attacker's key drive**, each shown as loaded or missing. It will not restore anything without the manifest, which is the restore point it can trust and comes from the server work. The escrow keys come from the Emergency Store safe. The attacker's key drive is in the **ENTROPY Lockbox** inside the rack, which opens on the fourth flag from the server work.
 
 Pick a route and the console shows what it costs before you confirm, so read the bullets before you commit. In short:
 
@@ -902,7 +902,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | Val will not talk to you | You went for her. Pick the Security Office door once she walks away |
 | Gary says "Get out" | You accused him. A seventh warning from his cabinet can still bring him round |
 | The console says "No verified restore manifest" | You have not recovered one yet. It comes from the server work |
-| The console says the offline keys are not loaded | The Emergency Storage safe is still shut |
+| The console says the offline keys are not loaded | The Emergency Store safe is still shut |
 | Ernesto or Hodan will not talk and one chases you in the Night Handover room | You hit one of them. They stay hostile in that room and neither takes a break again |
 | Nobody is at the boiler and you hear nothing | Both are between breaks, sitting at their tables. Breaks come every few minutes, and you hear them only while you are in the room |
 | A box titled "Before the mission ends" appears | Optional tasks are still open. End the mission now, or Keep going and use the End the mission button on the objectives panel later |
@@ -918,7 +918,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>Dr. Kim's Safe</summary>
 
-A small safe in the CTO Office, set into the wall behind a framed certificate. It uses the same kind of code as the one in Emergency Storage. Inside is a sales letter from a security firm, dated in September, that offered the hospital a survey of its exposure. Reading it prompts a text from HaX. The Zero Day invoice no longer lives here: it comes with the second flag from the backup server.
+A small safe in the CTO Office, set into the wall behind a framed certificate. It uses the same kind of code as the one in Emergency Store. Inside is a sales letter from a security firm, dated in September, that offered the hospital a survey of its exposure. Reading it prompts a text from HaX. The seller's invoice is not here: it comes with the second flag from the backup server.
 
 </details>
 
@@ -1034,7 +1034,7 @@ Work through these after you finish. Use your own run: the server challenge was 
 
 ### 2. Secrets, Oracles and Encoding {#q-secrets}
 
-> Question: Gary's sticky note, the safe that was never reset and the boardroom code on a note all failed in the same way. What is the common weakness, and what single change would have helped most?
+> Question: Gary's sticky note, the safe that was never reset and the boardroom code in a desk diary all failed in the same way. What is the common weakness, and what single change would have helped most?
 
 > Question: The PIN Cracker needed only a handful of guesses to find a four-digit code. What did it tell you each time that a plain keypad would not, and how would you design a keypad so that it could not be used like this?
 
