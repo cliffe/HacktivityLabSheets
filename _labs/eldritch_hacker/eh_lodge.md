@@ -40,6 +40,8 @@ You play a prospective member being shown around. You can walk anywhere that is 
 2. \==action: Read the **Mission Brief**==. It lists the circle's three signs. Keep them in mind; the casebook shows the same key.
 3. \==action: Walk the foyer and say hello to the staff before anything else==. They set the scene and warm you up for the members.
 
+![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
+
 Allow about 45 to 60 minutes for a first run. A good stopping point for a class is the moment you have one confirmed clue on every suspect, before you start accusing (see the route below).
 
 ### How to Play
@@ -57,6 +59,8 @@ Allow about 45 to 60 minutes for a first run. A good stopping point for a class 
 ## How people treat you
 
 Each member has a mood shown as a small pip on their card and in their chat.
+
+![A member's chat, with the Influence panel showing their mood and your goodwill]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/02-goodwill-chat.png)
 
 | Pip | What it means |
 |---|---|
@@ -85,6 +89,8 @@ Look around the lodge for something that belongs to them: lost property, a dropp
 
 <details markdown="1">
 <summary>Recipe: someone has gone Cold</summary>
+
+![The lost-property box in the cloakroom]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
 1. \==action: Find something of theirs==. The lost-property box is in the **cloakroom**, east of the foyer, behind the cloak hatch. Gwen the steward holds the brass key on her ribbon.
 2. \==action: Carry it to them, or file it where the owner will find it==, then talk to them again.
@@ -180,6 +186,8 @@ The vestry reader logs which print opened the door and when. Members who were ne
 
 **Where:** anywhere someone tells you about someone else. **What it is:** a pencilled line marked "Heard from <name>".
 
+![A pencilled hearsay line, marked "Heard from Kwame Mensah" and unconfirmed, on a suspect row of the casebook]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/04-casebook-hearsay.png)
+
 > Hint: Pencil cannot fill a slot or support an accusation. Only confirm it with something you can read or look at.
 
 <details markdown="1">
@@ -205,6 +213,8 @@ Check whether another clue type fills the same slot, or another person or object
 ### Accusing: a whole line of the key {#hints-accuse}
 
 **Where:** the casebook. **What it needs:** every suspect you name must show a whole line of the key, in ink.
+
+![The casebook's key page, listing the circle's signs]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/03-casebook-key.png)
 
 > Hint: One handle, one tattoo or one loan proves nothing on its own. Look for the signs that together cannot point anywhere else.
 
