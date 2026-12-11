@@ -353,6 +353,8 @@ A member is one of the circle when every sign on **one whole line** of the key i
 
 **Where:** through the vestry, down the stair, once the case is closed. **What it needs:** put Dagon down, then close the tide gate.
 
+![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor around him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
+
 > Hint: What you did upstairs decides what you meet down here. Fewer wrong calls, vouches and favours for the circle mean a weaker thing to face.
 
 <details markdown="1">
