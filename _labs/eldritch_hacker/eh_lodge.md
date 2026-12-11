@@ -77,11 +77,9 @@ Other ways in turn up as you explore: PINs people build from dates they post on 
 
 ## Stakes
 
-![A member's chat, with the Influence panel showing their mood and your goodwill]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/02-goodwill-chat.png)
-
 A tide gauge sits on your screen once the briefing is done, marked in feet of water. It drifts up a little on its own, but what moves it is your calls.
 
-- **Name an innocent** and the circle is warned and the tide jumps. A wrong name is the single biggest rise on the gauge.
+- **Name an innocent** and the circle is warned and the tide jumps. A wrong name is a big rise on the gauge, and a vouch for a cultist is a little bigger.
 - **Vouch for a cultist** (tell the handler they are clear) and the tide comes in harder still, and they walk into the circle.
 - **Do a favour for a cultist** and you feed the rite: a figure that should not be there joins the fight below.
 - **Clear an innocent** correctly and the water draws back a little.
@@ -100,6 +98,8 @@ Pile up enough bad calls (roughly five, counting wrong names, missed cultists an
 
 Each member has a mood shown as a small pip on their card and in their chat.
 
+![A member's chat, with the Influence panel showing their mood and your goodwill]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/02-goodwill-chat.png)
+
 | Pip | What it means |
 |---|---|
 | Friendly | Talking and helping as normal. |
@@ -111,12 +111,14 @@ What moves it:
 
 - Small talk and doing someone a good turn raise it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
-- Getting **caught** costs goodwill: using the lockpick or typing a PIN while the owner is watching. Once per catch, up to a limit for the evening. Being seen in a room, or examining something openly, is not a catch.
+- Getting **caught** costs goodwill: using the lockpick, or opening their machine, while they can see you. Once per catch, up to a limit for the evening. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. Push one member too far and their friends cool towards you as well. This happens once, it never chains, and Kwame the barman stays out of it.
-- A good turn can thaw someone one step, from Cold back to Wary or from Wary back to Friendly. It never brings anyone back from Burned.
+- Handing back a thing they lost can thaw someone one step, from Cold back to Wary or from Wary back to Friendly. It never brings anyone back from Burned.
 - A wrong accusation burns the person you named.
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. Save favours for members you have cleared: a favour for a cultist feeds the rite.
+
+> Hint: A cold member still talks about the small things. Give them back something that was theirs.
 
 <details markdown="1">
 <summary>Nudge: someone has gone Cold</summary>
@@ -162,7 +164,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 Gwen Pryce the steward and Kwame Mensah the barman see everything; Siobhan Doyle the secretary knows who holds what and who posts under which name. Ask people about themselves first; once they are chatting, they tell you about each other. Watch for friendships: pushing one member can cool a friend.
 
-**Learn it:** this is **elicitation**. You are not interrogating; you are giving people easy, friendly reasons to say what they know. Note how often a member volunteers something about *someone else*.
+**Learn it:** this is **elicitation**, and it means giving people easy, friendly reasons to say what they know. Note how often a member volunteers something about *someone else*.
 
 </details>
 
@@ -206,6 +208,7 @@ Posting as DeepOne is only half of Scribe. The member must also hold a leaf of t
 2. \==action: For a member's own account, drop their raffle card near them==, wait for the scan, then read the capture log and sign in on the foyer portal PC.
 3. \==action: Find the Codex half==: the loan register at the library desk, or a leaf or copy in the member's tote, briefcase, phone or mailbox.
 4. \==action: Confirm both halves on the board== before you count Scribe as proven.
+5. If a member's file or record is in the shut office, work the key safe: its wrong-PIN hint points at the notice board and the desk line.
 
 </details>
 
@@ -229,7 +232,7 @@ The sigil routes are what members carry and keep, and what they post. Look in ha
 
 1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
-3. \==action: For a locked robing chest or the vestry== , lift a print with the fingerprint kit from a glass or cup someone enrolled has touched, and open the vestry reader.
+3. \==action: For the robing chest, first get into the vestry== : lift a print with the fingerprint kit from a glass or cup someone enrolled has touched, and open the vestry reader. The chest inside is not locked.
 4. \==action: For a no-key route, read the saved officers' page on the webmaster's machine== , which shows the chapter ring. Confirm the sighting on the board.
 
 </details>
@@ -260,8 +263,8 @@ The vestry reader logs which enrolled print opened the door, and when. The secre
 <summary>Recipe</summary>
 
 1. \==action: Find the mark==: a wave tattoo in a notice-board photo, or the Tidemark degree in a member file or a handbag summons.
-2. \==action: Place the member at the vestry door at 21:13==: the vestry reader log, the office records, or a member's photo.
-3. \==action: Fill both the Has (or the mark) and the Where slots on the board== before you count Tidemarked.
+2. \==action: Place the member at the vestry door at 21:13==: the vestry reader log, the office records, or a member's photo. If the office is shut, work the key safe: its wrong-PIN hint points at the notice board and the desk line.
+3. \==action: Fill the Has slot (the mark) and the Where slot (the door) on the board== before you count Tidemarked.
 
 </details>
 
@@ -297,12 +300,23 @@ Ask the teller what they could have seen, then go and find the receipt, log, pri
 
 **What it means:** a slot or clue has lost every route you could take tonight. The footer counts these.
 
-> Hint: Out of reach is about tonight and these routes, not about whether the member is guilty.
+> Hint: Out of reach describes tonight and these routes. It says nothing about whether anyone is guilty.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
 A route closes for one of two reasons. The witness who would have shown you has gone Cold or refuses. Or the cult tidied up after a wrong call: name the wrong person and someone clears away evidence you had not found yet ("Someone's been tidying up"), and the first wrong call also stops Gwen offering her keys. Check whether another clue type fills the same slot, or another person or object offers it. Thawing a Cold member (hand back lost property) can reopen a route they were holding. At the debrief you are told if you named anyone whose card was out of reach, so try not to go in blind.
+
+</details>
+
+<details markdown="1">
+<summary>Steps: reopening a route</summary>
+
+1. \==action: Read the footer count of Out of reach== on the card.
+2. \==action: Check which witness is Cold or Burned== and which route that closed.
+3. \==action: Try another clue type for the same slot==, or another person who holds the same fact.
+4. \==action: Thaw a Cold member== by dropping their lost item near them.
+5. If the circle tidied up after a wrong call, that route is gone for tonight. Use a different one.
 
 </details>
 
@@ -356,10 +370,10 @@ You can block and strike. On touch, the buttons are bottom-right: tap **Punch** 
 Who you meet below depends on your calls:
 
 - **Dagon** stands in the circle at the centre. He is weaker when you named the circle right and the tide stayed low, and stronger the higher the tide rose.
-- **Dagon's rings.** He slams a ring of water around himself. There is a wind-up and the floor warns you; step out of the ring before it lands ("Get out of the ring, or hit back!"). If you did Mei Lin Hargreaves's favour you carry her lucky charm, a ward that blocks a whole ring wave.
+- **Dagon's rings.** He slams a ring of water around himself. There is a wind-up and the floor warns you; step out of the ring before it lands ("Get out of the ring, or hit back!"). If a member whose favour you did pressed a ward charm on you, it blocks a whole ring wave.
 - **Deep ones** rise from the font, one for each innocent you named wrongly. They are slow, heavy hitters with a long, readable wind-up.
 - **Robed figures** stand for cultists you missed or vouched for; **extra figures** come from favours you did a cultist.
-- **Robed doormen** hold the foot of the stair once the tide passed the eye mark. They do not follow you up: step back into the vestry to catch your breath, and your health comes back out of combat. If Tomasz Wrona showed you the sea door, you can come in behind them.
+- **Robed doormen** hold the foot of the stair once the tide passed the eye mark. They do not follow you up: step back into the vestry to catch your breath, and your health comes back out of combat. If a member you cleared correctly showed you the sea door, you can come in behind them.
 - At his strongest, Dagon brings in an extra fighter partway through, as the fight changes phase.
 
 </details>
@@ -395,13 +409,13 @@ Who you meet below depends on your calls:
 - **Elicitation and rapport.** You got people to volunteer what they knew by being easy to talk to and doing favours first, rather than interrogating.
 - **Pretexting.** Your cover as a prospective member was the pretext: a story that let you move around and ask questions without being challenged.
 - **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The guest mailbox on the foyer PC carries lures of the same kind.
-- **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover, not open-source research. The free reading of the public forum on the catalogue PC is the OSINT half.
+- **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. The free reading of the public forum on the catalogue PC is the OSINT half.
 - **Vishing, keyloggers and physical bypass.** You talked a code out of someone over the office line, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
 - **Weighing evidence.** You told proof from hearsay, confirmed or discarded what you were told, read the board's three slots, and learned that a wrong or thin call carries a real penalty at the finale.
 
 ### For defenders
 
-The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was an admin account the webmaster had lent out. Members leak each other's whereabouts because gossip feels harmless. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, and treating who-was-where as sensitive even among friends.
+The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, and treating who-was-where as sensitive even among friends.
 
 ## Further Reading
 
@@ -409,5 +423,3 @@ The night runs on ordinary human reflexes an attacker uses. The raffle works bec
 - CyBOK Adversarial Behaviours Knowledge Area, on reconnaissance, OSINT and phishing.
 - CyBOK Authentication, Authorisation & Accountability Knowledge Area, on weak and shared credentials and MFA.
 - CyBOK Physical Layer and Telecommunications / Cyber-Physical Systems Security, on locks, readers and physical bypass.
-</content>
-</invoke>
