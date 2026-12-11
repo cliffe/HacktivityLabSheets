@@ -28,7 +28,9 @@ Welcome to the Hacktivity SecGen lab sheets repository. This site contains hands
   
   {% comment %} Display labs grouped by category {% endcomment %}
   {% for category in sorted_categories %}
-    <h2 class="category-heading">{{ category | replace: '_', ' ' | capitalize }}</h2>
+    {% assign category_name = site.data.category_names[category] %}
+    {% unless category_name %}{% assign category_name = category | replace: '_', ' ' | capitalize %}{% endunless %}
+    <h2 class="category-heading">{{ category_name }}</h2>
     
     <div class="category-labs">
       {% for lab in site.labs %}

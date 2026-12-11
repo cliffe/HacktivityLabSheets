@@ -1,0 +1,8 @@
+# Display names for lab categories on the index page.
+# Keyed by the category slug used in each lab's front matter.
+# A category not listed here falls back to the slug with underscores
+# replaced by spaces and the first letter capitalised.
+ai_security: AI Security
+cyber_security_landscape: Cyber Security Landscape
+eldritch_hacker: Eldritch Hacker
+safetynet: SAFETYNET
