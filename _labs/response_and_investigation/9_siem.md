@@ -747,6 +747,15 @@ ls -l
 
 It asks for your Kibana password (the same as your VM password), fetches the open alerts, and stops at the first unfinished part. It changes nothing until you have finished all three.
 
+> Note: If the playbook stops with `Cannot reach Kibana at http://...: [Errno 101] Network is unreachable`, the VM still has proxy settings left over from when it was built, and Python is sending its requests to a proxy that is no longer there. Your browser ignores these settings, which is why Kibana still opens in Firefox. Run the commands below, then run the playbook again.
+
+```bash
+sudo bash -c 'echo "" > /etc/environment'
+unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY ftp_proxy socks_proxy
+```
+
+The first command removes the settings for every new login, and the second clears them from the terminal you are using. Any other terminal that was already open keeps them until you log out and back in.
+
 ### Finishing the playbook {#finishing-the-playbook}
 
 \==action: Edit `playbook.py`== (for example with `vi playbook.py`) and replace each `raise NotImplementedError(...)` line with your code. Each function's description (the text in triple quotes) explains what it receives and what it must return.
