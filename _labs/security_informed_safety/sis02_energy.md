@@ -877,7 +877,7 @@ If you close the draft with the X, your changes are lost. Choose **[Open the dra
 
 The draft is a list of statements, some already ticked as Marcus's guesses. Each statement is either something your team has established, something you are guessing, or an open question. Compare each with what you have found so far: the historian, the jump server log, the SIS panel, what the ESD and isolation did.
 
-- Take out anything nobody has checked. Ofgem plan their response around what you tell them, so an unchecked cause or entry route can send them the wrong way. Click a ticked statement to untick it. Some statements explain, when you tick them, why they are a problem.
+- Take out anything nobody has checked. Ofgem plan their response around what you tell them, so an unchecked cause or entry route can send them the wrong way. Click a ticked statement to untick it. When you press **Check my report**, the feedback explains what is wrong with a ticked statement. Changing a tick clears the feedback, so check again after each change.
 - Put in what you do know, using the statements offered. You need at least four facts.
 - Where something is still open, say so with a "not yet known" statement. Ofgem will ask what you do not know, so the draft has to say. Once you have found an answer, the old "not yet known" version for it is out of date: do not leave it ticked.
 - A conclusion the evidence does not support (a named attack type, or "no further risk") is worse than none.
