@@ -181,7 +181,7 @@ The people in the game are your first source of help, and the documents around t
 | --- | --- | --- |
 | Helen: **[What next?]** | The next thing to do. This is the game's own hint | Always |
 | Helen: **[What am I looking for in the hall?]** | What the dial is and why it matters | Before anyone has read the dial, and not once the gas alarm has sounded |
-| Helen: **[Tell me about the emergency shutdown.]**, then **[What does pressing it cost us?]** and **[Can it be undone?]** | How the ESD works, what pressing it costs, how it is reset | Always. **[More about the ESD.]** brings the follow-ups back if you leave early |
+| Helen: **[Tell me about the emergency shutdown.]**, then **[What does pressing it cost us?]** (it reads "has" once the ESD is in) and **[Can it be undone?]** | How the ESD works, what pressing it costs, how it is reset | Always. **[More about the ESD.]** brings the follow-ups back if you leave early |
 | Helen: **[The historian's flat. What does that tell you?]** | What a flat trend means | After you have checked the historian |
 | Helen: **[The SIS trip's at eighty-five. What does that mean?]**, then **[How did they get in to change it?]** and **[How do we know it was three twenty-two?]** | What the setpoint change does, how it was made, and where the 03:22 time comes from | After you report the SIS change. **[More about the SIS.]** brings the follow-ups back if you leave early |
 | Helen: **[Why wasn't the SIS patched?]** | The patch and what it would have meant for her team | After you report the SIS change |
@@ -657,7 +657,7 @@ The **dZ/dt** button overlays the rate of change, which is exactly zero where th
 
 1. \==action: Click **HMI-OPS-01 Workstation** and open **Historian Trend Viewer**==.
 2. \==action: Find where the lines step and go flat, and click or tap a reading at the start of the flat part== (hovering and **COMPARE RACKS** do not count).
-3. The hint above the chart changes to "Marked 23:12:07. Now say what the data shows: press [ANNOTATE FINDING] on the left." \==action: Press **[ANNOTATE FINDING ►]**==.
+3. The hint above the chart changes to "Marked 23:12:07. Now say what the data shows: press [ANNOTATE FINDING] on the left." \==action: Press **[ANNOTATE FINDING >]**==.
 4. \==action: Answer "What does the data show from that moment?" with **[Written in: values were put into the system, not read from the sensor.]**== (the other two, real cooling and sensor dropout, are ruled out with a reason; choose again). \==action: Then read the **HISTORIAN ANOMALY REPORT** and press the **[CONFIRM: MARK AS INJECTION EVENT AT ...]** button==.
 
 </details>
@@ -795,9 +795,9 @@ When it completes, Helen radios you and points you at the SIS panel, the "Invest
 <details markdown="1">
 <summary>Nudge</summary>
 
-The cabinet's own description says where its key is: on a keyring labelled ICS Docs, on the desk by the electronics benches. Inside is the **SIS Safety Requirements Specification (extract)**, the certified baseline. Once you have read it, the panel's **Compare with Certification Document** button puts the two side by side. Until then the button is greyed out and the panel says "Retrieve the SIS certification document to unlock side-by-side comparison." Close the panel and open it again after reading the document. The amber rows open to show more detail. See "Checking Setpoints Against a Certified Baseline" in Concepts.
+The cabinet's own description says where its key is: on a keyring labelled ICS Docs, on the desk by the electronics benches. Inside is the **SIS Safety Requirements Specification (extract)**, the certified baseline. Once you have read it, the **SIS CONFIGURATION - BATTERY HALL SIS** panel's **Compare with Certification Document** button puts the two side by side. Until then the button is greyed out and the panel says "Retrieve the SIS certification document to unlock side-by-side comparison." Close the panel and open it again after reading the document. The amber rows open to show more detail. See "Checking Setpoints Against a Certified Baseline" in Concepts.
 
-**Learn it:** ==action: Before you press the compare button, write down each parameter's live value and certified value, and the difference==. Then ask of each changed row: does it still act before the hazard?
+**Learn it:** The panel keeps the certified values hidden until you press the compare button. ==action: Press it, then write down each parameter's live value, its certified value and the difference==. Then ask of each changed row: does it still act before the hazard?
 
 </details>
 
@@ -806,9 +806,9 @@ The cabinet's own description says where its key is: on a keyring labelled ICS D
 
 1. \==action: Pick up the **Filing Cabinet Key** from the desk==.
 2. \==action: Open the **Filing Cabinet: ICS Documentation** and read the **SIS Safety Requirements Specification (extract)**==. The **Deferred Patch Risk Assessment** is in there too, and worth reading.
-3. \==action: Click the **SIS Configuration Panel**==, and click each amber row to read its detail.
+3. \==action: Click the **SIS Configuration Panel**==. It opens as **SIS CONFIGURATION - BATTERY HALL SIS**. Click each amber row to read its detail.
 4. \==action: Press **Compare with Certification Document**== and compare the two columns.
-5. \==action: Press **Confirm SIS Tamper - Report to Security**==, then **Confirm**.
+5. \==action: Press **Confirm SIS Tamper - Report to Security**==. A dialog titled **Confirm SIS Tamper Report** opens: press **Confirm Tamper Report**.
 
 </details>
 
@@ -866,7 +866,7 @@ When CastleTech have acted, the NETWORK STATUS lamp turns red. If the ESD is als
 <details markdown="1">
 <summary>Nudge: getting to the draft</summary>
 
-Marcus's option **[About the NIS notification.]** appears once the team knows there is an incident: after the historian, the jump server session, the SIS change, CastleTech's isolation or an evacuation. The first time, he explains who the notice goes to and points you at the clipboard. Read the form, then message him again. Now he says he has started a draft: "Fix what's wrong, and say what we don't know yet." The draft opens on your screen after a moment.
+Marcus's option **[About the NIS notification.]** appears once the team knows there is an incident: after the historian, the jump server session, the SIS change, CastleTech's isolation or an evacuation. The first time, he explains who the notice goes to and points you at the clipboard. Read the form, then message him again. Now he says he has started a draft: "Fix what's wrong, and say what we don't know yet." The draft opens on your screen after a moment, on a landing screen headed "Marcus's draft": press **Start** to begin.
 
 If you close the draft with the X, your changes are lost. Choose **[Open the draft again.]** and start over. When you finish it, choose **[The draft's ready to go.]**. See "Who Must Be Told, and When" in Concepts.
 
@@ -880,7 +880,7 @@ The draft is a list of statements, some already ticked as Marcus's guesses. Each
 - Take out anything nobody has checked. Ofgem plan their response around what you tell them, so an unchecked cause or entry route can send them the wrong way. Click a ticked statement to untick it. When you press **Check my report**, the feedback explains what is wrong with a ticked statement. Changing a tick clears the feedback, so check again after each change.
 - Put in what you do know, using the statements offered. You need at least four facts.
 - Where something is still open, say so with a "not yet known" statement. Ofgem will ask what you do not know, so the draft has to say. Once you have found an answer, the old "not yet known" version for it is out of date: do not leave it ticked.
-- A conclusion the evidence does not support (a named attack type, or "no further risk") is worse than none.
+- A conclusion the evidence does not support (a named attack type, or "Incident contained, no further risk") is worse than none.
 
 Press **Check my report**. When it says the draft is ready, **Done** appears.
 
@@ -901,7 +901,7 @@ The countdown on screen is the NIS clock. If it runs out, nothing locks: Helen t
 <summary>Steps</summary>
 
 1. \==action: Read the **NIS Notification Form**==.
-2. \==action: Message Marcus and choose **[About the NIS notification.]**==. The draft opens.
+2. \==action: Message Marcus and choose **[About the NIS notification.]**==. The draft opens on a landing screen: press **Start**.
 3. \==action: Remove what is not established, add what is, and add a "not yet known" statement for each open question==. Press **Check my report**, then **Done**.
 4. \==action: Message Marcus and choose **[The draft's ready to go.]**==. If the draft would not close, he reopens it on **[Open the draft again.]**.
 5. \==action: Choose **[Send it now with what we've got. We'll update it as we go.]** or **[Hold it until we know how far they got, so the report is accurate.]**==. If you hold it, he asks once more: **[Fine. Send what we know.]** or **[No. We wait.]**. While you are holding, **[Not yet. Still holding.]** keeps it held.
@@ -988,7 +988,7 @@ The closing credits list what you decided at each point. ==action: Note them dow
 | "Ofgem will ask what we don't know yet. The draft doesn't say." | The draft is missing a "not yet known" statement for something still open. Add one |
 | "Nearly there. The draft still leaves something out." | You have fewer than four facts in the draft. Add what you have established |
 | "Nobody has seen a ransom note or an encrypted file. Ofgem would plan for the wrong attack." | You ticked the ransomware conclusion. Take it out |
-| "Nobody knows how far they got. Ofgem would stop watching for more." | You ticked "no further risk". Take it out |
+| "Nobody knows how far they got. Ofgem would stop watching for more." | You ticked "Incident contained, no further risk". Take it out |
 | Marcus has no **[About the NIS notification.]** option | Nobody has found evidence of an incident yet: the historian, the session, the SIS change, CastleTech's isolation or an evacuation |
 | "Isolate the Attacker" is not on the objectives list | It opens once you have found the session on the jump server |
 | Helen: "I'm holding off on your word. Anybody can still press the ESD, mind." | You told her you trust the screen. She is holding the ESD, but every station still works |
@@ -1011,7 +1011,7 @@ The **Facility Alarm Panel** in the control room shows where things stand. A lam
 
 ## Optional Side Content {#optional}
 
-None of these are needed to finish. Each one gives you material for the exercises, and the closing credits list which of them you read under "EXTRA EVIDENCE YOU READ".
+None of these are needed to finish. Each one gives you material for the exercises, and the closing credits may mention the ones you read under "EXTRA EVIDENCE YOU READ". The credits show one line at a time, so do not rely on seeing them there.
 
 <details markdown="1">
 <summary>The historian's rate-of-change overlay and rack comparison</summary>
