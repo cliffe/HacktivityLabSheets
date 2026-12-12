@@ -82,7 +82,7 @@ categories: ["security_informed_safety"]
 tags: ["security-informed-safety", "energy", "battery-storage", "ics", "scada", "operational-technology", "safety-instrumented-systems", "incident-response", "risk-management", "safety-case", "gsn", "purdue-model", "iec-62443", "iec-61511", "nis-regulations", "break-escape"]
 type: ["game-based-learning", "lab-sheet"]
 difficulty: "intermediate"
-source: "https://github.com/cliffe/BreakEscape/blob/main/scenarios/sis02_energy/labsheet.md"
+source: "https://github.com/cliffe/BreakEscape/tree/main/scenarios/sis02_energy"
 ---
 
 ## Purpose {#purpose}
@@ -161,7 +161,7 @@ There are three rooms. You start in the **SCADA control room**. **Battery Hall 1
 
 *Battery Hall 1 as you first see it, through the north door.*
 
-> Tip: The **Albion Site Phone** is in your inventory from the start. Click it to message Marcus Webb and Tom Hadley. A number on the phone means a new message has come in. Marcus and Tom answer in text, and each conversation is a list of options you click.
+> Tip: The **Albion Site Phone** is in your inventory from the start. Click it to message Marcus Webb and Tom Hadley. A number on the phone means a new message has come in. Marcus and Tom answer in text, and each conversation is a list of options you click. Marcus's list shows at most four options a screen, with the urgent topics first. If you do not see the topic you want, pick **[Something else.]**, then **[More.]** or **[Back.]**.
 
 > Tip: Helen stays at her desk, but she keeps an eye on the plant and radios you when something changes. Her radio messages pop up on screen as she speaks them. Read them: they often tell you what has just opened up. If you miss one, go and ask her **[What next?]**.
 
@@ -169,7 +169,7 @@ There are three rooms. You start in the **SCADA control room**. **Battery Hall 1
 
 > Tip: The **Facility Alarm Panel** on the control room wall by the hall door shows the plant at a glance: the hall, the ESD, the safety system, the jump server, the network, the hydrogen and whether the site is in a safe state. Its lamps change as you act. See "What the Tools and Locks Are Telling You".
 
-> Tip: Once the team knows something is wrong, a countdown appears for the **NIS notification clock (game time)**. It stands for the 72 hours the law allows, squeezed into 45 minutes of play. If it runs out, nothing is locked: you can still send the notification, late.
+> Tip: Once the team knows something is wrong, a countdown appears for the **NIS notification clock (game time)**. It stands for the 72 hours the law allows, squeezed into 45 minutes of play, and it counts down to notifying Ofgem. If it runs out, nothing is locked: Helen reminds you, and you can still send the notification, late.
 
 > Warning: Some actions cannot be undone: pressing an emergency shutdown, pulling the jump server cable, and most of the decisions you give Marcus and Tom. Read what a console or a person tells you before you confirm.
 
@@ -185,10 +185,13 @@ The people in the game are your first source of help, and the documents around t
 | Helen: **[The historian's flat. What does that tell you?]** | What a flat trend means | After you have checked the historian |
 | Helen: **[The SIS trip's at eighty-five. What does that mean?]**, then **[How did they get in to change it?]** and **[How do we know it was three twenty-two?]** | What the setpoint change does, how it was made, and where the 03:22 time comes from | After you report the SIS change. **[More about the SIS.]** brings the follow-ups back if you leave early |
 | Helen: **[Why wasn't the SIS patched?]** | The patch and what it would have meant for her team | After you report the SIS change |
+| Helen: **[That dial in the hall. Which do we believe?]** (later **[About that dial again.]**) | Helen's question about the dial and the screen. Your answer matters, because she acts on it | Once you have read the dial |
+| Helen: **[Should we shut Hall 1 down now?]** | Whether to press the ESD now. Helen answers what you say, and anyone may still press a station | Once you have a reason to think the hall is unsafe |
 | Helen: **[The hydrogen alarm. How bad is it?]** | The gas levels and what to do | Once the hydrogen alarm sounds |
 | Marcus: **[Where are we?]** | Where the response stands, from the security side | Always |
 | Marcus: **[What am I looking for on the jump server?]** | How to read the jump server log | After your first message, until you find the session |
 | Marcus: **[Has anyone ever written up that jump server?]**, then **[About that boundary again.]** | The IT/OT boundary, why it was never fixed, and his view on the safety system's network | After your first message |
+| Marcus: **[About the NIS notification.]**, later **[Open the draft again.]** and **[The draft's ready to go.]** | The notification duty, then Marcus's draft, then sending or holding it | After you have read the form on the clipboard by the workshop door (the first time he only points you to it) |
 | Marcus: **[Why was the SIS patch deferred?]** | His risk assessment and its missing control | After you report the SIS change |
 | Tom: **[What exactly do you monitor for us?]** | What CastleTech can and cannot see | Always |
 | Tom: **[Now we've found that session. Would OT monitoring have caught it?]** | Whether CastleTech would have seen the intruder | Once the session is found, if you asked about monitoring before that |
@@ -497,6 +500,7 @@ Albion is a designated **operator of essential services** (OES) under the **NIS 
 - For GB electricity the competent authority is **DESNZ** (the Department for Energy Security and Net Zero) and **Ofgem**, acting jointly. In practice **Ofgem** handles the notifications.
 - The **NCSC** is the UK's computer security incident response team (CSIRT) under the Regulations. It is told alongside. It helps; it does not regulate, investigate for the regulator or fine.
 - An **initial notification** with what you know, unknowns marked as unknown, meets the duty. Updates follow. A complete report is not required within the 72 hours.
+- A notice is only as good as its facts. Stating something you have not established (a cause, an entry route) can send the regulator the wrong way. Leaving out what you do not yet know hides the gaps they must plan around. Say what is established, and say plainly what is not.
 
 "Without undue delay" comes first. The 72 hours is the outer limit, and it runs from when the operator became aware, not from when it is sure.
 
@@ -513,7 +517,7 @@ Others need telling for other reasons, and none of them replaces the NIS notific
 
 > Question: If the 72 hours ends on a bank holiday, does the limit move?
 
-At Albion the **Incident Response Folder** on the duty desk sets this out, and the **NIS Notification Form** on the clipboard by the workshop door shows what a notification asks for. In the game the countdown is game time: 45 minutes of play stand in for the 72 hours. To learn more in the game, ask Marcus **[About the NIS notification.]**.
+At Albion the **Incident Response Folder** on the duty desk sets this out, and the **NIS Notification Form** on the clipboard by the workshop door shows what a notification asks for. In the game the countdown is game time: 45 minutes of play stand in for the 72 hours. To learn more in the game, read the form, then ask Marcus **[About the NIS notification.]**. He has a draft ready for you to check.
 
 ### Safety Cases: Claim, Argument, Evidence {#concept-safety-case}
 
@@ -615,6 +619,7 @@ Helen puts this question once the dial has been read, and before the hydrogen al
 
 > Hint: Each reading could be wrong. What could make the dial wrong, and what could make the screen wrong?
 
+
 <details markdown="1">
 <summary>Nudge</summary>
 
@@ -626,7 +631,7 @@ Think about what each reading depends on. The screen shows the battery controlle
 <summary>Steps</summary>
 
 1. \==action: Talk to Helen== and choose **[That dial in the hall. Which do we believe?]**.
-2. \==action: Choose the answer you can defend==: **[The dial. Nothing on a network can reach it.]**, **[The screen. That dial's older than the building.]** or **[Neither yet. I want the historian first.]** (after the ESD this reads **[Neither. The ESD was a precaution. Now I want the historian.]**). Before the ESD, **[Let me think about it.]** leaves the question open.
+2. \==action: Choose the answer you can defend==: **[The screen. It's calibrated and logged, and an old dial can stick.]**, **[The dial. It's mechanical, and no network can touch what it reads.]** or **[Neither yet. The historian will show which one has drifted.]** (after the ESD this reads **[Neither. The ESD was a precaution, and the historian will show which one drifted.]**). Before the ESD, **[Let me think about it.]** leaves the question open.
 
 </details>
 
@@ -665,7 +670,7 @@ When you confirm, Helen radios you, the BATTERY HALL 1 lamp on the alarm panel t
 
 ![The control room ESD station after the press, reading "Emergency shutdown already active"]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/06-esd-isolated.png)
 
-This is a decision, not a puzzle. Every station works from the start of the game. Nobody has to give you permission.
+This is a decision, not a puzzle. Every station works from the start of the game. Nobody has to give you permission: the Incident Response Folder lets anyone press one on a credible hazard. Even if Helen says she is holding off, all three stations still work.
 
 > Hint: The Incident Response Folder says who may press an ESD station, and on what. What do you know about the hall right now, and what would each kind of mistake cost?
 
@@ -674,7 +679,7 @@ This is a decision, not a puzzle. Every station works from the start of the game
 
 You can talk the decision through before you act. Once the dial has been read, ask Helen **[Should we shut Hall 1 down now?]** and she tells you what the site stands to lose either way. Her **[Tell me about the emergency shutdown.]** leads to **[What does pressing it cost us?]** and **[Can it be undone?]**. Marcus, on the phone, takes the other side: choose **[I think Hall 1 should come off now.]** and he says he would want the jump server logs first. You can agree with him or argue back.
 
-Neither of them decides for you. See "Layers of Protection" in Concepts, and Priya's question in the debrief: "When one mistake costs money and the other costs the building, how sure do you need to be?"
+Neither of them decides for you. See "Layers of Protection" in Concepts. When one mistake costs money and the other costs the building, how sure do you need to be?
 
 </details>
 
@@ -695,6 +700,17 @@ If you tell Marcus you are about to shut down, he raises this himself and asks w
 3. \==action: Click the guard==. The panel says "Guard open. Press button to continue."
 4. \==action: Press the red button==, read **CONFIRM EMERGENCY SHUTDOWN?**, and press **CONFIRM - INITIATE SHUTDOWN**.
 5. The panel shows "ISOLATED - COOLING ACTIVE", and the RACKS ISOLATED lamp on the alarm panel reads ESD ACTIVATED. If you open a station again afterwards, it reads "Emergency shutdown already active. Racks A1 to A4 are isolated."
+
+</details>
+
+<details markdown="1">
+<summary>Spoiler: what happens if Helen is holding the ESD</summary>
+
+If you told Helen you trust the screen, and nothing yet shows the hall is unsafe, she holds the ESD "on your word". It is her decision, not a lock. If you still want it in, press a station and she radios "ESD's in. I held off, and you didn't need my say-so. Right call."
+
+Her hold ends at the first of these: the historian proof (she radios that she is taking her hold off), a gas alarm, you arguing that the hall should come off on the hazard (to her or to Marcus), or an ESD press. While she holds, she radios a trace of hydrogen on the Hall 1 sensor about 15 minutes after the briefing, "Not at alarm yet. I'm still holding, on your word."
+
+If the gas alarm ends the hold, Helen radios "Gas alarm in Hall 1. The dial was right. Door station, now. I'm ringing the fire service."
 
 </details>
 
@@ -841,16 +857,41 @@ When CastleTech have acted, the NETWORK STATUS lamp turns red. If the ESD is als
 
 ### The NIS Notification {#hints-nis}
 
-**Where:** the **NIS Notification Form** on the clipboard by the workshop door, in the control room, and Marcus on the phone. **To finish "Send the NIS Notification":** read the form, then message Marcus, who signs it off and sends it. **Decision:** send now with what you know, or wait.
+**Where:** the **NIS Notification Form** on the clipboard by the workshop door, in the control room, and Marcus on the phone. **To finish "Send the NIS Notification":** read the form, then message Marcus, check his draft against what the team knows, and tell him whether to send it or hold it. **Decision:** send now with what you know, or wait.
 
 ![NIS notification form on the clipboard]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/11-nis-form.png)
 
-> Hint: Who signs it off, and what does he want you to have done first?
+> Hint: Marcus has already written a draft. Is every line of it something the team knows, and does it say what the team does not know?
 
 <details markdown="1">
-<summary>Nudge</summary>
+<summary>Nudge: getting to the draft</summary>
 
-Marcus's option **[About the NIS notification.]** appears once the team knows there is an incident: after the historian, the jump server session, the SIS change, CastleTech's isolation or an evacuation. If you have not read the form, he explains who it goes to and asks you to read it first. Then he asks whether to send what you have now or wait for the full picture. You decide; he tells you what he thinks of each. See "Who Must Be Told, and When" in Concepts.
+Marcus's option **[About the NIS notification.]** appears once the team knows there is an incident: after the historian, the jump server session, the SIS change, CastleTech's isolation or an evacuation. The first time, he explains who the notice goes to and points you at the clipboard. Read the form, then message him again. Now he says he has started a draft: "Fix what's wrong, and say what we don't know yet." The draft opens on your screen after a moment.
+
+If you close the draft with the X, your changes are lost. Choose **[Open the draft again.]** and start over. When you finish it, choose **[The draft's ready to go.]**. See "Who Must Be Told, and When" in Concepts.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: fixing the draft</summary>
+
+The draft is a list of statements, some already ticked as Marcus's guesses. Each statement is either something your team has established, something you are guessing, or an open question. Compare each with what you have found so far: the historian, the jump server log, the SIS panel, what the ESD and isolation did.
+
+- Take out anything nobody has checked. Ofgem plan their response around what you tell them, so an unchecked cause or entry route can send them the wrong way. Click a ticked statement to untick it. Some statements explain, when you tick them, why they are a problem.
+- Put in what you do know, using the statements offered. You need at least four facts.
+- Where something is still open, say so with a "not yet known" statement. Ofgem will ask what you do not know, so the draft has to say. Once you have found an answer, the old "not yet known" version for it is out of date: do not leave it ticked.
+- A conclusion the evidence does not support (a named attack type, or "no further risk") is worse than none.
+
+Press **Check my report**. When it says the draft is ready, **Done** appears.
+
+**Learn it:** Before you tick anything, write down on paper the three things the team has found for certain so far, and the one thing it has not. Then see whether the draft agrees with your list.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: send or hold</summary>
+
+After **Done**, Marcus asks: "Before I sign it. Do we send what we've got, or wait till we know more?" You decide, and he tells you what he thinks of each. If you hold it, he asks once more whether to send what you know or keep waiting. The clock runs from when the team knew, not from when it is sure. He sends nothing without your say-so, so holding is a real choice with a cost.
 
 The countdown on screen is the NIS clock. If it runs out, nothing locks: Helen tells you, and you can still send it.
 
@@ -860,10 +901,15 @@ The countdown on screen is the NIS clock. If it runs out, nothing locks: Helen t
 <summary>Steps</summary>
 
 1. \==action: Read the **NIS Notification Form**==.
-2. \==action: Message Marcus and choose **[About the NIS notification.]**==.
-3. \==action: Choose **[Send it now with what we've got. We'll update it as we go.]** or **[Hold it till we know how far they got. Wrong reports are hard to undo.]**==. If you hold it, he asks once more: **[Fine. Send what we know.]** or **[No. We wait.]**.
+2. \==action: Message Marcus and choose **[About the NIS notification.]**==. The draft opens.
+3. \==action: Remove what is not established, add what is, and add a "not yet known" statement for each open question==. Press **Check my report**, then **Done**.
+4. \==action: Message Marcus and choose **[The draft's ready to go.]**==. If the draft would not close, he reopens it on **[Open the draft again.]**.
+5. \==action: Choose **[Send it now with what we've got. We'll update it as we go.]** or **[Hold it until we know how far they got, so the report is accurate.]**==. If you hold it, he asks once more: **[Fine. Send what we know.]** or **[No. We wait.]**. While you are holding, **[Not yet. Still holding.]** keeps it held.
+6. If the draft still had a mistake in it, Marcus says so after sending. Ofgem have the notice either way, and the debrief covers it.
 
 </details>
+
+> Warning: Marcus signs what is on screen. A draft that names how they got in before anyone has checked the jump server, or that marks an answer as unknown after you found it, goes to Ofgem as written.
 
 ### Optional: Warning Trent Water {#hints-trent}
 
@@ -902,7 +948,7 @@ Tom works for both companies, so he needs Albion's consent to tell Trent Water. 
 
 When you talk to Priya S., she offers **[I'm ready.]** or **[Give me a few minutes.]**. Use the second if you still have things to do, such as the notification, Trent Water or the SIS panel. None of them is required to finish, but the debrief and the credits record whether you did them.
 
-In the debrief she gives her view of what you did and asks you some questions: how sure you need to be before a shutdown, whether CLAIM-EN-002 held, whether to patch the SIS, and, if Tom raised it with you, whether Trent Water needed telling under NIS. Answer from what you saw and did. There is no hidden right answer to find: the questions come back in **After the Game: Reflection and Exercises**.
+The debrief is short. Priya gives a verdict only on the choices you made (when the ESD went in, how far you cut, the notification) and asks a few questions: whether CLAIM-EN-002 held, whether you would patch the SIS or defer, whether you cut the jump server before Marcus agreed (only if you did), and, if Tom raised it with you, whether Trent Water needed telling under NIS. Answer from what you saw and did. There is no hidden right answer to find: the questions come back in **After the Game: Reflection and Exercises**.
 
 The closing credits list what you decided at each point. ==action: Note them down before they finish==: you will need them for the exercises.
 
@@ -937,9 +983,15 @@ The closing credits list what you decided at each point. ==action: Note them dow
 | Marcus: "Isolate on what? I'm not cutting the enterprise side off on a hunch." | You have no evidence yet. He tells you what he needs before he will sign |
 | Tom: "Not for a firewall change, sorry. That's exactly how people get talked into opening one. Get Marcus to message me." | Your own say-so is not enough. Tom needs someone on Albion's authorised list |
 | Tom: "Rang Marcus. He hasn't heard about it, so I can't act yet. Get him to message me." | Marcus has not signed off yet. Message him, then go back to Tom |
-| Marcus: "The form's on the clipboard by the workshop door. Read it, then message me." | Read the **NIS Notification Form** first |
+| Marcus: "The form's on the clipboard by the workshop door. Read it, then message me." | Read the **NIS Notification Form** first. On a repeat he says "Clipboard by the workshop door. Read it first, then message me." |
+| Marcus: "Back to my draft. I didn't keep your earlier changes." | You closed the draft with the X. It starts again from Marcus's version |
+| "Ofgem will ask what we don't know yet. The draft doesn't say." | The draft is missing a "not yet known" statement for something still open. Add one |
+| "Nearly there. The draft still leaves something out." | You have fewer than four facts in the draft. Add what you have established |
+| "Nobody has seen a ransom note or an encrypted file. Ofgem would plan for the wrong attack." | You ticked the ransomware conclusion. Take it out |
+| "Nobody knows how far they got. Ofgem would stop watching for more." | You ticked "no further risk". Take it out |
 | Marcus has no **[About the NIS notification.]** option | Nobody has found evidence of an incident yet: the historian, the session, the SIS change, CastleTech's isolation or an evacuation |
 | "Isolate the Attacker" is not on the objectives list | It opens once you have found the session on the jump server |
+| Helen: "I'm holding off on your word. Anybody can still press the ESD, mind." | You told her you trust the screen. She is holding the ESD, but every station still works |
 | Helen: "Out of that hall. Now. Use the station by the door." | You walked into Hall 1 during the gas alarm |
 | Helen: "That's our notification clock run out. Ofgem should have heard from us by now. Get it to Marcus." | The NIS clock ran out. You can still send the notification |
 | Marcus: "Who pulled the jump server cable? It needed doing. Tell me next time." | The cable came out before Marcus had agreed to it |
@@ -1017,11 +1069,11 @@ Nothing that failed at Albion was new. In her closing, Priya names a commissioni
 
 **Questions**
 
-> Question: Q1. Priya says each of those three was written down, accepted and never looked at again. Find where the game records each one: the IT/OT Boundary Rules Document on the workshop noticeboard, the jump server log on HMI-ENG-02, and the Deferred Patch Risk Assessment in the workshop filing cabinet. Who owned each risk, and what should have triggered a review? Is her summary fair to all three? The leaver process missed c.ellison's local account rather than accepting it. Is a risk nobody knew about better or worse than one that was accepted and forgotten?
+> Question: Q1. In her closing, Priya says each of those three was written down, accepted and never looked at again. Find where the game records each one: the IT/OT Boundary Rules Document on the workshop noticeboard, the jump server log on HMI-ENG-02, and the Deferred Patch Risk Assessment in the workshop filing cabinet. Who owned each risk, and what should have triggered a review? Is her summary fair to all three? The leaver process missed c.ellison's local account rather than accepting it. Is a risk nobody knew about better or worse than one that was accepted and forgotten?
 
-> Question: Q2. The deferred patch risk assessment from September 2024 names one compensating control: the managed SOC watching for lateral movement. Tom and Marcus both tell you that CastleTech's contract excluded OT. Priya says the deferral fitted the board's risk appetite only on paper, and Marcus calls a risk accepted with a control that isn't there "risk pretence". What residual risk did Albion actually carry between September 2024 and March 2026, compared with what the board thought it carried? What should the March 2025 review have checked?
+> Question: Q2. The deferred patch risk assessment from September 2024 names one compensating control: the managed SOC watching for lateral movement. Tom and Marcus both tell you that CastleTech's contract excluded OT. Priya says the deferral was within the board's risk appetite on paper, but rested on monitoring that never covered the plant, and Marcus calls a risk accepted with a control that isn't there "risk pretence". What residual risk did Albion actually carry between September 2024 and March 2026, compared with what the board thought it carried? What should the March 2025 review have checked?
 
-> Question: Q3. Marcus wrote up the jump server and the historian in two quarterly risk reports, and "both times the board noted it and moved on". Priya says a risk the board only notes hasn't been decided. What should a decision to accept a risk record? Who should have owned the boundary risk: Marcus, who wrote it up, or James Whitworth, the General Manager, who was accountable for the site's risk decisions?
+> Question: Q3. Marcus wrote up the jump server and the historian in two quarterly risk reports, and "both times the board noted it and moved on". A board that only notes a risk has not decided anything. What should a decision to accept a risk record? Who should have owned the boundary risk: Marcus, who wrote it up, or James Whitworth, the General Manager, who was accountable for the site's risk decisions?
 
 > Question: Q4. Tom says "You can contract out the watching. You can't contract out knowing what we're not watching." Monitoring OT would have caught the 01:47 login, but it would also have put another company's people on Albion's SCADA network. Which risk had Albion transferred to CastleTech, which had it kept, and was the scope of the contract ever decided as a risk decision? The account that wrote the file to the shared server was CastleTech's own. What does that say about a managed service provider's access as a risk (IEC 62443-2-4)?
 
@@ -1041,17 +1093,17 @@ Nothing that failed at Albion was new. In her closing, Priya names a commissioni
 
 > Question: Q6. Helen asked you which you believed: 51°C on the dial at Rack A2, or 28°C on her screen. If she never asked (the ESD went in first, or the gas alarm came before anyone read the dial), answer it now. Which would you have bet the hall on, and why? What did the historian's flat 28.0°C since 23:12 tell you that the dial alone could not? Why is an instrument on no network a different kind of evidence from a sensor reading on SCADA?
 
-> Question: Q7. Helen weighed half the site off the grid and a penalty every hour against losing the hall. Marcus wanted the jump server logs before dropping half the site. Which argument did you make, and on what evidence? Priya asked: "When one mistake costs money and the other costs the building, how sure do you need to be?" Answer her in your own words. Albion lets anyone press an ESD station on a credible hazard without asking: what would go wrong if pressing it needed Marcus's authorisation?
+> Question: Q7. Helen weighed half the site off the grid and a penalty every hour against losing the hall. Marcus wanted the jump server logs before dropping half the site. Which argument did you make, and on what evidence? When one mistake costs money and the other costs the building, how sure do you need to be? Answer in your own words. Albion lets anyone press an ESD station on a credible hazard without asking: what would go wrong if pressing it needed Marcus's authorisation?
 
 > Question: Q8. Pressing the ESD makes the BMS run its shutdown routine, which overwrites what the attacker wrote. If you told Marcus you were about to shut Hall 1 down before the ESD went in, he asked for ten seconds to export the register table on HMI-OPS-01. The export was there whether or not he mentioned it, and if nobody read it in time, Priya told you what was lost. Did anyone save it? What does the historian still hold, and what is lost without the export? Where would you draw the line on delaying a safety action for evidence, and who should make that call on the night? (In SIS03, the missing register image is one of the gaps in the insurer's evidence.)
 
 > Question: Q9. The jump server log on HMI-ENG-02 showed c.ellison logged in since 01:47. Which details told you the session was not legitimate: the account, the source host, the time? The historian had gone flat at 23:12, before that login. What did Marcus conclude from that order of events, and why did it matter when you came to isolate?
 
-> Question: Q10. Pulling the jump server cable cut the RDP session but not the historian. Marcus offered three ways to go further: cut the historian's enterprise leg (losing the dispatch feed and NESO reporting for a day), leave it connected and watch it, or shut SCADA down (putting someone in Hall 2 every hour with a gas monitor). What did you choose? Priya said the plan should have chosen before the night. What criteria should that plan use? If you pulled the jump server cable before Marcus knew about the session, Priya said he should have been told first, because cutting a session mid-write can leave a safety controller half-configured. Was she right, and who should decide on the night? (See CLAIM-EN-010 in the information pack.)
+> Question: Q10. Pulling the jump server cable cut the RDP session but not the historian. Marcus offered three ways to go further: cut the historian's enterprise leg (losing the dispatch feed and NESO reporting for a day), leave it connected and watch it, or shut SCADA down (putting someone in Hall 2 every hour with a gas monitor). What did you choose? The scope was never decided before the night. What criteria should an incident plan use to choose it in advance? If you pulled the jump server cable before Marcus knew about the session, Priya said he should have been told first, because cutting a session mid-write can leave a safety controller half-configured. Was she right, and who should decide on the night? (See CLAIM-EN-010 in the information pack.)
 
 > Question: Q11. Tom would not block enterprise traffic to SCADA until he had rung Marcus back on the number CastleTech holds. If you tried your own say-so, or told him Marcus had signed it off before he had, what happened? Why is this out-of-band check right even in a real emergency, and what kind of attack does it stop?
 
-> Question: Q12. Marcus asked whether to send the NIS notification with what you had or to wait for the full picture. When did Albion become aware of the incident, for the 72-hour limit? What could an initial notification say at 07:00, when nobody yet knew how far the attacker had got? Why does it go to Ofgem, for the competent authority, rather than to the NCSC, and who else needed telling separately (the NCSC, HSE, the fire and rescue service, NESO), and why?
+> Question: Q12. Marcus gave you a draft to correct, then asked whether to send the NIS notification with what you had or to wait for the full picture. Which of his guesses did you take out, and which unknowns did you add? Priya's verdict on the notice depends on both. When did Albion become aware of the incident, for the 72-hour limit? What could an initial notification say at 07:00, when nobody yet knew how far the attacker had got? Why does it go to Ofgem, for the competent authority, rather than to the NCSC, and who else needed telling separately (the NCSC, HSE, the fire and rescue service, NESO), and why?
 
 > Question: Q13. CastleTech's svc.deploy account wrote a package to the shared file server at 02:31, and a Trent Water workstation opened it at 05:52. Trent Water runs a small pumping station and is not an operator of essential services. Did Albion owe Trent Water a warning, and under what duty? Why did Tom need Albion's consent to tell them? Did you warn them straight away or check the evidence first, and what did each choice risk?
 
@@ -1059,7 +1111,7 @@ Nothing that failed at Albion was new. In her closing, Priya names a commissioni
 
 > Action: **E4. Incident timeline.** Build a timeline from the tampered printer firmware weeks before to the end of your run. Mark the initial access, the falsified readings from 23:12, the 01:47 login, the 02:31 file, the 03:22 SIS change, the 05:52 file opening at Trent Water, the moment Albion became aware, each of your decisions and each notification. Highlight any gap where nobody was watching or nobody owned a task.
 
-> Action: **E5. Initial NIS notification.** Complete the NIS notification form (on the clipboard by the workshop door) as Albion would have sent it at 07:00, in no more than 250 words. Fill in every field, and say plainly which parts are not yet known and will follow in an update. Then write the advisory Tom sends to Trent Water, in no more than three sentences: what is known, what isn't, and what they should do now.
+> Action: **E5. Initial NIS notification.** Using the form (on the clipboard by the workshop door) and Marcus's draft, complete the NIS notification as Albion would have sent it at 07:00, in no more than 250 words. Fill in every field, and say plainly which parts are not yet known and will follow in an update. Then write the advisory Tom sends to Trent Water, in no more than three sentences: what is known, what isn't, and what they should do now.
 
 > Action: **E6. OT incident decision guide.** Write a one-page guide for Albion's control room for "a credible thermal hazard with a suspected intrusion". Cover: who may press the ESD and when; what evidence may be captured first, and the time limit; the isolation options, each with the compensating control it needs; who may instruct CastleTech and how they verify it; and who is told, by when. This is the kind of evidence CLAIM-EN-010 asks for.
 
@@ -1071,13 +1123,13 @@ The hazard chain at Albion was: **cyber attack → loss of a safety function →
 
 > Question: Q14. Priya put one claim to you. Albion's safety case claimed that the safety system trips whatever happens to SCADA (CLAIM-EN-002). The argument was that the SIS sat on its own network. The evidence would have been a test showing its engineering port could not be reached from SCADA, and there had not been one since commissioning. Did you say the claim held or broke? Which part failed, the claim, the argument or the evidence, and when did it fail?
 
-> Question: Q15. Priya says the ESD claim (CLAIM-EN-008) held "and the reason is evidence": a proof test every year with everything digital switched off, last in October 2025. The dial claim (CLAIM-EN-007) only half held: it promised an automatic comparison and an alarm, and it took a person walking into the hall. What turns a test into evidence for a claim? What does it say about Albion's defences that the barrier that found the attack depended on Helen not trusting a perfect screen?
+> Question: Q15. Priya says the ESD claim (CLAIM-EN-008) held: Helen's team tests it every year with SCADA and the network switched off. The dial claim (CLAIM-EN-007) held only in part: nothing compared it with the screen, and it took a person walking into the hall. What turns a test into evidence for a claim? What does it say about Albion's defences that the barrier that found the attack depended on Helen not trusting a perfect screen?
 
 > Question: Q16. The SIS configuration panel showed a thermal trip of 85°C and a hydrogen alarm of 3.8% by volume, against the certified 55°C and 1.0% in the safety requirements specification in the filing cabinet. Why might an attacker choose those values rather than switch the SIS off? A safety argument written for accidents assumes faults are random; what changes when the "fault" is an adversary who read the setpoints from the historian weeks before? The SIS kept no record of the change: the 03:22 time survives only in the engineering workstation's own tool history on HMI-ENG-02. What does that do to the evidence for its configuration?
 
 > Question: Q17. Using IEC 62443, name Albion's zones (enterprise, DMZ, SCADA, control, safety) and the conduits between them. Which conduits allowed more than the design said? IEC 61511 requires the SIS to be independent of the control system and, since its 2016 edition, a security risk assessment of the SIS. Where did Albion's architecture fall short of each?
 
-> Question: Q18. Marcus wants the SIS air-gapped: "If it's not plugged in, they can't reach it." Priya answers that air gaps get bridged, usually by a laptop or a USB stick, and would put the SIS in its own zone with one way in, someone watching it, and a key switch that has to be turned on site (in the TRITON attack in 2017 it was left in PROGRAM). Remember how this attack began. Make the best case for each view. Which would you write into the safety case, and what evidence would show it still holds a year later?
+> Question: Q18. Marcus wants the SIS air-gapped: "If it's not plugged in, they can't reach it." Priya answers that air gaps get bridged, usually by a laptop or a USB stick, and would put the SIS in its own zone with one way in, someone watching it, and a key switch that has to be turned on site (in the Triton attack in 2017 the key switch was left in program mode; she raises it only if you chose to defer the patch). Remember how this attack began. Make the best case for each view. Which would you write into the safety case, and what evidence would show it still holds a year later?
 
 > Question: Q19. The patch is where security and safety requirements collide: the NCSC CAF and IEC 62443 say fix a known vulnerability, while IEC 61511's modification management says any change to a certified SIS needs impact analysis, retesting and sign-off, here eight weeks without the automatic trip. Compare CLAIM-EN-005 (patch, with compensating controls during recertification) with CLAIM-EN-006 (defer, with compensating cyber controls). Which is the stronger claim, and what did eighteen months of deferral at Albion show about the weaker one?
 
