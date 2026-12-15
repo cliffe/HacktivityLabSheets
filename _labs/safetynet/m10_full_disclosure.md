@@ -65,13 +65,15 @@ You do not need any prior knowledge before you start. The one new decode (Base64
 1. \==action: Start the Break Escape mission **Full Disclosure**==.
 2. \==action: Watch the briefing at the forward post, then close it==. Take the aside that follows; it opens the search for the sleeper.
 3. \==action: Talk to Director Netherton== about Nightshade in the van, and make the tether choice.
-4. \==action: Open your phone whenever you are unsure==. Agent HaX reads your progress and answers from where you are. Her first text says: "If you're stuck, open this chat and pick from my list." The list is her hub of topics, and it changes as the night goes on.
+4. \==action: Open your phone whenever you are unsure==. Agent HaX reads your progress and answers from where you are. The list is her hub of topics, and it changes as the night goes on. "Where are we?" tells you the next place to go, and "Field guide." gives the short guide for the server you are on.
 
 The mission takes about 100 to 110 minutes. Your progress is kept between sessions.
 
 ![The forward post at the gate, with Director Netherton, the raid team and your agent standing among the vans]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/00-forward-post-raid-team.png)
 
-> Note: Wall displays and your phone show a clock, in UTC, counting toward the release at 06:00 and the head start at 04:00. It starts at 01:45 and steps forward with the raid as you clear each stage, so it is story time, not a real countdown you can run out of. "Nothing went at six" in the credits means you disarmed the release, not that you beat a timer.
+> Note: Wall displays and your phone show a story clock, in UTC, counting toward the head start at 04:00 and the release at 06:00. It steps forward with the raid as you clear each stage, and you cannot run it out. Handlers on the line use "our clock" for the local hour, so expect the two to differ.
+>
+> There is one real timer, and it starts late. When you finish on the Architect's host and HaX has spoken, a count appears in the corner of the screen for his first city, Seattle. It runs for a few minutes of play, pauses while you are in a conversation, and stops for good when you stop the release at his console. If it reaches zero, Seattle's list goes out and the night goes on without it. Anything you do elsewhere in the bunker uses up that time, so decide what is worth it.
 
 > Tip: A natural stopping point for a 60-minute class is once you have cut the gallery's power and taken the release console and the hatch flags. The gallery, the core and the ending make a strong second session.
 
@@ -89,7 +91,7 @@ Agent HaX's phone reads your progress. Her list of topics changes as the night m
 
 > Tip: The locks want exact values. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
 
-> Warning: Most of the team can be knocked out, and several gates have a quiet route that needs nobody. You never have to hit a teammate to finish. The stages note where a fight is avoidable.
+> Warning: Most of the team can be knocked out, and several gates have a quiet route that needs nobody. You never have to hit a teammate to finish. The stages note where a fight is avoidable. Hostile guards and the sleeper can knock you out too. If that happens you come round and carry on, and your handler says who finished the fight.
 
 ### Warm-up: Your First CyberChef Base64 Decode {#warm-up}
 
@@ -143,7 +145,7 @@ The bunker reuses the physical attacks from earlier missions, so most of this is
 
 - **A cloned card.** A contractor's card (Imran Siddiqui's, in the workshop) opens the power room. Clone it the usual way: read, crack if needed, save, then emulate at the reader. If the owner will not stand for it, the spare card is in a fitter's locker.
 - **A picked locker.** The Fitter's Locker, in the security office, is a key lock. The Lock Pick Kit opens it one pin at a time under light tension, and the spare power-room card is inside. The duty guard walks that floor and his sight cone is drawn on the ground, the same as the lock guard's at the gallery keypad: pick the locker while the cone is turned away from you. If he catches you mid-pick he gives one warning and you can back off with no harm; a second catch in his view turns him hostile.
-- **A keypad and a smudge.** The outer lock at the east end of the gallery is a four-digit PIN. Dust the Keypad Face Plate with the Fingerprint Kit first: the keys that are worn or marked are the ones in the PIN, which cuts the number of combinations the **PIN Cracker (Kowalczyk's)** has to try. The cracker then finishes it. There are other ways through (a teammate's card or code, and a maintenance slip you can find in the server hall), but the dust-and-crack route needs no teammate. It does need the lock guard, Sione Fonoti, not to be watching: his sight cone is drawn on the floor, so you can see when the keypad is clear.
+- **A keypad and a smudge.** The outer lock at the east end of the gallery is a four-digit PIN. Dust the Keypad Face Plate with the Fingerprint Kit first: the keys that are worn or marked are the ones in the PIN, which cuts the number of combinations the **PIN Cracker (Kowalczyk's)** has to try. The cracker then finishes it. There are other ways through (a code card, a maintenance slip you can find in the server hall, or a deal with someone in the gallery), but the dust-and-crack route needs nobody's help. It does need the lock guard, Sione Fonoti, not to be watching: his sight cone is drawn on the floor, so you can see when the keypad is clear.
 
 A dusted keypad is a real attack. A four-digit PIN has ten thousand combinations, but if the dust shows only four keys are ever pressed, the PIN uses those four digits, and the count drops sharply. If the dust shows four distinct keys, the PIN is some arrangement of those four: twenty-four orderings. The cracker walks that short list in seconds.
 
@@ -175,7 +177,11 @@ There is a fourth idea in the background, the one the Architect champions: **ful
 
 ### The Endings and Their Cost {#endings}
 
-The night ends with up to three decisions: what happens at his console, what happens to the database, and what happens to him. There are six endings. One, joining ENTROPY, is reached by deliberate picks at the console, each with a warning and a way back, and it ends the mission as a failure by design. Wiping both copies of the database is itself an ending, and the other four (arrest, talking him into surrender, lethal force as he reaches for the key, and shooting him where he stands or sits) come from what you do about him. None of those five is scored right or wrong. The game states the cost of each before you commit. The hints help you understand what each holds; they do not pick for you.
+The night ends with up to three decisions: what happens at his console, what happens to the database, and what happens to him. There are six endings. One, joining ENTROPY, is reached by deliberate picks at the console, each with a warning and a way back, and it ends the mission as a failure by design. Wiping both copies of the database is itself an ending, and the other four (arrest, talking him into surrender, lethal force as he reaches for the key, and shooting him where he stands or sits when his hands are empty) come from what you do about him. None of those five is scored right or wrong. The game states the cost of each before you commit, and it asks you to confirm before every ending choice. The hints help you understand what each holds; they do not pick for you.
+
+Stopping the release has its own cost. If the Architect's backdoor into other people's systems is still open when you stop him, its queue goes out at that moment. Closing it first at the release console in the server hall costs you nothing, and HaX tells you the backdoor is open if you ask what is still live.
+
+The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and a deal. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. You then have about ten seconds to decide. Hold fire and he is arrested; fire and it is lethal force. If the ten seconds run out the key turns, HaX holds the doors, and he is arrested anyway.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -194,7 +200,7 @@ Find the stage you are on. The stages are in play order. Read the hint, then go 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Close the briefing and take the aside that follows; it opens the search for the sleeper. Talk to Director Netherton about Nightshade in the van and make the tether choice. Then click the field console by the gate. That is what brings on the split line and Arakawa's call. Submit the first flag at the gate terminal. The blast door opens once the table business is settled, the flag is in and Arakawa's call is done, and HaX opens it.
+Close the briefing and take the aside that follows; it opens the search for the sleeper. Talk to Director Netherton about Nightshade in the van and make the tether choice. Then click the field console by the gate. That is what brings on the split line and Arakawa's call. Submit the first flag at the gate terminal. The blast door unlocks by itself once the table business is settled, the flag is in and Arakawa's call is done. HaX tells you when with "The blast door's unlocked. Go on through."
 
 **Learn it:** ==action: Click the field console before you submit the flag==. HaX nudges you back to it if you go to the terminal first, and the split line and Arakawa's call follow from it.
 
@@ -206,13 +212,13 @@ Close the briefing and take the aside that follows; it opens the search for the 
 1. \==action: Close the briefing and take the aside==.
 2. \==action: Talk to Netherton== and make the tether choice.
 3. \==action: Click the field console by the gate==, read the **Maintenance Tag** hanging off the gate terminal's power lead (the companion uses it), then submit the first flag at the gate terminal.
-4. \==action: Go through the blast door== when HaX opens it.
+4. \==action: Go through the blast door== once HaX says it is unlocked.
 
 </details>
 
 > Note: How to get the gate flag off the monitoring host is in the companion, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m10-full-disclosure-vm-technical-steps/).
 
-> Tip: The **Field Console (Gate)** at the forward post is what you click to start the first server task. If you go to the Gate Terminal first, HaX nudges you back to the console. If the door stays shut after the flag, the table business or Arakawa's call is not finished yet; "Their monitoring first" and "Netherton won't call it till the table's settled" are the game telling you which.
+> Tip: The **Field Console (Gate)** at the forward post is what you click to start the first server task. If you go to the Gate Terminal first, HaX nudges you back to the console. If the door stays shut after the flag, the table business or Arakawa's call is not finished yet; "Their monitoring first. Then we go." and "Netherton won't call it till the table's settled." are the game telling you which.
 
 ### Get Below Ground {#hints-below}
 
@@ -316,6 +322,13 @@ You can name the sleeper on the phone to HaX or face to face. Name them from the
 
 ![The workshop, with your agent beside the bench and its clipboard, and the contractor and a guard on the floor]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/04-workshop-bench-log.png)
 
+<details markdown="1">
+<summary>Spoiler: who the sleeper is, and what happens if you fight</summary>
+
+The sleeper is Kowalczyk. While the hunt is live she turns up in the security office, the workshop, the power room and the server hall as you clear them, and she starts out friendly. If you hit her she turns hostile and stays that way, and she can knock you out. Guarding with **Q** and fighting back works, but nothing in those rooms needs a fight. Once you name her, Quintero goes to detain her, unless Quintero is already down or out; then HaX says she is heading for the core.
+
+</details>
+
 > Warning: Naming the wrong person has a cost and cannot be taken back cleanly. If the evidence does not point one way yet, you are allowed to leave it; the sleeper can also be dealt with at the core. If Mission 9 settled the question for you, the hunt does not run and these options never appear.
 
 ### Across the Gallery to the Core {#hints-gallery}
@@ -331,7 +344,13 @@ You can name the sleeper on the phone to HaX or face to face. Name them from the
 
 Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear.
 
-A written code also works. The **Lock Maintenance Slip**, near the east racks in the server hall, gives the outer lock's code, and the guard's own code card and a teammate's note carry it too. Victoria or Vos can open it from inside if they are helping you. Decide what to do about the head-start share at the lock before you go through.
+A written code also works. The **Lock Maintenance Slip** in the server hall gives the outer lock's code, and the gallery's code cards carry it too. Fonoti carries the **Gallery Shift Code Card**, and Pieter Vos, the buyer waiting in the gallery, has a **Visitor's Code Card**. Decide what to do about the head-start share at the lock before you go through.
+
+Fonoti hands his card over only if you give him a reason, and the reason has to be true of your night. The Gallery Shift Rota from the Records Cupboard, a word from Ghost, or Victoria's sending you can each do it, and so can Vos having sold him out. With no reason, he says so and keeps the card. If the cracker is running inside his cone, "Shift change. Orders from upstairs." works once; push it, or pick the fight, and he turns hostile.
+
+Vos offers you his card in a deal, and the price is spoken first: his name and his buyers stay off whatever you write tonight. You can refuse, or you can try to arrest him instead. The arrest option tells you Fonoti will fight you, and once you arrest Vos his offer is closed. If you learned of his second buyer, the one he skims from, that knowledge opens the core door without a deal. Which of these you pick is up to you; the game tells you the cost of each as you go.
+
+The stair into the gallery is signposted: if it stays shut, your objective and the door's own hint say which of the shutter, the release console and the hatch you are missing, and a toast tells you when it opens.
 
 **Learn it:** ==action: Count the worn keys on the plate== before you run the cracker. Four worn keys means the PIN is an ordering of those four.
 
@@ -348,7 +367,7 @@ A written code also works. The **Lock Maintenance Slip**, near the east racks in
 
 ![The outer lock's PIN keypad with four empty digits, before anything is entered]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/08-gallery-outer-lock-keypad.png)
 
-> Warning: HaX jams near the core, so her hints stop. Gather the sleeper evidence and anything else you want before you cross.
+> Warning: HaX jams near the core, so her hints stop until you are through. Gather the sleeper evidence and anything else you want before you cross. The head start goes out to the buyers at four on the story clock, and the release console in the server hall is your last chance to act on it before you go on.
 
 ### The Core: The Case and the Three Exchanges {#hints-core}
 
@@ -361,7 +380,7 @@ A written code also works. The **Lock Maintenance Slip**, near the east racks in
 <details markdown="1">
 <summary>Nudge</summary>
 
-When you reach the core the Architect arrives. Submit the core flag at the core terminal (the server work is in the companion). His conversation reopens: the case, then three exchanges. Points you land in the exchanges open more of the ending, so make your best argument. If you named or are holding the sleeper, that beat plays here too.
+The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core terminal (the server work is in the companion). Submitting the last flag starts the Seattle count in the corner of the screen. His conversation reopens: the case, then three exchanges. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
 
 </details>
 
@@ -384,7 +403,7 @@ When you reach the core the Architect arrives. Submit the core flag at the core 
 <details markdown="1">
 <summary>Nudge</summary>
 
-At the console you stop the release or take the key. The database choice is secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
+At the console you stop the release or take the key. If the sleeper is still free, she comes through the service door for the key at that moment, and you either fight her yourself or call Quintero, who takes her at the cost of a hurt shoulder. Each choice says which it is before you pick. Netherton then puts the database choice to you: secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
 
 </details>
 
@@ -395,7 +414,7 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 
 </details>
 
-> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit.
+> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. Each ending choice carries a warning before it locks in. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not, and HaX tells you the clock is still running.
 
 ### The Closing Scene {#hints-closing}
 
@@ -424,7 +443,11 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 | The outer lock cracker runs long | Dust the plate first so the cracker only tries the worn digits |
 | The lock guard challenges you at the keypad | His sight cone was on you; wait until it is clear |
 | The door log says "Locked to their desk's own login" | The gate flag is not in yet |
-| The gallery stair stays shut | The two server-hall flags are not both in yet, or the power is not cut |
+| The gallery stair stays shut | The two server-hall flags are not both in yet, or the power is not cut; the door's hint and your objective name which |
+| Fonoti will not give up the card | Nothing you have shown him gives him a reason; find the rota, a word from someone he trusts, or another way through |
+| Vos's offer is gone | You tried to arrest him; the offer closes for good, so use another route to the lock |
+| A teammate has turned hostile and knocked you out | They turn on you after your first punch and stay hostile; guard with Q or avoid the fight, and note that your handler says who finished it |
+| A count shows in the corner of the screen | Seattle's release timer, started by the last flag; it stops when you stop the release at his console |
 | A Base64 note reads as nonsense after decoding | Check you copied the whole block, with no stray spaces or line breaks |
 | HaX stops answering near the core | She jams there by design; gather what you need before you cross |
 | The sleeper beat says you named the wrong person | The door log names a card, not a person; check the badge against an alibi and the bench log |
@@ -506,6 +529,8 @@ Work through these after you finish. Use your own run: your choices and your end
 > Action: Pick a real flaw class (for example, a bug in a hospital device). Write a one-page disclosure plan: who you would tell, in what order, with how long before going public, and the single hardest trade-off in your plan.
 
 ### 4. People and Choices {#q-choices}
+
+> Question: In the gallery you could take a deal, argue your way past the guard, or arrest the buyer. What did each route cost, and who bore it? Would a real investigator be allowed to make that trade?
 
 > Question: Did you name anyone as the sleeper, and on what evidence? If you got it wrong, what did it cost, and what would you check first next time?
 
