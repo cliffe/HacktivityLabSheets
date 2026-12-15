@@ -99,7 +99,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 - Contextual hints, which read your progress and answer from where you are in the night, so asking again later gives a different answer.
 - Field guides, the in-universe lab sheets. Choose the field-guide option and pick the one you want. A guide appears on that menu only once you have reached the challenge it covers. This mission hands out guides for the archive codes and for the server work.
 
-> Tip: Press **Q** to switch between your fists and your open hand. You need the open hand to use things. If you strike someone by accident, HaX texts you how to put the fists away.
+> Tip: Hold **Q** to raise your guard and block a blow; let go to lower it. **F** throws a punch, and **E** uses things.
 
 > Tip: The locks want exact values. A password is case-sensitive, with no extra spaces. The safe is six digits. Copy decoded text with the mouse rather than retyping it.
 
@@ -528,7 +528,7 @@ If you miss it you still finish the mission, but with less of the list.
 <details markdown="1">
 <summary>Spoiler: what the race decides</summary>
 
-Beating the count keeps Tomb Beta's full defences list. Losing it leaves a partial copy. The result carries into Mission 10 as one of the things the bunker team has to work with. The option to be brought in is hidden while the count runs, so you cannot leave early.
+Beating the count keeps Tomb Beta's full defences list. Losing it means the full list goes with the wipe, and Netherton says the bunker team will be guessing at Gamma's doors. The result carries into Mission 10 as one of the things the bunker team has to work with. The option to be brought in is hidden while the count runs, so you cannot leave early.
 
 </details>
 
@@ -571,7 +571,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 | The restricted stacks stay shut | The catalogue flag is not in yet; set up the field laptop and submit it at the drop terminal |
 | The recruiter has not rung | You have not read the ledger and stepped out of the cage yet; leave the cage and walk to another room |
 | **[Bring me in.]** is missing from HaX's phone | The 90-second wipe count is running; pull Tomb Beta's uplink in the server closet first |
-| The Wipe Console or the Alpha deck controller seems to do nothing | They are optional side objects (Jesse Tran's wipe in the server closet, the Alpha tape deck in the director's office), not part of the race |
+| The Wipe Console or the Alpha deck controller seems to do nothing | They are optional side objects (Jesse Tran's wipe in the server closet, the Alpha Tape Deck Controller in the director's office), not part of the race |
 
 ## Optional Side Content {#optional}
 

@@ -40,7 +40,7 @@ The reading room holds a **Field Laptop**. It opens a Kali attack box on the arc
 
 Two targets sit on that network:
 
-- **The catalogue server.** The archive's own catalogue. The public catalogue is open to anyone, but the restricted index is reachable only by signing in as the catalogue service account. The game hands you that account's login on the reading-room duty-desk slip, so you go in with a recovered credential, not an exploit. It holds flag 1 (the restricted catalogue index) and flag 2 (the Insider Threat Initiative's ledger, under root).
+- **The catalogue server.** The archive's own catalogue. The public catalogue is open to anyone, but the restricted index is reachable only by signing in as the catalogue service account. The game hands you that account's login on the reading-room Login Slip, so you go in with a recovered credential, not an exploit. It holds flag 1 (the restricted catalogue index) and flag 2 (the Insider Threat Initiative's ledger, under root).
 - **The Tomb Beta server.** One of the Architect's closed workshops, racked in the tape room and never signed back in. An old, lightweight web server still answers on it, and it has no login you can recover. You get in through an unauthenticated flaw in that web server. It holds flag 3 (a staff credential that proves who owns the machine) and flag 4 (the mirror job and the defences list, under root).
 
 You submit the flags at two stations, and each station takes only its own machine's flags:
@@ -74,7 +74,7 @@ Once you know the subnet, a **ping sweep** lists the live hosts on it. The two y
 
 The two servers teach the two most common ways an attacker gets a foothold.
 
-- **Credentialed access** is logging in with an account name and password you have come by, exactly as the real user would. There is no exploit: the server does what it is built to do. The catalogue server works this way. The game recovers the catalogue service account's login for you (the duty-desk slip), and you sign in with it.
+- **Credentialed access** is logging in with an account name and password you have come by, exactly as the real user would. There is no exploit: the server does what it is built to do. The catalogue server works this way. The game recovers the catalogue service account's login for you (the Login Slip), and you sign in with it.
 - **Unauthenticated remote code execution** needs no account at all. A flaw in a running service turns a request into a command on the server. Tomb Beta's old web server works this way.
 
 A pen tester tries a credential they already hold before anything louder, because a valid login is the quietest and most reliable way in. Only when there is no credential do you reach for an exploit.
@@ -180,7 +180,7 @@ The desktop login for the attack box is on the sticky note the launcher shows. T
 <details markdown="1">
 <summary>Nudge</summary>
 
-The reading-room duty-desk slip carries the catalogue service account's login: a host, a username and a password, written for the overnight index run. Sign in to that host over SSH as that account. Once you are in, the restricted catalogue index sits in the account's own home directory. Read it there. It lists a restricted series and a cage bay.
+The reading-room Login Slip carries the catalogue service account's login: a host, a username and a password, written for the overnight index run. Sign in to that host over SSH as that account. Once you are in, the restricted catalogue index sits in the account's own home directory. Read it there. It lists a restricted series and a cage bay.
 
 **Learn it:** ==action: Before you connect, confirm the login port is open on the catalogue server with a quick scan==, so you know SSH is answering.
 
@@ -191,14 +191,14 @@ The reading-room duty-desk slip carries the catalogue service account's login: a
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read the duty-desk slip in the reading room== and note the host, the username and the password it gives for the catalogue service account.
+1. \==action: Read the Login Slip in the reading room== and note the host, the username and the password it gives for the catalogue service account.
 2. \==action: Port-scan the catalogue server with service detection: `nmap -sV -p- <catalogue server>`==, and confirm the login service is open.
 3. \==action: Sign in over SSH as the catalogue service account with the slip's password==, then run `id` to confirm which account you are.
 4. \==action: Read the restricted catalogue index in that account's home directory, and submit the flag at the SAFETYNET Drop Terminal in the reading room==.
 
 </details>
 
-> Warning: Flag 1 needs the slip. If you have not found and read the duty-desk slip in game yet, you do not have the login, and nothing you do on the box will hand it to you. Go back for the slip first.
+> Warning: Flag 1 needs the slip. If you have not found and read the Login Slip in game yet, you do not have the login, and nothing you do on the box will hand it to you. Go back for the slip first.
 
 ### Stage 2: The Initiative's Ledger (Flag 2) {#hints-vm-ledger}
 
