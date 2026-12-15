@@ -77,8 +77,7 @@ Plan on a full session. For a 60-minute class, stop once you are through the ser
 
 You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
 
-Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**. There is no PIN cracker this time.
-
+Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**.
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start on the money trail?]**, **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
@@ -375,9 +374,9 @@ Open the Door Controller Export from your inventory and look for the line that n
 
 ### The Transaction Server and the Custody Console {#hints-console}
 
-**Where:** the data centre. **Clues:** the **Financial Transaction Server** (three files) and the three deposits from Priya's write-up. **Lock wants:** a four-digit slot number, **one try per opening**.
+**Where:** the data centre. **Clues:** the **Settlement Tracer** on the **Financial Transaction Server** and the three deposits from Priya's write-up. **Lock wants:** a four-digit slot number, **one try per opening**.
 
-> Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: match the three deposits to the credits on the Financial Transaction Server and read off the slot they share. If you take the server attack on the backend instead, its documents name the fund's slot outright, so finishing that work gives you the slot as well. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
+> Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: use the Settlement Tracer to match the three deposits to the credits they became and read off the slot they share. If you take the server attack on the backend instead, its documents name the fund's slot outright, so finishing that work gives you the slot as well. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
 
 ![The custody console PIN pad]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/10-custody-console-pin-pad.png)
 
@@ -386,11 +385,11 @@ Open the Door Controller Export from your inventory and look for the line that n
 <details markdown="1">
 <summary>Nudge: finding the answer</summary>
 
-Open the three files on the Financial Transaction Server: `mixer_settlements.log` (credits into cold slots, with times), `mixer_pool_config.yml` (the fee and the minimum hold) and `custody_index.csv` (the list of slots). The labels in the index say nothing useful, so ignore them and trust the arithmetic.
+Use the **Settlement Tracer** screen on the Financial Transaction Server. Its POOL RULES panel shows the mixer's fee and its minimum hold, and a short note explains how analysts match a deposit to its credit. You pick one of Priya's deposits, then pick the credit you think it became. The server's files (the settlement log, the pool configuration and the slot index) are there to read as well. The labels in the slot index say nothing useful, so trust the arithmetic.
 
-For each deposit in Priya's write-up, work out the amount less the fee, and the earliest time it could come out. Find credits in the log of that amount, at or after that time. Several slots will match one deposit; only one matches all three. A slot that gets the right amount too early, or an amount with no fee taken, or the right amount for just one deposit, is a decoy.
+For each deposit in Priya's write-up, work out the amount less the fee, and the earliest time it could come out. Find the credit of that amount, at or after that time. Several credits will look right for one deposit; only one slot appears for all three. A credit that lands too early, or has no fee taken, or fits just one deposit, is a decoy. The tracer refuses a withdrawal inside the hold and tells you how soon after the deposit it was, which is a quick way to learn what the hold means. Matching all three deposits completes the trace objective.
 
-**Learn it:** ==action: Work out the largest deposit by hand== with a calculator, then check it against the log before you touch the others. Do the same for the other two.
+**Learn it:** ==action: Work out the largest deposit by hand== with a calculator, then check it against the tracer before you touch the others. Do the same for the other two.
 
 </details>
 
@@ -404,9 +403,9 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Open the pool configuration== and write down the fee and the minimum hold.
+1. \==action: Open the Settlement Tracer== and write down the fee and the minimum hold from POOL RULES.
 2. \==action: For each of Priya's three deposits, work out the amount less the fee== and the earliest time it could land.
-3. \==action: Scan the settlement log for credits of exactly that amount at or after that time==. Write down the slot for each.
+3. \==action: Pick the deposit, then the credit of exactly that amount at or after that time==. Write down the slot for each.
 4. \==action: Find the slot that appears for all three deposits==.
 5. \==action: Enter that slot number at the Custody Console== (one try per opening).
 
@@ -425,7 +424,9 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 
 Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
 
-Emulate the badge at the executive wing's RFID reader.
+Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Lift and Stairs".
+
+The clock starts here. Once you have found the fund and hold the wallet keys from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
 </details>
 
@@ -449,7 +450,7 @@ Emulate the badge at the executive wing's RFID reader.
 <details markdown="1">
 <summary>Nudge</summary>
 
-There are three ways through. **Talk:** with the cover held he accepts the FCA line, since the CEO's compliance file has your name on it. With the cover strained he only accepts Dr Volkova's word, and only if you turned her. **Pick:** pick the CEO's door while his back is turned. If he sees the pick, he stops you and a stand-off follows; a seen pick withdraws the FCA line for that visit. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key.
+Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. The ways through are these. **Talk:** with the cover held he checks your badge against the door log and steps aside grudgingly. With the cover strained he only accepts Dr Volkova's word, and only if you turned her. You can also put the casualty figures to him, or back off and come back. A seen lockpick withdraws the FCA line for that visit. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
 
 **Learn it:** ==action: Watch one full loop of his cone== from the west door before you decide.
 
@@ -459,7 +460,7 @@ There are three ways through. **Talk:** with the cover held he accepts the FCA l
 <summary>Steps</summary>
 
 1. \==action: Enter the executive wing== and let Kemal challenge you.
-2. \==action: Choose the line that fits your situation== (the FCA line if your cover held, Dr Volkova's word if you turned her).
+2. \==action: Choose the line that fits your situation== (the FCA line if your cover held, Dr Volkova's word if you turned her, or the casualty figures).
 3. \==action: Walk into the CEO's office== through the now-open door.
 
 </details>
@@ -503,7 +504,11 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
-After you decide, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once both decisions are made and the server work is complete. The phone then rings HaX and you are on a call: choose **[Bring me in.]** and then **[On my way.]** to leave. **[Not yet. I'm still looking.]** ends the call and leaves you in the building, and you can ring again from the same menu. If optional objectives are still open when you say **[On my way.]**, the game lists them and asks whether to end the mission now or keep going. Keeping going leaves you on the call, and hanging up returns you to the thread.
+After you decide, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once both decisions are made and the server work is complete. HaX says the rest of the police are about twenty minutes out, so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, she reminds you of it before she lets you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
+
+If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
+
+> Tip: The safe is optional. If you want a nudge, once you have found the fund, HaX's menu offers **[Where do I look for the safe?]**.
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
@@ -515,7 +520,7 @@ After you decide, ==action: finish anything you still want to read, then open yo
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
 | Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
 | Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her Priya's write-up, or use her research notes or the Ledger Hold Log |
-| Kemal will not take the FCA line | Your cover is strained. Use Dr Volkova's word or pick the door |
+| Kemal will not take the FCA line | Your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or the door |
 | The executive wing reader refuses a card | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one |
 | **[I'm done here. Bring me in.]** is not on the menu | One of the two decisions is outstanding, or the server work is unfinished |
 
