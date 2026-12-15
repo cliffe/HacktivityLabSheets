@@ -531,7 +531,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>Dr Volkova's office</summary>
 
-Her office is west off the trading floor and the door wants her CTO Access Badge. There are several ways to get it: ask to borrow it (she lends it at trust 25 with your cover held, or 35 if it is strained), let the cloner read it off her lanyard while she talks (**[(Let the cloner read her badge while she talks.)]**), or pick up the copy that drops if she is knocked out. Agent HaX can relay a copy if you ask: **[I need her office badge.]**. Inside are her **Cryptography Research Notes**, whose last lines are the leverage for turning a low-trust Dr Volkova, and an **Email: From The Architect**, whose postscript is about the CEO's safe.
+Her office is west off the trading floor and the door wants her CTO Access Badge. There are several ways to get it: ask to borrow it (she lends it once she trusts you, and it takes more trust if your cover is strained), let the cloner read it off her lanyard while she talks (**[(Let the cloner read her badge while she talks.)]**), or pick up the copy that drops if she is knocked out. Agent HaX can relay a copy if you ask: **[I need her office badge.]**. Inside are her **Cryptography Research Notes**, whose last lines are the leverage for turning a low-trust Dr Volkova, and an **Email: From The Architect**, whose postscript is about the CEO's safe.
 
 </details>
 
