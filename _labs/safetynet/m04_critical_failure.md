@@ -6,9 +6,9 @@ description: "Play a browser-based infiltration of a grid battery storage plant 
 overview: |
   A control room is only as honest as the sensors feeding it. If an attacker owns the screens, the people watching them will tell you everything is fine while the racks cook. Critical Failure puts that problem in a 200 MWh grid battery plant and asks you to get past the door controls, find the one instrument the attackers could not reach, and get to the one button they could not disable.
 
-  You play a SAFETYNET agent sent into Albion Energy Storage, where ENTROPY's Critical Mass cell has taken over the battery management and SCADA layer and set a trigger for 0800. Eleven people are on site and 240,000 are on the feed. Your handler, Agent HaX, and the analyst Nightshade run the operation from HQ. You talk past the gate, copy a card off a lanyard, read a dial that disagrees with every screen in the building, pick a padlock, lift a fingerprint, and work out what to do about Voltage, who stands beside the shutdown button holding the live trigger.
+  You play a SAFETYNET agent sent into Albion Energy Storage, where ENTROPY's Critical Mass cell has taken over the battery management and SCADA layer and set a trigger for 0800. A night crew is on site and 240,000 are on the feed. Your handler, Agent HaX, and the analyst Nightshade run the operation from HQ. You talk past the gate, copy a card off a lanyard, read a dial that disagrees with every screen in the building, pick a padlock, lift a fingerprint, and work out what to do about Voltage, who stands beside the shutdown button holding the live trigger.
 
-  This sheet gets you started, explains the ideas behind each lock with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to a full recipe or set of steps. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The server work has its own companion sheet. There are decisions with consequences and more than one way to finish; the hints help you understand what you hold, not which choice to make.
+  This sheet gets you started, gives a short route overview, and has a stage-by-stage set of hints for when you are stuck, from a gentle hint up to a full recipe or set of steps. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The server work has its own companion sheet. There are decisions with consequences and more than one way to finish; the hints help you understand what you hold, not which choice to make.
 tags: ["rfid", "proximity-card", "cloning", "lockpicking", "fingerprint", "biometrics", "scada", "critical-infrastructure", "base64", "cyberchef", "encoding", "break-escape"]
 categories: ["safetynet"]
 redirect_from:
@@ -45,14 +45,13 @@ By the end of this lab you should be able to:
 - recognise Base64, decode it by hand and in CyberChef, and say why it is not a form of security
 - weigh up the choices a crisis like this forces, about the people you meet and what you disclose afterwards
 
-The game teaches by doing. The questions are in this sheet, after the game.
+The game teaches by doing. This sheet is a walkthrough: it says what to do, where and how, and keeps the theory to short boxes.
 
 ## How to Use This Sheet {#how-to-use}
 
 1. Read **Getting Started** and do the short CyberChef warm-up. It takes a few minutes.
-2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more.
-3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger nudge and a full recipe or set of steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
-4. After the game, work through **After the Game: Questions and Exercises**.
+2. Play. Use **The Route at a Glance** to see where you are heading, and skim **Concepts** when you reach a new idea.
+3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe or set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
 
 The server work in the engineering workshop has its own companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m04-critical-failure-vm-technical-steps/), so you can play the rest without it. Open it only when you want the hints for that part.
 
@@ -68,10 +67,24 @@ You do not need any prior knowledge before you start. The field guides teach eac
 
 1. \==action: Start the Break Escape mission **Critical Failure**==.
 2. \==action: Watch the briefing from Director Netherton, Nightshade and Agent HaX==, and ask any topics you want. Then choose how you want to play it.
-3. \==action: Get past the security guard at the main entrance==. He greets you himself right after the briefing, so the conversation opens on its own — present your credentials and choose the routine lines.
+3. \==action: Get past the security guard at the main entrance==. He greets you himself right after the briefing, so the conversation opens on its own, so present your credentials and choose the routine lines.
 4. \==action: Open your phone whenever you are unsure==. Agent HaX offers hints and field guides as you go.
 
 Allow about 75 to 90 minutes. In a 60-minute class, stop once you are inside the engineering workshop and before you begin the server work, then resume next time. Your progress, evidence and unlocked rooms are kept between sessions.
+
+### The Route at a Glance {#route}
+
+1. Get past the guard at the main entrance with your regulator credentials.
+2. Find Robert Vance in the operations office and get a Level 1 card (clone it, or pick the spare in the security office locker).
+3. Read the SCADA screen in the control room, then the analogue dial in Battery Hall 1. They disagree.
+4. Use the Level 1 card on Battery Hall 2 and get Relay's Level 2 card (clone it, or take it from her).
+5. Open the engineering workshop with the Level 2 card. Pick the OptiGrid Tool Case, then do the server work (companion sheet).
+6. Lift Vance's print from the Duty Round Panel in Battery Hall 1 and open the plant-room door in Battery Hall 2.
+7. Deal with Static and Voltage, then arm and press the Emergency Shutdown.
+8. Sweep what you want to read: Voltage's Operation Log on the plant-room bench, his other papers and the go-bag card on the loading dock. The "call in after the sweep" aim only completes once you have found both the log and the card.
+9. Ask Agent HaX to bring you in, then make your debrief choices.
+
+Optional along the way: Cipher in Hall 1, the night crew in Hall 2, and the paperwork in the offices.
 
 ### How to Play {#how-to-play}
 
@@ -85,7 +98,9 @@ Your kit at the start is:
 - the **Grid Regulator Credentials** for your cover
 - the **CyberChef Workstation**, a field laptop for decoding
 
-There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health and there is no healing item. To fight, press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts.
+There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health and there is no healing item. To fight, face the person and press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts.
+
+> Warning: Once an operative has your scent, the plant turns on you. If the cell has been alerted and Relay is still up when the attack is mapped, she hunts the halls: she challenges you on sight, and the hunt ends only when she is put down. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
@@ -127,8 +142,6 @@ In the mission, Robert Vance's Level 1 card and Relay's Level 2 card are both th
 
 To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**. It covers read, crack and emulate. Because these cards have no keys, the "crack" step does not apply to them.
 
-> Question: A cloner copied Vance's card in an instant while he talked about the site map. What single design property of old prox cards made that possible, and what would a better card do differently?
-
 ### Pin Tumbler Locks {#locks}
 
 A padlock or cabinet lock of this kind has a row of spring-loaded pins. The correct key lifts every pin to exactly the height where the lock can turn. To pick it, you hold light turning pressure on the lock with a tension wrench, then lift each pin in turn with a pick until it stops. The turning pressure makes one pin bind at a time, so you can feel it set. Pick them all and the lock turns.
@@ -136,8 +149,6 @@ A padlock or cabinet lock of this kind has a row of spring-loaded pins. The corr
 Three things make picking harder: more pins, tighter tolerances, and pins that are shaped to catch and mislead a pick. Easy locks have a few simple pins; medium ones have more. Neither keeps anyone out for long. A lock is a delay, not a barrier.
 
 To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The lockpicking guide.]**, once HaX has offered it.
-
-> Question: In real life, what would a defender add to a padlocked equipment case so that picking it was no longer enough on its own?
 
 ### What a Fingerprint Reader Checks {#biometrics}
 
@@ -151,15 +162,11 @@ Forensic lifting has three steps. You dust the surface with powder so the oily r
 | Lift | Press tape over the pattern and peel it onto a card | The tape carries the ridge pattern |
 | Compare | Check the lift against a set of known prints | Shows whose it is |
 
-> Question: The plant-room reader accepts a good lift of an authorised person's print. Name one extra check, other than a second fingerprint, that would have stopped that.
-
 ### Trusting Your Instruments {#instruments}
 
 A control room shows what its sensors report. SCADA is the name for the supervisory screens and logs that watch an industrial plant, and the battery management system feeds them temperatures and charge levels. If an attacker controls that feed, every screen shows the same false number, and the operators believe it because every screen agrees.
 
 The defence is a measurement that is not on that feed. In this plant there are two. An old mechanical dial thermometer on the wall of Battery Hall 1 is connected to nothing, so nothing can change what it reads. And a hardwired Emergency Shutdown pushbutton in the plant room works by physical contacts, with no network path, so software cannot disable it. Everything on a screen can be made to lie. A dial and a switch cannot be told what to say.
-
-> Question: Every screen in the building agreed with each other. Why does agreement between screens count for so little as evidence, when all of them share one source?
 
 ### Base64 Is Not Security {#base64}
 
@@ -181,8 +188,6 @@ So `Dial` becomes `RGlhbA==`. One unbroken run of mixed-case letters, digits, `+
 | --- | --- | --- |
 | Mixed-case letters and digits, maybe `+` and `/`, often ending in `=` | Base64 | From Base64 |
 | Text that decodes to more nonsense | Another layer, or not Base64 | Try Magic in CyberChef |
-
-> Question: You find a note that reads `QmFuayBC`. It has no `=` at the end. Give two reasons it could still be Base64, and say what the length tells you.
 
 ### One Button Software Cannot Reach {#esd}
 
@@ -306,7 +311,7 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 <details markdown="1">
 <summary>Nudge: the quiet route</summary>
 
-Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. If you rush the read, she hears the cloner buzz and turns hostile. Once she is hostile she sweeps faster, but she only chases within a few tiles and is slower than you, so backing off costs at most one hit.
+Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. If you rush the read, she hears the cloner buzz and turns hostile. A hostile Relay is slower than you, but once the cell is alerted she can come after you through the halls, so do not count on a few tiles of distance shaking her. Put her down, or keep moving until she loses you.
 
 </details>
 
@@ -341,7 +346,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 <details markdown="1">
 <summary>Nudge</summary>
 
-Pick the **OptiGrid Tool Case** with your Lock Pick Kit. It is a medium lock, so it takes a bit longer than the locker did. Inside you will find a **Fingerprint Kit** and a job card, **OptiGrid Job Card #4782 (back page)**. Read the card. It tells you whose print the crew used on the plant-room door, and where they got it.
+Pick the **OptiGrid Tool Case** with your Lock Pick Kit. It is a medium lock, so it takes a bit longer than the locker did. Inside you will find a **Fingerprint Kit**, a job card, **OptiGrid Job Card #4782 (back page)**, and a **Bypass Module Config Sheet**. Read the job card. It tells you whose print the crew used on the plant-room door, and points at the panel in Battery Hall 1 where they got it.
 
 **Learn it:** ==action: Read the Workshop Access Log and the Network Monitoring Station== before you leave. They show how long the crew had on this site.
 
@@ -353,7 +358,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 <summary>Steps</summary>
 
 1. \==action: Open the Lock Pick Kit and pick the OptiGrid Tool Case==.
-2. \==action: Take the Fingerprint Kit and the job card==.
+2. \==action: Take the Fingerprint Kit, the job card and the Bypass Module Config Sheet==.
 3. \==action: Read the job card==. It names a panel in Battery Hall 1.
 
 </details>
@@ -416,7 +421,7 @@ This is quiet work that can be done before the server work, while nothing is cou
 <details markdown="1">
 <summary>Nudge</summary>
 
-You have more than one way to resolve Voltage, and every one of them finishes the mission. Static is with him, which limits some of your options. Read what each choice offers before you pick one. Talk to him first if you want to understand what you are dealing with. Static's replies are tagged with their tone in brackets, such as "(Press him.)" or "(Stand down.)", so you can tell a push from a retreat before you choose.
+You have more than one way to resolve Voltage, and every one of them finishes the mission. Static is with him, which limits some of your options. Read what each choice offers before you pick one. Talk to him first if you want to understand what you are dealing with. Static's replies are tagged with their tone in brackets, such as "(Press him.)", "(Stall him.)" or "(Talk past him.)", so you can tell a push from a retreat before you choose. Stalling is free and tells you what Voltage is running, but it does not move Static. "(Talk past him.)" is only offered while the cell has not been alerted. If Relay is still after you, she arrives behind you while you talk.
 
 The button will not arm until the hazard has been confirmed, the attack proven, and Voltage dealt with. Anything missing is listed on the refusal message.
 
@@ -449,7 +454,8 @@ None of these is scored as right or wrong. They change what the debrief says abo
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
 3. \==action: Go east to the loading dock== and look at the **Abandoned Extraction Go-Bag**.
-4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**, then **[On my way.]**. If anything optional is still open, the game asks whether to end the mission now.
+4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**, then **[On my way.]**. If anything optional is still open, the game asks whether to end the mission now. HaX names what you have not read yet, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
+5. \==action: Check nobody is still hunting you before you call==. If Relay is still on your tail, the call-in refuses and HaX tells you to get clear first.
 
 </details>
 
@@ -499,7 +505,7 @@ Several choices run through the night and show up in the debrief and credits:
 - **Voltage.** Whether he is in custody or got away through the dock.
 - **Robert Vance.** Whether you told him the truth and whether he is on your side at the end. If you told him but the evacuation alarm stayed on his desk, the credits say so.
 - **The night crew.** Whether anyone warned them, and whether a bank was lost.
-- **Civilians and the guard.** The debrief records anyone you knocked out, including the two office staff in reception. The head count in the debrief and credits includes them.
+- **Civilians and the guard.** The debrief records anyone you knocked out, including the two office staff in reception. The debrief and credits count thirteen on site, and that includes them.
 - **Disclosure.** At the end you choose between telling everyone, keeping it classified, or saying there was an incident and holding the details back.
 
 None of these is scored as right or wrong. They change who is safe at the end and what SAFETYNET walks away with.
@@ -543,9 +549,9 @@ The **BMS Interlock-Bypass Module** in Battery Hall 2 can also take a print. It 
 <details markdown="1">
 <summary>Warning the night crew</summary>
 
-Nine people are working in Hall 2. There is a way to get them out, but it needs someone with the evacuation alarm, and the phone will tell you what sounding it costs before you decide. It is your call.
+Nine people are working in Hall 2, among them Gareth Price, Dee Okafor and Sam Whitlock. There is a way to get them out, but it needs someone with the evacuation alarm, and the phone will tell you what sounding it costs before you decide. It is your call. If the cell takes one of the crew first (Dee), the head count in Hall 2 and in the debrief drops to eight.
 
-The alarm is on Robert Vance's desk, so he has to trust you first. Once he is on your side and you have found out something is wrong, **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. In his own thread, Vance offers **[Is anyone working in the halls tonight?]** and then **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so.
+The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. In his own thread, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be waiting for you.
 
 </details>
 
@@ -563,78 +569,11 @@ The Loading Dock Schedule, Voltage's Escape Plan, the Facility Blueprints (Marke
 
 </details>
 
-## Try It on the Command Line (Optional) {#command-line}
+## What You Did {#what-you-did}
 
-These short exercises let you practise the encoding technique with your own data, not anything from the game. Use any current Linux distribution with `base64` and `xxd` available.
+You talked past a guard on a regulator's paperwork, copied an old proximity card (or picked a locker) to get through the halls, and checked a lying control screen against a dial that no one could reach. You took a second card from Relay, quietly or by force, and read the cell's trail in the engineering workshop. You lifted a print from a panel the duty engineer touches every round, got past Static to Voltage, and pressed a hardwired button that software could not disable. Then you chose how much of it to tell the world.
 
-### Base64 by hand and by tool {#cli-base64}
-
-\==action: Encode and decode some text of your own==:
-
-```bash
-printf 'Bank B' | base64
-printf 'QmFuayBC' | base64 -d; echo
-printf 'Dial' | base64
-printf 'Dial' | xxd -b
-```
-
-The last command shows the bits you sliced into six-bit groups in the Concepts section.
-
-> Question: Encoding `Hal` gives `SGFs`, with no `=`, but encoding `Hall` gives `SGFsbA==`. What does the padding tell you about how many bytes were in the last block?
-
-### Undoing it in the right direction {#cli-roundtrip}
-
-\==action: Round-trip a sentence of your own==:
-
-```bash
-printf 'Your own sentence here' | base64 | base64 -d; echo
-```
-
-> Question: What happens if you run `base64 -d` on plain English? Why does the tool complain, and what does that tell you about telling Base64 from other text?
-
-## After the Game: Questions and Exercises {#after-the-game}
-
-Work through these after you finish. Use your own run: your choices and your ending may differ from a classmate's.
-
-### 1. Physical Access and Cards {#q-cards}
-
-> Question: Describe the three steps of cloning an old prox card. Why did you never need a "crack" step for Vance's or Relay's card?
-
-> Question: Vance's card was copied while he talked about a site map. What would have protected it, and what does that say about relying on the card alone for access control?
-
-> Action: Write a half-page access-control review for a small plant, covering which card technology to use, how to handle visitors, and one control that would catch a cloned card being used (for example, tying the card to a PIN or to the time of day). Map each point to something you did in the game.
-
-### 2. Locks, Prints and Instruments {#q-instruments}
-
-> Question: The plant-room reader opened for a lifted copy of Vance's print, at times when Vance was not even in the building. What did the access log show, and what extra data would have let a defender spot it?
-
-> Question: Every screen in the building agreed with each other and all of them were wrong. What kind of independent check would you build into a real plant, and why does it need to be physically separate?
-
-> Action: List three controls in the plant that software could change and one that it could not. For each, say what an attacker would do to it and what the operator would see.
-
-### 3. Attacking the Server {#q-server}
-
-> Question: In your own words, describe how the work in the engineering workshop let you prove how the cell took control. What did you find, and what did it let you show that the control room screens could not?
-
-> Question: Pick one thing from your server work. What could a defender have changed to stop you or to spot you sooner?
-
-> Action: Write a short incident note for the plant's operators: what the cell changed, how you confirmed it, and the one fix you would make first.
-
-### 4. Encoding Versus Encryption {#q-encoding}
-
-> Question: The cell kept a card in Base64 in a go-bag. Explain, to a non-technical colleague, the difference between hiding data and protecting it.
-
-> Action: Take a sentence of your own, encode it in Base64, and swap with a classmate. Race to recover each other's sentence. Note which clue told you it was Base64.
-
-### 5. People, Evidence and Choices {#q-choices}
-
-> Question: What did you decide to do about Voltage, and what did you know when you decided? Would you choose differently on a second run?
-
-> Question: Robert Vance emailed a warning about the unscheduled crew before you arrived. What should a plant do with a warning like that from its own staff, and what stopped it working here?
-
-> Question: You chose how much of this to tell the public. Weigh up what each choice protects and what it risks, for the people on the feed and for the operators.
-
-> Action: Write a short debrief of your own run, as if to Agent HaX. State what you secured, who was protected or harmed, what you left behind, and one thing you would do differently in a real investigation.
+Each step was a failure of one control. An old card that answers anyone, a lock that only slows someone down, a reader that checks a print but not a person, and a control room that trusted its own screens. A dial and a switch that are not on the network were what saved the plant.
 
 ## Further Reading {#further-reading}
 
