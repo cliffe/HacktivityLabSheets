@@ -73,7 +73,7 @@ The mission takes about 100 to 110 minutes. Your progress is kept between sessio
 
 > Note: Wall displays and your phone show a story clock, in UTC, counting toward the head start at 04:00 and the release at 06:00. It steps forward with the raid as you clear each stage, and you cannot run it out. Handlers on the line use "our clock" for the local hour, so expect the two to differ.
 >
-> There is one real timer, and it starts late. When you finish on the Architect's host and HaX has spoken, a count appears in the corner of the screen for his first city, Seattle. It runs for a few minutes of play, pauses while you are in a conversation, and stops for good when you stop the release at his console. If it reaches zero, Seattle's list goes out and the night goes on without it. Anything you do elsewhere in the bunker uses up that time, so decide what is worth it.
+> There is one real timer, and it starts late. When you finish on the Architect's host and HaX has spoken, a count appears in the corner of the screen for his first city, Seattle. It runs for eight minutes of play, and HaX gives you that figure when it starts. It pauses while you are in a conversation, and stops for good when you stop the release at his console. If it reaches zero, Seattle's list goes out and the night goes on without it. Anything you do elsewhere in the bunker uses up that time, so decide what is worth it.
 
 > Tip: A natural stopping point for a 60-minute class is once you have cut the gallery's power and taken the release console and the hatch flags. The gallery, the core and the ending make a strong second session.
 
@@ -91,7 +91,7 @@ Agent HaX's phone reads your progress. Her list of topics changes as the night m
 
 > Tip: The locks want exact values. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
 
-> Warning: Most of the team can be knocked out, and several gates have a quiet route that needs nobody. You never have to hit a teammate to finish. The stages note where a fight is avoidable. Hostile guards and the sleeper can knock you out too. If that happens you come round and carry on, and your handler says who finished the fight.
+> Warning: Most of the team can be knocked out, and several gates have a quiet route that needs nobody. You never have to hit a teammate to finish. The stages note where a fight is avoidable. Hostile guards and the sleeper can knock you out too. If that happens you come round, and your handler says who finished the fight.
 
 ### Warm-up: Your First CyberChef Base64 Decode {#warm-up}
 
@@ -380,7 +380,7 @@ The stair into the gallery is signposted: if it stays shut, your objective and t
 <details markdown="1">
 <summary>Nudge</summary>
 
-The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core terminal (the server work is in the companion). Submitting the last flag starts the Seattle count in the corner of the screen. His conversation reopens: the case, then three exchanges. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
+The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core terminal (the server work is in the companion). Once the last flag is in and HaX has spoken, the Seattle count starts in the corner of the screen. His conversation reopens: the case, then three exchanges. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
 
 </details>
 
@@ -414,7 +414,7 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 
 </details>
 
-> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. Each ending choice carries a warning before it locks in. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not, and HaX tells you the clock is still running.
+> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. Each ending choice carries a warning before it locks in. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not. If you put off the database decision, HaX tells you once that the clock is still running.
 
 ### The Closing Scene {#hints-closing}
 
