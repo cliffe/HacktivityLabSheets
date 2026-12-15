@@ -100,7 +100,7 @@ Your kit at the start is:
 
 There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health and there is no healing item. To fight, face the person and press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts.
 
-> Warning: Once an operative has your scent, the plant turns on you. An alerted Relay can hunt the halls for you, and the alarm, a blackout or a shutter on the loading dock can follow if things go badly. If a hunter is on you, HaX's call-in will refuse until you are clear of them. Lose them or put them down first.
+> Warning: Once an operative has your scent, the plant turns on you. If the cell has been alerted and Relay is still up when the attack is mapped, she hunts the halls: she challenges you on sight, and the hunt ends only when she is put down. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
@@ -505,7 +505,7 @@ Several choices run through the night and show up in the debrief and credits:
 - **Voltage.** Whether he is in custody or got away through the dock.
 - **Robert Vance.** Whether you told him the truth and whether he is on your side at the end. If you told him but the evacuation alarm stayed on his desk, the credits say so.
 - **The night crew.** Whether anyone warned them, and whether a bank was lost.
-- **Civilians and the guard.** The debrief records anyone you knocked out, including the two office staff in reception. The head count in the debrief and credits includes them.
+- **Civilians and the guard.** The debrief records anyone you knocked out, including the two office staff in reception. The debrief and credits count thirteen on site, and that includes them.
 - **Disclosure.** At the end you choose between telling everyone, keeping it classified, or saying there was an incident and holding the details back.
 
 None of these is scored as right or wrong. They change who is safe at the end and what SAFETYNET walks away with.
@@ -551,7 +551,7 @@ The **BMS Interlock-Bypass Module** in Battery Hall 2 can also take a print. It 
 
 Nine people are working in Hall 2, among them Gareth Price, Dee Okafor and Sam Whitlock. There is a way to get them out, but it needs someone with the evacuation alarm, and the phone will tell you what sounding it costs before you decide. It is your call. If the cell takes one of the crew first (Dee), the head count in Hall 2 and in the debrief drops to eight.
 
-The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. In his own thread, Vance offers **[Is anyone working in the halls tonight?]** and then **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be waiting for you.
+The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. In his own thread, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be waiting for you.
 
 </details>
 
