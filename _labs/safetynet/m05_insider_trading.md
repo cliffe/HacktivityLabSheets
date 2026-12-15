@@ -243,9 +243,9 @@ Talk to Patricia Morgan. She gives you a visitor badge and explains what Securit
 <details markdown="1">
 <summary>Nudge</summary>
 
-Try the server-hallway door first. HaX will mention the cloning guide. The nearest staff badge is on Owen Gallagher's lanyard. He is the IT administrator in the open-plan office, north of the main corridor. Talk to him, and the option to lean over his log screen so your cloner reaches his lanyard appears. When the cloner finishes, he may notice the beep, and you can answer him however you like. The cloned card reports a card number. Make a note of it: it is Owen's badge number, and you will meet it again in his swipes on the badge log.
+Try the server-hallway door first. HaX will mention the cloning guide. The nearest staff badge is on Owen Gallagher's lanyard. He is the IT administrator in the open-plan office, north of the main corridor. Talk to him, and the option to lean over his log screen so your cloner reaches his lanyard appears. When the cloner finishes, Owen asks whether your bag just beeped, and you choose what to tell him. You can say you will log it yourself, tell him you are hunting whoever is selling QDC's keys, or leave it for now (the last appears only if the clone failed). What you say has consequences later, when you ask him for the server-room password. The cloned card reports a card number. Make a note of it: it is Owen's badge number, and you will meet it again in his swipes on the badge log.
 
-There is a second way in. Dr Ruth Halloran in the research lab (west of the open-plan office) can hand over her lab's visitor spare badge if you ask for the server hallway after getting to know her. If Owen has been knocked out, HaX relays a copy.
+Dr Ruth Halloran in the research lab (west of the open-plan office) is worth asking about the hallway, but she no longer hands anything over. Her lab's spare badge is not on its hook and nobody has signed it out, which is a clue in itself. A visitor spare does turn up later, once you suspect the right person and search their belongings. If Owen has been knocked out, HaX relays a copy of his badge.
 
 **Learn it:** ==action: Say out loud what the reader checks== before you copy anything. If it only checks a number, what does a copy of the number let you do? Then ==action: look at the card number the cloner shows and find the same number in a log==, once you have one. A cloned card and a log line that agree prove the number is the identity.
 
@@ -264,7 +264,9 @@ There is a second way in. Dr Ruth Halloran in the research lab (west of the open
 
 </details>
 
-> Warning: If you cancel the cloner, the option comes back the next time you talk to Owen.
+> Warning: If you cancel the cloner, the option comes back the next time you talk to Owen. If you tell Owen you will log the clone, he does log it, and Patricia hears about it. That makes him harder to persuade with the incident log alone in the next stage.
+
+> Tip: Keep an eye on the corridor. A man in glasses and a grey jumper walks into the server hallway at one point, and Owen can tell you who he is if you ask. Write it down; it matters later.
 
 ### The Server-Room Password {#hints-password}
 
@@ -275,7 +277,7 @@ There is a second way in. Dr Ruth Halloran in the research lab (west of the open
 <details markdown="1">
 <summary>Nudge</summary>
 
-The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen for the password. He refuses by default. Two things move him. One is evidence: the Security Incident Log you read in Patricia's office, which shows a cryptography badge in the server hallway at night that never went through him. The other is authority: ask Patricia, in person or by phone, for help with the server room (that option appears only after Owen has refused once), and then go back to Owen. When he agrees, he gives you a **Server Password Sticky Note**.
+The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen for the password. He wants a reason he can write in his log, or Patricia's name on it. Two things move him. One is evidence: the Security Incident Log you read in Patricia's office, which shows a cryptography badge in the server hallway at night that never went through him. If you have not got that yet, ask him what counts as a reason. The evidence route only works if he has not just logged you cloning his badge. If you told him you would log the clone, or the clone is on record and he does not know your cover, he sends you to Patricia instead. The other is authority: ask Patricia, in person or by phone, for help with the server room (that option appears only after Owen has refused once), and then go back to Owen. When he agrees, he gives you a **Server Password Sticky Note**.
 
 **Learn it:** ==action: Write down in one line why Owen said no first==. Then write the one thing in the incident log that changed his risk.
 
@@ -322,7 +324,7 @@ The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen
 <details markdown="1">
 <summary>Nudge</summary>
 
-HaX points you at the lockbox when the server work reaches it. The code is a badge number, and a badge number is one of the things the building writes down. Read Owen's own swipes in the **Server Hallway Badge Log**, or look back at the card number your cloner reported when you copied his badge. If you would rather ask, Owen gives the code once, after you have been into the server room.
+HaX points you at the lockbox when the server work reaches it. The code is a badge number, and a badge number is one of the things the building writes down. Read Owen's own swipes in the **After-Hours Badge Log (all doors)**, or look back at the card number your cloner reported when you copied his badge. If you would rather ask, Owen gives the code once you have been into the server room and have not yet found the portal login, and he tells you it is the same as his badge number.
 
 **Learn it:** ==action: Compare the card number your cloner showed with the number beside Owen's name in the log== and check that they agree.
 
@@ -331,7 +333,7 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Find Owen's badge number== on his Sunday swipes in the badge log, or on the cloned card's read-out.
+1. \==action: Find Owen's badge number== on his swipes in the badge log, or on the cloned card's read-out.
 2. \==action: Type it into the lockbox keypad==.
 3. \==action: Take the card inside and read it==. The server sheet picks up from there.
 
@@ -341,7 +343,7 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 
 ### Reading the Badge Log {#hints-badge-log}
 
-**Where:** Owen, in the open-plan office, once you have read Patricia's log. **Clue:** the **Server Hallway Badge Log**. **Goal:** work out whose badge was in the server hallway.
+**Where:** Owen, in the open-plan office, once you have read Patricia's log. **Clue:** the **After-Hours Badge Log (all doors)**. **Goal:** work out whose badge was in the server hallway.
 
 ![The server hallway badge log]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/05-badge-log-deduction.png)
 
@@ -350,7 +352,7 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 <details markdown="1">
 <summary>Nudge</summary>
 
-With Patricia's log read, ask Owen whose badge was in the server hallway at 23:47. He hands over the **Server Hallway Badge Log**. It lists badge numbers, names and times. Look for a badge that keeps appearing in the server hallway, and check who came in through the main entrance just before it each time. His pencilled note at the bottom is worth reading too. The log has more than one story in it: a few other badges appear on other evenings, one of them only once, and a different pair of badges turns up in the small hours.
+With Patricia's log read, ask Owen whose badge was in the server hallway at 23:47. He hands over the **After-Hours Badge Log (all doors)**. It lists badge numbers, names and times for every door, the front entrance included, which tells you who was actually in the building. Look for a badge that keeps appearing in the server hallway, and check who came in through the main entrance just before it each time. Owen's own remark about whose badge it is deserves a second thought. The log has more than one story in it: a few other badges appear on other evenings, so do not stop at the first pattern you see. If Owen is knocked out, HaX relays a copy from IT's archive.
 
 **Learn it:** ==action: Copy the swipes onto a sheet of paper and work out the gap between each pair of swipes==, as you did in the warm-up. Does the gap change?
 
@@ -360,12 +362,12 @@ With Patricia's log read, ask Owen whose badge was in the server hallway at 23:4
 <summary>Steps</summary>
 
 1. \==action: Talk to Owen and choose **[Patricia's log has a crypto badge in the server hallway at 23:47. Whose?]**==.
-2. \==action: Take the Server Hallway Badge Log and read it==.
+2. \==action: Take the After-Hours Badge Log (all doors) and read it==.
 3. \==action: List every server-hallway swipe and the main-entrance swipe before it==.
 
 </details>
 
-> Warning: One badge appearing is not the same as one person being there. The log shows a badge, and Owen's note says what kind of badge it is.
+> Warning: One badge appearing is not the same as one person being there. The log shows a badge, and Owen's remark and the lab's own records say what kind of badge it is.
 
 ### Dr Halloran and Her Spare Badge {#hints-halloran}
 
@@ -376,7 +378,7 @@ With Patricia's log read, ask Owen whose badge was in the server hallway at 23:4
 <details markdown="1">
 <summary>Nudge</summary>
 
-Ask Dr Halloran about her spare badge being in the server hallway at night. She gives an account of where she was, and says where the spare is kept and who works in her lab late. The **Conference Lanyard** on her monitor and the **Lab Rules** notice on the wall say the same thing in writing. Read both. Her vetting file from Patricia is deliberately untidy, so it does not clear her on its own. An alibi is the dates, set against the dates on the log.
+Ask Dr Halloran about her spare badge being in the server hallway at night. She gives an account of where she was, and says who works in her lab late. If you asked her earlier whether she could get you into the hallway, you will already have noticed it is missing from its hook and unsigned. The **Conference Lanyard** on her monitor and the **Lab Rules** notice on the wall say the same thing in writing. Read both. Her vetting file from Patricia is deliberately untidy, so it does not clear her on its own. An alibi is the dates, set against the dates on the log.
 
 **Learn it:** ==action: Put the dates on the lanyard next to the dates in the badge log== and see which swipes she could not have made.
 
@@ -402,7 +404,7 @@ Ask Dr Halloran about her spare badge being in the server hallway at night. She 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Patricia holds vetting files on the cryptography team. Ask for them on her hub, **[I need your help with something.]** then **[I need the vetting files on the cryptography team.]**. The option is there early, once you have met her and the case is open, not only after the badge log or Dr Halloran. There are three files, one each on Dr Halloran, David Torres and Ben Ashworth, a junior engineer on the overnight rota, and they are deliberately different. Lisa Park in the break room is chatty and notices who is not coping. The **Noticeboard Flyer** in the main corridor is about a collection for a colleague's family, and the **TalentStack Leaflet** behind the break-room coffee machine has handwriting on the back that you may recognise from elsewhere. In the open-plan office, a **Final Reminder: B. Ashworth** is lying at the end of a desk in the junior engineers' row, with a note stuck to it. Reading it, or his vetting file, makes HaX text you a short message: it is a lead, not a name.
+Patricia holds vetting files on the cryptography team. Ask for them on her hub, **[I need your help with something.]** then **[I need the vetting files on the cryptography team.]**. She will not hand them over cold: she wants a name or a pattern first, so read the badge log or question Dr Halloran before you ask. There are three files, one each on Dr Halloran, David Torres and Ben Ashworth, a junior engineer on the overnight rota, and they are deliberately different. Lisa Park in the break room is chatty and notices who is not coping. The **Noticeboard Flyer** in the main corridor is about a collection for a colleague's family, and the **TalentStack Leaflet** behind the break-room coffee machine has handwriting on the back that you may recognise from elsewhere. In the open-plan office, a **Final Reminder: B. Ashworth** is lying at the end of a desk in the junior engineers' row, with a note stuck to it. Reading it, or his vetting file, makes HaX text you a short message: it is a lead, not a name.
 
 **Learn it:** ==action: Read the three vetting files side by side== and list, for each person, what has changed in their circumstances, whether they declared it, and what each one's access would let them do. Money trouble alone fits more than one of them.
 
@@ -430,7 +432,7 @@ Patricia holds vetting files on the cryptography team. Ask for them on her hub, 
 
 Naming is a choice from a list of names. The list only offers names you have a reason for. After a name, Patricia asks why, and the reason menu is the real test. Some reasons are accepted because they follow from the log (who came in at the front door, and when), and some are refused because they fit anyone (a job title, a bad mood, "he is clever"). A wrong reason ends that conversation, but you can try again. If you do not yet have both halves, a partial naming still helps: it opens the next part of the case.
 
-Ben Ashworth is on the list once you hold his folder, his notice or the badge log. Patricia asks why, and the reasons on offer are "He's broke, and he works nights" and, once you hold the log, "His badge is on the server hallway on the log." Without the log she tells you to check his times with Owen and come back, and Patricia does not mark it against you. With the log in your hands, naming him is a guess like any other. HaX also texts a nudge if you walk into the key vault before anyone has been named: take a name, a motive and the way the data is leaving to Patricia, or ring HaX if she is out.
+Ben Ashworth is on the list once you hold his folder, his notice or the badge log. Patricia asks why, and the reasons on offer are "He's broke, and he works nights" and, once you hold the log, "His badge is on the server hallway on the log." Without the log she tells you to check his times with Owen and come back, and Patricia does not mark it against you. With the log in your hands, naming him is a guess like any other. If Patricia is knocked out, ring HaX instead and give the name to her. The full case needs a reason for the money and a piece of proof that data is leaving (the manifest or the upload schedule), alongside the log.
 
 **Learn it:** ==action: Write your reason in a sentence== that someone who has never seen the log could check. If it needs the log to make sense, say which line.
 
@@ -470,7 +472,7 @@ The badge log pairs the cryptography lead's front-door swipe with the spare badg
 <details markdown="1">
 <summary>Nudge</summary>
 
-The option to ask for the office appears once your evidence points at one person. Ask Patricia first (in person or by phone), then Owen, who holds IT's spare. If Owen is knocked out, HaX pushes a copy once you suspect someone. Inside the office are a **Mug**, a locked **Torres' Briefcase**, and a desk. The briefcase is a pin-tumbler lock: use the Lock Pick Kit, and open the lockpicking guide from HaX if you have not used one before. Inside it are a **Personal Journal** and **Medical Bills**. They explain why.
+The option to ask for the office appears once your evidence points at one person. Ask Patricia first (in person or by phone), then Owen, who holds IT's spare. Before you suspect anyone, the menu offers a more general ask for a look inside someone's office, and that leads back to naming. If Owen is knocked out, HaX pushes a copy once you suspect someone. Inside the office are a **Mug**, a locked **Torres' Briefcase**, and a desk. The briefcase is a pin-tumbler lock: use the Lock Pick Kit, and open the lockpicking guide from HaX if you have not used one before. Inside it are a **Personal Journal**, **Medical Bills** and a **Visitor Spare** badge, the one missing from Dr Halloran's lab. The first two explain why; the third answers an earlier question, and it is another way into the server hallway if you have not got there yet. Dr Halloran has something to say if you tell her where it turned up.
 
 **Learn it:** ==action: Read the Medical Bills and the journal together==, then say which is a fact and which is a feeling, and which one is more use to Patricia.
 
@@ -482,10 +484,10 @@ The option to ask for the office appears once your evidence points at one person
 <summary>Steps</summary>
 
 1. \==action: Ask Patricia for the office, then ask Owen for **[I need into David Torres' office.]**==.
-2. \==action: Take the IT Spare Office Card==.
+2. \==action: Take the Spare Office Card==.
 3. \==action: Use the card at the office door==.
 4. \==action: Pick Torres' Briefcase with the Lock Pick Kit==.
-5. \==action: Read the Personal Journal and the Medical Bills==.
+5. \==action: Read the Personal Journal and the Medical Bills==, and take the Visitor Spare.
 
 </details>
 
@@ -502,7 +504,7 @@ The option to ask for the office appears once your evidence points at one person
 <details markdown="1">
 <summary>Nudge</summary>
 
-The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to dust and lift it. Compare it against the reference prints in the dusting panel, and HaX will tell you whose print it is. Take the lift to the key vault reader, north of the server room. The sign says "Heisenberg Leads Only". A cold, smudged lift gives a partial read; the reader tells you what percentage it needs and suggests a cleaner lift of the same print. Owen also warns you that a thumb cannot be changed, which is the point of the earlier concept.
+The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to dust and lift it. Compare it against the reference prints in the dusting panel, and HaX will tell you whose print it is. Take the lift to the key vault reader, north of the server room. The sign says "Heisenberg Leads Only". A cold, smudged lift gives a partial read; the reader tells you what percentage it needs and suggests a cleaner lift of the same print. Owen also warns you that a thumb cannot be changed, which is the point of the earlier concept. Dr Halloran's thumb is the other one enrolled, and Owen mentions both. Lifting the print also starts something: a call comes in on your phone, from someone who knows what you just did. Answer it or not; it is the Recruiter's first move, and you can read more under that heading.
 
 **Learn it:** ==action: Say in one sentence why the reader accepts a copy==. What is it actually checking?
 
@@ -522,7 +524,7 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 
 ### Inside the Key Vault {#hints-vault-inside}
 
-**Where:** the key vault. **Clues:** the **Upload Schedule**, the **Data Package Manifest**, the **Sealed TalentStack Envelope** and the **Exfiltration Upload Terminal**. **Goal:** find proof of what is leaving and when.
+**Where:** the key vault. **Clues:** the **Upload Schedule**, the **Data Package Manifest**, the **TalentStack Envelope** and the **Exfiltration Upload Terminal**. **Goal:** find proof of what is leaving and when.
 
 ![Inside the key vault]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/11-key-vault-inside.png)
 
@@ -531,7 +533,7 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 <details markdown="1">
 <summary>Nudge</summary>
 
-The **Upload Schedule** gives the window for tonight's upload and who is operating it. The **Data Package Manifest** says what is being staged and which badge is staging it. The **Sealed TalentStack Envelope** under the keyboard is the part nobody asked you to look for. The terminal's `transfer_queue.log` shows how far the upload has got. Reading these gives you the proof of exfiltration that Patricia needs, if you have not already got it from the server. The objective **Find out when the final upload runs** ticks as soon as you have read either the Upload Schedule or the `transfer_queue.log`, so you do not need both for it.
+The **Upload Schedule** gives the window for tonight's upload and who is operating it. The **Data Package Manifest** says what is being staged and which badge is staging it. The **TalentStack Envelope** under the keyboard is the part nobody asked you to look for. Walking into the vault also brings David Torres out to meet you (see The Confrontation), so read what you want to read before you take that step in earnest, or come back to it afterwards. The terminal's `transfer_queue.log` shows how far the upload has got. Reading these gives you the proof of exfiltration that Patricia needs, if you have not already got it from the server. The objective **Find out when the final upload runs** ticks as soon as you have read either the Upload Schedule or the `transfer_queue.log`, so you do not need both for it.
 
 **Learn it:** ==action: Compare the badge number on the manifest with the badge numbers in the log you read earlier==.
 
@@ -542,27 +544,27 @@ The **Upload Schedule** gives the window for tonight's upload and who is operati
 
 1. \==action: Read the Upload Schedule==.
 2. \==action: Read the Data Package Manifest==.
-3. \==action: Read the Sealed TalentStack Envelope==.
+3. \==action: Read the TalentStack Envelope==.
 4. \==action: Open the Exfiltration Upload Terminal and read transfer_queue.log==.
 
 </details>
 
 ### The Recruiter {#hints-recruiter}
 
-**Where:** your phone, after you have named the insider. **Goal:** decide whether to hear her out.
+**Where:** your phone. She calls twice: once while you work the print lift, and again after the insider's fate is settled. **Goal:** decide whether to hear her out.
 
-> Hint: Once the insider is named, someone else gets in touch. HaX tells you what to expect. What you say to her, or whether you ring her back, is yours to decide.
+> Hint: Someone else is watching what you do, and she rings when she has a reason to. What you say to her, or whether you ring her back, is yours to decide.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-When your naming conversation closes, the Recruiter calls you. Answer and she makes you an offer; decline it or let it ring out and she leaves a text, with a call-back button in her thread if you change your mind. You can ignore her either way. If you confront the insider first and ring her afterwards, she no longer makes an offer. There is no right answer here. The game records what you do, and the credits reflect it.
+The first call rings while you are lifting the print from the mug. She knows what you have just done, and you can ask who she is, tell her to go ahead, or hang up. The second call comes shortly after the insider's fate is settled (it is delayed a little so the on-screen notices clear first). Answer and she makes you an offer; if you turned him and he posted the envelope, she tells you he has sent her something and that you will not need to talk again. You can ignore her either way. There is no right answer here. The game records what you do, and the credits reflect it.
 
 </details>
 
 ### The Confrontation {#hints-confrontation}
 
-**Where:** the key vault, at the Exfiltration Upload Terminal. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
+**Where:** the key vault, where David Torres waits just outside, out of sight. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
 ![The confrontation in the key vault]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/14-confrontation-reached.png)
 
@@ -571,7 +573,7 @@ When your naming conversation closes, the Recruiter calls you. Answer and she ma
 <details markdown="1">
 <summary>Nudge: what the options are</summary>
 
-Once the insider is named, they appear at the upload terminal. When you speak to them, the conversation offers several approaches: bring them in as a cooperating source, hand them to the police, expose the programme publicly, or fight. Some choices need evidence you have collected, and the menu shows only those you can support. After a knockout you get a further decision. The upload itself is stopped by a choice you make, such as pulling the drive or having them cancel it. If you reload the game partway through the scene, it picks up where you were rather than starting the conversation again.
+When you walk into the key vault with the insider named, the conversation with him starts on its own. You open by telling him it is over or that you have seen what he has staged, and then the menu offers several approaches: turn him, hold him for the police, expose the programme publicly (your cover goes with it), or fight. Some choices need evidence you have collected, and the menu shows only those you can support. If you took the Recruiter's envelope from the vault, the turn gets two variants, and they differ in what happens to the envelope. After a knockout you get a further decision. The upload itself is stopped by a choice you make at the terminal, such as pulling the drive. If you reload the game partway through the scene, it picks up where you were rather than starting the conversation again.
 
 **Learn it:** ==action: Before you choose, write down what you know about the person== from the journal, the bills and the log, and what each approach would do to those facts.
 
@@ -593,7 +595,7 @@ Several decisions run through the night and show up in the ending:
 - **Dr Halloran.** Accusing her wrongly costs her and the company. The debrief says so.
 - **Ben Ashworth.** A junior engineer in money trouble who works nights. He is a lead, and what you do with a lead is recorded: the debrief has a line for a player who held it and did not spend a name on him.
 - **The staff.** Lisa, Niamh, Thandiwe and Bernadette are not involved and carry nothing you need. You can knock them out, but the credits record a member of staff hurt on your account, and the debrief counts it against how you handled the night.
-- **The administrator.** You cloned a colleague's badge, and he may notice. What you say to him is up to you.
+- **The administrator.** You cloned a colleague's badge, and he notices. Whether you log it, tell him your cover or leave it changes how easily he helps later, and whether Patricia hears about it.
 - **The CEO's email.** Patricia kept a copy of the order that stopped her investigation. Whether you have read it changes a line in the debrief.
 - **The deal.** The Recruiter offers one. Taking it or refusing it changes who is warned.
 
@@ -613,8 +615,8 @@ None of these is scored as right or wrong by the game; they change who is safe a
 <summary>Steps</summary>
 
 1. \==action: Finish reading anything left in the vault== (the schedule, the manifest, the envelope).
-2. \==action: Open Agent HaX's thread and choose **[I'm done here. Bring me in.]**==; the phone rings her. She names anything you have not read.
-3. \==action: Choose **[Bring me in.]**== when you are ready.
+2. \==action: Open Agent HaX's thread and choose **[I'm done here. Bring me in.]**==; this appears once the insider's fate is set. The phone rings her, and she names anything you have not read.
+3. \==action: Choose **[Bring me in.]**== when you are ready, then **[On my way.]**.
 
 </details>
 
@@ -624,9 +626,12 @@ None of these is scored as right or wrong by the game; they change who is safe a
 
 | You see | It usually means |
 | --- | --- |
-| The server-hallway reader refuses your visitor badge | It wants a staff badge; clone Owen's, or ask Dr Halloran for her lab's spare |
+| The server-hallway reader refuses your visitor badge | It wants a staff badge; clone Owen's. Dr Halloran's spare is missing, and a visitor spare turns up later in the suspect's briefcase |
+| Owen says he has "just logged you cloning my badge" | You told him you would log the clone; get Patricia's say-so, then go back to him |
+| Patricia says the vetting files are restricted | She wants a name or a pattern first; read the badge log or question Dr Halloran, then ask again |
+| HaX says the research server is not finished | All four flags are needed, plus the insider's fate, before you can be brought in |
 | "The cloner didn't get a clean read" | The read failed or you cancelled; talk to Owen again and the option returns |
-| Owen refuses the password | You have not given him a reason; bring Patricia's log or Patricia's authority |
+| Owen refuses the password | You have not given him a reason he can write down; bring Patricia's log (if the clone is not logged against you) or Patricia's authority |
 | The ask for Patricia's help with the server room is missing | Owen has not refused you yet; ask him first |
 | No option to ask for the suspect's office | The evidence does not yet point at one person; read the log, the files or the bills |
 | "Partial read" at the vault | Your lift is too faint; dust the mug again with a lighter touch |
@@ -674,7 +679,7 @@ The **Building Directory** in the lobby lists the staff and the cryptography div
 </details>
 
 <details markdown="1">
-<summary>The Sealed TalentStack Envelope</summary>
+<summary>The TalentStack Envelope</summary>
 
 The envelope in the key vault holds a spreadsheet of forty-seven people, with a column for the pressure each one is under. It shows that the insider was not the only target.
 
