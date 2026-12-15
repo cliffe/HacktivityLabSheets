@@ -254,7 +254,7 @@ Or pick it instead:
 
 Her first reply depends on your opener. Courtesy and genuine interest in her work earn trust. Going straight for her servers earns suspicion, which strains your cover if you do not repair it. If you started badly, her menu offers **[Let's start again, properly. Walk me through your anti-laundering procedures.]**.
 
-Her wordlist comes from the option **[I'll need to test your password strength. What do people here actually use?]**. At moderate trust she hands it over. If she is not ready, ask a second time and she hands it over regardless. The wordlist arrives as the **Password Dictionary List**.
+Her wordlist comes from the option **[I'll need to test your password strength. What do people here actually use?]**. She hands it over once her trust reaches a set level. Below that she refuses however often you ask, and her reply points you to a topic that raises trust: her research, or her anti-laundering procedures. The wordlist arrives as the **Password Dictionary List**.
 
 Agent HaX can help here: **[How do I play Volkova?]** explains how to turn her, and the debrief will talk about what you did.
 
@@ -376,7 +376,7 @@ Open the Door Controller Export from your inventory and look for the line that n
 
 **Where:** the data centre. **Clues:** the **Settlement Tracer** on the **Financial Transaction Server** and the three deposits from Priya's write-up. **Lock wants:** a four-digit slot number, **one try per opening**.
 
-> Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: use the Settlement Tracer to match the three deposits to the credits they became and read off the slot they share. If you take the server attack on the backend instead, its documents name the fund's slot outright, so finishing that work gives you the slot as well. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
+> Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: use the Settlement Tracer to match the three deposits to the credits they became and read off the slot they share. If you take the server attack on the backend instead, that work may give you the slot as well. The game's own lines do not name the fund's slot, so this sheet does not rely on it. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
 
 ![The custody console PIN pad]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/10-custody-console-pin-pad.png)
 
@@ -450,7 +450,7 @@ The clock starts here. Once you have found the fund and hold the wallet keys fro
 <details markdown="1">
 <summary>Nudge</summary>
 
-Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. The ways through are these. **Talk:** with the cover held he checks your badge against the door log and steps aside grudgingly. With the cover strained he only accepts Dr Volkova's word, and only if you turned her. You can also put the casualty figures to him, or back off and come back. A seen lockpick withdraws the FCA line for that visit. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
+Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
 
 **Learn it:** ==action: Watch one full loop of his cone== from the west door before you decide.
 
@@ -460,7 +460,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 <summary>Steps</summary>
 
 1. \==action: Enter the executive wing== and let Kemal challenge you.
-2. \==action: Choose the line that fits your situation== (the FCA line if your cover held, Dr Volkova's word if you turned her, or the casualty figures).
+2. \==action: Choose the line that fits your situation== (Dr Volkova's word if you turned her, or the casualty figures).
 3. \==action: Walk into the CEO's office== through the now-open door.
 
 </details>
@@ -531,7 +531,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>Dr Volkova's office</summary>
 
-Her office is west off the trading floor and the door wants her CTO Access Badge. There are several ways to get it: ask to borrow it (a turned Dr Volkova lends it, and so does a trusting one), let the cloner read it off her lanyard while she talks (**[(Let the cloner read her badge while she talks.)]**), or pick up the copy that drops if she is knocked out. Agent HaX can relay a copy if you ask: **[I need her office badge.]**. Inside are her **Cryptography Research Notes**, whose last lines are the leverage for turning a low-trust Dr Volkova, and an **Email: From The Architect**, whose postscript is about the CEO's safe.
+Her office is west off the trading floor and the door wants her CTO Access Badge. There are several ways to get it: ask to borrow it (she lends it at trust 25 with your cover held, or 35 if it is strained), let the cloner read it off her lanyard while she talks (**[(Let the cloner read her badge while she talks.)]**), or pick up the copy that drops if she is knocked out. Agent HaX can relay a copy if you ask: **[I need her office badge.]**. Inside are her **Cryptography Research Notes**, whose last lines are the leverage for turning a low-trust Dr Volkova, and an **Email: From The Architect**, whose postscript is about the CEO's safe.
 
 </details>
 
@@ -561,7 +561,7 @@ Dani Okonkwo, on the trading floor, flagged the ENTROPY wallets in the **Daily T
 <details markdown="1">
 <summary>Cold Storage Procedure and the HashChain Exchange Brochure</summary>
 
-The **Cold Storage Procedure** note in the data centre says where the exchange keeps the recovery keys for its cold wallets, and why that is a risk. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
+The **Cold Storage Recovery Keys** note is in the server room, alongside the drop-site items. It names the vault its recovery material comes from and warns that whoever holds it can move a cold wallet's coins. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
 
 </details>
 
