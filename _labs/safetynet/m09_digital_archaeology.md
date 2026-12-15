@@ -139,7 +139,7 @@ A lock is only as strong as the way its secret is kept. Several in this building
 | Plan cabinet | A fingerprint | The director's print, lifted and matched |
 | Director's floor safe | A PIN | Six digits |
 | Salvage cage keypad | A password | Text, decoded from a coded line and a key |
-| Harwick & Lowe dead-files box (optional) | A password | A reference printed on the record inside the bay |
+| Harwick & Lowe dead-files box (optional) | A password | A file number, from the ledger you pull for the second flag |
 
 The safe is the clearest lesson. The policy says choose your own code, so the director chose a date that means something to her, and that date is printed on her own lease and rent paperwork in the same room. A PIN that is also written somewhere public is not a secret. A better policy would not let a person pick a date, and would not keep the paperwork that gives it away in the same room as the safe.
 
