@@ -2,7 +2,7 @@
 title: "Cyber Aware: Facilitator Guide"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "For the people who run Cyber Aware with their staff: training leads, HR and L&D teams, and IT managers. How the course runs (including the colleagues who walk over mid-episode and the "This week" task at the end), what each episode covers and roughly how long it takes, what the before-and-after checks measure, what you can and cannot change in Hacktivity, how reporting works, and what the course does and does not yet offer for accessibility."
+description: "For the people who run Cyber Aware with their staff: training leads, HR and L&D teams, and IT managers. How the course runs (including the colleagues who walk over mid-episode and the weekly task at the end), what each episode covers and roughly how long it takes, what the before-and-after checks measure, what you can and cannot change in Hacktivity, how reporting works, and what the course does and does not yet offer for accessibility."
 overview: |
   Cyber Aware is a security-awareness course made of short, browser-based episodes. Each one is set at a fictional company. In most episodes the learner first sees how a scam is put together, from the attacker's side, on a training exercise. Then they swap seats and sort the messages, calls, pages or visitors that arrive, and a debrief explains every answer. A short check before and after a course shows what changed.
 
@@ -21,7 +21,7 @@ cybok:
 
 Play the attacker. Then stop the attack. That is the idea behind Cyber Aware: in most episodes your staff first run a scam against a fictional company, on a training exercise, then swap seats and defend against the same kind of attack in a working office where colleagues walk over and ask them things. Each episode is a short game in the browser.
 
-You run training for a team or an organisation and you are thinking of using Cyber Aware. This guide tells you what your staff will do, how long it is likely to take, what you will see afterwards, and which settings are yours to change. To see what the course feels like before you decide, Hacktivity has a Cyber Aware page and a courses page with a product trailer and a trailer for each episode.
+You run training for a team or an organisation and you are thinking of using Cyber Aware. This guide tells you what your staff will do, how long it is likely to take, what you will see afterwards, and which settings are yours to change. To see what the course feels like before you decide, Hacktivity has a Cyber Aware page and a courses page with a product trailer and trailers for most episodes (a few still show "Trailer coming").
 
 > **About the times in this guide.** Every time given here is an estimate. The figures come from the course's own descriptions, which give 12 to 17 minutes for a full episode, most about 15. Timed runs with real staff have not yet been done, so plan with some slack.
 
@@ -41,7 +41,7 @@ What learners build stays at the level of the pattern: the kind of message, the 
 
 Treat this approach as a reasoned design choice. There is good evidence from security teaching that seeing the attacker's reasoning helps people defend, but no controlled study yet shows that a short attacker-view game makes non-technical staff safer. Your before-and-after checks are the way to see whether it works for your people.
 
-Some episodes mix the two. Episodes 11, 15, 16 and 20 start with ordinary choices on a busy day and show where they led, then give the learner a turn in the attacker's seat (in Episode 15 that turn is optional). Episode 19 has no attacker to play at all (see [Consequence episodes](#consequence-episodes)).
+Some episodes mix the two. In Episodes 11 and 20 the learner plays the attacker first, then lives with the results. In Episodes 15 and 16 they make ordinary choices on a busy day and see where each led, then take a turn in the attacker's seat (in Episode 15 that turn is optional). Episode 19 has no attacker to play at all (see [Consequence episodes](#consequence-episodes)).
 
 ## How a Course Runs {#course-flow}
 
@@ -76,7 +76,7 @@ The training room is a working office. During a full episode a colleague may wal
 
 ### Spot-it versions
 
-Every episode also has a **spot-it** version: no attack half, just the defend half and the debrief, in about 8 minutes (a few take 9 or 10). A colleague may stop by with a short line at the end. Episode 17 is the exception: it has one version, with its own short attacker opening, and takes about 16 minutes. The Refresher drills course is all twenty episodes, using the spot-it version of each (Episode 17 in its one version). They suit second-year learners and sessions under half an hour.
+Every episode also has a **spot-it** version: no attack half, just the defend half and the debrief, in about 8 minutes (a few take 9 or 10). The exception is Episode 17 (acceptable use): it has one version, with its own short attacker opening, and takes about 16 minutes. The Refresher drills course is all twenty episodes, using the spot-it version of each (Episode 17 in its one version). They suit second-year learners and sessions under half an hour. A colleague may stop by with a short line at the end of a spot-it version.
 
 ### Consequence episodes {#consequence-episodes}
 
@@ -121,7 +121,7 @@ Five fictional companies host the episodes: Brightwell Foods, Tarrowby Logistics
 | E5 | Fake sign-in pages | Quayholt Insurance | All staff | Builds a look-alike sign-in page and sends one email, then tells real sign-in pages from fakes | ~15 min | ~8 min |
 | E6 | Texts and QR codes | Tarrowby Logistics | Staff with a work phone | Sends one fake parking text, then sorts texts and printed QR notices on a phone | ~16 min | ~8 min |
 | E7 | Cloned voices and the CEO | Brightwell Foods | All staff (the cross-role finale) | Writes one urgent payment request in the chief executive's name, then covers the finance office's phone and inbox, where a cloned voice turns up | ~16 min | ~8 min |
-| E8 | After the click | Quayholt Insurance | All staff | Sits in a stranger's chair for the hour after a colleague's click, chooses what to do at the minute she noticed, then covers for a second colleague and sorts the signs in his account | ~12 min | ~8 min |
+| E8 | After the click | Quayholt Insurance | All staff | Sits in a stranger's chair for the hour after a colleague's click, then becomes that colleague and chooses what to do at the minute they noticed, then covers for a second colleague and sorts the signs in his account | ~12 min | ~8 min |
 | E9 | Passwords and password managers | Tarrowby Logistics | All staff | Sees how public details and a reused password open accounts, then defends their own account | ~15 min | ~8 min |
 | E10 | Fake downloads and checks | Quayholt Insurance | All staff | Builds a fake "verify you are human" check, then sorts a morning of web pages, prompts and downloads | ~15 min | ~8 min |
 | E11 | Misdirected data | Carrholme Services | All staff | Tries to get someone's pay sent to them using a payroll file sent to the wrong desk, sees where the file went, sends the figures again properly, then sorts a desk inbox | ~14 min | ~10 min |
@@ -135,7 +135,7 @@ Five fictional companies host the episodes: Brightwell Foods, Tarrowby Logistics
 | E19 | Malware, ransomware and updates | Quayholt Insurance | All staff | Consequence episode: everyday calls at a desk, and where they led | ~15 min | ~8 min |
 | E20 | Working away from the office | Tarrowby Logistics | Staff who work away from the office | As the attacker, sets up a box in a café that copies its Wi-Fi, then works a day on the road (a train, the café, a hotel, a morning at home) and sorts safe networks and sign-in pages | ~15 min | ~8 min |
 
-All times are estimates from the episodes' own descriptions. The opening brief tells learners that most episodes take about 15 minutes and the spot-it versions are shorter; a careful first-timer may take longer. E19 stays the one purely consequence-led episode: everyday calls at a desk, and where they led.
+All times are estimates from the episodes' own descriptions. The opening brief tells learners that most episodes take about 15 minutes and the spot-it versions are shorter; a careful first-timer may take longer.
 
 ## The Checks {#checks}
 
@@ -206,7 +206,7 @@ The opening brief tells every learner that the course records items, verdicts, t
 
 ### Reporting inside the course
 
-In almost every defend half and check, **Report** or its equivalent (Escalate on a call, Deny and report on a sign-in prompt) is one of the answers, and many items also offer a check-first answer such as Verify, Ring back or Ask first. The course teaches that reporting when unsure is always fine, and that reporting your own mistake quickly is thanked, not blamed; Episode 8 lets the learner try it. In the checks, reporting never costs anything. In some episodes, reporting a routine genuine item costs a few points, never a critical miss.
+In almost every defend half and check, **Report** or its equivalent (Escalate on a call, Deny and report on a sign-in prompt) is one of the answers, and many items also offer a check-first answer such as Verify, Ring back or Ask first. The course teaches that reporting when unsure is always fine, and that reporting your own mistake quickly is thanked, not blamed; Episode 8 lets the learner try it. In the checks, reporting never costs anything. In some episodes, reporting a routine genuine item costs a few points (a small cost for the time a real message takes to check, not a mark against the learner's judgement), never a critical miss.
 
 ### Your real reporting route
 
