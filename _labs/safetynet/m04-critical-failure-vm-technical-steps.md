@@ -23,9 +23,6 @@ cybok:
   - ka: "SS"
     topic: "Systems Security"
     keywords: ["Vulnerability exploitation", "Linux security"]
-  - ka: "OSV"
-    topic: "Primitives for Isolation and Mediation"
-    keywords: ["Privilege escalation"]
   - ka: "CPS"
     topic: "Cyber-Physical Systems / Physical Security"
     keywords: ["SCADA/ICS protection"]
@@ -114,7 +111,7 @@ The Kali login is on the sticky note on the terminal. The jump server's address 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Scan every TCP port first, then ask the open ports what they are. The web service answers with the rack-status page the control room trusts, and every bank reads NOMINAL on it. This is the falsified feed at the heart of the mission, so read it as a document first and note what it claims about the banks and the interlocks. The first flag is published on that page, at the end of the status text. The odd high port is a second service, and the version scan will not call it OpenSSH. If you have read the crew's job card from the OptiGrid Tool Case, it names that port, so you can check it directly; the full sweep finds it either way.
+Scan every TCP port first, then ask the open ports what they are. The web service answers with the rack-status page the control room trusts, and every bank reads NOMINAL on it. This is the falsified feed at the heart of the mission, so read it as a document first and note what it claims about the banks and the interlocks. The first flag is not in the text you can see. Look at what the page is made of, not only how it displays. The odd high port is a second service, and the version scan will not call it OpenSSH. If you have read the crew's job card from the OptiGrid Tool Case, it names that port, so you can check it directly; the full sweep finds it either way.
 
 **Learn it:** ==action: Compare the two scans== (the quick scan and the full one) and note which ports only the full scan found.
 
@@ -135,7 +132,7 @@ nmap -p- <jump-server-address>
 nmap -sV -p <open-ports> <jump-server-address>
 ```
 
-3. \==action: Open the web service== in a browser on Kali, or fetch it with `curl http://<jump-server-address>/`. \==action: Read the status page== (the falsified rack feed), then copy the flag printed at the end of the status text.
+3. \==action: Open the web service== in a browser on Kali, or fetch it with `curl http://<jump-server-address>/`. \==action: Read the status page== (the falsified rack feed), then \==action: view the page source== (in the browser, or in what `curl` returns) and copy the flag from the comment in it. It is not in the visible status text.
 4. \==action: Keep the second service's port and version== for stage 4.
 
 </details>
