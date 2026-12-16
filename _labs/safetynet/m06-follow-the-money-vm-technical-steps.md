@@ -307,7 +307,7 @@ John cracks every hash in the file you give it, not only the first one it finds.
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Sign in as the operator account over SSH==, using its password.
+1. \==action: Sign in as the operator account over SSH==, using its password. You recover that password in the same pass as the other weak passwords.
 2. \==action: Run `sudo -l`== and read the rule for your account.
 3. \==action: List the vault account's cold storage folder: `sudo -u <vault account> ls -l /home/<vault account>/cold_storage`==. Get the vault account's name from `/etc/passwd`.
 4. \==action: Read the files in that folder with `sudo -u <vault account> cat`==. The flag is in the file named for full access. Submit it at the drop-site terminal.

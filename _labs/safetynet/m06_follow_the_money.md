@@ -337,7 +337,7 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 
 **Where:** the server room, north off the trading floor. **Goal:** reach the HashChain Backend Server Terminal and the SAFETYNET Financial Intelligence Drop.
 
-> Hint: The room holds the terminal onto the exchange's backend and a drop-site where your results are submitted. Two documents you will need later are paid out by that work.
+> Hint: The room holds the terminal onto the exchange's backend and a drop-site where your results are submitted. Three documents you will need later are paid out by that work, one for each of the second, third and fourth flags.
 
 <details markdown="1">
 <summary>Steps</summary>
@@ -426,7 +426,7 @@ Take **The Architect's Fund Allocation** and read it. It lists what each cell wa
 
 Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Lift and Stairs".
 
-The clock starts here. Once you have found the fund and hold the wallet keys from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
+The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
 </details>
 
@@ -561,7 +561,7 @@ Dani Okonkwo, on the trading floor, flagged the ENTROPY wallets in the **Daily T
 <details markdown="1">
 <summary>Cold Storage Procedure and the HashChain Exchange Brochure</summary>
 
-The **Cold Storage Recovery Keys** note is in the server room, alongside the drop-site items. It names the vault its recovery material comes from and warns that whoever holds it can move a cold wallet's coins. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
+The **Cold Storage Procedure** note is in the server room, alongside the drop-site items. It names the vault account that holds the slot index and release authorisations (the signing keys stay off that host) and warns that whoever holds them can order a cold wallet's coins released. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
 
 </details>
 
@@ -645,7 +645,7 @@ Work through these after you finish. Use your own run: the server work was gener
 
 > Question: Walk through the stages of the server work. For each, say what you did, what made it possible, and what a defender could have changed to stop you.
 
-> Question: Several accounts on the backend shared a password, and one account held the recovery keys for every cold wallet. For each, describe what a defender should have done.
+> Question: Several accounts on the backend shared a password, and one account held the release authorisations for every cold wallet. For each, describe what a defender should have done.
 
 > Action: Write a short remediation plan for the exchange's backend, in order of priority, with one line on why each item is where it is.
 
