@@ -480,7 +480,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed, and the leak hears about it a few minutes later. HaX texts you a warning as you go in. Do the server work and read the logs promptly, because the leak tidies up after that.
+> Warning: Walking in is not free. Entering the server room is noticed. A warning comes as you walk in, and the mole learns of the visit four minutes later, unless you have already found his locker items or knocked him out. Do the server work and read the logs promptly, because the leak tidies up after that.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -526,7 +526,7 @@ Take the stick and open it. HaX offers the decoding field guide. To get it, open
 
 The **Personnel Print Job -- Director's Investigation Request** in the Operations Floor tray lists several service numbers. The header carries the one that matters, and the margin note says what everyone uses it for. The safe is the Director's, so it wants the Director's own number, not a suspect's. A suspect's number is the common wrong answer.
 
-If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and a sealed file on each of the three suspects. The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
+If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and three sealed files, one per suspect: **Sealed Psych Evaluation -- Agent 0x47** (Nightshade, Dr Okafor's), **Sealed Vetting Query -- Agent 0x23** (Vector) and **Sealed Standards Referral -- Agent 0x88** (Phantom). The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
 
 If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. The sealed evaluation of Nightshade in the safe is Dr Okafor's; the Director points you to it before you face him, and stops mentioning it once you have it.
 
