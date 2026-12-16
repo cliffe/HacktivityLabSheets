@@ -110,7 +110,7 @@ The training network is on the same subnet as the attack box, so the attack box'
 <details markdown="1">
 <summary>Nudge</summary>
 
-Scan the subnet for hosts first. Then scan the hosts you find for services and versions. Connect to the FTP service and read the banner it gives you, even though anonymous login gets you nothing more. Read the web host's page source as well as what the page shows. The same flag appears in more than one place, so you only need to find it once.
+Scan the subnet for hosts first. Then scan the hosts you find for services and versions. Connect to the FTP service and read what it says, including what it says once you log in as the anonymous user. Read the web host's page source as well as what the page shows. The same flag appears in more than one place, so you only need to find it once.
 
 **Learn it:** ==action: Connect to a service by hand with `nc`== and read its first line before you let a tool read it for you.
 
@@ -123,7 +123,7 @@ Scan the subnet for hosts first. Then scan the hosts you find for services and v
 
 1. \==action: Find the live hosts with a ping sweep: `nmap -sn <subnet>`==, using the subnet from the first stage.
 2. \==action: Scan the hosts you found for services and versions: `nmap -sV <host>`==.
-3. \==action: Connect to the FTP service and read its banner: `nc <host> 21`, then `quit`==. Log in as `anonymous` only to see what the banner says.
+3. \==action: Connect to the FTP service: `nc <host> 21`==. Read its first line, then log in as `anonymous` and read the message the server sends back. Type `quit` when you are done.
 4. \==action: Fetch the web host's front page and read the source: `curl -i http://<host>/`==. Look for HTML comments.
 5. \==action: Copy the flag and submit it at the drop-site terminal==.
 
