@@ -49,13 +49,13 @@ There are four flags, one at each station, and each station takes one flag. The 
 1. **The monitoring foothold** goes in at the **gate terminal**, up at the forward post.
 2. **The staging schedule** goes in at the **release console** in the server hall.
 3. **The release host** goes in at the **sealed section's hatch**, at the east end of the server hall.
-4. **The core host** goes in at the **core host terminal**, after the clock is stopped.
+4. **The core host** goes in at the **core host terminal**, once you are in the core.
 
 The stations are gated by the bunker's room locks, so the order is fixed by the game, not by the network. Submit each flag at its own station: a flag put in at the wrong terminal is read as a hint, not an answer.
 
 The flag values are generated for each game, so this sheet never gives one. It says where each flag sits and how to reach it.
 
-Two of the stages hand you a **found login** inside the bunker and two make you break in. The split matters, so keep it in mind as you go. The monitoring foothold (flag 1) and both climax hosts (flags 3 and 4) are **exploitation**: a flaw lets you in, no password needed. The staging schedule (flag 2) is **credentialed**: a sign-in card you pick up in the server hall opens a separate account. On the release host a second card (the operators' duty sheet) gives you a login too, but it lands you a plain, non-admin shell that cannot read the flag, so the escape still does the real work. Root login over SSH is turned off on the release host and the core host, so there is no shortcut to root on either: the way up is the escape.
+Three of the stages make you break in and one hands you a **found login**. The split matters, so keep it in mind as you go. The monitoring foothold (flag 1) and both climax hosts (flags 3 and 4) are **exploitation**: a flaw lets you in, no password needed. The staging schedule (flag 2) is **credentialed**: a sign-in card you pick up in the server hall opens a separate account. The release host (flag 3) is a mix: a second card (the operators' duty sheet) gives you a login, but it lands you a plain, non-admin shell that cannot read the flag, so the escape still does the real work. Root login over SSH is turned off on the release host and the core host, so there is no shortcut to root on either: the way up is the escape.
 
 ## Concepts {#concepts}
 
@@ -305,7 +305,7 @@ The `relops` login signs you in as a plain operator with no admin rights, so it 
 
 ### Stage 4: Out of the Jail {#hints-vm-flag4}
 
-**Where:** the attack box's terminal, against the core host, after the clock is stopped. **Goal:** reach the service running in a chroot jail, escape onto the host, open the sealed archive in root's home with the core access code, read the flag inside, and submit it at the core host terminal.
+**Where:** the attack box's terminal, against the core host, once you are in the core. **Goal:** reach the service running in a chroot jail, escape onto the host, open the sealed archive in root's home with the core access code, read the flag inside, and submit it at the core host terminal.
 
 > Hint: The core service runs in an older confined area, a chroot jail. It is weaker than a container. Reach the service, see that the filesystem around you is thin, and break out to the real root.
 
