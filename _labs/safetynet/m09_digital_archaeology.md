@@ -139,7 +139,7 @@ A lock is only as strong as the way its secret is kept. Several in this building
 | Plan cabinet | A fingerprint | The director's print, lifted and matched |
 | Director's floor safe | A PIN | Six digits |
 | Salvage cage keypad | A password | Text, decoded from a coded line and a key |
-| Harwick & Lowe dead-files box (optional) | A password | A file number, from the ledger you pull for the second flag |
+| Harwick & Lowe dead-files box (optional) | A password | A file number, from HaX's read of the ledger you pull for the second flag |
 
 The safe is the clearest lesson. The policy says choose your own code, so the director chose a date that means something to her, and that date is printed on her own lease and rent paperwork in the same room. A PIN that is also written somewhere public is not a secret. A better policy would not let a person pick a date, and would not keep the paperwork that gives it away in the same room as the safe.
 
@@ -580,7 +580,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>The Harwick &amp; Lowe dead-files box</summary>
 
-In the open stacks, a sealed box of dead files has a password lock. The file number it wants comes from the ledger you pull for the second flag. Inside is a placement record from a search firm that no longer exists. It names two people, which bears on the recruiter's offer.
+In the open stacks, a sealed box of dead files has a password lock. The file number it wants comes from HaX's read of the ledger you pull for the second flag. Inside is a placement record from a search firm that no longer exists. It names two people, which bears on the recruiter's offer.
 
 </details>
 
