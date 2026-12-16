@@ -36,8 +36,8 @@ The research server holds the evidence for the case. The **Bludit CMS Server Ter
 
 1. **Recon flag.** Find the portal, read the handover note it leaves in plain view, and submit the flag from that note. The note does not hold the admin login; it points to where that login is kept.
 2. **Foothold flag.** Use the admin login to get a shell through the portal's image upload, and read the file the web service keeps.
-3. **Staging flag.** Switch to the Linux account that shares the portal admin's name and password (from the lockbox card), and read the staging manifest in its home directory.
-4. **Root flag.** Find what the manager account may run as root, use that to get a root shell, and read the Architect's authorisation in `/root`.
+3. **Staging flag.** Log in to the Linux account that shares the portal admin's name and password (from the lockbox card), and read the staging manifest in its home directory.
+4. **Root flag.** Find what the account you are in may run as root, use that to get a root shell, and read the Architect's authorisation in `/root`.
 
 The flag values are generated for each game, so this sheet never gives one. It says where each flag appears and how to reach it.
 
@@ -78,7 +78,7 @@ Every Linux account has a home directory, and file permissions decide who can re
 -rw------- 1 alice alice 2048 Oct 18 09:12 manifest.txt
 ```
 
-Read it this way: the owner, `alice`, can read and write the file, and no one else can read it at all. A web service runs as its own account, so it is locked out. `su - alice` switches to that account if you know its password.
+Read it this way: the owner, `alice`, can read and write the file, and no one else can read it at all. A web service runs as its own account, so it is locked out. A login as `alice` reaches that account if you know its password.
 
 Passwords get reused. A password that opens a web admin page is sometimes also the Linux password for the same person. Trying it on the account is a fair step, and a quick one.
 
@@ -193,14 +193,14 @@ Check the admin login by hand in a browser on the attack box before you use it i
 
 ### Stage 3: The Staging Flag {#hints-vm-manifest}
 
-**Where:** the attack box's terminal, on the portal's server. **Goal:** switch to the manager's Linux account and read the staging manifest in its home directory.
+**Where:** the attack box's terminal, on the portal's server. **Goal:** log in to the manager's Linux account and read the staging manifest in its home directory.
 
 > Hint: The web service's account is not the one that holds the file. Which account name does the lockbox card give you, and what does a Linux account need in order to log in to it?
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The username on the lockbox card is also a Linux account on the server. The password may be the same for both logins. Try the switch, then read the permission string on the home directory before you open anything inside it.
+The username on the lockbox card is also a Linux account on the server. The password may be the same for both logins. The server also accepts remote logins, so you can reach the account from the attack box without going through the shell you have. Try it, then read the permission string on the home directory before you open anything inside it.
 
 **Learn it:** ==action: Read the permission string from `ls -l` before you try to open a file in a home directory==. The owner's letters tell you who can get in.
 
@@ -209,16 +209,16 @@ The username on the lockbox card is also a Linux account on the server. The pass
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Switch to the account named on the lockbox card with `su - <username>`==, and enter the password from the same card when asked, since the manager reused it.
+1. \==action: Open a new terminal on the attack box and log in to the account named on the lockbox card with `ssh <username>@<portal's address>`==, and enter the password from the same card when asked, since the manager reused it.
 2. \==action: List the home directory with `ls -la`==, then read the manifest it holds. The flag is in the manifest. Submit it at the SAFETYNET Drop-Site Terminal.
 
 </details>
 
-> Warning: The `su` command needs a proper terminal to ask for the password. If it fails straight away, go back and make the shell a proper terminal, as in Stage 2.
+> Warning: Switching accounts with `su` from the exploit shell is not the route here, because it can fail even with a proper terminal. Log in from the attack box instead.
 
 ### Stage 4: The Root Flag {#hints-vm-root}
 
-**Where:** the attack box's terminal, on the portal's server as the manager's account. **Goal:** find what the manager may run as root, use it to get a root shell, and read the Architect's authorisation in `/root`.
+**Where:** the attack box's terminal, on the portal's server, in the account you are in. **Goal:** find what that account may run as root, use it to get a root shell, and read the Architect's authorisation in `/root`.
 
 > Hint: Ask the system which commands this account may run as root. Then ask which of them can start a shell of their own.
 
@@ -234,7 +234,7 @@ The username on the lockbox card is also a Linux account on the server. The pass
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Run `sudo -l`==. If it asks for a password, enter the manager's password from the lockbox card, the same one you used in Stage 3.
+1. \==action: Run `sudo -l`==
 2. \==action: Note the file the permitted `less` rule names==.
 3. \==action: Run `sudo less <that file>`, then, inside `less`, type `!/bin/sh` and press Enter==. The escape only works inside an open `less`.
 4. \==action: Check you are root with `id`, list `/root` with `ls -la`, and read the Architect's authorisation file there==. Its contents are one block of Base64, so decode them with `base64 -d <file>` to reveal the authorisation and the flag at its end. Submit the flag at the SAFETYNET Drop-Site Terminal.
@@ -265,7 +265,7 @@ The username on the lockbox card is also a Linux account on the server. The pass
 | --- | --- |
 | The login is refused, or the portal sends you back to its login page | A typo in the username or password, or a trailing space copied from the card |
 | The exploit module stops with a missing option | `BLUDITUSER` or `BLUDITPASS` is blank. Both are required, not just `RHOSTS` |
-| `su` fails straight away, or the shell shows no prompt for a password | No proper terminal is attached. Make the shell a proper terminal first |
+| The remote login is refused | A typo in the username or password, or a trailing space copied from the card |
 | `sudo -l` lists fewer rules than you expected | You are in a different account from the one you think. Run `id` to check |
 | `less` opens the file and gives you no shell | You have not typed `!` followed by a shell command inside `less` |
 | `Permission denied` on the manifest or on `/root` | The file belongs to another account. Check its permission string with `ls -l` first |
