@@ -8,7 +8,7 @@ overview: |
 
   Then you swap seats. You cover the payments inbox before the afternoon payment run and sort seven messages, some real and some built to trick you. Each answer is explained as you go.
 
-  This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work. It is written to be the pattern for the other Cyber Aware episodes.
+  This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "invoice-fraud", "payment-fraud", "business-email-compromise", "phishing", "social-engineering", "security-awareness", "finance", "break-escape", "game-based-learning"]
 categories: ["cyber_aware"]
 type: ["game-based-learning", "lab-sheet"]
@@ -34,7 +34,7 @@ By the end of this episode you should be able to:
 2. If you get stuck, open **Stuck? Hints, Stage by Stage** and find your stage. Each stage has a hint you can read straight away, then collapsed sections: one or more **Nudge** sections, and **Steps** last. Open one at a time and go back to the game after each.
 3. Read **What You Did** when you have finished. It ties each sign you met to advice for your own workplace.
 
-Nothing here tells you which message in the inbox is a fraud, which message is a fraud, or what the debrief says. The game explains all of that as you play. The **Steps** in a stage only describe how to check, and what to do once the check has told you something.
+Nothing here tells you which message in the inbox is a fraud or what the debrief says. The game explains all of that as you play. The **Steps** in a stage only describe how to check, and what to do once the check has told you something.
 
 > Note: Brightwell Foods is a fictional company and everything in the episode is practice. The sign-in pages, email addresses and payments are made up, and the course never asks for anything real.
 
@@ -51,7 +51,7 @@ You are on a training day at Brightwell Foods. Adaeze Okafor, the finance manage
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching Brightwell and writing one email | Full episode | Every stage below |
-| A brief about covering the payments inbox, with seven messages waiting | Spot-it version | Stage 1 (a short brief), then stages 5 and 6 |
+| A brief about covering the payments inbox, with seven messages waiting | Spot-it version | Stages 5 and 6 (the kiosk shows a short brief first) |
 
 ### How to Play {#how-to-play}
 
@@ -76,7 +76,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 ### Stage 1: The kiosk {#hints-kiosk}
 
-**Where:** the training room, at the kiosk. **What it wants:** you to open it and read the brief.
+**Where:** the training room, at the kiosk (full episode). **What it wants:** you to open it and read the brief.
 
 > Hint: The kiosk is the screen against the wall. Walk up to it and press E, or click it.
 
@@ -143,7 +143,7 @@ If you close the research browser while something useful is still on screen and 
 
 The builder gives you a sender, a greeting, a subject, a reason for writing and a request. Each part is a choice. A red-flag meter lists the red flags your email would raise as you build it, and the game's own hints say the same sort of thing: use someone she already trusts, tie it to something she is already expecting, and do not send it from your own address.
 
-**Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for nothing much. Ask yourself which an attacker needs, and why a request tied to a real, open invoice is harder to wave away than a general one. Notice too how a calm reason and an urgent one change the meter: the urgency lesson works both ways, because a calm request can still be a fraud.
+**Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for nothing much. Ask yourself which an attacker needs, and why a request tied to a real, open invoice is harder to wave away than a general one. Notice too that a calm request can still be a fraud: the urgency lesson works both ways.
 
 </details>
 
@@ -184,7 +184,7 @@ Each highlighted line is one of your choices from the last stage. Notice which o
 
 ### Stage 5: Sort the payments inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here). **What it wants:** for each of seven messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of seven messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer.
 
 > Hint: Before you read the message, read who it says it is from and what it wants you to do. Then ask whether anything about the sender, the request or the way it is asked is different from usual.
 
@@ -220,12 +220,12 @@ For each message:
 2. \==action: Decide whether it asks you to change bank details, pay in a hurry, keep quiet or skip a step, or to use an address or number other than the one you hold==.
 3. \==action: If it does, do not reply and do not use any number in it. Choose **Verify** and imagine ringing the contact on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed.
+5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
 6. \==action: Tick what you noticed, then read the explanation==.
 
 </details>
 
-> Warning: A message can pass every technical check and still be a fraud. Do not assume "it looks like it came from the real company" means it did.
+> Warning: Looking like it came from the real company does not prove it did. Check the request, not just the look.
 
 ### Stage 6: Debrief, and a possible step into the office {#hints-debrief}
 
@@ -252,8 +252,6 @@ In the spot-it version there is no step into the office. Gwen Pritchard, the ser
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
-
-> Tip: The last screen sets you one small task for your own workplace: find out who is allowed to approve a change to a supplier's bank details, and how. Do it this week.
 
 ## What the Game Is Telling You {#signs}
 
