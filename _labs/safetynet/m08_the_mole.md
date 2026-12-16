@@ -45,13 +45,14 @@ By the end of this mission you should be able to:
 - tell ROT13 and Base64 apart on sight and undo them when one is wrapped in the other
 - weigh up accusation, evidence and the fate of a colleague you trained beside
 
-The game teaches by doing. This sheet gets you unstuck and keeps the explanations short.
+The game teaches by doing. The questions are in this sheet, after the game.
 
 ## How to Use This Sheet {#how-to-use}
 
 1. Read **Getting Started**, and do the short CyberChef warm-up when you reach the Crypto Lab.
-2. Play. **The Route at a Glance** lists the stages in the order most players meet them.
+2. Play. **The Route at a Glance** lists the stages in the order most players meet them. Skim **Concepts** as you reach each new idea, or come back to it afterwards.
 3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger nudge and the exact steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+4. After the game, work through **After the Game: Questions and Exercises**.
 
 The work on the repository server in the server room is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/), so you can play the rest of the mission without it.
 
@@ -117,7 +118,47 @@ Do this once you are at the **CyberChef Workstation** in the Crypto Lab. It uses
 
 You have just seen the two schemes the Crypto Lab deals in, and what it looks like when one is wrapped in the other. The next section explains how each works.
 
-## Locks in the Building {#locks}
+## Concepts {#concepts}
+
+You do not need to read all of this before you play. Use it when you reach each idea, and again when you answer the questions afterwards.
+
+### The Insider and the Door Audit {#audit}
+
+An outsider has to break in. An insider walks in with a badge. They already have the access, so a good insider leaves no break-in to find. Someone who acts out of belief rather than for money leaves no payment trail either. What is left is timing: who could have done it, and who was in the right place at the right minute.
+
+A **door audit** is the log a badge system keeps. Each row says a door, a time, IN or OUT, and a badge. It tells you who passed through a door, not what they did on the other side, and not whose account was used on a computer there. It is a shortlist, not a verdict.
+
+To read one against a minute, work through the rows in time order and keep a list of who is inside:
+
+1. \==action: Find the minute== you care about (here, the moment a file was opened).
+2. \==action: Walk the rows from the top==. An IN row adds the person to the list. An OUT row removes them.
+3. \==action: Stop at the minute== and read the list.
+
+Here is a made-up example. A file was opened at 14:20. The door log for the studio's only entrance reads:
+
+```
+09:05  IN   0x51
+09:40  OUT  0x51
+13:48  IN   0x2A
+14:02  IN   0x37
+14:14  OUT  0x37
+15:02  OUT  0x2A
+```
+
+Walking the rows, 0x51 came and went in the morning. 0x2A went in at 13:48 and was still inside at 14:20. 0x37 went in at 14:02 but left at 14:14, six minutes before the file opened. Only 0x2A was inside at the minute. The tempting wrong answer is 0x37, the latest IN before the minute, which is why you read the OUT rows too.
+
+| What you see | What it probably means | What to try |
+| --- | --- | --- |
+| An IN row and no OUT row before the minute | The person was inside at the minute | Put them on the shortlist |
+| An IN row and an OUT row, both before the minute | They were in the building but gone by then | Note the gap between OUT and the minute |
+| A row from a different system (a travel desk, a rota) | An alibi somewhere else | Ask where the row came from |
+| A page someone else printed | You are trusting their query and their window | Ask the people named on it to confirm their own rows |
+
+A printout is only as good as the person who ran the query. If someone on the page is wrong about their own row, they will say so, and a row they confirm is worth more than a page you cannot check.
+
+> Question: In the example, 0x2A says "that OUT row is wrong, I left at 13:55." What would you do before you trusted the log, and what else could you check it against?
+
+### Weak Codes and Written-Down Secrets {#codes}
 
 A lock is only as strong as the way its secret is looked after. This building is at Level Red and still leaves several where anyone can read them. This table gives the shape of each answer, never its value.
 
@@ -130,7 +171,29 @@ A lock is only as strong as the way its secret is looked after. This building is
 | Staff lockers | A key | Picked, or handed over by their owners |
 | Server Room door | An RFID card | A cloned keycard, or the printed badge |
 
-## Encoding Is Not Security {#encoding}
+The common failures are the ones the game shows you. A secret is copied onto a sticky note so facilities can find it. A policy says to choose your own safe code, and everyone chooses their own service number. A printout carries a requester's number in its header. Each is a small convenience that undoes the lock.
+
+> Question: A policy tells staff to choose their own safe code, and in this building everyone chooses their own service number. Why does that policy end up there, and what would a better policy ask for?
+
+### RFID Cloning: Custom Keys {#rfid}
+
+A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
+
+In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes about half a minute. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
+
+When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
+
+> Question: A cloned card works because the reader trusts the card. What would the reader need to check besides the card for a clone to fail, and what would that cost the people who work in the building?
+
+### Keys, Picks and Lockers {#lockers}
+
+A locker with a key lock can be opened three ways: with its key, with the pick kit, or by getting the person who holds the key to give it to you. A pin tumbler lock holds its pins in place with a spring; the key lifts each pin to the same height so the lock can turn. The pick kit works one pin at a time under light tension: too much force and the pins stop moving, too little and they drop back.
+
+Picking takes time and takes place in the open. Whoever is in the room can watch you do it. Asking the owner for the key is slower to arrange and quieter to use.
+
+The game offers no lockpicking field guide in this mission. If you want the technique, the published guide is in **Further Reading**.
+
+### Encoding Is Not Security {#encoding}
 
 Two schemes turn up in this mission. Neither has a key, so neither protects anything. They only change the alphabet the data is written in.
 
@@ -160,6 +223,8 @@ then ROT13        ET9ipvOznKWmqN==
 ```
 
 Running From Base64 straight away on `ET9ipvOznKWmqN==` gives bytes that are not text. That failure is your clue that the outer layer is something else.
+
+> Question: You run ROT13 on a block and the output is still a block of letters and digits with no spaces. What should you try next, and what tells you it worked?
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -323,16 +388,7 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 
 > Hint: The Director will not take a name on instinct. He wants a door, a clock, and a person who has confirmed their own row. Which of the three have you not got yet?
 
-<details markdown="1">
-<summary>Concept: reading a door audit</summary>
-
-A **door audit** is the log a badge system keeps: a door, a time, IN or OUT, and a badge. It shows who passed a door, not what they did behind it, and not whose account was used on a computer there. It is a shortlist, not a verdict.
-
-To read one against a minute, walk the rows in time order and keep a list of who is inside. An IN row adds a person, an OUT row removes them. Stop at the minute and read the list. The tempting wrong answer is the latest IN before the minute, which is why you read the OUT rows too.
-
-A printout is only as good as whoever ran the query. A row its owner confirms is worth more than a page you cannot check.
-
-</details>
+> Tip: If you are unsure how to read a door log against a minute, see **The Insider and the Door Audit** in Concepts.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -349,7 +405,7 @@ The right name does not close it yet. He asks when the plan was opened. Give him
 
 If you walk out before the minute question, **[About when the plan was opened, sir.]** brings it back.
 
-**Learn it:** ==action: Do the walk from the concept box by hand== on the real audit. List who is inside at the minute the plan was opened, then say, for the other person who went through the door, which row proves they had gone.
+**Learn it:** ==action: Do the walk from the Concepts section by hand== on the real audit. List who is inside at the minute the plan was opened, then say, for the other person who went through the door, which row proves they had gone.
 
 </details>
 
@@ -625,6 +681,62 @@ They react if trouble starts on the floor and go quiet. If you knock either out,
 Agent HaX is in the Break Room as well as on your phone. She talks differently when she is not on the wire. It is an optional conversation, and it shifts how the ending lands.
 
 </details>
+
+## After the Game: Questions and Exercises {#after-the-game}
+
+Work through these after you finish. Use your own run: your choices and your ending may differ from a classmate's.
+
+### 1. The Insider and the Evidence {#q-insider}
+
+> Question: You named the leak from a door audit and a clock, not from a confession or a login. Explain, in your own words, why the door log narrowed the field but a court would still want a second source. What was the second source in your run?
+
+> Question: The Director asked you to take the audit to the people on it before he would hear a name. What does that step protect against, and what could go wrong if the person confirming their row has something to hide?
+
+> Question: Someone else ran the query and printed the audit, and their own row was on it. Why does that make a printout both more useful and more suspect? What did you do about it?
+
+> Action: Write a six-row door log for an imaginary office and a minute at which something happened. Include one person who came in before the minute and left before it, and one who was inside throughout. Swap with a classmate and write down who was inside at the minute and which rows told you.
+
+### 2. Physical Access and Authentication {#q-access}
+
+> Question: The Director's card had custom keys and was still cloned in half a minute while he looked out of a window. What would actually have protected it, and what does that say about relying on the card alone?
+
+> Question: The Archives password, the badge printer PIN and the Director's safe code were all easier to find than they should have been. For each, say what went wrong and what the smallest fix would be.
+
+> Question: The Off-Duty Agent could see all three lockers, and being caught picking one cost you. What does that say about a quiet bypass compared with a noisy one?
+
+> Action: Write a half-page access-control review for the Citadel, covering card technology, visitor badges, shared secrets and one control that would catch a cloned card being used. Map each point to something you did in the game.
+
+### 3. Encoding Versus Encryption {#q-encoding}
+
+> Question: The mail on the stick was wrapped in two encodings, neither of which needed a key. Explain, to a non-technical colleague, the difference between hiding data and protecting it.
+
+> Question: How did you know the stick's text was layered, and how did you work out which layer to undo first?
+
+> Action: Take a sentence of your own. Base64 it, then ROT13 the result. Swap with a classmate and race to recover each other's sentence. Note which clue told you the order to undo them in.
+
+### 4. The Server and the Evidence {#q-server}
+
+These questions are about the work you did in the server room. The steps are in the companion sheet; the questions here do not need them.
+
+> Question: You pulled evidence from a server that could only be reached from inside a badged room. Why does an "internal only" system still need maintenance and care when the threat is an insider?
+
+> Question: The server's logs tied an account to a terminal and a time, and the door audit tied a person to a room and a time. Why did the case need both, and what could each not prove on its own?
+
+> Question: Walk through the pieces of server evidence you submitted at the Evidence Relay Terminal. For each, say what it told you and what a defender could have changed to stop it being available.
+
+> Action: Write a one-page insider-threat control plan for a small organisation, covering monitoring, access, secret handling and how a suspect is investigated without tipping them off. Map each point to something you saw in the Citadel.
+
+### 5. People, Evidence and Choices {#q-choices}
+
+> Question: Did you accuse anyone aloud before you had the evidence? What did it cost, and would you do it differently on a second run?
+
+> Question: The Director sealed a warning about the leak a year ago and told himself it was prudence. What did you tell him in the debrief, and what did you know when you decided?
+
+> Question: You chose what happened to the leak. What did you weigh, and what did you not know that you would have wanted to?
+
+> Question: The Director sealed, deferred or held a file on each of the three suspects. What does that pattern say about how a leak can hide inside an organisation that is good at security?
+
+> Action: Write a short debrief of your own run, as if to Agent HaX. State the ending you reached, who was protected or harmed, what evidence you secured and what you left behind, and one thing you would do differently in a real investigation.
 
 ## What You Did {#what-you-did}
 
