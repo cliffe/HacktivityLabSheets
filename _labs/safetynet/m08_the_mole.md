@@ -2,13 +2,13 @@
 title: "The Mole (Break Escape Mission 8)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "Play a browser-based internal investigation to learn how an insider is found: read a door audit against a timestamp, test a printout by asking the people on it, clone a keycard, pick up the codes a building leaves lying around, decode ROT13 and Base64 in CyberChef, and decide what happens to a colleague who sold you out."
+description: "A walkthrough for the browser-based internal investigation: work the Leak Inquiry case board from a door audit and a clock, test a printout by asking the people on it, clone a keycard, pick up the codes a building leaves lying around, decode ROT13 and Base64 in CyberChef, and decide what happens to a colleague who sold you out."
 overview: |
   Most of the attacks in this series come from outside. This one does not. Four ENTROPY operations went live inside the same minute, two SAFETYNET agents are dead, and an intercept shows that ENTROPY had the deployment order before it was written. Somebody inside the Citadel, SAFETYNET's own headquarters, passed it on. The Director hands you three names and tells you to find the one that is guilty, quietly, before they vanish.
 
   You play Agent 0x00, back in the building you left nine days ago. You interview three colleagues who have worked beside you for years, collect the paper trail the building keeps without meaning to (a door audit, a leak timeline, three staff lockers, a printout with more service numbers on it than anyone intended), and work out who was in the room at the minute the plan was opened. You clone a keycard off the Director's lanyard, open a safe with a number nobody should have used, and decode a USB stick in the Crypto Lab. The mission ends with a confrontation and a decision about someone you trusted.
 
-  This sheet gets you started, explains the ideas behind each lock and each piece of evidence with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to the exact steps. The work on the repository server in the server room has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
+  This is a walkthrough. It gets you started, gives the route at a glance, and has stage-by-stage hints for when you are stuck, from a visible hint to a collapsed nudge to the exact steps. The work on the repository server in the server room has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
 tags: ["insider-threat", "door-audit", "log-analysis", "rfid", "cloning", "lockpicking", "fingerprints", "base64", "rot13", "cyberchef", "encoding", "social-engineering", "break-escape"]
 categories: ["safetynet"]
 redirect_from:
@@ -36,33 +36,46 @@ cybok:
 
 ## Purpose {#purpose}
 
-By the end of this lab you should be able to:
+By the end of this mission you should be able to:
 
 - explain why a trusted insider with legitimate access is harder to find than an outsider, and what kind of evidence does find them
-- read a door audit against a timestamp and say who was inside at that minute, and why a door log shows who was in a room but not whose account was used
-- test a printout by asking the people named on it to confirm their own rows, and say why that beats trusting the page
-- describe how a keycard with custom keys is cloned, and how a PIN, a password and a safe code written down or reused undo a good policy
-- tell ROT13 and Base64 apart on sight, decode each by hand and in CyberChef, undo them when one is wrapped in the other, and say why neither is a form of security
+- read a door audit against a clock and say who was inside at that minute, and why a door log shows who was in a room but not whose account was used
+- test a printout by asking the people named on it to confirm their own rows
+- describe how a keycard with custom keys is cloned, and how a PIN, a password and a safe code that are written down or reused undo a good policy
+- tell ROT13 and Base64 apart on sight and undo them when one is wrapped in the other
 - weigh up accusation, evidence and the fate of a colleague you trained beside
 
-The game teaches by doing. The questions are in this sheet, after the game.
+The game teaches by doing. This sheet gets you unstuck and keeps the explanations short.
 
 ## How to Use This Sheet {#how-to-use}
 
-1. Read **Getting Started** and do the short CyberChef warm-up. It takes a few minutes and saves you time later.
-2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more.
+1. Read **Getting Started**, and do the short CyberChef warm-up when you reach the Crypto Lab.
+2. Play. **The Route at a Glance** lists the stages in the order most players meet them.
 3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger nudge and the exact steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
-4. After the game, work through **After the Game: Questions and Exercises**.
 
 The work on the repository server in the server room is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/), so you can play the rest of the mission without it.
 
 > Note: The codes and passwords in the building are the same every game, but you still work them out from clues in the building. This sheet says where each clue is and what shape the answer takes, never what it reads. The evidence you pull from the server is generated for your game, and the companion sheet covers how to get it.
 
+## The Route at a Glance {#route}
+
+1. **Brief.** Take the briefing from Director Netherton. He hands you the **Leak Inquiry file**, a case board with one question on it.
+2. **Interviews.** Talk to Vector, Phantom and Nightshade.
+3. **Break Room.** Read the Post-It and the Leak Timeline.
+4. **Archives.** Read the Badge Audit Printout. It fills the case board's door clues.
+5. **Confirm rows.** Vector and Nightshade each confirm their own row on the printout.
+6. **Name the leak.** Give the Director a name on the evidence, or ring HaX if he is out of action.
+7. **Server Room.** Get in with a cloned Director keycard or the printed badge. The server work is in the companion sheet.
+8. **Safe and suite.** Open the Director's safe and the Interrogation Suite.
+9. **Confrontation and debrief.** Face the leak, choose their fate, then report to the Director.
+
+Lockers and the USB stick are optional but they feed the confrontation. Doing it in a different order is fine.
+
 ## Getting Started {#getting-started}
 
 You are Agent 0x00, a SAFETYNET field agent. Nine days ago you were sent to Portland, the one site where a person on the ground could change the outcome. ENTROPY already had your name. Director Netherton has pulled you back to the Citadel, where security is at Level Red and every badge reader blinks red, and given you three suspects: Agent 0x23 "Vector", Agent 0x88 "Phantom" and Agent 0x47 "Nightshade". Agent HaX, your handler, has known all three for years and is on your phone. ATHENA, the building's AI, logs everything.
 
-You do not need any prior knowledge before you start. The first encoding is taught in the warm-up below, and the door audit is explained in **Concepts**.
+You do not need any prior knowledge before you start. The first encoding is taught in the warm-up below, and the door audit is explained in a short box in the naming stage.
 
 1. \==action: Start the Break Escape mission **The Mole**==.
 2. \==action: Listen to ATHENA's welcome in the main lobby==.
@@ -77,7 +90,7 @@ The mission takes about 70 minutes. Your progress, evidence and unlocked rooms a
 
 You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents you pick up open as readable pages you can reopen at any time.
 
-Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**. There is no PIN cracker this time.
+Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**. There is no PIN cracker this time. The Director adds the **Leak Inquiry file** to your inventory during the briefing (see the naming stage).
 
 The building has nine rooms. The main lobby is the hub: the Director's office is north, the Operations Floor is east, and the Cryptography Lab (the Crypto Lab) is west. From the Operations Floor, Intelligence Analysis is north, the Server Room is east and the Security Archives are south. From the Crypto Lab, the Break Room is west and the Interrogation Suite is south.
 
@@ -90,7 +103,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Tip: The locks in this building want exact values. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
 
-> Warning: The Director wants this done quietly. Accusing someone out loud, being seen picking a locker, or knocking out a bystander (including the night-duty officers on the Operations Floor) gets round the floor, and the person you are hunting hears it. Several choices in the game carry this cost, and the stages below say where. None of them locks you out of finishing the mission.
+> Warning: The Director wants this done quietly. Accusing someone out loud, being seen picking a locker, knocking out a bystander (including the night-duty officers on the Operations Floor), or getting a second name wrong with no server evidence in hand gets round the floor, and the person you are hunting hears it. Some of these warn you first and give you a few minutes, others act at once. After that, the leak tidies up: a USB stick is wiped and a bag is emptied. The stages below say where. None of it locks you out of finishing the mission.
 
 ### Warm-up: Your First CyberChef Recipe {#warm-up}
 
@@ -104,51 +117,9 @@ Do this once you are at the **CyberChef Workstation** in the Crypto Lab. It uses
 
 You have just seen the two schemes the Crypto Lab deals in, and what it looks like when one is wrapped in the other. The next section explains how each works.
 
-## Concepts {#concepts}
+## Locks in the Building {#locks}
 
-You do not need to read all of this before you play. Use it when you reach each idea, and again when you answer the questions afterwards.
-
-### The Insider and the Door Audit {#audit}
-
-An outsider has to break in. An insider walks in with a badge. They already have the access, so a good insider leaves no break-in to find. Someone who acts out of belief rather than for money leaves no payment trail either. What is left is timing: who could have done it, and who was in the right place at the right minute.
-
-A **door audit** is the log a badge system keeps. Each row says a door, a time, IN or OUT, and a badge. It tells you who passed through a door, not what they did on the other side, and not whose account was used on a computer there. It is a shortlist, not a verdict.
-
-To read one against a minute, work through the rows in time order and keep a list of who is inside:
-
-1. \==action: Find the minute== you care about (here, the moment a file was opened).
-2. \==action: Walk the rows from the top==. An IN row adds the person to the list. An OUT row removes them.
-3. \==action: Stop at the minute== and read the list.
-
-Here is a made-up example. A file was opened at 14:20. The door log for the studio's only entrance reads:
-
-```
-09:05  IN   0x51
-09:40  OUT  0x51
-13:48  IN   0x2A
-14:02  IN   0x37
-14:14  OUT  0x37
-15:02  OUT  0x2A
-```
-
-Walking the rows, 0x51 came and went in the morning. 0x2A went in at 13:48 and was still inside at 14:20. 0x37 went in at 14:02 but left at 14:14, six minutes before the file opened. Only 0x2A was inside at the minute. The tempting wrong answer is 0x37, the latest IN before the minute, which is why you read the OUT rows too.
-
-A table helps when you meet a row you do not expect:
-
-| What you see | What it probably means | What to try |
-| --- | --- | --- |
-| An IN row and no OUT row before the minute | The person was inside at the minute | Put them on the shortlist |
-| An IN row and an OUT row, both before the minute | They were in the building but gone by then | Note the gap between OUT and the minute |
-| A row from a different system (a travel desk, a rota) | An alibi somewhere else | Ask where the row came from |
-| A page someone else printed | You are trusting their query and their window | Ask the people named on it to confirm their own rows |
-
-A printout is only as good as the person who ran the query. If someone on the page is wrong about their own row, they will say so, and a row they confirm is worth more than a page you cannot check.
-
-> Question: In the example, 0x2A says "that OUT row is wrong, I left at 13:55." What would you do before you trusted the log, and what else could you check it against?
-
-### Weak Codes and Written-Down Secrets {#codes}
-
-A lock is only as strong as the way its secret is looked after. This building is at Level Red and still leaves several where anyone can read them.
+A lock is only as strong as the way its secret is looked after. This building is at Level Red and still leaves several where anyone can read them. This table gives the shape of each answer, never its value.
 
 | Lock in the building | What it wants | Shape of the answer |
 | --- | --- | --- |
@@ -157,31 +128,9 @@ A lock is only as strong as the way its secret is looked after. This building is
 | Director's Safe | A PIN | Four digits |
 | Interrogation Suite door | A PIN | Four digits. The pick kit cannot open it |
 | Staff lockers | A key | Picked, or handed over by their owners |
-| Server Room door | An RFID card | A cloned keycard |
+| Server Room door | An RFID card | A cloned keycard, or the printed badge |
 
-The common failures are the ones the game shows you. A secret is copied onto a sticky note so facilities can find it. A policy says to choose your own safe code, and everyone chooses their own service number. A printout carries a requester's number in its header. Each is a small convenience that undoes the lock.
-
-> Question: A policy tells staff to choose their own safe code, and in this building everyone chooses their own service number. Why does that policy end up there, and what would a better policy ask for?
-
-### RFID Cloning: Custom Keys {#rfid}
-
-A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
-
-In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes about half a minute. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
-
-When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
-
-> Question: A cloned card works because the reader trusts the card. What would the reader need to check besides the card for a clone to fail, and what would that cost the people who work in the building?
-
-### Keys, Picks and Lockers {#lockers}
-
-A locker with a key lock can be opened three ways: with its key, with the pick kit, or by getting the person who holds the key to give it to you. A pin tumbler lock holds its pins in place with a spring; the key lifts each pin to the same height so the lock can turn. The pick kit works one pin at a time under light tension: too much force and the pins stop moving, too little and they drop back.
-
-Picking takes time and takes place in the open. Whoever is in the room can watch you do it. Asking the owner for the key is slower to arrange and quieter to use.
-
-The game offers no lockpicking field guide in this mission. If you want the technique, the published guide is in **Further Reading**.
-
-### Encoding Is Not Security {#encoding}
+## Encoding Is Not Security {#encoding}
 
 Two schemes turn up in this mission. Neither has a key, so neither protects anything. They only change the alphabet the data is written in.
 
@@ -194,17 +143,7 @@ ROT13   A v t u g   f u v s g
 
 So `Night shift` becomes `Avtug fuvsg`. The giveaway is text that keeps normal spacing but reads as gibberish.
 
-**Base64** rewrites any data as printable text, using `A` to `Z`, `a` to `z`, `0` to `9`, `+` and `/`. It reads the bytes three at a time (24 bits), cuts them into four groups of 6 bits, and writes each group as one of 64 symbols. Its length is a multiple of four and it often ends in one or two `=` signs as padding.
-
-```
-L        a        n
-01001100 01100001 01101110
-010011 000110 000101 101110
-19     6      5      46
-T      G      F      u
-```
-
-So `Lan` becomes `TGFu`, and `Lantern` becomes `TGFudGVybg==`. One unbroken block of mixed-case letters, digits, `+` and `/` is Base64, not English.
+**Base64** rewrites any data as printable text, using `A` to `Z`, `a` to `z`, `0` to `9`, `+` and `/`. Its length is a multiple of four and it often ends in one or two `=` signs as padding. So `Lantern` becomes `TGFudGVybg==`. One unbroken block of mixed-case letters, digits, `+` and `/` is Base64, not English.
 
 | What you see | What it probably is | What to try |
 | --- | --- | --- |
@@ -221,8 +160,6 @@ then ROT13        ET9ipvOznKWmqN==
 ```
 
 Running From Base64 straight away on `ET9ipvOznKWmqN==` gives bytes that are not text. That failure is your clue that the outer layer is something else.
-
-> Question: You run ROT13 on a block and the output is still a block of letters and digits with no spaces. What should you try next, and what tells you it worked?
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -246,6 +183,8 @@ Find the stage you are on. The stages are in the order most players meet them, a
 Talk to ATHENA if you want her hints about the archives and the safe. She reads out neither. Then go north and talk to Director Magnus Netherton. The briefing counts as taken on his first line, and the investigation opens up. Ask him about each suspect and about the rules of engagement: he is clear that quiet matters, and that a hunch is not proof.
 
 His desk carries three **Suspect Dossiers**. Read them. They are short, and they say what each person's file raises.
+
+Once, during the briefing, he gives you the **Leak Inquiry file**. It is the case board for the whole investigation: one question and three clues, one per suspect. You can open it from your inventory at any time. It starts mostly empty and fills as you find evidence.
 
 </details>
 
@@ -276,7 +215,7 @@ A first conversation with each of them counts as an interview. Ask the questions
 
 Phantom keeps a private notebook in Intelligence Analysis, and the room also has a tactical board from the night of the four attacks. Both are worth reading.
 
-The Director will not hand over his keycard until you have talked to all three. If you try early, he names the ones you have not seen.
+The Director will not let you near his keycard until you have talked to all three. If you ask for access early, he names the ones you have not seen.
 
 </details>
 
@@ -290,7 +229,7 @@ The Director will not hand over his keycard until you have talked to all three. 
 
 </details>
 
-> Warning: Each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Both apologies are in the game.
+> Warning: Each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Vector and Phantom have an apology in the game. Nightshade does not.
 
 ### The Break Room: The Post-It, the Timeline and the Witness {#hints-break-room}
 
@@ -301,7 +240,7 @@ The Director will not hand over his keycard until you have talked to all three. 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The **Post-It On The Coffee Machine** carries two things facilities did not want to forget: a password and a PIN. They open the Security Archives door and the Visitor Badge Printer in the lobby. The **Leak Timeline (someone's working notes)** on the table tells you the minute the operations plan was opened. Write that minute down: the Director asks for it later.
+The **Post-It On The Coffee Machine** carries two things facilities did not want to forget: a password and a PIN. They open the Security Archives door and the Visitor Badge Printer in the lobby. The **Leak Timeline (HaX's working notes)** on the table gives you the clock: the minute the operations plan was opened. Write it down. The case board never prints that minute for you, and the Director wants it before he will hear a name.
 
 The Off-Duty Agent in the corner has a short account of the morning. Treat it as one person's memory, not a log.
 
@@ -313,10 +252,12 @@ The Off-Duty Agent in the corner has a short account of the morning. Treat it as
 <summary>Steps</summary>
 
 1. \==action: Read the Post-It On The Coffee Machine==.
-2. \==action: Read the Leak Timeline (someone's working notes)==.
+2. \==action: Read the Leak Timeline (HaX's working notes)==.
 3. \==action: Talk to the Off-Duty Agent and ask what he saw that morning==.
 
 </details>
+
+> Note: The clock has a second source. After the server room, the **Server Access Log (excerpt)** gives a terminal and a time that tell you the same minute. The Analyst's Monitor on the Operations Floor shows an unsent chat that points you back to this room for the Archives password. It gives no password itself.
 
 > Warning: The Off-Duty Agent keeps an eye on the lockers. See the locker stage before you try one.
 
@@ -329,7 +270,7 @@ The Off-Duty Agent in the corner has a short account of the morning. Treat it as
 <details markdown="1">
 <summary>Nudge</summary>
 
-Enter the password from the sticky note exactly, with its capital letters and no spaces. Inside, the **Badge Audit Printout -- Leak Window** was printed and never collected, and it slid off a desk onto the floor. Its header says whose query it was. Read it row by row. Two other documents are also here, and both are optional.
+Enter the password from the sticky note exactly, with its capital letters and no spaces. Inside, the **Badge Audit Printout -- Leak Window** was printed and never collected, and it slid off a desk onto the floor. Its header says whose query it was. Read it row by row. Reading it fills the three door clues on your **Leak Inquiry file** at once, with raw times only: the board never says which minute matters or who it points to. Two other documents are also here, and both are optional.
 
 HaX's **[Where would the door logs be?]** option tells you roughly where to look if you have not found the archives yet.
 
@@ -356,7 +297,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 
 Each owner will hand over their locker key if you ask, but only after you have put the door audit to them. Once you have read the audit, each suspect has an option that starts from it. After that, **[Your locker in the break room. I want to see inside it.]** appears. The key opens that locker quietly.
 
-The pick kit also works, but the Off-Duty Agent is watching, and being caught picking any of the three counts as an accusation: it gets round the floor.
+The pick kit also works, but the Off-Duty Agent is watching. If he sees you, he warns you, and you have a few minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
 
 The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a packed bag, a page from a recruitment document and a USB stick. The stick shows a file name and a long block of text.
 
@@ -374,44 +315,64 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 
 </details>
 
-> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway.
+> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, the next time you walk into a room the USB stick has been wiped and the holdall emptied. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
 
 ### Reading the Door Audit: Naming the Leak {#hints-naming}
 
-**Where:** the Director's office. **Goal:** read the door audit to the Director so that he can name the leak. This does not need the server.
+**Where:** the Director's office. **Goal:** give the Director a name on the evidence, then file it on the Leak Inquiry case board. This does not need the server.
 
-> Hint: The Director will not take a name. He wants a reading: a door, a clock, a person who has confirmed their own row. What have you not got yet?
+> Hint: The Director will not take a name on instinct. He wants a door, a clock, and a person who has confirmed their own row. Which of the three have you not got yet?
+
+<details markdown="1">
+<summary>Concept: reading a door audit</summary>
+
+A **door audit** is the log a badge system keeps: a door, a time, IN or OUT, and a badge. It shows who passed a door, not what they did behind it, and not whose account was used on a computer there. It is a shortlist, not a verdict.
+
+To read one against a minute, walk the rows in time order and keep a list of who is inside. An IN row adds a person, an OUT row removes them. Stop at the minute and read the list. The tempting wrong answer is the latest IN before the minute, which is why you read the OUT rows too.
+
+A printout is only as good as whoever ran the query. A row its owner confirms is worth more than a page you cannot check.
+
+</details>
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-HaX's **[What does the Director need from me?]** option checks your progress for you and tells you the first thing missing: the audit, a clock, or a confirmed row. The mission task says the same thing: get the suspects to confirm their door rows, then name the leak on evidence.
+You need three things, in any order: the **Badge Audit Printout** (the door), the minute the plan was opened (the clock, from HaX's Leak Timeline or the Server Access Log excerpt) and a confirmed row. Vector or Nightshade can confirm their own row, because both are on the lab door. Phantom is not on that door, so asking him gets you nowhere.
 
-If you go to the Director too early, he turns you away with a different line each time, and the later ones name Vector and Nightshade and say where to find them (Vector on the Operations Floor, Nightshade in the Crypto Lab). Phantom will tell you his own printout is not proof, but he is not on the lab door, so asking him gets you nowhere.
+HaX's **[What does the Director need from me?]** option checks your progress and names the first thing missing, one step at a time. If you go to the Director too early, he turns you away with a line that depends on what is missing. Without the audit he says doors keep their own records. With the audit but no clock he sends you to HaX's timeline in the break room. With both but no confirmed row he sends you to Vector on the Operations Floor and Nightshade in the Crypto Lab.
 
-When you have all three, choose **[I can name the leak, sir.]** and the Director asks four questions: when the plan was opened, which of the three was behind the lab door at that minute, why not the other man who badged through the same door, and why a second printout from Phantom agrees with it.
+When you have all three, **[About the door audit, sir.]** becomes **[I can name the leak, sir.]**. Choose it and he asks for a name, with **[Not yet, sir]** as a way out. A name you have already filed is hidden.
 
-Each question has one answer that follows the evidence. The wrong ones are the tempting readings: the nearest time, the person you already suspect, or a person's desk. **[Let me read it again.]** is free at every step, so use it and go back to the printout.
+A wrong name gets a warning that tells you what you misread, for example to read the door against the minute rather than the man. A second wrong name costs more. If you hold the server's logs, he reads the box himself and names the leak for you. If you do not, he takes the audit over and the leak is tipped off.
 
-**Learn it:** ==action: Do the walk from the **Concepts** section by hand== on the real audit. List who is inside at the minute the plan was opened, then say, for the other person who went through the door, which row proves they had gone.
+The right name does not close it yet. He asks when the plan was opened. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that Dr Okafor's evaluation of the leak is sealed in his safe, and gives you the suite code if you have not read the code card.
+
+If you walk out before the minute question, **[About when the plan was opened, sir.]** brings it back.
+
+**Learn it:** ==action: Do the walk from the concept box by hand== on the real audit. List who is inside at the minute the plan was opened, then say, for the other person who went through the door, which row proves they had gone.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read the Badge Audit Printout== and the **Leak Timeline**.
-2. \==action: Take the audit to at least one of the two people who badge through the lab door== (their options start from the door audit) and let them confirm their own row. Phantom's confirmation does not count; he is not on the lab door.
+1. \==action: Read the Badge Audit Printout== and the **Leak Timeline** (or the Server Access Log excerpt) for the clock.
+2. \==action: Take the audit to Vector or Nightshade== (their options start from the door audit) and let them confirm their own row. Phantom's confirmation does not count; he is not on the lab door.
 3. \==action: Go to the Director's office and choose **[I can name the leak, sir.]**==.
-4. \==action: Answer his four questions from the printout== and your own reading, not from memory.
+4. \==action: Choose the name== that the door and the clock support, from the printout and your own walk of the rows.
+5. \==action: Answer "When was the plan opened?"== with the clock you wrote down.
 
 </details>
 
-> Warning: Three wrong answers close the check, and the Director takes it over. Done before the server work, that gets noticed on the floor; done after, he reads it against the server evidence himself. Both are on the record. "Let me read it again" never counts as a wrong answer.
+> Warning: A second wrong name tips the leak off if you have no server evidence, and the Director takes the audit away from you. With the server's logs he reads it himself instead, and that is on the record. **[Not yet, sir]** never counts as a wrong name.
 
-If the Director is out of action, HaX hears the same reading from you instead. Open your phone and choose **[I can name the leak.]**: the phone rings her and you are on a call. She asks two questions, the minute the plan was opened and then who was still behind the lab door at that minute. A wrong answer ends the call, and choosing **[I can name the leak.]** again redials for another try, as many times as you need. **[Let me read it again.]** also ends the call without counting against you.
+If the Director is out of action (knocked out or hostile), HaX takes the reading from you by phone. Open your phone and choose **[I can name the leak.]**. It needs the audit and a clock. She asks who opened the plan and files whatever name you give as a report. A wrong name is recorded as a miss, the names stay open, and you can try another. There is no redial and no minute question. The right name closes the case board.
 
-Once he has the name, he gives you the code for the interrogation suite and points you at his safe. **[The suite code again, sir?]** repeats it.
+HaX's **[Where would the door logs be?]** option points you at the Security Archives and the break room if you are missing a source.
+
+Once the case is closed with the Director, he gives you the code for the interrogation suite if you have not already read the code card, and points you at his safe. **[The suite code again, sir?]** repeats it.
+
+> Tip: **[I have a name forming.]** at the Director's is a different thing. It records your instinct once you have talked to all three suspects, and he answers that an instinct is not evidence. It does not file anything on the case board.
 
 ### Getting Into the Server Room {#hints-server-room}
 
@@ -424,11 +385,13 @@ Once he has the name, he gives you the code for the interrogation suite and poin
 <details markdown="1">
 <summary>Nudge: the Director's card</summary>
 
-Talk to all three suspects first. Then go back to the Director and choose **[I'll need access.]**. He turns to the window and leaves his lanyard within reach. Choose **[Step up beside him and let the cloner read his card.]**. The card has custom keys, so the cloner needs to crack them before it can read it, and that takes about half a minute while you stand beside him.
+Talk to all three suspects first. Then go back to the Director. He turns to the window and leaves his lanyard within reach, and **[Step up beside him and let the cloner read his keycard.]** appears (if it does not, choose **[I'll need access.]** first). Choose it. The card has custom keys, so the cloner needs to crack them before it can read it, and that takes about half a minute while you stand beside him.
+
+Do it through that dialogue option. Opening the cloner from your inventory on its own shows "No keycards in inventory", because the clone only works on a card its holder is standing beside.
 
 HaX's **[How do I get into the server room?]** option explains the card and the attack.
 
-**To learn more:** the Concepts section on RFID covers read, crack and emulate.
+**Concept:** a keycard is a chip that answers a reader at short range. The cloner **reads** the card, **cracks** its keys if they are not defaults, then **emulates** the saved copy at a reader. A card anyone can read from an arm's length away is a key you have handed out.
 
 </details>
 
@@ -443,8 +406,8 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 <summary>Steps: the Director's card</summary>
 
 1. \==action: Talk to Vector, Phantom and Nightshade== (see the interviews stage).
-2. \==action: Talk to the Director and choose **[I'll need access.]**==.
-3. \==action: Choose **[Step up beside him and let the cloner read his card.]**==.
+2. \==action: Talk to the Director== (choose **[I'll need access.]** if the clone option is not showing).
+3. \==action: Choose **[Step up beside him and let the cloner read his keycard.]**==.
 4. \==action: In the cloner, crack the keys and run the attack, then press **Save**==.
 5. \==action: At the Server Room reader, open the cloner, choose **Director Netherton Keycard** from **Saved**, and emulate it==.
 
@@ -459,7 +422,9 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 </details>
 
-> Warning: The clone only counts once you press Save. If you close the cloner early, the Director's menu offers the clone again and you can redo it. He says plainly that whatever you carry, he did not see it.
+> Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
+
+> Warning: Walking in is not free. Entering the server room is noticed, and the leak hears about it a few minutes later. HaX texts you a warning as you go in. Do the server work and read the logs promptly, because the leak tidies up after that.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -476,7 +441,7 @@ Inside the Server Room are the **Evidence Relay Terminal**, where recovered evid
 
 Take the stick and open it. HaX offers the decoding field guide. To get it, open your phone, choose **[I need a field guide.]** then **[Decoding with CyberChef.]**. Copy the whole block into CyberChef at the Crypto Lab. Two layers are in play, so decode one, then look at what you have, then decode the other. Undo the outer layer first.
 
-**Learn it:** ==action: Run From Base64 on the block first== and see what you get. Then work out why, using the table in **Concepts**.
+**Learn it:** ==action: Run From Base64 on the block first== and see what you get. Then work out why, using the table in **Encoding Is Not Security**.
 
 </details>
 
@@ -490,7 +455,7 @@ Take the stick and open it. HaX offers the decoding field guide. To get it, open
 
 </details>
 
-> Warning: If the file reads "0 bytes. Last written: tonight.", someone wiped it after word got round that you were looking. The print on the casing is still there. The wipe is part of the cost of the earlier choices.
+> Warning: If the file reads "0 bytes. Last written: tonight.", someone wiped it after word got round that you were looking. The print on the casing is still there. The holdall in the same locker is emptied at the same time. The wipe is part of the cost of the earlier choices.
 
 ### The Director's Safe and the Interrogation Suite Code {#hints-suite-code}
 
@@ -505,7 +470,7 @@ Take the stick and open it. HaX offers the decoding field guide. To get it, open
 
 The **Personnel Print Job -- Director's Investigation Request** in the Operations Floor tray lists several service numbers. The header carries the one that matters, and the margin note says what everyone uses it for. The safe is the Director's, so it wants the Director's own number, not a suspect's. A suspect's number is the common wrong answer.
 
-The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and a sealed file on each of the three suspects. The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
+If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and a sealed file on each of the three suspects. The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
 
 If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. The sealed evaluation of Nightshade in the safe is Dr Okafor's; the Director points you to it before you face him, and stops mentioning it once you have it.
 
@@ -554,9 +519,9 @@ The final choice includes **[Not yet. There is something I want to finish first.
 
 Several decisions run through the mission and show up in the ending:
 
-- **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies. Both appear in the debrief and credits.
+- **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies (for Vector and Phantom). Both appear in the debrief and credits.
 - **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
-- **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong.
+- **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest. **[Not yet.]** leaves the choice open and starts no ending.
 - **The debrief.** The Director asks about the warning he sealed a year ago. You can say he is not the one at fault, or press him to own the gap. Neither is scored as right or wrong.
 
 </details>
@@ -585,17 +550,20 @@ Several decisions run through the mission and show up in the ending:
 | You see | It usually means |
 | --- | --- |
 | The Director says "Not yet. Talk to all three first." | You have not seen all three suspects yet; he names the ones you have not |
+| "No keycards in inventory" when you open the cloner | The clone only works from the Director's dialogue option, standing beside him |
 | "The cloner did not get a clean read." | You closed the cloner before pressing Save; choose the clone option again |
 | The Server Room reader refuses | Open the cloner at the reader, choose **Director Netherton Keycard** from **Saved**, and emulate it |
 | The Director says "Doors keep their own records. Bring me the door's." | You have not read the Badge Audit Printout yet |
 | The Director says "You've brought me a door. Bring me a clock." | You need the minute the plan was opened; read the Leak Timeline in the Break Room |
 | The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
-| The Director corrects your answer with a line like "Read the door against the minute, not the man." | One of the four answers is wrong; go back to the audit and use "Let me read it again" |
+| The Director corrects your name with a line like "Read the door against the minute, not the man." | The name is wrong; go back to the audit and the clock. A second wrong name has a cost |
+| The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline or the access log |
+| HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
 | The Visitor Badge Printer rejects the PIN | It is a four-digit facilities PIN, from the sticky note, and is not the safe's code. A correct PIN hands you the badge straight away |
 | The Director's Safe stays shut | The safe wants the Director's own service number, not a suspect's |
 | The Interrogation Suite keypad refuses and no pick option appears | It is a PIN lock; the code comes from the safe's card or from the Director |
-| The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word will get round. Use a suspect's key next time |
+| The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Use a suspect's key next time |
 | CyberChef output is gibberish after one operation | It is layered; undo the outer layer first, then decode again |
 | The stick's file reads "0 bytes. Last written: tonight." | The file was wiped after the floor heard you were looking; the print on the casing is still there |
 | The Interrogation Suite is empty and the wall reads "Awaiting evidence" | You have not yet named the leak, or the server evidence is not all in |
@@ -604,6 +572,13 @@ Several decisions run through the mission and show up in the ending:
 ## Optional Side Content {#optional}
 
 None of these is needed to finish. Each adds evidence or context.
+
+<details markdown="1">
+<summary>The Analyst's Monitor</summary>
+
+On the Operations Floor, the **Analyst's Monitor** is a decor machine. It shows an unsent facilities chat that points at the break room for the Archives password. It gives no password and opens nothing.
+
+</details>
 
 <details markdown="1">
 <summary>The fingerprint on the USB stick</summary>
@@ -651,100 +626,9 @@ Agent HaX is in the Break Room as well as on your phone. She talks differently w
 
 </details>
 
-## Try It on the Command Line (Optional) {#command-line}
+## What You Did {#what-you-did}
 
-These short exercises let you practise the decoding and the log-reading techniques with your own data, not anything from the game. Use any current Linux distribution with `base64`, `tr` and `awk` available.
-
-### Encoding and layering {#cli-encoding}
-
-\==action: Encode and decode Base64 and ROT13, then wrap one in the other==:
-
-```bash
-printf 'Lantern' | base64
-printf 'TGFudGVybg==' | base64 -d; echo
-printf 'Night shift' | tr 'A-Za-z' 'N-ZA-Mn-za-m'; echo
-printf 'Avtug fuvsg' | tr 'A-Za-z' 'N-ZA-Mn-za-m'; echo
-printf 'Door first' | base64 | tr 'A-Za-z' 'N-ZA-Mn-za-m'
-printf 'ET9ipvOznKWmqN==' | tr 'A-Za-z' 'N-ZA-Mn-za-m' | base64 -d; echo
-```
-
-> Question: In the last line, what happens if you swap the two steps and run `base64 -d` first? What does that tell you about undoing layers in the right order?
-
-### Reading a door log {#cli-audit}
-
-\==action: Write a made-up door log to a file, then ask which badges were inside at a given minute==:
-
-```bash
-cat > audit.txt <<'EOF'
-09:05 IN 0x51
-09:40 OUT 0x51
-13:48 IN 0x2A
-14:02 IN 0x37
-14:14 OUT 0x37
-15:02 OUT 0x2A
-EOF
-awk -v t=14:20 '$1<=t { if ($2=="IN") inside[$3]=$1; else delete inside[$3] } END { for (p in inside) print p, "since", inside[p] }' audit.txt
-```
-
-The `awk` line walks the rows in order, adds a badge on IN and removes it on OUT, and prints who is left at the time `t`. It reports `0x2A since 13:48`. \==action: Change `t` to `14:08`== and see who else appears. Then ==action: edit the file== so a badge has no OUT row and see what the command does.
-
-> Question: The command works because the times are written as HH:MM, so they sort correctly as text. What would break if a log used 12-hour times with am and pm?
-
-## After the Game: Questions and Exercises {#after-the-game}
-
-Work through these after you finish. Use your own run: your choices and your ending may differ from a classmate's.
-
-### 1. The Insider and the Evidence {#q-insider}
-
-> Question: You named the leak from a door audit, not from a confession or a login. Explain, in your own words, why the door log narrowed the field but a court would still want a second source. What was the second source in your run?
-
-> Question: The Director asked you to take the audit to the people on it before he would hear a name. What does that step protect against, and what could go wrong if the person confirming their row has something to hide?
-
-> Question: Phantom ran the query and printed the audit, and his own row cleared him. Why does that make the printout both more useful and more suspect? What did you do about it?
-
-> Action: Write a six-row door log for an imaginary office and a minute at which something happened. Include one person who came in before the minute and left before it, and one who was inside throughout. Swap with a classmate and write down who was inside at the minute and which rows told you.
-
-### 2. Physical Access and Authentication {#q-access}
-
-> Question: The Director's card had custom keys and was still cloned in half a minute while he looked out of a window. What would actually have protected it, and what does that say about relying on the card alone?
-
-> Question: The Archives password, the badge printer PIN and the Director's safe code were all easier to find than they should have been. For each, say what went wrong and what the smallest fix would be.
-
-> Question: The Off-Duty Agent could see all three lockers, and being caught picking one cost you. What does that say about a quiet bypass compared with a noisy one?
-
-> Action: Write a half-page access-control review for the Citadel, covering card technology, visitor badges, shared secrets and one control that would catch a cloned card being used. Map each point to something you did in the game.
-
-### 3. Encoding Versus Encryption {#q-encoding}
-
-> Question: The mail on the stick was wrapped in two encodings, neither of which needed a key. Explain, to a non-technical colleague, the difference between hiding data and protecting it.
-
-> Question: How did you know the stick's text was layered, and how did you work out which layer to undo first?
-
-> Action: Take a sentence of your own. Base64 it, then ROT13 the result. Swap with a classmate and race to recover each other's sentence. Note which clue told you the order to undo them in.
-
-### 4. The Server and the Evidence {#q-server}
-
-These questions are about the work you did in the server room. The steps are in the companion sheet; the questions here do not need them.
-
-> Question: You pulled evidence from a server that could only be reached from inside a badged room. Why does an "internal only" system still need maintenance and care when the threat is an insider?
-
-> Question: The server's logs tied an account to a terminal and a time, and the door audit tied a person to a room and a time. Why did the case need both, and what could each not prove on its own?
-
-> Question: Walk through the pieces of server evidence you submitted at the Evidence Relay Terminal. For each, say what it told you and what a defender could have changed to stop it being available.
-
-> Action: Write a one-page insider-threat control plan for a small organisation, covering monitoring, access, secret handling and how a suspect is investigated without tipping them off. Map each point to something you saw in the Citadel.
-
-### 5. People, Evidence and Choices {#q-choices}
-
-> Question: Did you accuse anyone aloud before you had the evidence? What did it cost, and would you do it differently on a second run?
-
-> Question: The Director sealed a warning about the leak a year ago and told himself it was prudence. What did you tell him in the debrief, and what did you know when you decided?
-
-> Question: You chose what happened to the leak. What did you weigh, and what did you not know that you would have wanted to?
-
-> Question: The Director sealed, deferred or held a file on each of the three suspects. What does that pattern say about how a leak can hide inside an organisation that is good at security?
-
-> Action: Write a short debrief of your own run, as if to Agent HaX. State the ending you reached, who was protected or harmed, what evidence you secured and what you left behind, and one thing you would do differently in a real investigation.
+You found an insider the way a defender does. You did not trust a login or a confession. You read a door log against a clock, asked the people on the page to confirm their own rows, and filed a name only when the door, the clock and a confirmed row agreed. Along the way you cloned a keycard that anyone could read at arm's length, found a PIN, a password and a safe code left lying around, and undid two layers of encoding that protected nothing. Then you decided what became of someone you trained beside.
 
 ## Further Reading {#further-reading}
 
