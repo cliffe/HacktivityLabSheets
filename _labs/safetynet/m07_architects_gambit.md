@@ -89,7 +89,7 @@ Use this to see where you are. The hints below follow the same order, and none o
 8. **The control room.** Dr James Mercer, a sabotage you can reverse at the Feeder Reclose Panel, and the Cascade Control System.
 9. **Bring me in.** Sweep what you want, then ask HaX to put Netherton through.
 
-Four things run on a clock: the Architect's calls to your phone, Park's cut, the window to move the team, and the cascade timer that starts once you log in as the operator. Most of them arrive as a call or a text from your phone, so keep it close.
+Four things run on a clock: the Architect's calls to your phone, Park's cut, the window to move the team, and the cascade timer that starts once you submit the operator login flag at the relay. Most of them arrive as a call or a text from your phone, so keep it close.
 
 ### How to Play {#how-to-play}
 
@@ -371,7 +371,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 
 > Note: The server work has its own sheet, so you can play the rest of the building spoiler-free and tackle the attack host yourself. Open [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/) when you want the hints for the Field Console (Kali) and the four flags you submit at the SAFETYNET Relay Terminal.
 
-> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you log in as the operator, and the console that takes the abort, and Mercer's feeders, are in that room.
+> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you submit the operator login flag at the relay, and the console that takes the abort, and Mercer's feeders, are in that room.
 
 ### Comparing the Briefs {#hints-compare}
 
@@ -390,7 +390,7 @@ A wrong guess costs nothing; HaX says it does not match and the menu comes back.
 
 When the Architect rings, he gives you two ways to answer, to move or to hold. If you let it ring for a few minutes, HaX says you missed it, and the move is still on offer from his hub as **[Those numbers were understated. I want the team moved to Trojan Horse.]**. Once the window has shut, the same question becomes **[Can I still move the team to Trojan Horse?]** and the answer is no.
 
-The window stays open for about 40 minutes from your commit, and it shuts early the moment you log in as the operator on the attack host, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
+The window stays open for about 40 minutes from your commit, and it shuts early the moment you submit the operator login flag at the relay, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
 
 **Learn it:** ==action: Make your own two-column list== of the fields in the summary and the fields in the second document. Circle every field that differs, then pick the two that would change a decision.
 
@@ -409,7 +409,7 @@ The window stays open for about 40 minutes from your commit, and it shuts early 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Elena Rodriguez knows it, and gives it if she chooses to help. The other source is a capture the relay terminal hands over once you have submitted intelligence from the attack host. The companion sheet covers that route.
+Elena Rodriguez knows it, and gives it if she chooses to help. The other source is a capture the relay terminal hands over once you have submitted the listener flag. The companion sheet covers that route.
 
 The keypad is case-sensitive and reads capitals exactly as written.
 
@@ -527,7 +527,7 @@ Read the signed casualty projection on the console in the control room, then go 
 
 ![The Cascade Control System after the sequence is aborted]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/31-cascade-console-open.png)
 
-> Hint: Mercer will talk if you let him, and he cannot help explaining himself. Once you log in on the attack host as the operator, he stops talking and starts opening breakers. The console behind him will not take an abort until the work on the attack host is done.
+> Hint: Mercer will talk if you let him, and he cannot help explaining himself. Once you submit the operator login flag at the relay, he stops talking and starts opening breakers. The console behind him will not take an abort until the work on the attack host is done.
 
 <details markdown="1">
 <summary>Nudge: Mercer's sabotage</summary>
@@ -614,7 +614,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | Netherton asks to be put through and you want longer | Choose **[Not yet. I'm still looking.]**; the debrief only starts once you choose to bring it in, or after the quiet-time fallback |
 | The operators on the operations floor are gone | They leave once you have entered the generator hall or the SCADA control room; they are optional |
 | The Cascade Control System will not open | The attack host is still running; finish the server work (see the companion sheet), then walk to the SCADA room and open it |
-| HaX says the redirect window is shut | The 40 minutes ended, or you logged in as the operator and the cascade clock started; it goes in the report as found |
+| HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
