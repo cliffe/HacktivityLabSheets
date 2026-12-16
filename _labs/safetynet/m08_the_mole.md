@@ -720,7 +720,7 @@ These questions are about the work you did in the server room. The steps are in 
 
 > Question: You pulled evidence from a server that could only be reached from inside a badged room. Why does an "internal only" system still need maintenance and care when the threat is an insider?
 
-> Question: The server's logs tied an account to a terminal and a time, and the door audit tied a person to a room and a time. Why did the case need both, and what could each not prove on its own?
+> Question: The server's logs tied an account to a terminal and how long it held the file open, and the door audit tied a person to a room and a time. Why did the case need both, and what could each not prove on its own?
 
 > Question: Walk through the pieces of server evidence you submitted at the Evidence Relay Terminal. For each, say what it told you and what a defender could have changed to stop it being available.
 

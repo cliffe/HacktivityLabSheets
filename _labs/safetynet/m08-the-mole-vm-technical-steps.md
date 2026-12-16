@@ -80,9 +80,9 @@ Worked example, in a repository where a credential was committed and later remov
 $ git log --oneline
 311ff6a remove committed credentials from planning_sync.env
 bb7f0ce add planning sync service credentials (temporary, rotate before go-live)
-3cbddc1 initial import of mission-tooling
+3cbddc1 initial commit
 $ ls
-README.md
+README.md  settings.example  sync_planning.sh
 $ git show bb7f0ce
 ...
 diff --git a/planning_sync.env b/planning_sync.env
@@ -90,7 +90,7 @@ diff --git a/planning_sync.env b/planning_sync.env
 +SYNC_PASSWORD=example-not-real
 ```
 
-The working tree holds only `README.md`, yet `git show` on the commit that added the file prints the secret line in full. The removal commit's own message is the breadcrumb that tells you which commit to look at.
+The working tree holds no `planning_sync.env`, yet `git show` on the commit that added the file prints the secret line in full. The removal commit's own message is the breadcrumb that tells you which commit to look at.
 
 ### Argument Injection {#argument-injection}
 
@@ -121,6 +121,8 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 ### Getting Onto the Attack Box {#hints-vm-attack-box}
 
 **Where:** the Field Console (Kali) terminal, in the Server Room. **Goal:** a working terminal on the attack box, and the address of the repository server.
+
+The console's login is on a post-it beside it. Read it there.
 
 > Hint: The terminal opens the attack box, not the repository server. Before you aim anything, find your own address and the lab's subnet.
 
