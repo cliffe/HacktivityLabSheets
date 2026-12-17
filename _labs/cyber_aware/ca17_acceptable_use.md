@@ -4,7 +4,7 @@ author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
 description: "A short walkthrough for the Cyber Aware episode Acceptable use, set at Tarrowby Logistics. First you sit at a shared dispatch PC as an outsider and decide what to take. Then you sit at that desk as a member of staff, work through a week of everyday 'can I?' moments, sort rule cards, and handle a short inbox. Hints are layered and never name the answer unless you open the last one."
 overview: |
-  In this episode you spend a training day at Tarrowby Logistics, a freight company. You start on the wrong side of the desk. You are an outsider at a shared dispatch PC with a free file converter in front of you and one file to take. Nothing you do leaves the game.
+  In this episode you spend a training day at Tarrowby Logistics, a freight company. You start on the wrong side of the desk. You are an outsider at a shared dispatch PC with a free file converter in front of you and something to take. Nothing you do leaves the game.
 
   Then you sit at that desk as a member of staff. You work through a week of everyday moments where you could ask "can I?", sort a pile of rule cards into bins, and handle a short inbox. Each answer comes back with its reason on screen.
 
@@ -24,7 +24,7 @@ cybok:
 
 By the end of this episode you should be able to:
 
-- explain how a stranger who gets a few minutes at a shared work PC can take things from it, using only what is already there
+- explain how a stranger who gets a few minutes at a shared work PC can take things from it
 - decide, for an everyday moment at work, whether you can just do it, whether you should ask first, or whether the answer is no, and say why
 - use your own sign-in, approved tools and approved storage, and know who to ask when the rules do not cover what you want to do
 - report a mistake or a doubtful message early, knowing that reporting when you are unsure is always fine
@@ -35,7 +35,7 @@ By the end of this episode you should be able to:
 2. If you get stuck, open **Stuck? Hints, Stage by Stage** and find your stage. Each stage has a hint you can read straight away, then collapsed sections: one or more **Nudge** sections, and **Steps** last. Open one at a time and go back to the game after each.
 3. Read **What You Did** when you have finished. It ties what you met to advice for your own workplace.
 
-Nothing here tells you which choice is right at any point, or which message in the inbox is a problem. The game explains all of that as you play. The **Steps** in a stage only describe what to do on screen and how to check.
+The hints never name the right answer for a moment, a card or a message. The game explains that as you play. The **Steps** in a stage only describe what to do on screen and how to decide.
 
 > Note: Tarrowby Logistics is a fictional company and everything in the episode is practice. The sign-in pages, accounts, files and messages are made up, and the course never asks for anything real.
 
@@ -43,11 +43,13 @@ Nothing here tells you which choice is right at any point, or which message in t
 
 You are on a training day at Tarrowby Logistics. You start in the training room, where Nilesh Solanki from the IT service desk is waiting. The kiosk in the room runs the whole episode.
 
+Here is the question to carry into the first scene: you have a few minutes at a PC, nobody is watching, so what do you take? Notice how Nilesh talks when you meet him, and how he talks again once you have finished.
+
 1. \==action: Start **Acceptable use**==, and choose an avatar if asked.
 2. \==action: Talk to Nilesh Solanki==, who says what the day is for.
 3. \==action: Go to the kiosk and open it==.
 
-This episode has one version only. There is no longer or shorter alternative to choose between.
+This episode has one version.
 
 ### How to Play {#how-to-play}
 
@@ -55,7 +57,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine, and so is asking. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine, and so is asking. It is never treated as a serious mistake.
 
 > Tip: Two colleagues in the training room and a drinks machine are there for atmosphere. You never need to talk to them or use the machine to finish.
 
@@ -101,21 +103,21 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 **Where:** a scene on the kiosk showing a shared dispatch PC. **What it wants:** you to look around the screen, then choose what to take, or choose to leave without taking anything. You act as the outsider here.
 
-> Hint: Look at everything before you send anything. A stranger at a PC that someone else just walked away from can only use what is already on the screen. What is already open, signed in or switched off?
+> Hint: Look at everything before you send anything. You have a few minutes and nobody is watching: what would be worth having, and what looks easy to reach?
 
 <details markdown="1">
 <summary>Nudge: looking around</summary>
 
-The screen has items along the taskbar and files and a folder on the desktop. A note and two web pages are there too. You can look at an item to see what it tells you. Looking changes nothing, so look at as many as you like before you decide.
+The screen has items along the taskbar, and files, a folder, a note and some web pages on the desktop. You can look at an item to see what it tells you. Looking changes nothing, so look at as many as you like before you decide.
 
-**Learn it:** for each item, ask what it would let you do that you could not do from a locked screen.
+**Learn it:** a stranger plans in three questions. What is easy to reach, what is worth taking, and who would notice? For each item, ask what it would let you do that you could not do from a locked screen.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: choosing what to send</summary>
 
-Some items can be sent out and some cannot. Not everything you can send will turn out to be easy to take. Think about what stands in the way of each one, and which of those things the PC's user or the company put there.
+Some items can be sent out and some cannot. Think about what stands in the way of each one.
 
 </details>
 
@@ -156,21 +158,19 @@ What you see depends on what you did in the last stage. Two people can read diff
 
 **Where:** the kiosk, after a short launch panel. **What it wants:** five moments across a working week. In each one you choose what to do. After the five, there are two short visits that look at how your choices fit together.
 
-> Hint: You are the member of staff now, at the same desk. For each moment, ask what you actually need to get done, and then ask whether there is a way to do that which you could explain to the service desk without wincing.
+> Hint: You are the member of staff now, at the same desk. For each moment, work out what you actually need to get done, then read every option before you choose.
 
 <details markdown="1">
 <summary>Nudge: the choices</summary>
 
-Each moment gives you two or three options. Most of the time, more than one option gets the job done. They do not all leave the same trail, and they do not all leave other people able to see what happened. Read the short note under each option after you choose, and read the reason rather than just checking if it was right.
-
-**Learn it:** when something needs doing and the usual route feels slow, a quick workaround is rarely the only way. Ask which of the options keeps your name, your account and the company's data where they belong.
+Each moment gives you two or three options. Most of the time more than one option gets the job done. They do not all leave the same trail. Read the short note under each option after you choose, and read the reason rather than checking if you were right.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the two visits</summary>
 
-Once you have been through the week, two visits test your choices as a set. In each one, someone tries a few things and you find out which of those got through and which were stopped. If something got through, look at which of your earlier choices left the gap. You will be asked a short question or two about what you saw.
+Once you have been through the week, two short visits look at your choices as a set. You may be asked a few short questions about what you saw.
 
 If you close the week with X before the end, it restarts. Your choices are only kept once you press the button that finishes it, so finish it in one sitting.
 
@@ -208,7 +208,7 @@ If a card goes into the wrong bin, the game tells you why and moves on. Read the
 <summary>Steps</summary>
 
 1. \==action: Read the card==.
-2. \==action: Drag it to a bin, or pick a bin if the cards use buttons==.
+2. \==action: Put it in a bin (drag it, or pick the bin)==.
 3. \==action: Read the reason that comes back before the next card==.
 4. \==action: When the last card is done, read the summary==.
 
@@ -218,21 +218,19 @@ If a card goes into the wrong bin, the game tells you why and moves on. Read the
 
 **Where:** the kiosk. **What it wants:** for each message in a short inbox, one of **Trust**, **Report**, **Delete** or **Verify**, and then a tick against what gave it away, if you are asked. Feedback comes straight after each answer.
 
-> Hint: Before you read the message, read who it says it is from and what it asks you to do. Then ask whether the request is something a person with that job would normally need, and whether it asks you to use a tool, a login or a route the company has not given you.
+> Hint: Before you read the message, read who it says it is from and what it asks you to do. Then ask whether a person with that job would normally need it.
 
 <details markdown="1">
 <summary>Nudge: the request</summary>
 
-Check what the message is really asking. Does it want you to install or use a tool nobody has approved? Does it give a work reason, or none at all? Does it ask you to use someone else's sign-in, or to share yours? Does it ask you to keep it quiet or bypass a usual step?
-
-A message can pass every technical check and still ask for something you should not do. Looking right and being right are different things here.
+Check what the message is really asking. Does it give a work reason, or none at all?
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking with someone through a route you already hold, such as the service desk number you know, never one given in the message. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An ordinary message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking with someone through a route you already hold, such as the service desk number you know, never one given in the message. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An ordinary message that asks for nothing unusual does not need either.
 
 </details>
 
@@ -256,7 +254,7 @@ For each message:
 
 **Where:** the kiosk, then the training room. **What it wants:** reading, and one question for Nilesh if you want to ask.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one has a reason attached.
+> Hint: Read the debrief at your own pace, then go and see Nilesh.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -271,7 +269,7 @@ If the kiosk does not reopen after you close it, walk back to it and press E.
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Read the habit to keep and any note on how to report where you work==.
+2. \==action: Read to the end of the debrief==.
 3. \==action: Close the kiosk and walk to Nilesh Solanki==.
 4. \==action: Choose a question to ask, and listen to the answer==.
 
@@ -285,16 +283,18 @@ If the kiosk does not reopen after you close it, walk back to it and press E.
 | A note or reason after each choice in the week | That is the explanation. Read it before you continue. |
 | The week restarts after you closed it | Closing with X keeps nothing from that run. Play it through to the end. |
 | The cards come back in a different mix on a second run | They are drawn from a larger pile. Nothing is wrong. |
-| The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
+| The feedback says a check would have done | A real message still takes a colleague's time. Next time, a quick check with the service desk may be enough. |
 | A message in the inbox looks right but asks for something odd | The request is what matters. Check that. |
 | Nilesh will answer only one question | After one answer he says goodbye. Ask the one you want. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
 
-- **You looked around a shared PC as an outsider.** Everything you could see was already on the screen: what was open, what was signed in, what was switched off. At work, lock your screen when you step away, and sign out of shared machines when you finish.
-- **You saw what stood in the way.** Some things were easy to take and some were not. Anything that was hard to take was hard because someone put a control there. At work, those controls are not a nuisance, and asking for access in your own name is quicker than working round them.
-- **You made choices through a working week.** Most of them were about getting a job done quickly. At work, when the quick way is not clear, ask the service desk. A short question is quicker than a long clean-up, and the usual answer is a quick yes.
-- **You sorted "can I?" moments.** Some are a plain yes, some a plain no, and some need asking first. At work, if your organisation's rules do not cover it, ask before you do it, not after.
-- **You handled an inbox.** A message can look normal and still ask for a tool, a sign-in or a shortcut that the rules do not allow. At work, read what the message asks, not only who it appears to be from, and check through a route you already hold.
-- **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
+- **You played the outsider in three moves: look, choose, take.** Everything you could see was already on the screen: what was open, what was signed in, what was switched off. When you step away from a PC at work, lock your screen, and when you finish on a shared machine, sign out.
+- **You saw what stood in the way.** Some things were easy to take and some were not. The desk was easy or hard because of what had been left open and what the company had or had not set up, not because the person using it was careless. When a control gets in your way at work, ask for access in your own name, which is quicker than working round it.
+- **You made choices through a working week.** Most of them were about getting a job done quickly. When the quick way is not clear, ask the service desk. A short question is quicker than a long clean-up, and the service desk usually answers the same day.
+- **You sorted "can I?" moments.** Some are a plain yes, some a plain no, and some need asking first. When your organisation's rules do not cover something, ask before you do it, not after.
+- **You handled an inbox.** A message can look normal and still ask for a tool, a sign-in or a shortcut that the rules do not allow. When a message asks for something, read what it asks, not only who it appears to be from, then ring the service desk on the number you already hold.
+- **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. If you think you have acted on a bad message, use the reporting route your organisation gives you straight away. Being quick is thanked.
+
+On Monday morning, when you next sit down at a shared PC, lock it when you leave and sign out when you finish. Play it again and make different picks in the week and at the shared PC; the cards come from a larger pile.
