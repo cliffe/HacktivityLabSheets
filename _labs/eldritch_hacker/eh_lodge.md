@@ -59,7 +59,11 @@ You play a prospective member being shown around. You can walk anywhere that is 
 - **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up.
 - **Computers.** A PC opens as a desktop with its apps. Closing an app takes you back to that PC's desktop, not out into the room, so you can open the next app straight away. On a login screen, **Add Postit** saves a note and leaves you on the login screen to carry on signing in.
 - **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The key sits on its own page, headed **The circle's signs**. Read it carefully.
-- **The mark picker.** Each card has three small buttons: a question mark (undecided), a shield (you think they are in the circle) and a tick (you think they are clear). These are your own notes. They change nothing in the world: the call is made by knocking someone down (see Accusing, below).
+- **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two marks.
+![The casebook at the start: the circle's signs, the Quests panel with its Below now line, and the four slot icons]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
+
+![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
+
 - **The Quests page.** Members ask for errands. Each one is listed here with its steps. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
 - **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, so you can sign in as that member on the foyer portal PC and read how they appear online.
@@ -375,7 +379,7 @@ Three things close a route. A witness who goes Cold, or who refuses to show you 
 
 **Where:** to the member's face. **What it needs:** two inked marks on the card, out of the four on the key.
 
-> Hint: Marks on the board are only notes. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
+> Hint: Marks on the board are only evidence. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -391,7 +395,7 @@ A member is in the circle when two of the four marks on **The circle's signs** a
 
 1. \==action: Open the casebook and read every card==. Count inked marks per member; ignore pencil.
 2. \==action: For any member one mark short, work the missing route== using the stage above for that slot, or settle it by count if the board stamps a Deduced call.
-3. \==action: Use the mark picker to note who you think is in the circle== (shield), who is clear (tick), and who you have not decided (question mark). This is for you; it does not make the call.
+3. \==action: Keep your own tally of who you think is in the circle==, who is clear, and who you have not decided. The board does not make the call for you.
 4. \==action: Accuse in person==. Walk up and start the fight. The game asks you to confirm, and warns you that their errand is off either way.
 5. \==action: Leave single-mark cards alone== rather than guessing, and check the Quests page before you commit.
 
@@ -410,7 +414,7 @@ A member is in the circle when two of the four marks on **The circle's signs** a
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish errands for two honest members and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked: if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook also has a **Finish** button, and it opens the way too ("The way below opens; the night isn't over."). A wrong knock-out does not open the way by itself. Once it opens the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
+Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish errands for two honest members and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked: if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook's footer says the same thing in short: when you have the circle read, tell your handler. A wrong knock-out does not open the way by itself. Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
 </details>
 
