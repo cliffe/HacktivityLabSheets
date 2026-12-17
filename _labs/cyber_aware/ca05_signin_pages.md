@@ -51,7 +51,7 @@ You are on a training day at Quayholt Insurance. Niamh Doherty is in the trainin
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching Quayholt, building a page and sending one email | Full episode | Every stage below |
-| A brief about five pages waiting on the kiosk, each from a link in an inbox | Spot-it version | Stage 6 and Stage 7. There is no research, no build and no email. |
+| A brief about five pages waiting on the kiosk, each from a link in an inbox | Spot-it version | Stage 1 (the short brief), then Stage 6 and Stage 7. There is no research, no build, no email and no scene. |
 
 ### How to Play {#how-to-play}
 
@@ -69,7 +69,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 4. **Write one email.** Send one message that carries the link to your page.
 5. **The flip.** See your email and page from the inbox side.
 6. **Check five pages.** Look at the pages behind five links, then decide what to do with each.
-7. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may send you to talk to Niamh first.
+7. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may offer a short scene in the training room first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -84,7 +84,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: the research pages, the page builder, the mail window and later the five pages to check. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode: the research pages, the page builder, the mail window and later the five pages to check. In the spot-it version it holds only the page check. If you walk away from the game, your place is kept.
 
 If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
 
@@ -100,14 +100,14 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 ### Stage 2: Research, what is public {#hints-research}
 
-**Where:** the research pages on the kiosk (full episode only). **What you are looking for:** how Quayholt staff sign in, who helps them when something goes wrong, anything the company has announced about changing how people sign in, and what the staff do day to day.
+**Where:** the research pages on the kiosk (full episode only). **What you are looking for:** facts an attacker could use to make a page and an email feel real.
 
 > Hint: Read like a stranger who wants a page to look believable. What would a Quayholt member of staff expect to see when they sign in, and what change might make a new sign-in page feel normal?
 
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-There are four kinds of fact worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and what the staff say about their work. A fact only counts once you have noted it, so use the note option as you read.
+Several kinds of fact are worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and what the staff say about their work. A fact only counts once you have noted it, so use the note option as you read.
 
 **Learn it:** write down one thing from each page that would make a fake sign-in page feel real. A name, an address and a reason to sign in each help the builder in a different way.
 
@@ -167,9 +167,9 @@ The builder asks you to choose an address for the page. Some choices are very cl
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender, a greeting, a subject and a reason for writing, and the link to your page goes in with them. Each part is a choice. The game's own hints say the same sort of thing: use someone the reader already deals with, tie it to something already going on, and do not send it from your own address.
+The builder gives you a sender, a greeting, a subject, a reason for writing and what the email asks the reader to do, and the link to your page goes in with them. Each part is a choice. Use someone the reader already deals with, and tie the email to something already going on.
 
-**Learn it:** compare the reasons for writing. Ask yourself which one gives a member of staff a reason to sign in right now, and which one would make them stop and check first.
+**Learn it:** compare the reasons for writing. Ask yourself which one gives a member of staff a reason to sign in right now, and which one would make them stop and check first. An email does not have to hurry anyone. A calm, routine one can carry a link as well.
 
 </details>
 
@@ -180,8 +180,9 @@ The builder gives you a sender, a greeting, a subject and a reason for writing, 
 2. \==action: Pick the greeting==.
 3. \==action: Pick the subject==.
 4. \==action: Pick a reason for writing that ties to the change in how staff sign in==.
-5. \==action: Attach the link to the page you built==.
-6. \==action: Send it==. You can send only one.
+5. \==action: Pick what the email asks the reader to do==.
+6. \==action: Attach the link to the page you built==.
+7. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -226,14 +227,14 @@ A page that looks exactly like your company's sign-in proves very little, becaus
 <details markdown="1">
 <summary>Nudge: the page asks for more than usual</summary>
 
-Look at what the page asks you to type. A sign-in page asks for what you normally give it and no more. Ask whether the page wants an extra detail you would not usually give, whether your browser's saved details offered to fill it in and whether it should have, and whether the message that sent you there tried to hurry you or keep you quiet. A link in a message is the sender's choice, so it is no use for checking itself.
+Look at what the page asks you to type. Ask whether the page wants an extra detail you would not usually give, whether your browser's saved details offered to fill it in and whether it should have, and whether the message that sent you there tried to hurry you or keep you quiet. On the right address, an unusual request can still be fine, so weigh it after the address, not before. A link in a message is the sender's choice, so it is no use for checking itself.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: report or trust?</summary>
 
-**Report** passes the page to the people whose job it is to look at it, and it is always allowed when you are unsure. A genuine page that asks for nothing unusual, on the address you already use, does not need one. The feedback tells you when a quick check would have been enough, because every report takes a colleague's time.
+**Report** passes the page to the people whose job it is to look at it, and it is always allowed when you are unsure. A genuine page that asks for nothing unusual, on the address you already use, does not need one.
 
 </details>
 
@@ -244,7 +245,7 @@ For each page:
 
 1. \==action: Open the link from the inbox and read the full address in the address bar, character by character==.
 2. \==action: Compare it with the address you already use to sign in==.
-3. \==action: Check what the page asks you to type, and whether it asks for more than your normal sign-in==.
+3. \==action: Check what the page asks you to type, and whether that makes sense for a page on the address you hold==.
 4. \==action: If the address is not the one you hold, do not type anything. Report the page==.
 5. \==action: If it is your usual address and asks for nothing unusual, choose to trust it==.
 6. \==action: If you are not sure, report it==. It is always allowed. Leaving a page you suspect without reporting it warns nobody.
@@ -254,26 +255,26 @@ For each page:
 
 > Warning: Looking like the real company does not prove it is. Check the address, not just the look.
 
-### Stage 7: Debrief, and a possible step to Niamh {#hints-debrief}
+### Stage 7: Debrief, and a possible scene {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the training room too. **What it wants:** reading, and an answer if Niamh asks you something. In the spot-it version there is no step to Niamh.
+**Where:** the kiosk, and in the full episode, sometimes the training room too. **What it wants:** reading. In the spot-it version there is no scene.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the page away.
+> Hint: Read the debrief at your own pace. It is there to be read, not passed.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, depending on how the page check went, the kiosk may send you to talk to Niamh before the debrief. If it does, follow it. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over, and if it has not reopened after a short while, walk back to it and press **E**.
+In the full episode, once the page check ends, the kiosk offers a short scene in the training room. You can go to it or carry on to the debrief. If you go, the kiosk reopens itself a short while after the scene ends; if it has not, walk back to it and press **E**. Niamh has a few words about how the day went if you talk to her afterwards.
 
-In the spot-it version Niamh may have a few words for you once you finish, and then the debrief follows.
+In the spot-it version the debrief follows the page check. Niamh will talk about how it went if you speak to her afterwards.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk sends you to talk to Niamh, follow the prompt and talk to her==.
-2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
+1. \==action: If the kiosk offers a scene, take it or carry on, as you like==.
+2. \==action: If you took the scene, wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
 5. \==action: Read the habit to keep==.
@@ -286,12 +287,14 @@ In the spot-it version Niamh may have a few words for you once you finish, and t
 |---|---|
 | A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show | Your email did not go out. The page check carries on regardless. |
-| The feedback says a check would have done | A real page still takes a colleague's time to look at. Next time, check the address first. |
+| The feedback names what gave a page away, or why it was fine | Read it either way. Reporting when unsure is always fine. |
 | The debrief shows a page you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk sends you to Niamh after the page check | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
+| The kiosk offers a scene after the page check | Take it or carry on. The kiosk comes back for the debrief. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
+
+If you played the full episode, the first four apply to what you built. If you played spot-it, start at **You saw what a password gives away**.
 
 - **You used public details.** The company's sign-in portal, how staff get IT help and an announced change were all on pages anyone can read. Real attackers do the same. At work, think before you publish how staff sign in, which tools you use or when a system is changing.
 - **You copied a look.** A page can match a company's logo, colours and wording exactly, and it takes very little effort. At work, never judge a sign-in page by how it looks. Read the address first.
