@@ -2,11 +2,11 @@
 title: "Visitors and Tailgating (Cyber Aware, Episode 12)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware episode Visitors and tailgating, set at Merrin & Sallow Architects. First you play the attacker: look up what the firm makes public, then try to talk your way past the front desk and through the studio door as a courier. Then you swap seats and cover reception yourself, dealing with one visitor at a time. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware episode Visitors and tailgating, set at Merrin & Sallow Architects. First you play the attacker: look up what the firm makes public, then try to talk your way past the front desk and through the studio door as a courier. Then you swap seats and cover reception yourself, dealing with one visitor at a time. Covers the full episode and its shorter spot-it version. Checking or reporting when you're unsure is always fine. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this episode you spend a training day at Merrin & Sallow Architects, a design studio. You start as the attacker. You look at what the firm and its people have made public, put on a courier's hi-vis, and try to talk your way past the front desk and the studio door. Nothing you do leaves the game, and the security exercise is run with the firm's blessing.
 
-  Then you swap seats. You cover the reception desk and deal with visitors one at a time. Some are expected, some are not, and some have a story ready. Each answer is explained as you go. The shorter spot-it version is the desk half only.
+  Then you swap seats. You cover the reception desk and deal with visitors one at a time. Some are expected, some are not. Each answer is explained, and checking or reporting when you're unsure is always fine. The shorter spot-it version is the desk half only.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each thing you met to advice you can use at work.
 tags: ["cyber-aware", "tailgating", "visitor-management", "physical-security", "social-engineering", "pretexting", "security-awareness", "reception", "break-escape", "game-based-learning"]
@@ -44,18 +44,20 @@ You are on a training day at Merrin & Sallow. Lorna Easton, the Reception and Fa
 
 1. \==action: Start **Visitors and tailgating** (or **Visitors and tailgating: spot it**, the shorter version)==, and choose an avatar if asked.
 2. \==action: Talk to Lorna Easton==, who explains what the day is for.
-3. \==action: Go to the kiosk and open it==.
+3. \==action: Go to the kiosk and open it==. It is the screen in the studio. Walk up and press E, or click it. If nothing happens, you may not be close enough, so step towards it until it is highlighted.
+
+The kiosk holds the research pages and, later, the reception round. In the full episode, read the brief and follow the on-screen prompt to start the research. In the spot-it version, the kiosk starts the desk round after a short brief.
 
 ### Which version are you playing? {#which-version}
 
 | You see | Version | What to read |
 |---|---|---|
 | A brief about acting as the attacker and getting past the front desk, then a second seat on reception | Full episode | Every stage below |
-| A brief about covering the reception desk, with visitors arriving | Spot-it version | Stages 7 and 9 (there is no step away from the desk in this version) |
+| A brief about covering the reception desk, with visitors arriving | Spot-it version | Stages 5 and 7 (there is no step away from the desk in this version) |
 
 ### How to Play {#how-to-play}
 
-Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time, and nothing in the course has a countdown you need to watch.
+Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window.
 
 > Tip: There is no way to fail. Checking, asking a colleague or reporting when you are unsure is always fine, and nobody is told off for slowing a pushy visitor down.
 
@@ -69,7 +71,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 4. **The front desk.** Talk to the front-of-house coordinator in the lobby and see what you can get.
 5. **The studio door.** Get through, past the security officer who walks the lobby.
 6. **The flip.** See your visit from the firm's side of the desk.
-7. **Cover reception.** Visitors arrive one at a time. Choose how to deal with each, then talk to Lorna about what each one was counting on. The spot-it version starts here, after a short brief.
+7. **Cover reception.** Visitors arrive one at a time. Choose how to deal with each, then, when Lorna asks, tell her what the visitor was counting on. The spot-it version starts here, after a short brief.
 8. **A step away from the desk.** In the full episode only. The kiosk offers it after the desk round.
 9. **Debrief.** Each part explained, plus the habit to keep.
 
@@ -77,33 +79,9 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: Before you open any hint, ask three questions. Who does this person say they are, and could I check that another way? What do they want me to do? What happens if I do it and they are not who they say?
 
-### Stage 1: The kiosk {#hints-kiosk}
+### Stage 1: Research, what is public (full episode only) {#hints-research}
 
-**Where:** the training room, at the kiosk (full episode). **What it wants:** you to open it and read the brief.
-
-> Hint: The kiosk is the screen in the studio. Walk up to it and press E, or click it.
-
-<details markdown="1">
-<summary>Nudge</summary>
-
-The kiosk holds the research pages, and later the reception round. If you walk away from the game, your place is kept.
-
-If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
-
-</details>
-
-<details markdown="1">
-<summary>Steps</summary>
-
-1. \==action: Walk to the kiosk and press **E**==.
-2. \==action: Read the brief==.
-3. \==action: Follow the on-screen prompt to start the research==.
-
-</details>
-
-### Stage 2: Research, what is public {#hints-research}
-
-**Where:** the research tools on the kiosk: the firm's website and a social media page. **What you are looking for:** how visitors and deliveries normally work here, and which of the firm's people are not around and might be named.
+**Where:** the research tools on the kiosk: the firm's website and a social media page. Spot-it readers go straight to Stage 5. **What you are looking for:** what a stranger could use to look routine.
 
 > Hint: Read like a stranger who wants to look believable. What does the firm do every day that nobody questions, and who is a name you could borrow?
 
@@ -126,7 +104,7 @@ Not everything you read helps. A post can be harmless chatter and still have not
 <details markdown="1">
 <summary>Nudge: the game wants at least one noted fact</summary>
 
-You cannot walk up to the desk with nothing in your notes. If the game stops you, go back and note something from the pages. Lines you can say later that mention something you found only appear once you have noted it.
+Lines you can say later that use something you found only appear once you have noted it. Note anything that might help before you close the research.
 
 </details>
 
@@ -140,11 +118,11 @@ You cannot walk up to the desk with nothing in your notes. If the game stops you
 
 </details>
 
-> Warning: Do not leave the research without noting the door detail, the delivery detail and the partner's name and whereabouts. The lines you can say at the desk are built from them.
+> Warning: A desk line that uses a fact is missing until you have noted that fact. Go back to the research if you want it.
 
-### Stage 3: Get ready {#hints-ready}
+### Stage 2: Get ready (full episode only) {#hints-ready}
 
-**Where:** the training room, near the kiosk. **What it wants:** you to pick up what your cover needs.
+**Where:** the training room, near the kiosk. Spot-it readers go straight to Stage 5. **What it wants:** you to pick up what your cover needs.
 
 > Hint: A courier looks like a courier. Look around the room for something that fits the part.
 
@@ -165,9 +143,9 @@ There is a bag hanging on the wall of the studio. It holds a few things a person
 
 </details>
 
-### Stage 4: The front desk {#hints-desk}
+### Stage 3: The front desk (full episode only) {#hints-desk}
 
-**Where:** the lobby, at the front desk. **What it wants:** one conversation with the front-of-house coordinator, Delphine Arvanitis. You choose what to say each time.
+**Where:** the lobby, at the front desk. Spot-it readers go straight to Stage 5. **What it wants:** one conversation with the front-of-house coordinator, Delphine Arvanitis. You choose what to say each time.
 
 > Hint: Think about what a real courier says. What would make her stop worrying about you, and what would make her start asking questions?
 
@@ -199,9 +177,9 @@ If she says she wants to check something, or asks who the parcel is for, you can
 
 > Warning: A line only shows up once the fact behind it is noted. If a line you expected is missing, go back to the research and note the missing detail.
 
-### Stage 5: The studio door {#hints-door}
+### Stage 4: The studio door (full episode only) {#hints-door}
 
-**Where:** the lobby, between the desk and the studio door. **What it wants:** you through the door, if you have been let through.
+**Where:** the lobby, between the desk and the studio door. Spot-it readers go straight to Stage 5. **What it wants:** you through the door, if you have been let through.
 
 > Hint: There is a security officer who walks the lobby. Watch where he goes before you move.
 
@@ -215,66 +193,47 @@ The officer, Yusuf Demir, is on a walking route. He looks at people, and how you
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the desk let you through, walk to the studio door on the west side of the lobby==.
+1. \==action: If the desk let you through, walk to the studio door you were pointed to==.
 2. \==action: Keep an eye on the officer's route and move when he is looking away or has not been told about you==.
 3. \==action: If he stops you, talk to him and close the conversation when it ends==.
 
 </details>
 
-### Stage 6: The flip {#hints-flip}
+### Stage 5: Cover reception {#hints-reception}
 
-**Where:** the kiosk, after your visit. **What it shows:** your visit, from the firm's side of the desk, with what you did and what you got.
+**Where:** the kiosk starts the round, and the visitors come to you in the studio (the spot-it version starts here, after a short brief). **What it wants:** for each visitor, one reply from four, then, when Lorna asks, a short conversation about what they were counting on.
 
-> Hint: This stage needs no action from you. Read what the game shows and ask which parts you chose on purpose.
-
-<details markdown="1">
-<summary>Nudge</summary>
-
-Each item is something you did or said, and what it got you. Notice which came from public information, which came from how you looked, and which came from how you spoke. These are the same choices a real attacker makes.
-
-If you did not try the desk, the game tells you there is nothing of yours to show and carries on.
-
-</details>
-
-<details markdown="1">
-<summary>Steps</summary>
-
-1. \==action: Read the lines the game picks out==.
-2. \==action: Continue to the reception seat==.
-
-</details>
-
-### Stage 7: Cover reception {#hints-reception}
-
-**Where:** the kiosk starts the round, and the visitors come to you in the studio, with the lobby beyond (the spot-it version starts here, after a short brief). **What it wants:** for each visitor, one reply from four, then a short conversation with Lorna about what they were counting on.
+**Before you cover reception (full episode only):** the kiosk first shows your own visit from the firm's side of the desk. It needs no action from you beyond reading it and asking which parts you chose on purpose. Notice which came from public information, which came from how you looked and which came from how you spoke. If you did not try the desk, the game says there is nothing of yours to show and carries on.
 
 > Hint: Before you answer, ask who they say they are, who they are here to see, and whether anyone has told you to expect them.
 
 <details markdown="1">
 <summary>Nudge: the four replies</summary>
 
-For each visitor you get four lines to say. One lets them through as they ask. One asks them to show or prove something. One sends them to sign in at the desk or turns them away. One passes it on to someone else, such as a host or facilities. Read all four before you pick. They are not in a fixed order.
+For each visitor you get four lines to say. One lets them through as they ask. One asks them to show or prove something. One sends them to sign in at the desk or turns them away. One passes it on to someone else, such as a host or facilities. Read all four before you pick.
 
 **Learn it:** pick one thing you could do that would settle the question without being rude. That is usually the line that checks something.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: a visitor says a step can be left out</summary>
+<summary>Nudge: when you are unsure</summary>
 
-Anyone who says they can find their own way, that signing in is not needed, or that you should not bother someone is asking you to remove the check. A friendly tone is not a check. A senior name or a deadline is not a check either. Ask yourself what you would be able to say afterwards if it went wrong.
+Some people ask you to leave a step out. Ask what you could say afterwards if it went wrong.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: talking to Lorna</summary>
 
-After some visitors, Lorna asks what each was counting on. You tick the things that might have made it work, then say that is all. If you tick nothing, that is allowed too. Think about what they said and what they were hoping you would do. The round moves on once you have answered.
+After some visitors, Lorna asks what each was counting on. You tick the things that might have made it work, then say that is all. You can finish the list whenever you like. Think about what they said and what they were hoping you would do. The round moves on once you have answered.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
+
+In the full episode, first \==action: read what the kiosk shows about your visit, then continue to the reception seat==.
 
 For each visitor:
 
@@ -286,9 +245,9 @@ For each visitor:
 
 </details>
 
-> Warning: Looking right does not make a visitor expected. Look for the check, not the outfit.
+> Warning: If you are unsure, any of the four replies that checks or passes it on is always allowed.
 
-### Stage 8: A step away from the desk (full episode only) {#hints-stepaway}
+### Stage 6: A step away from the desk (full episode only) {#hints-stepaway}
 
 **Where:** the kiosk, then the studio. **What it wants:** your call if someone turns up while you are away from the desk. The spot-it version has no step away.
 
@@ -304,22 +263,22 @@ After the desk round, the kiosk offers you a step away. You can take it or carry
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers it and you want to, follow the prompt and walk to the studio==.
+1. \==action: If the kiosk offers it and you want to, follow the prompt==.
 2. \==action: Look around, and if someone you do not know turns up, deal with them as you would at work==.
 3. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 
 </details>
 
-### Stage 9: Debrief {#hints-debrief}
+### Stage 7: Debrief {#hints-debrief}
 
 **Where:** the kiosk, and Lorna in the studio. **What it wants:** reading.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the visit away.
+> Hint: Read the debrief for any visitor you were unsure about.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode Lorna may also say something when you talk to her after the debrief, depending on what you did. In the spot-it version she may say something once the desk round is done. You can talk to her whenever you like.
+In the full episode Lorna may say something when you talk to her after the desk round and the step away. In the spot-it version she may say something once the desk round is done. You can talk to her whenever you like.
 
 </details>
 
@@ -346,11 +305,11 @@ In the full episode Lorna may also say something when you talk to her after the 
 
 ## What You Did {#what-you-did}
 
-If you played the spot-it version, the first four lines describe what visitors on your desk may have tried. The last two apply to everyone.
+These points hold for either version. In the full episode you also met the first two from the attacker's side. In both versions, you will have met the rest on the desk.
 
-- **You used public details.** A website and a post told you how deliveries work and who was away. Real attackers read the same pages. At work, think before you publish who is away, which door needs a badge, or how couriers are handled.
-- **You borrowed a look and a reason.** A hi-vis and a parcel make a person look expected. At work, an outfit or a clipboard proves nothing. Ask who they are here to see and check it with that person, using a number you already hold.
-- **You asked for a favour at a door.** A visitor with full hands who asks to be buzzed through is asking someone else to do the checking for them. At work, hold a door for someone you know, and send everyone else to sign in. It is not rude.
-- **You met a pushy visitor.** A deadline, a senior name or "no need to sign me in" is how a visitor avoids being checked. At work, a request to leave out the usual step is a reason to check, not to hurry.
-- **You sorted visitors on the desk.** Letting through, checking, sending to sign in and passing it on are all choices you have. At work, use the route your organisation gives you, and report early if you think you let the wrong person through. Being quick is thanked, and so is asking a colleague.
-- **You looked at what a stranger could see.** Anyone you do not know on the floor goes back to the desk. A screen left open is a screen anyone can read, so lock it when you step away, even for a short while.
+- **Public details make a story believable.** A website and a post can show how deliveries work and who is away. Real attackers read the same pages. At work, think before you publish who is away, which door needs a badge, or how couriers are handled.
+- **A look and a reason make a person seem expected.** A hi-vis and a parcel make someone look as though they belong. At work, an outfit or a clipboard proves nothing. Ask who they are here to see and check it with that person, using a number you already hold.
+- **A favour at a door hands the checking to someone else.** A visitor with full hands who asks to be buzzed through is asking you to do the checking for them. At work, hold a door for someone you know, and send everyone else to sign in. It is not rude.
+- **A request to leave out the usual step is a reason to check.** A deadline, a senior name or "no need to sign me in" is how a visitor avoids being checked. At work, check, don't hurry.
+- **Every visitor gave you choices.** Letting through, checking, sending to sign in and passing it on are all open to you. At work, use the route your organisation gives you, and report early if you think you let the wrong person through. Being quick is thanked, and so is asking a colleague.
+- **A stranger on the floor, or an open screen, is worth a second look.** Anyone you do not know on the floor goes back to the desk. A screen left open is a screen anyone can read, so lock it when you step away, even for a short while.
