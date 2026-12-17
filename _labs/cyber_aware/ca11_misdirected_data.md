@@ -51,15 +51,14 @@ You are on a training day at Carrholme Services. Tomasz Wiśniewski, the data pr
 | You see | Version | What to read |
 |---|---|---|
 | A brief about a payroll file that reached the wrong desk, then a notepad and a phone call | Full episode | Every stage below |
-| A brief that goes straight to sending Monday's overtime figures again, then the desk inbox | Spot-it version | Stages 4, 5 and 7 (the kiosk shows a short brief first) |
+| A brief that goes straight to sending Monday's overtime figures again, then the desk inbox | Spot-it version | Stages 1, 4, 5 and 7 (the kiosk shows a short brief first) |
 
 ### How to Play {#how-to-play}
 
-Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time, and nothing in the course has a countdown.
-
+Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window.
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at.
 
 ## The Route at a Glance {#route}
 
@@ -86,7 +85,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 The kiosk holds the whole episode: the notepad and call for the first half, the email tool for sending, and the desk inbox. If you walk away from the game, your place is kept.
 
-If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
+If nothing happens when you press E, you may not be close enough. Step closer to it.
 
 </details>
 
@@ -103,14 +102,14 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 **Where:** the kiosk (full episode only). **What it wants:** you to work a notepad and make a phone call to Payroll. In the spot-it version there is no notepad stage: go to Stage 4.
 
-> Hint: This is the other side of the story. Someone at Payroll wants to be sure they are talking to the right person. What would you know about yourself that a stranger holding this file would also know?
+> Hint: This is the other side of the story. Someone at Payroll wants to be sure they are talking to the person whose details these are. Look through the file for what that person would be able to say.
 
 <details markdown="1">
 <summary>Nudge: what you are working with</summary>
 
-The file on the notepad is not yours and was never meant for you. Look at what is in it. A few ordinary details about a person can be enough for someone who sounds confident, and the person on the phone has a job to do, so they will ask you to confirm things before they change anything.
+The file on the notepad is not yours and was never meant for you. Read it through. The person on the phone has a job to do, so they will ask you to confirm things before they change anything.
 
-**Learn it:** notice which details the person on the phone asks about, and where you found each one. You are seeing what a stranger holding a leaked file has to work with.
+**Learn it:** note which details the person on the phone asks about, and where in the file you found each one.
 
 </details>
 
@@ -136,12 +135,12 @@ You may not be able to try again and again. If the call screen shows how many tr
 
 **Where:** the kiosk, after the call (full episode only). **What it shows:** what happened to that file, seen from the other side of the desk.
 
-> Hint: This stage needs no action from you beyond reading. As you read, ask which part of what you did on Tuesday somebody could have noticed.
+> Hint: This stage needs no action from you beyond reading. Read what the screen shows, then carry on.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The same details you used appear again, this time as seen by the people the file belongs to and by Payroll. Think about who could have stopped it, and at which point.
+The same details you used on Tuesday appear again, this time from the side of the people the file belongs to and of Payroll.
 
 </details>
 
@@ -163,8 +162,6 @@ The same details you used appear again, this time as seen by the people the file
 <summary>Nudge</summary>
 
 Look at the address as well as the name. Two people can share a first name, and a name that looks right in a picker can still be the wrong person. Look at what is attached too: does it hold only what this reader needs?
-
-**Learn it:** this is the kind of slip the Tuesday file came from, so this is where you practise the habit.
 
 </details>
 
@@ -211,7 +208,8 @@ Treat any request to change who gets paid, or to send personal information somew
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, and is the safe choice whenever the message is about someone's personal data or a complaint about it. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+
 </details>
 
 <details markdown="1">
@@ -221,10 +219,11 @@ For each message:
 
 1. \==action: Read the sender's address character by character==.
 2. \==action: Decide whether it asks you to change bank details, send data somewhere new, hurry, keep quiet or bypass a step, or to use an address or number other than the one you hold==.
-3. \==action: If it does, do not reply and do not use any number in it. Choose **Verify** and imagine ringing the contact on a number from your own records==.
-4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, or the message is about something that may have gone astray, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+3. \==action: If the message is about personal data that may have gone astray, or reads as a complaint about how data is handled, choose **Report**==.
+4. \==action: If it asks for something unusual in the way step 2 describes, do not reply and do not use any number in it. Choose **Verify** and imagine ringing the contact on a number from your own records==.
+5. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
+6. \==action: If you are still not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
+7. \==action: Tick what you noticed, then read the explanation==.
 
 </details>
 
@@ -239,7 +238,7 @@ For each message:
 <details markdown="1">
 <summary>Nudge</summary>
 
-The colleague, Yusuf Demir, asks what to do about something he has just been handed. Your answer plays out in front of you, so there is no wrong move to dread, only a different next scene. The kiosk reopens by itself when the conversation is over.
+The colleague, Yusuf Demir, asks what to do about something he has just been handed. The conversation carries on from whatever you say. The kiosk reopens by itself when the conversation is over.
 
 If the kiosk has not come back after a short while, walk back to it and press **E**.
 
@@ -257,7 +256,7 @@ If the kiosk has not come back after a short while, walk back to it and press **
 
 ### Stage 7: Debrief {#hints-debrief}
 
-**Where:** the kiosk (both versions), and in the full episode, a word with Tomasz Wiśniewski afterwards. **What it wants:** reading.
+**Where:** the kiosk (both versions), and a word with Tomasz Wiśniewski afterwards (both versions). **What it wants:** reading.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
 
@@ -291,11 +290,11 @@ When you have finished, Tomasz may have something to say if you talk to him agai
 
 ## What You Did {#what-you-did}
 
-If you played the full episode, you did all of this. If you played the spot-it version, you did the sending practice, the inbox and the debrief, which cover the items about sending, checking and reporting.
+If you played the full episode, you met all of this, apart from the visit to the office if you carried on without it. If you played the spot-it version, you did the sending practice, the inbox and the debrief, which cover the items about sending, checking and reporting.
 
 - **You saw how little it takes (full episode).** A few ordinary details about someone, from a file that should never have reached you, were used to try to move their pay. At work, if personal data lands on the wrong desk, do not read on or use it. Tell your data protection officer the same day, even if the person who got it says they have already deleted it.
 - **You saw why Payroll checks (full episode).** A phone check protects the people in the file, and it only helps if it relies on something a stranger could not have. At work, if you are the one taking the call, ring back on a number you already hold before you change a payee.
 - **You sent the figures properly.** Check the full address, check what is attached and send only to people who need it. At work, take the extra few seconds before you press send, especially for anything with personal details in it.
-- **You checked a request before acting (full episode).** A note asking for data to go to a new address looked like routine. At work, ring the person it claims to be from, on a number you already hold, before sending anything somewhere new.
+- **You may have checked a request before acting (full episode, if you took up the visit).** A note asking for data to go to a new address looked like routine. At work, ring the person it claims to be from, on a number you already hold, before sending anything somewhere new.
 - **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. Delete gets rid of a message but warns nobody. In your own mail, also look at the Reply-To address if your email program shows one: a reply can be sent somewhere other than where the message appeared to come from.
-- **You saw what keeping quiet leads to.** The one wrong move in the episode is saying nothing. At work, use the reporting route your organisation gives you, report early if you think you or a colleague has sent something to the wrong person, and expect to be thanked, not blamed.
+- **You saw what telling the right person, or not, changes.** The move that does the most harm is saying nothing. At work, use the reporting route your organisation gives you, report early if you think you or a colleague has sent something to the wrong person, and expect to be thanked, not blamed.
