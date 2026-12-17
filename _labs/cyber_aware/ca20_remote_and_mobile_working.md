@@ -71,7 +71,7 @@ In the café, a few things happen as time passes, such as a phone call arriving.
 4. **A day in the café.** You are the customer now. Get online, get a coffee and take your calls.
 5. **The flip.** See your choices played back, place by place.
 6. **Sort the networks, pages and messages.** Choose Trust, Report, Delete or Verify, then tick what gave each one away.
-7. **Debrief.** Each answer explained, plus the habit to keep and how to report at your organisation. Depending on how the sort went, the kiosk may send you to a colleague's desk first.
+7. **Debrief.** Read through what you met. Depending on how the sort went, the kiosk may send you to a colleague's desk first.
 
 The spot-it version runs stages 1, 6 and 7 only.
 
@@ -114,7 +114,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 The box is an item in your inventory. Hide it in the plant Zainab described, then open its console. The console lists the Wi-Fi networks in range. Look at each one before you choose: what it is called, how strong it is, and how many devices are already connected to it.
 
-**Learn it:** a Wi-Fi name is only a label. Anyone can give their box any label they like. Think about whose laptop is most likely to trust the label you copy, and why.
+**Learn it:** who gets to choose a Wi-Fi name? Think about whose laptop is most likely to trust the label you copy, and why.
 
 </details>
 
@@ -208,10 +208,10 @@ When you have done what you came to do, the kiosk takes you back on its own afte
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Open your laptop's Wi-Fi panel and pick a way to get online==.
-2. \==action: If a sign-in page appears, deal with it the way you would on a real morning on the road==.
+1. \==action: Go to your laptop, press **E**, open its Wi-Fi panel and pick a way to get online==.
+2. \==action: If a sign-in page appears, fill it in or close it, as you would on a real morning on the road==.
 3. \==action: Go to the counter and talk to Kofi Mensah==, if you want a coffee or to ask about the Wi-Fi.
-4. \==action: If your phone rings, answer it or return the call, the way you would at work==.
+4. \==action: If your phone rings, answer it, leave it or ring back later, as you would at work==.
 5. \==action: When the day is done, wait for the kiosk to come back==.
 
 </details>
@@ -239,14 +239,14 @@ Some cards come from the two scenes at the kiosk, and some from your day in the 
 
 ### Stage 6: Sort the networks, pages and messages {#hints-sort}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer. Items are lists of Wi-Fi networks, sign-in pages and messages about a lost device.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against anything that stood out, or against nothing if nothing did. Feedback comes straight after each answer. Items are Wi-Fi networks, sign-in pages and messages about a lost device.
 
-> Hint: Before you decide, ask who runs it and what it asks of you. A name, a logo or a strong signal tells you very little. A real venue, a real company and a copy can all look the same on the screen.
+> Hint: Before you decide, ask who runs it and what it asks of you. Look at what is on the screen, and at what is not.
 
 <details markdown="1">
 <summary>Nudge: the network list</summary>
 
-Two networks can have the same name. Compare what each entry shows about who runs it. The people who do know are the venue's staff and the board on the wall. Ask yourself whether you could confirm the name with them, or avoid the question by using your own phone's hotspot.
+Compare what each entry shows about who runs it. Ask who would know, and whether you could check with them.
 
 </details>
 
@@ -287,13 +287,13 @@ For each item:
 
 </details>
 
-> Warning: Looking like the real thing does not prove it is. Check who runs it and what it asks for, not just how it looks.
+> Warning: If an item will not let you tick or continue, tell your facilitator.
 
 ### Stage 7: Debrief, and a possible step to a desk {#hints-debrief}
 
 **Where:** the kiosk, and in the full episode, sometimes the training room floor too. **What it wants:** reading, and an answer if a colleague asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the item away.
+> Hint: Read the debrief for the answers you missed, not the ones you got right.
 
 <details markdown="1">
 <summary>Nudge</summary>
