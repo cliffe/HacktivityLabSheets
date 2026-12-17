@@ -150,7 +150,7 @@ For each message:
 
 **Where:** the kiosk. **What it wants:** reading.
 
-> Hint: Take your time over the debrief. It is the last part of the episode, and nothing after it changes your answers.
+> Hint: Take your time over the debrief. It is the last part of the episode.
 
 <details markdown="1">
 <summary>Nudge</summary>
