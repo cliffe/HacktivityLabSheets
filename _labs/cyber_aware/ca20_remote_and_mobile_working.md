@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 **Where:** Zainab in the training room, then the café to the east. **What it wants:** you to hide the box she gives you, open its console, and make a copy of a Wi-Fi name the café's regulars already use.
 
-> Hint: Zainab hands you the box and says where it goes. Listen to the directions, then go east to the café. If you forget which plant, talk to her again.
+> Hint: Zainab hands you the box and says where it goes. Listen to the directions, then go east to the café. If you forget which plant, talk to her again before you leave the training room.
 
 <details markdown="1">
 <summary>Nudge: setting it up</summary>
@@ -133,14 +133,21 @@ The café's regulars arrive and settle in over time. After your copy is running,
 </details>
 
 <details markdown="1">
+<summary>Nudge: it ran, but nothing came of it</summary>
+
+If nothing comes of it, look again at the page you chose and what it asks for.
+
+</details>
+
+<details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Talk to Zainab and take the box==.
+1. \==action: Take the box from Zainab (talk to her if she does not speak up first)==.
 2. \==action: Walk east into the café, to the big leafy plant in the corner past the tables==, and hide the box there.
 3. \==action: Open the box's console and scan for networks==.
 4. \==action: Copy the network with the most devices already connected, the one the regulars already use==.
 5. \==action: Set the sign-in page to the one that asks for an email and a password==.
-6. \==action: Wait until a customer's laptop joins, then talk to Zainab==. Answer her question however you think it went.
+6. \==action: Wait until a customer's laptop joins. Zainab speaks up, so talk to her==. Answer her question however you think it went.
 7. \==action: Choose **Back to the kiosk**==.
 
 </details>
@@ -156,7 +163,7 @@ The café's regulars arrive and settle in over time. After your copy is running,
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each scene sets up an ordinary situation, gives you a few ways to handle it, and shows you what happened next. The follow-up is part of the lesson, so read it before you carry on.
+Each scene is a short moment from an ordinary day. Read it through and pick what you would really do.
 
 </details>
 
@@ -165,7 +172,7 @@ Each scene sets up an ordinary situation, gives you a few ways to handle it, and
 
 1. \==action: Read the scene==.
 2. \==action: Pick the choice closest to what you would do==.
-3. \==action: Read what followed, then continue==.
+3. \==action: Continue when the scene is done==.
 
 </details>
 
@@ -178,14 +185,14 @@ Each scene sets up an ordinary situation, gives you a few ways to handle it, and
 <details markdown="1">
 <summary>Nudge: getting online</summary>
 
-Your laptop is on the table you start at. Use its Wi-Fi panel to see what is available. Not everything in the list will be the same kind of network. Your phone can also be used as a hotspot. Read what each page asks you for before you go any further.
+Your laptop is on the table you start at. Its Wi-Fi panel lists what is in range, and your phone is in your inventory too. Read the name and the details shown for each entry before you pick.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the counter and the phone</summary>
 
-The barista, Kofi Mensah, takes your order and can answer a question about the café's own Wi-Fi. Your phone is in your inventory and may ring while you are in the café. A call can be answered, left, or returned later from somewhere quieter, such as the porch to the south.
+The barista, Kofi Mensah, takes your order and can answer a question about the café's own Wi-Fi. Your phone is in your inventory and may ring while you are in the café. A call can be answered, left, or returned later.
 
 If you walk away from your laptop, the barista may speak to you about it.
 
@@ -194,7 +201,7 @@ If you walk away from your laptop, the barista may speak to you about it.
 <details markdown="1">
 <summary>Nudge: the day will not wrap up</summary>
 
-Talk to Zainab if you need a reminder of what the day is for. When you have done what you came to do, the kiosk takes you back on its own after a short pause. If it has not reopened after a short while, walk back to the training room and press **E** at the kiosk.
+When you have done what you came to do, the kiosk takes you back on its own after a short pause. If it has not reopened after a short while, walk back to the training room and press **E** at the kiosk.
 
 </details>
 
@@ -202,7 +209,7 @@ Talk to Zainab if you need a reminder of what the day is for. When you have done
 <summary>Steps</summary>
 
 1. \==action: Open your laptop's Wi-Fi panel and pick a way to get online==.
-2. \==action: If a sign-in page appears, read what it asks for before you act on it==.
+2. \==action: If a sign-in page appears, deal with it the way you would on a real morning on the road==.
 3. \==action: Go to the counter and talk to Kofi Mensah==, if you want a coffee or to ask about the Wi-Fi.
 4. \==action: If your phone rings, answer it or return the call, the way you would at work==.
 5. \==action: When the day is done, wait for the kiosk to come back==.
@@ -239,14 +246,14 @@ Some cards come from the two scenes at the kiosk, and some from your day in the 
 <details markdown="1">
 <summary>Nudge: the network list</summary>
 
-Two networks can have the same name. A stronger signal, or a "free" in the name, does not tell you who runs a network. The people who do know are the venue's staff and the board on the wall. Ask yourself whether you could confirm the name with them, or avoid the question by using your own phone's hotspot.
+Two networks can have the same name. Compare what each entry shows about who runs it. The people who do know are the venue's staff and the board on the wall. Ask yourself whether you could confirm the name with them, or avoid the question by using your own phone's hotspot.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the sign-in page</summary>
 
-Look at what a page asks for and compare it with what that venue needs from a customer. Compare what it asks for with what a café, a station or a hotel needs from a customer. Ask yourself whether you would type that password into it, and whether the page gives you any way to check who runs it.
+Look at what a page asks for and compare it with what a café, a station or a hotel needs from a customer. Ask yourself whether you would type that password into it, and whether the page gives you any way to check who runs it.
 
 **Learn it:** think of the last public Wi-Fi page you used. What did it ask for?
 
@@ -262,7 +269,7 @@ A message about a lost or found device can be genuine, and a fake one can look t
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking another way: asking the venue's staff, or ringing the service desk on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. A genuine item that asks for nothing unusual does not need either.
+**Verify** means checking another way: asking the venue's staff, or ringing the service desk on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. An item that asks for nothing unusual may need neither.
 
 </details>
 
@@ -325,7 +332,7 @@ In the spot-it version there is no step to a desk.
 
 - **You copied a trusted name.** In the full episode, the attacker's box carried the same Wi-Fi name as the café's own. A name only tells you what a network calls itself. At work, join the exact name the venue gives you, from the board or the staff, and treat a stronger signal or a "free" in the name as telling you nothing. If you are not sure, use your phone's hotspot.
 - **You saw what a sign-in page can collect.** A page that asks for a work password is asking for far more than a venue needs to let you online. At work, never type a work password into a Wi-Fi page. If you think you already have, report it straight away, and be quick.
-- **You made everyday choices.** Where you sit, whether you read a code aloud on a call, whether you leave a lit screen: each one can be seen or heard by someone nearby. At work, keep your screen to yourself, lock it when you leave it, and ring back from somewhere private if a call asks you for something sensitive.
-- **You saw how a lost device is handled.** A tablet left on a train is a problem for the organisation as much as for you. At work, ring the service desk straight away, day or night. Reported fast, a device can be locked before anyone touches it. Nobody is in trouble for reporting.
+- **You made everyday choices.** In the full episode, where you sit, whether you read a code aloud on a call, whether you leave a lit screen: each one can be seen or heard by someone nearby. At work, keep your screen to yourself, lock it when you leave it, and ring back from somewhere private if a call asks you for something sensitive.
+- **You saw how a lost device is handled.** In the full episode, a tablet left on a train is a problem for the organisation as much as for you. At work, ring the service desk straight away, day or night. Reported fast, a device can be locked before anyone touches it. Nobody is in trouble for reporting.
 - **You sorted real from look-alike.** In both versions you chose between Trust, Verify, Report and Delete. At work, use a check you already have: the venue's staff, your own hotspot, or the service desk on a number you hold. Do not use a link or a number from the message you are checking.
 - **You could report when unsure.** Reporting is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on something bad. Being quick is thanked.
