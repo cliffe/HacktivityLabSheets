@@ -2,13 +2,11 @@
 title: "Shadow IT (Cyber Aware, Episode 15)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware episode Shadow IT, set at Tarrowby Logistics. You make the quick calls anyone would on a Friday with a slow file share, see where each shortcut led, and can try the attacker's side with an unlabelled USB stick. Then you sort shortcut situations and the messages and sticks that turned up, and match each to the approved way. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware episode Shadow IT, set at Tarrowby Logistics. You make the quick calls anyone would on a Friday with a slow file share, see where each shortcut led, and can try the attacker's side with an unlabelled USB stick. Then you match shortcut situations to the approved way of doing each, and sort the messages and sticks that turned up into Trust, Report, Delete or Verify. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this episode you spend a training day at Tarrowby Logistics, a freight company. Nilesh Solanki from the IT service desk sets the scene: shadow IT is work done on devices, apps or accounts that IT does not know about, nearly always as a shortcut. You start by making four quick calls under a Friday deadline with a slow file share. Then the game shows where each shortcut led six months later. You can also try the attacker's side. Nilesh gives you one unlabelled USB stick, and you leave it somewhere in the office and watch who finds it. Nothing you do leaves the game.
 
-  Then you swap seats. You sort a few shortcut situations into the approved way of doing each, then work through a small inbox of messages and sticks that turned up, choosing what to do with each. Every answer is explained as you go. The shorter spot-it version goes straight to this half.
-
-  This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each thing you met to advice you can use at work.
+  Then you swap seats. You match a few shortcut situations to the approved way of doing each, then work through a small inbox of messages and sticks that turned up, choosing what to do with each. Every answer is explained as you go. The shorter spot-it version goes straight to this half.
 tags: ["cyber-aware", "shadow-it", "usb-drop", "removable-media", "cloud-storage", "acceptable-use", "social-engineering", "security-awareness", "break-escape", "game-based-learning"]
 categories: ["cyber_aware"]
 type: ["game-based-learning", "lab-sheet"]
@@ -34,6 +32,8 @@ By the end of this episode you should be able to:
 2. If you get stuck, open **Stuck? Hints, Stage by Stage** and find your stage. Each stage has a hint you can read straight away, then collapsed sections: one or more **Nudge** sections, and **Steps** last. Open one at a time and go back to the game after each.
 3. Read **What You Did** when you have finished. It ties each thing you met to advice for your own workplace.
 
+This sheet is for office staff, with no technical background needed.
+
 Nothing here tells you which message or stick in the inbox needs what, or what the debrief says. The game explains all of that as you play. The **Steps** in a stage only describe how to check, and what to do once the check has told you something.
 
 > Note: Tarrowby Logistics is a fictional company and everything in the episode is practice. The messages, links, sticks and addresses are made up, the USB stick you leave is harmless, and the course never asks for anything real.
@@ -55,9 +55,9 @@ You are on a training day at Tarrowby Logistics. You start in the training room.
 
 ### How to Play {#how-to-play}
 
-Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time, and nothing in the course has a countdown.
+Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time, and there is no on-screen countdown.
 
-> Tip: There is no way to fail. A wrong answer comes back with the reason it was wrong, so read the feedback rather than guessing again.
+> Tip: There is no way to fail. A wrong answer in the sorting stages comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
 > Tip: Reporting when you are unsure is always fine, and so is asking IT. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
 
@@ -69,7 +69,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 4. **Six months on** (full episode only). A short montage of where each shortcut led.
 5. **Sort the cards.** A few shortcut situations, each to be matched to the approved way. The spot-it version starts here after its brief.
 6. **Sort the inbox.** Six items: messages, and sticks that turned up. Choose Trust, Report, Delete or Verify, then read the explanation.
-7. **A stick in the office** (full episode only). After the inbox, the kiosk offers to send you into the office, where a colleague asks you about a USB stick she has come across.
+7. **A colleague with a stick** (full episode only). After the inbox, the kiosk offers a step away from the screen. A colleague in the training room asks you about a USB stick she has come across.
 8. **Debrief.** Each answer explained, plus the habit to keep.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -108,7 +108,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge</summary>
 
-Nothing here counts against you, and every choice carries on. The choices are the setup for the next stages, and the quick option usually looks sensible when you are busy. That is exactly why people take it.
+Neither option is wrong here, and every choice carries on. The choices are the setup for the next stages, and the quick option usually looks sensible when you are busy. That is exactly why people take it.
 
 **Learn it:** for each situation, ask yourself what you would have done if nobody was watching and the deadline was real.
 
@@ -125,7 +125,7 @@ Nothing here counts against you, and every choice carries on. The choices are th
 
 ### Stage 3: A stick to leave {#hints-drop}
 
-**Where:** the kiosk, then Nilesh in the training room, then the open-plan office to the east (full episode only). **What it wants:** to hand you one unlabelled USB stick, for you to leave where someone might find it, and to watch what happens.
+**Where:** the kiosk, then Nilesh in the training room, then the open-plan office next door (full episode only). **What it wants:** to hand you one unlabelled USB stick, for you to leave where someone might find it, and to watch what happens.
 
 > Hint: This stage lets you try the attacker's side. Think about where in an office people stop for a minute with their attention elsewhere.
 
@@ -134,7 +134,7 @@ Nothing here counts against you, and every choice carries on. The choices are th
 
 The kiosk offers this on every run and you can go on without it, but it is the only stage where you see the attacker's side with your own hands. The kiosk sends you to talk to Nilesh. If you close the chat early, talk to him again and he picks the offer back up.
 
-The stick goes into your bag. Open the bag, pick the stick, and choose to drop it. The open-plan office is through the east side of the training room. Two places where people pause there are a kettle and a water cooler.
+The stick goes into your bag. Open the bag, pick the stick, and choose to drop it. The open-plan office is next door to the training room. Two places where people pause there are a kettle and a water cooler.
 
 </details>
 
@@ -204,28 +204,28 @@ The bins are the approved ways of doing a job, not the ways of getting round a p
 
 ### Stage 6: Sort the inbox {#hints-inbox}
 
-**Where:** the kiosk (both versions). **What it wants:** for each of six items, one of **Trust**, **Report**, **Delete** or **Verify**, then a look at what gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (both versions). **What it wants:** for each of six items, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against anything that gave it away. Feedback comes straight after each answer.
 
 > Hint: Before you read the item itself, ask where it came from and whether IT has ever heard of it. Then ask what it wants you to plug in, open, install or send.
 
 <details markdown="1">
 <summary>Nudge: a device or file that turned up</summary>
 
-Anything that arrives from outside tells you very little about itself. Any label or note that comes with it is the easy part to write. Ask what the safest move is for something nobody on your side asked for, and who in the building is meant to deal with it.
+Anything that arrives from outside tells you very little about itself. Ask what the safest move is for something nobody on your side asked for, and who in the building is meant to deal with it.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: a quicker tool or service</summary>
 
-A message that offers a free tool, a free transfer, a free fix or a quicker way round something is worth the same questions every time. Did IT give you this? Does it need your work files or sign-in? Is there an approved way to do the same thing, and does the message tell you how to check with IT in a way you already trust? A link in the message is no use for checking it, because the sender chose it.
+A message that offers a favour, a shortcut or a quicker way round something is worth the same questions every time. Did IT give you this? Does it need your work files or sign-in? Is there an approved way to do the same thing, and does the message tell you how to check with IT in a way you already trust? A link in the message is no use for checking it, because the sender chose it.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: Report, Verify, Trust or Delete?</summary>
 
-**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. An ordinary message from a known source, asking for nothing unusual, does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time. **Delete** gets rid of an item but warns nobody, so something you suspect is better reported or checked.
+**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because a report on something genuine takes a colleague's time.
 
 </details>
 
@@ -239,29 +239,29 @@ For each item:
 3. \==action: If it does, do not act on it. Choose **Verify** and imagine checking with IT through a number or channel you already hold, or **Report** if you would rather hand it over==.
 4. \==action: If it is the ordinary kind of message from a known source, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Confirm your choice if the game asks, then read the explanation==.
+6. \==action: Tick what you noticed if the game asks, confirm your choice if it asks, then read the explanation==.
 
 </details>
 
-> Warning: A friendly note or a familiar name on the label does not prove where something came from. Check the request and the route, not just the label.
+> Warning: Look at what each item asks you to do and how it reached you, not only what it says about itself.
 
-### Stage 7: A stick in the office {#hints-office}
+### Stage 7: A colleague with a stick {#hints-office}
 
-**Where:** the kiosk, and the training room (full episode only; the spot-it version has no step into the office). **What it wants:** an answer from you if a colleague asks you something.
+**Where:** the kiosk, then the training room (full episode only; the spot-it version has no step away). **What it wants:** an answer from you if a colleague asks you something.
 
 > Hint: This is a short, real-feeling moment with a colleague. Answer the way you would at work.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk offers this after the inbox. You can take it up or turn it down and carry on to the debrief. If you take it up, you are sent into the training room, where a colleague, Fatima Begum, comes to find you. What you tell her plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
+The kiosk offers this after the inbox. You can take it up or turn it down and carry on to the debrief. If you take it up, you stay in the training room, where a colleague, Fatima Begum, comes to talk to you. What you tell her plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers the office, take the offer and talk to the colleague who asks you something==.
+1. \==action: If the kiosk offers a step away, take the offer and talk to the colleague who asks you something==.
 2. \==action: Answer the way you would at work, then watch what happens==.
 3. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 
@@ -271,7 +271,7 @@ The kiosk offers this after the inbox. You can take it up or turn it down and ca
 
 **Where:** the kiosk (both versions). **What it wants:** reading.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the item away.
+> Hint: The debrief is for reading. Spend longest on the items you were least sure about.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -284,7 +284,7 @@ When you have finished the debrief, you can talk to Nilesh Solanki again. He may
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Open any panel that explains how the attacker's side works==.
+2. \==action: In the full episode, open any panel that explains how the attacker's side works==.
 3. \==action: Read the habit to keep and the rule of thumb the debrief gives==.
 
 </details>
@@ -297,8 +297,8 @@ When you have finished the debrief, you can talk to Nilesh Solanki again. He may
 | A reminder appears while you wait to see who finds the stick | It is telling you what to do next. |
 | A note appears in your bag after the stick stage | Read it. It is for you. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
-| The debrief shows an item you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk sends you into the training room after the inbox | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
+| An item in the debrief that you were unsure about | Read the explanation under it. |
+| The kiosk offers a step away after the inbox | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
@@ -308,4 +308,4 @@ When you have finished the debrief, you can talk to Nilesh Solanki again. He may
 - **You left a stick where people pause, and watched.** Full episode only. An unlabelled device works because people are kind and curious, not because they are careless. At work, if you find a USB stick, do not plug it in. Hand it to IT or whoever deals with lost property, and tell them where you found it.
 - **You judged what arrived from outside.** Both versions. A posted stick, a free tool or a transfer link can all carry a story that makes them feel safe. At work, a story on the label does not change what the device or file can do. Pass it to IT, or check with the sender through a route you already hold, never one the item gives you.
 - **You chose between Trust, Verify, Report and Delete.** Both versions. Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have already plugged in or installed something you should not have. Being quick is thanked.
-- **You told a colleague what to do with a stick she found.** Full episode only, if the kiosk sent you into the office. The right answer at work is the same one: do not plug it in, hand it to IT.
+- **You told a colleague what to do with a stick she found.** Full episode only, if you took the kiosk's offer. The right answer at work is the same one: do not plug it in, hand it to IT.
