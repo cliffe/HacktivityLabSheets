@@ -209,7 +209,7 @@ Treat any request to change who gets paid, or to send personal information somew
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, and so ask yourself whether this is something they would want to know about. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, so ask yourself whether this is something they would want to know about. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
 
 </details>
 
