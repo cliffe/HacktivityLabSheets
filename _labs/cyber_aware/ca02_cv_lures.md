@@ -55,7 +55,7 @@ You are on a training day at Tarrowby Logistics. Fatima Begum, the recruitment l
 
 ### How to Play {#how-to-play}
 
-Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time, and nothing in the course has a countdown.
+Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window. You can pause at any time.
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
@@ -126,7 +126,7 @@ To write the message you need someone to send it to, a reference for the vacancy
 1. \==action: On the company site, open the team page and note the recruiter==.
 2. \==action: On the same page, note the hiring manager==.
 3. \==action: Open the careers page and note the vacancy reference==.
-4. \==action: Open the social media page and note the post where the recruiter talks about receiving CVs==.
+4. \==action: Open the social media page and read the post where the recruiter talks about receiving CVs. Note it too if it looks useful==.
 
 </details>
 
@@ -141,7 +141,7 @@ To write the message you need someone to send it to, a reference for the vacancy
 <details markdown="1">
 <summary>Nudge</summary>
 
-You send from your own address, so the sender and greeting leave you little to decide. The choices that matter are the subject, the reason for writing, the request and the file. A red-flag meter is on screen as you build, and the game's own hints say the same sort of thing: tie the message to something she is already dealing with, and keep it ordinary.
+You send from your own address, so the sender and greeting leave you little to decide. The choices that matter are the subject, the reason for writing, the request and the file. A red-flag meter is on screen as you build, and the game's own hints say the same: name the vacancy so the message reads as expected.
 
 **Learn it:** compare the reasons for writing. Some use details you noted and some use none. Ask yourself why a message that names a real vacancy and a real hiring manager is harder to wave away than a general one. Compare the requests too, and how pressing each one sounds, then think about who you are writing to and what she is used to receiving.
 
@@ -161,9 +161,9 @@ Notice also that a calm, polite application can still carry something hostile. W
 
 1. \==action: Check that the sender is your own address and pick the greeting==.
 2. \==action: Pick the subject that refers to the vacancy==.
-3. \==action: Pick the reason for writing that uses the vacancy reference and the hiring manager, and fill both gaps from your notes==.
+3. \==action: Pick a reason for writing that has gaps for the vacancy reference and the hiring manager, and fill both from your notes==. If two reasons have gaps, read both and take the one that sounds like an ordinary application.
 4. \==action: Pick the calmer of the two requests==.
-5. \==action: Attach the CV rather than the zipped portfolio==.
+5. \==action: Attach the Word CV, not the zip file==.
 6. \==action: Send it==. You can send only one.
 
 </details>
@@ -179,7 +179,7 @@ Notice also that a calm, polite application can still carry something hostile. W
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each highlighted part is one of your choices from the last stage. Notice which of them came from public information and which came from making the message feel routine. These are the same choices a real attacker makes.
+Each highlighted part is one of your choices from the last stage. Notice which of your choices came from your research. These are the same choices a real attacker makes.
 
 </details>
 
@@ -200,7 +200,7 @@ Each highlighted part is one of your choices from the last stage. Notice which o
 <details markdown="1">
 <summary>Nudge: the sender and the website</summary>
 
-A name you recognise proves very little, because the name is the easy part to copy. Check the full address, letter by letter, against the one you already use for that person or company. A web address in a message is worth reading the same way, because a link or portfolio page can look like the real one and belong to someone else.
+A name you recognise proves very little, because the name is the easy part to copy. Check the full address, letter by letter, against the one you already use for that person or company. A web address in a message is worth reading the same way, because a link can look like the real one and lead somewhere else.
 
 **Learn it:** pick any email in your own inbox and read the sender's address aloud, one character at a time. You will find you normally read the name and pass over the address.
 
@@ -209,7 +209,7 @@ A name you recognise proves very little, because the name is the easy part to co
 <details markdown="1">
 <summary>Nudge: the file wants something from you</summary>
 
-A real CV opens and you read it. Be wary of any message that asks you to do something to the file before you can read it: switch something on, enable content, or unpack a bundle with a password the message gives you.
+A real CV opens and you read it. Be wary of any message that asks you to do something to the file before you can read it.
 
 Ask three things. Does reading need anything beyond opening it? Does the message give me a reason to trust the file other than the file itself? Would I be happy to explain to a colleague why I did this?
 
@@ -218,7 +218,7 @@ Ask three things. Does reading need anything beyond opening it? Does the message
 <details markdown="1">
 <summary>Nudge: Report or Trust?</summary>
 
-**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. An everyday application that asks for nothing unusual does not need a report, and the feedback tells you when a check would have been enough, because every report takes a colleague's time. **Delete** gets rid of a message but warns nobody.
+**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. The feedback after each answer says when a check would have been enough.
 
 </details>
 
@@ -228,7 +228,7 @@ Ask three things. Does reading need anything beyond opening it? Does the message
 For each message:
 
 1. \==action: Read the sender's address character by character, and read any web address in the message==.
-2. \==action: Decide whether the file can be read just by opening it, or whether the message asks you to switch something on, unpack something or use a password first==.
+2. \==action: Decide whether the file can be read just by opening it, or whether the message asks you to do something first, such as enable content, or unpack a bundle with a password the message gives you==.
 3. \==action: If it asks for anything extra, do not do it. Choose **Report**, or imagine ringing the sender on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
@@ -281,7 +281,7 @@ In the spot-it version there is no step into the office. Fatima Begum may say so
 
 - **You used public details.** A vacancy reference, the recruiter's name and the hiring manager's name were all on pages anyone can read. Real attackers do the same. At work, think before you publish who handles applications, who a vacancy reports to, or exactly how applicants should refer to a role.
 - **You borrowed something believable.** An application that quotes a real vacancy and the right manager is the hardest kind to doubt. At work, a message that fits perfectly still needs the file treated with care, because the details can be copied from your own website.
-- **You saw that the file is the weapon.** A calm, polite message can carry a file that runs a small program once it is opened or switched on. At work, a CV only needs to be opened to be read. If it asks you to enable content, or to unpack something with a password from the message, stop and report it.
-- **You looked at the sender and the links.** A name and address can be forged, and a portfolio link can lead somewhere that is not the candidate's. At work, read the address in full, and open candidate files in your organisation's approved viewer or on a separate machine where it has one.
+- **You saw that the file is the weapon.** A calm, polite message can carry a file that runs a small program once content is switched on, or once a zipped file is unpacked. At work, a CV only needs to be opened to be read. If it asks you to enable content, or to unpack something with a password from the message, stop and report it.
+- **You looked at the sender and the links.** A name and address can be forged, and a web link can lead somewhere that is not the candidate's. At work, read the address in full, and open candidate files in your organisation's approved viewer or on a separate machine where it has one.
 - **You chose between Trust, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have opened something you should not. Being quick is thanked.
 - **You answered a colleague's question.** At work, when a colleague is unsure about a file, tell them what you would do and where your organisation's reporting route is.
