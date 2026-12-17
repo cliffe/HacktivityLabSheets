@@ -56,6 +56,7 @@ You are on a training day at Carrholme Services. Tomasz Wiśniewski, the data pr
 ### How to Play {#how-to-play}
 
 Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conversations, the number keys pick a choice and Space continues. Esc closes a window.
+
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
 > Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at.
@@ -208,7 +209,7 @@ Treat any request to change who gets paid, or to send personal information somew
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, and is the safe choice whenever the message is about someone's personal data or a complaint about it. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, and so ask yourself whether this is something they would want to know about. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
 
 </details>
 
@@ -219,7 +220,7 @@ For each message:
 
 1. \==action: Read the sender's address character by character==.
 2. \==action: Decide whether it asks you to change bank details, send data somewhere new, hurry, keep quiet or bypass a step, or to use an address or number other than the one you hold==.
-3. \==action: If the message is about personal data that may have gone astray, or reads as a complaint about how data is handled, choose **Report**==.
+3. \==action: If the message tells you personal data may have gone to the wrong person, or complains about how someone's data was handled, choose **Report**==.
 4. \==action: If it asks for something unusual in the way step 2 describes, do not reply and do not use any number in it. Choose **Verify** and imagine ringing the contact on a number from your own records==.
 5. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 6. \==action: If you are still not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
