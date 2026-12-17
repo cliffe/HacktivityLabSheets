@@ -2,11 +2,11 @@
 title: "Year-End Review: Spot It (Cyber Aware, Annual Refresher)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware year-end review, set at Brightwell Foods. You play the defending side only: a mixed run of the year's messages arrives by email, call, voicemail, text, sign-in prompt and web page, from three companies. You decide how to handle each one and say what gave it away. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware year-end review, set at Brightwell Foods. You play the defending side only: a mixed run of the year's messages arrives by email, sign-in prompt, call, web page, text and voicemail, from several companies. You decide how to handle each one and say what gave it away. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this edition you spend a training day at Brightwell Foods, a food company, and the day is a look back over the year. There is no attacker half. You stay on the defending side from the start.
 
-  A mixed run of the year's messages comes in over several channels: email, phone calls, a voicemail, a text, a sign-in prompt on a phone and a web page. They involve three companies. Some are real and some are built to trick you. For each one you choose how to handle it and tick what you noticed. Each answer is explained as you go.
+  A mixed run of the year's messages comes in over several channels: email, a sign-in prompt on a phone, phone calls, a web page, a text and a voicemail. They involve several companies. Some are real and some are built to trick you. For each one you choose how to handle it and pick what you noticed. Each answer is explained as you go.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "annual-refresher", "phishing", "vishing", "smishing", "mfa-fatigue", "social-engineering", "security-awareness", "break-escape", "game-based-learning"]
@@ -40,7 +40,7 @@ Nothing here tells you which message is a fraud or what the debrief says. The ga
 
 ## Getting Started {#getting-started}
 
-You are on a training day at Brightwell Foods. Graham Whitfield, the finance training lead, welcomes you in the training room and points you at the kiosk. The kiosk runs the whole episode.
+You are on a training day at Brightwell Foods. Graham Whitfield, the finance training lead, welcomes you in the training room. The kiosk in the room runs the whole episode.
 
 1. \==action: Start **Year-end review: spot it**, and choose an avatar if asked==.
 2. \==action: Talk to Graham Whitfield==, who explains what the day is for.
@@ -57,8 +57,8 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the short brief.
-2. **Work through the year's messages.** They come over different channels, so each one looks a little different. For each, choose Trust, Report, Delete or Verify, then tick what you noticed.
-3. **Debrief.** Each answer explained, plus the habit to keep and how to report at your organisation.
+2. **Work through the year's messages.** They come over different channels, so each one looks a little different. For each, choose how to handle it (trust it, report it, delete it or check it another way), then pick what you noticed.
+3. **Debrief.** The last screen at the kiosk.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -73,9 +73,9 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: the brief, the messages and the debrief. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode: the brief, the messages and the debrief. If you step away from the kiosk, walk back and press E to carry on.
 
-If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
+If nothing happens when you press E, you may not be close enough. Step towards it until the game lets you interact.
 
 </details>
 
@@ -89,7 +89,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 ### Stage 2: Work through the year's messages {#hints-messages}
 
-**Where:** the kiosk. **What it wants:** for each message, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk. **What it wants:** for each message, one of four answers: trust it, report it, delete it or check it another way (the buttons are worded to fit the channel, so a call or a sign-in prompt may use different words for the same four ideas), then choose each thing you noticed. Feedback comes straight after each answer.
 
 > Hint: Before you read the message, read who it says it is from and what it wants you to do. Then ask whether anything about the sender, the request or the way it is asked is different from usual.
 
@@ -124,9 +124,9 @@ Some of the messages are real, and they can look a little pushy or unusual. Chec
 </details>
 
 <details markdown="1">
-<summary>Nudge: Report, Verify or Trust?</summary>
+<summary>Nudge: Report, check or trust?</summary>
 
-**Verify** means checking another way, such as ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either.
+Checking another way means something like ringing someone on a number you already hold. Reporting passes the message to the people whose job it is to look at it. Both are fair when you are unsure.
 
 </details>
 
@@ -137,10 +137,10 @@ For each message:
 
 1. \==action: Read who it says it is from, and check it where you can: the full address, the number, or the address in the address bar==.
 2. \==action: Decide whether it asks you to change bank details, approve something you did not start, give a code or password, pay or act in a hurry, keep quiet or skip a step, or use a number or link other than the one you hold==.
-3. \==action: If it does, do not reply, do not use any number or link in it and do not approve anything. Choose **Verify** and imagine checking with the person on a number from your own records==.
-4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+3. \==action: If it does, do not reply, do not use any number or link in it and do not approve anything. Choose the answer that checks it another way, and imagine checking with the person on a number from your own records==.
+4. \==action: For a call or voicemail, even from someone you know, check by ringing back on a number you already hold before you act. A genuine caller will not mind. For an ordinary email or text from a known contact, asking for nothing unusual, choose the answer that trusts it==.
+5. \==action: If you are not sure, choose the answer that reports it==. It is always allowed. Deleting gets rid of a message but warns nobody, so for an email, call or voicemail you suspect, reporting or checking is better. For a sign-in prompt you did not start, refusing it is right, and then tell your service desk.
+6. \==action: Choose each thing you noticed, then read the explanation==.
 
 </details>
 
@@ -150,7 +150,7 @@ For each message:
 
 **Where:** the kiosk. **What it wants:** reading.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
+> Hint: Take your time over the debrief. It is the last part of the episode, and nothing after it changes your answers.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -165,8 +165,7 @@ Graham Whitfield may have a word when you talk to him again afterwards.
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Read the habit to keep and the box on how to report where you work==.
-3. \==action: Finish the debrief==.
+2. \==action: Read to the end of the debrief and finish it==.
 
 </details>
 
@@ -176,8 +175,8 @@ Graham Whitfield may have a word when you talk to him again afterwards.
 |---|---|
 | Feedback straight after each answer | It explains what gave the message away, or why it was fine. Read it before moving on. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
-| A list of things to tick after your choice | Tick each thing you noticed, then read the explanation. |
-| The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
+| A list of things to pick from after your choice | Choose each thing you noticed, then read the explanation. |
+| The last screen asks you to read through | Take your time. It is the end of the episode. |
 | Each message looks different: an email, a call, a text, a prompt, a page | Each channel has its own signs. The same questions still work for all of them. |
 | Something looks stuck or broken | Tell your facilitator. |
 
@@ -189,4 +188,5 @@ Graham Whitfield may have a word when you talk to him again afterwards.
 - **You looked for pressure and secrecy.** A deadline, a senior name or a request to keep it quiet is how attackers stop you checking. At work, a request to skip the usual approval is a reason to check, not to hurry.
 - **You treated a change to payment details as a request to check.** At work, ring the supplier on a number you already hold before any change to bank details, and never use a number from the message.
 - **You did not mistake a real message for a trick.** Plenty of real messages are short, late or inconvenient. At work, check first, and a check that comes back clean needs no more fuss.
-- **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
+- **You did not take a familiar voice as proof.** A voice or a name on a call or voicemail can be copied. At work, hang up and ring back on a number from your own records, and tell the person if the request was to move money or share a code.
+- **You chose between trusting, checking, reporting and deleting.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
