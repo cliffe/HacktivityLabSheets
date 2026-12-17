@@ -34,7 +34,7 @@ By the end of this episode you should be able to:
 2. If you get stuck, open **Stuck? Hints, Stage by Stage** and find your stage. Each stage has a hint you can read straight away, then collapsed sections: one or more **Nudge** sections, and **Steps** last. Open one at a time and go back to the game after each.
 3. Read **What You Did** when you have finished. It ties each sign you met to advice for your own workplace.
 
-Nothing here tells you which voicemail or email is a fraud, or what the debrief says. The game explains all of that as you play. The **Steps** in a stage only describe how to check, and what to do once the check has told you something.
+Nothing here tells you what to do with any particular voicemail or email, or what the debrief says. The game explains all of that as you play. The **Steps** in a stage only describe how to check, and what to do once the check has told you something.
 
 > Note: Brightwell Foods is a fictional company and everything in the episode is practice. The people, addresses, voices and payments are made up, and the course never asks for anything real.
 
@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Checking when you are unsure is always fine. Ringing someone back on a number you already hold, or passing a message to the people whose job it is to look at it, is never treated as a serious mistake.
+> Tip: Checking when you are unsure is always fine. Asking a colleague, or passing a message to the people whose job it is to look at it, is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -68,7 +68,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 3. **Write one email (full episode).** Build it from what you noted: a sender, a greeting, a reason and a request.
 4. **The flip (full episode).** See your own email from the finance office's side of the desk.
 5. **Cover the phone and inbox.** Voicemails and emails are waiting. For each one, choose Trust, Report, Delete or Verify, then tick what you noticed.
-6. **A possible step into the office, then the debrief.** In the full episode the kiosk offers a step into the office first. Then each answer is explained, with the habit to keep and how to report at your organisation.
+6. **A possible step into the office, then the debrief.** In the full episode the kiosk may offer a step into the office first. Then the debrief.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -83,7 +83,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode. In the full episode that means your inbox for the attacker half, the research pages and the email builder, and later the finance office's phone and inbox. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode. In the full episode that means the mail window for the attacker half, the research pages and the email builder, and later the finance office's phone and inbox. If you walk away from the game, your place is kept.
 
 If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
 
@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has three pages worth opening: one about the leadership, one about the team, and a finance news page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The company site has three pages worth opening: one about the leadership, one about the team, and a finance news page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have saved it with the control next to it, so save each useful fact as you read.
 
 **Learn it:** write down one thing from each page that would make a fake request feel real. A name, an address and a payment reference each help the writer in a different way.
 
@@ -148,7 +148,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you four parts: who it is from, a greeting, a reason for writing and a request. Each part is a choice from what you noted. The game may also offer hints and a red-flag meter as you build. Use someone she already trusts, tie the message to something she can find in her own work, and do not send it from your own address.
+The builder gives you four parts: who it is from, a greeting, a reason for writing and a request. Only the reason gives you more than one option. The game may also offer hints and a red-flag meter as you build. Use someone she already trusts, tie the message to something she can find in her own work, and set the sender to the person you are pretending to be.
 
 **Learn it:** compare the two reasons for writing. One refers to a specific payment and one is more general. Ask yourself which would give a payments clerk something she could act on, and which she could wave off. Then ask what the request part adds that the reason does not.
 
@@ -206,7 +206,7 @@ A voice you know proves very little, in the same way that a name you recognise p
 <details markdown="1">
 <summary>Nudge: the request is about money</summary>
 
-Treat any request to move money, or to change who gets paid, as a request to be checked, however calm or ordinary it sounds. Ask three things. Does it ask you to keep quiet, skip the usual approval or hurry? Does it rely on who the person is rather than on the usual process? Is the contact for checking inside the message, or somewhere you already hold? A number left on a voicemail, or a link or address in an email, is no use for checking it, because the sender chose it.
+Treat any request to move money, or to change who gets paid, as a request to be checked, however calm or ordinary it sounds. Ask three things. Does it ask you to keep quiet, bypass the usual approval or hurry? Does it rely on who the person is rather than on the usual process? Is the contact for checking inside the message, or somewhere you already hold? A number left on a voicemail, or a link or address in an email, is no use for checking it, because the sender chose it.
 
 </details>
 
@@ -223,7 +223,7 @@ Treat any request to move money, or to change who gets paid, as a request to be 
 For each voicemail or email:
 
 1. \==action: Play the voicemail, or read the email, all the way through==. If a voicemail has a transcript, read it as well.
-2. \==action: Decide whether it asks you to release or change a payment, hurry, keep quiet, skip a step, or ring or reply to a number or address it gives you==.
+2. \==action: Decide whether it asks you to release or change a payment, hurry, keep quiet, bypass a step, or ring or reply to a number or address it gives you==.
 3. \==action: If it does, do not use any number or address in it. Choose **Verify** and imagine ringing the person on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
@@ -231,14 +231,13 @@ For each voicemail or email:
 
 </details>
 
-> Warning: Sounding or looking like the real person does not prove it is them. Check the request, not just the voice or the look.
+> Warning: Play or read each one all the way through before you choose, including any transcript. Pay attention to what is being asked.
 
 ### Stage 6: A possible step into the office, then the debrief {#hints-debrief}
 
 **Where:** the kiosk, and in the full episode, the office floor too. **What it wants:** reading, and an answer if someone asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
-
+> Hint: Read the debrief for the answers you missed, not the ones you got right.
 <details markdown="1">
 <summary>Nudge</summary>
 
@@ -265,7 +264,7 @@ In the spot-it version there is no step into the office. The debrief follows the
 |---|---|
 | A reminder about something not noted when you close the research browser (full episode) | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The defend half carries on regardless. |
-| A red-flag meter or hints in the email builder (full episode) | They are guidance as you build. They do not stop you sending. |
+| A red-flag meter or hints in the email builder (full episode) | They are guidance as you build. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
 | The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
 | The kiosk offers a step into the office after the inbox (full episode) | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
@@ -276,6 +275,6 @@ In the spot-it version there is no step into the office. The debrief follows the
 - **You used public details (full episode).** A name, an email address, a team page and a payment reference were all on pages anyone can read. Real scammers do the same. At work, think before you publish who runs payments, who signs them off, or which payments are open.
 - **You borrowed a trusted name (full episode).** A senior name is the quickest way to stop a clerk asking questions. At work, a request that leans on who is asking, rather than on the usual process, is a reason to check, not to act.
 - **You tied the request to something real (full episode).** A message that fits a task someone is already expecting is the hardest kind to doubt. At work, a request that fits perfectly still needs checking if it moves money or changes who is paid.
-- **You weighed up a familiar voice or name.** Both can be copied, and a voice can now be copied from a few seconds of audio taken from a public video or call. At work, do not treat how someone sounds as proof. Confirm any unusual request by ringing them back on a number you already hold, and never use a number left in the message.
-- **You looked for pressure and secrecy.** A deadline, a senior name or a request to keep it quiet is how scammers stop you checking. At work, a request to skip the usual approval, or to tell no one, is a reason to check, not to hurry.
+- **You weighed up a familiar voice or name.** Both can be copied, and a voice can now be copied from a short recording taken from a public video or call. At work, do not treat how someone sounds as proof. Confirm any unusual request by ringing them back on a number you already hold, and never use a number left in the message.
+- **You looked for pressure and secrecy.** A deadline, a senior name or a request to keep it quiet is how scammers stop you checking. At work, a request to bypass the usual approval, or to tell no one, is a reason to check, not to hurry.
 - **You chose between Trust, Verify, Report and Delete.** Checking when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
