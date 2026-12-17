@@ -204,7 +204,7 @@ The bins are the approved ways of doing a job, not the ways of getting round a p
 
 ### Stage 6: Sort the inbox {#hints-inbox}
 
-**Where:** the kiosk (both versions). **What it wants:** for each of six items, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against anything that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (both versions). **What it wants:** for each item, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against anything you noticed. Feedback comes straight after each answer.
 
 > Hint: Before you read the item itself, ask where it came from and whether IT has ever heard of it. Then ask what it wants you to plug in, open, install or send.
 
