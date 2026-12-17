@@ -117,7 +117,7 @@ There are two sets of pages to open. The company's has more than one page, and o
 <details markdown="1">
 <summary>Nudge: what to look for</summary>
 
-Two things are worth noting: who you will email, and what the company and its supplier already do together.
+Think about who you will email, and what the company and its supplier already do together.
 
 </details>
 
@@ -257,7 +257,7 @@ Some pages only want you to read something or use a service you already know. Ot
 <details markdown="1">
 <summary>Nudge: carry on, report or go the trusted way?</summary>
 
-Closing and reporting a page passes it to the people whose job it is to look at it. It is fair whenever you are unsure. Going the trusted way means you leave the page and reach the service by a route you already know, such as a saved link or the company portal. A page you suspect is better reported. An ordinary page that asks for nothing unusual does not need a report, and the feedback shows what made it safe.
+Closing and reporting a page passes it to the people whose job it is to look at it. It is fair whenever you are unsure. Going the trusted way means you leave the page and reach the service by a route you already know, such as a saved link or the company portal. An ordinary page that asks for nothing unusual does not need a report, and the feedback shows what made it safe.
 
 </details>
 
@@ -292,7 +292,7 @@ For each page:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk always sends you into the office once the morning of pages is done. There is a Go button on the card and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends the kiosk reopens by itself after a short wait for the debrief. If you do not get to the conversation, the kiosk may still reopen by itself after a while.
+In the full episode the kiosk always sends you into the office once the morning of pages is done. There is a Go button on the card and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends, or if you do not get to it, the kiosk reopens by itself after a short wait.
 
 In the spot-it version there is no step into the office. In both versions, Niamh Doherty may have a word if you talk to her once you have finished.
 
