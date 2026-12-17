@@ -6,7 +6,7 @@ description: "A short walkthrough for the Cyber Aware episode Passwords and pass
 overview: |
   In this episode you spend a training day at Tarrowby Logistics, a freight and warehousing company. You start as the attacker. You look at what Tarrowby and one of its managers have made public, then build a guess list and watch what happens when you run it against his work account. Nothing you try leaves the game, and no real password is ever typed.
 
-  Then you swap seats. Your own account is under attack: sign-in prompts you did not start, a message that claims to be from IT, and a set of choices about how you protect your passwords. Each answer is explained as you go.
+  Then you swap seats. Your own account is under attack: sign-in prompts on your phone, a message that claims to be from IT, and a set of choices about how you protect your passwords. Each answer is explained as you go.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each thing you met to advice you can use at work.
 tags: ["cyber-aware", "passwords", "passphrases", "password-managers", "multi-factor-authentication", "credential-reuse", "social-engineering", "security-awareness", "break-escape", "game-based-learning"]

@@ -237,7 +237,8 @@ For each voicemail or email:
 
 **Where:** the kiosk, and in the full episode, the office floor too. **What it wants:** reading, and an answer if someone asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right.
+> Hint: In the debrief, spend longest on the calls you were unsure about.
+
 <details markdown="1">
 <summary>Nudge</summary>
 
