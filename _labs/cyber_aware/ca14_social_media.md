@@ -179,6 +179,7 @@ A message can sound relaxed, ask for something small and still be an attack. The
 <summary>Nudge</summary>
 
 What you see depends on what you sent. If something of yours reached its target, you see what it gave you. If it did not, the game says so and you carry on.
+
 </details>
 
 <details markdown="1">
@@ -308,4 +309,4 @@ Take your time. Nothing needs doing in this stage except reading.
 - **You met messages that fish for work details.** *(Both versions.)* A message does not need a link or an attachment to be an attack. At work, if someone you do not know asks about systems, colleagues or routines, report it, even if it sounds friendly.
 - **You met an account in a senior person's name.** *(Both versions.)* A new account, with few connections, using a partner's name is a classic fake. At work, check any new contact claiming to be a senior colleague by a route you already know, before you tell them anything.
 - **You chose between Trust, Report and Delete.** *(Both versions.)* Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have already answered a message you now doubt. Being quick is thanked.
-- **You saw how the attack works.** *(Full episode.)* The debrief can open a panel on how a message like yours is put together from public details. At work, treat anything you post as material for exactly that.
+- **You saw how the attack works.** *(Full episode.)* You built a message from one colleague's public posts yourself. At work, treat anything you post as material for exactly that.
