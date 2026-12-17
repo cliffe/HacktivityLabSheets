@@ -25,7 +25,7 @@ cybok:
 By the end of this episode you should be able to:
 
 - explain how an attacker builds guesses for a password from public details about a person, and why one reused password can open more than one account
-- check a sign-in prompt, a text message or a password choice against what you already know, instead of trusting what the message says about itself
+- check a sign-in prompt, a message or a password choice against what you already know, instead of trusting what the message says about itself
 - say when to approve, deny, verify or report, and why reporting when you are unsure is always fine
 
 ## How to Use This Sheet {#how-to-use}
@@ -51,7 +51,7 @@ You are on a training day at Tarrowby Logistics. Nilesh Solanki, an analyst on t
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching a colleague and building a guess list | Full episode | Every stage below |
-| A brief about your own account being under attack | Spot-it version | Stages 4 and 5 (the kiosk shows a short brief first) |
+| A brief about your own account being under attack | Spot-it version | Stage 1 (the short brief only), Stage 5 and Stage 6 (no step onto the office floor). Ignore Stages 2 to 4. |
 
 ### How to Play {#how-to-play}
 
@@ -68,11 +68,11 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 3. **Build a guess list (full episode only).** Use what you noted, then run it against his work account.
 4. **The flip (full episode only).** Your own account comes under attack.
 5. **Look after your own account.** Sign-in prompts, a message dressed up as IT, and password choices. Respond to each, then read the feedback. The spot-it version starts here, after its short brief.
-6. **Debrief.** Each answer explained, plus the habit to keep and how to report at your organisation. In the full episode the kiosk may also offer a short scene on the office floor first.
+6. **Debrief.** Each answer explained, plus the habit to keep and how to report at your organisation. In the full episode the kiosk also offers a short scene on the office floor first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-> Tip: Before you open any hint, ask three questions. Did I start this? Could someone who knows nothing about me guess it? If someone got hold of this one thing, what else would it open?
+> Tip: Before you open any hint, ask one question: did I start this?
 
 ### Stage 1: The kiosk {#hints-kiosk}
 
@@ -83,9 +83,9 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: the research pages, the guesser, and later your own account. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode: the research pages, the guesser, and later your own account. If you leave the kiosk, you can come back to it.
 
-If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
+If nothing happens when you press E, you may not be close enough. Step towards it and try again.
 
 </details>
 
@@ -116,7 +116,7 @@ The company site has a team page and an about page. The social media page shows 
 <details markdown="1">
 <summary>Nudge: not every fact is useful</summary>
 
-Not every fact you find helps with guessing. Some are about the company and some are about him. Note what is about him personally and leave the rest.
+Not every fact is current or useful. Some are about the company, some are about him, and some posts add nothing. Note what you could imagine in a password.
 
 </details>
 
@@ -130,14 +130,14 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the team page and note the warehouse manager==.
-2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one in a forum==.
-3. \==action: Read the about page, and note anything you think an attacker would use==.
+1. \==action: On the company site, open the team page and note the warehouse manager and the role you need==.
+2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one in a forum. A post that adds nothing can stay un-noted==.
+3. \==action: Read the about page, and note any year or date==.
 4. \==action: Close the research browser==.
 
 </details>
 
-> Warning: Do not leave noting out. Without the manager himself and the personal details from his posts, the guesser has nothing believable to offer you.
+> Warning: Do not leave noting out. The guesser needs the manager himself, his team post, his pet post, his forum post and the year on the about page. Without them the guesser has nothing believable to offer you.
 
 ### Stage 3: Build a guess list (full episode) {#hints-guess}
 
@@ -148,16 +148,16 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The guesser offers a short list of very common passwords, ways of combining the facts you noted, and a few lists of random words. Try the facts you noted before anything else. You are not trying to be clever. You are trying to be what a quick, patient stranger would be.
+The guesser offers a short list of very common passwords, ways of combining the facts you noted, and a set of random words. Try the facts you noted before anything else. You are not trying to be clever. You are trying to be what a quick, patient stranger would be.
 
-**Learn it:** compare a password built from a team, a pet and a year with a string of unrelated words. Ask which one you could work out in a few minutes from someone's public page, and which one you could not.
+**Learn it:** pick one password you use and ask what a stranger could learn about you in ten minutes.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: nothing worked yet</summary>
 
-If your first list does not open the account, go back to the notes you took and use a different fact or a different combination. Anything you noted but did not use is a candidate.
+Not every route to an account goes through guessing at that account. Look at what else you noted about where he signs in.
 
 </details>
 
@@ -166,7 +166,7 @@ If your first list does not open the account, go back to the notes you took and 
 
 1. \==action: Open the guesser from the kiosk==.
 2. \==action: Pick guesses built from the details you noted about him==.
-3. \==action: Run the guesses==, and watch what the guesser does with each one.
+3. \==action: Run the guesses==, and watch what the guesser does with each one. Then try what the forum post gives you on his work account.
 4. \==action: Read the result, then continue==.
 
 </details>
@@ -175,7 +175,7 @@ If your first list does not open the account, go back to the notes you took and 
 
 **Where:** the kiosk, straight after the guesser. **What it shows:** the seat changes, and it is now your account that is under attack.
 
-> Hint: This stage needs little from you. Read what the game shows and notice how it feels to be on the receiving end.
+> Hint: Read what the game shows you and notice how it feels to be on the receiving end.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -187,14 +187,14 @@ Whatever happened in the guesser, the game now shows what an attack looks like f
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read what the kiosk shows==.
+1. \==action: Read what the game shows you==.
 2. \==action: Continue to your own account==.
 
 </details>
 
 ### Stage 5: Look after your own account {#hints-defend}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** a response to each item that arrives: a sign-in prompt on your phone, a text message, and several choices about how you protect your passwords. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** a response to each item that arrives. Feedback comes straight after each answer.
 
 > Hint: For each item, first ask whether you started it. Then ask what an attacker would gain if you went along with it.
 
@@ -208,16 +208,16 @@ A sign-in approval request is not a notice. It means someone has just tried to s
 </details>
 
 <details markdown="1">
-<summary>Nudge: a message that says it is from IT</summary>
+<summary>Nudge: a message about your account</summary>
 
-The name or the number on a message tells you very little. Ask whether you already hold a number for the real service desk, and whether the message asks you to do something with a code or a sign-in. A real contact will not mind you checking through a number you already hold.
+The name or address on a message tells you very little. Ask whether you already hold a number for the real service desk, and whether the message asks you to do something with a code or a sign-in. A real contact will not mind you checking through a number you already hold.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: a password choice</summary>
 
-For each choice, ask three things. If someone got this password, what else would it open? Could someone who knows a little about me guess it? Is it something I will actually be able to remember or store sensibly? The options are rarely all good or all bad, so weigh them.
+For each choice, ask three things. If someone got this password, what else would it open? Could someone who knows a little about me guess it? Is it something I will actually be able to remember or store sensibly? Read every option before you choose. Each one trades something away, so ask the three questions of each.
 
 </details>
 
@@ -235,7 +235,7 @@ For each sign-in prompt or message:
 
 1. \==action: Ask whether you started it==. If you did not, do not approve it and do not use any number or link in it.
 2. \==action: Look at who it says it is from, and what it wants you to do==. A request to read out or type in a code, or to act quickly, is a reason to check.
-3. \==action: If you are not sure, choose to verify or report==. Both are always allowed. Delete gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
+3. \==action: If you are not sure, choose the check or report option the item gives you==. Both are always allowed. Delete gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
 4. \==action: Read the explanation==.
 
 For each password choice:
@@ -248,16 +248,16 @@ For each password choice:
 
 > Warning: A prompt that looks real and a message that looks official prove nothing. Check what it wants, not just how it looks.
 
-### Stage 6: Debrief, and a possible step onto the office floor {#hints-debrief}
+### Stage 6: Debrief, and a step onto the office floor (full episode) {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and a short scene if the kiosk offers one.
+**Where:** the kiosk, and in the full episode, the kiosk offers a short scene on the office floor. **What it wants:** reading, and a short scene if you take it.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, the kiosk may offer a short scene on the office floor before the debrief. You can take it or turn it down and carry on. If you take it, it plays out in front of you and the kiosk comes back for the debrief once it is over. The kiosk reopens by itself after a short wait. If it has not reopened, walk back to it and press **E**.
+In the full episode, the kiosk offers a short scene on the office floor before the debrief. You can take it or turn it down and carry on. If you take it, follow the prompts, then wait for the kiosk to come back for the debrief. The kiosk reopens by itself after a short wait. If it has not reopened, walk back to it and press **E**.
 
 In the spot-it version there is no step onto the office floor.
 
@@ -292,6 +292,6 @@ In the spot-it version there is no step onto the office floor.
 - **You saw what reuse does.** In the full episode, one password that was used in more than one place opened a work account without any clever trick. At work, use a different password for every account, so a leak at one place opens nothing else. A password manager is the practical way to keep that many.
 - **You looked at prompts you did not start.** A sign-in request you did not start means someone else has your password. At work, deny it, change that password, and tell your service desk. Never approve a prompt to make it stop.
 - **You checked a message that claimed to be IT.** A name or number in the message is chosen by the sender. At work, ring the service desk on a number you already hold, and never read out or type a code to someone who contacted you first.
-- **You weighed password choices.** Length and unpredictability beat clever substitutions. At work, choose three or four random words for the few passwords you have to remember, and keep the rest in a password manager. Turn on a second step for sign-in wherever it is offered, and prefer an app or a passkey over a text message where you can.
+- **You weighed password choices.** Length and unpredictability beat clever substitutions. At work, choose three or four random words for the few passwords you have to remember, and keep the rest in a password manager. Turn on a second step for sign-in wherever it is offered, and prefer a passkey where you can. If not, an app is better than a text message, but still not the strongest.
 - **You thought about answers and shared logins.** Made-up answers to security questions cannot be found on a social page, and a password on a note is a password anyone can read. At work, do not share logins, and ask rather than borrow one.
 - **You chose between responding, verifying and reporting.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on something suspect. Being quick is thanked.
