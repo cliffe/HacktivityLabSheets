@@ -60,11 +60,11 @@ Each full episode takes place in a company office, starting at a training kiosk,
 
 1. **Brief.** The company, the role and the job for today.
 2. **Attack half.** The learner researches what the company has made public and builds one message, call or page. This half is never scored.
-3. **Flip.** The learner sees their own attack arrive in an inbox, from the target's side.
+3. **Flip** (in most attacker-first episodes). The learner sees their own attack arrive in an inbox, from the target's side.
 4. **Defend half.** The learner sorts what arrives. For most items they choose Trust, Report, Delete or (on some) Verify; calls have Comply, Escalate, Refuse and sometimes Ring back; sign-in prompts have Approve, Deny or Deny and report; and a few cards have their own, such as Ask first. Then they tick what gave it away. This half is scored.
 5. **Debrief.** Each answer is explained as the learner makes it; the debrief goes back over the items they got wrong or missed a clue on, sums up the real items, then gives the habit to keep, your organisation's way to report and, after a miss, a no-blame line.
 
-In the checks, reporting a real item is never marked down: a Report on a genuine message scores the same as trusting it. In three episodes (E1, E2 and E8) a Report on an everyday genuine item scores less than answering it or checking first, and the debrief says why: a real message still takes a colleague's time to check. It is never treated as a critical miss. The course still wants people who are unsure to report.
+In the checks, reporting a real item is never marked down: a Report on a genuine message scores the same as trusting it. In three episodes (E1, E2 and E8) a Report on an everyday genuine item scores less than answering it or checking first, and the debrief says why: a real message still takes a colleague's time to check. It is never treated as a critical miss. In a few others, such as E4, E6, E9, E15 and E19, the feedback may say a quick check would have been enough, but the score does not change. The course still wants people who are unsure to report.
 
 The debrief opens with a short headline. The default bands are "Well done", "Getting there" and "Worth practising". Some answers count as critical, such as trusting a phish email, approving a sign-in prompt the learner did not start, or doing what an unchecked caller asks, because in real life they hand over the account. A critical miss keeps the round out of the top band.
 
@@ -73,6 +73,14 @@ When the debrief ends, the learner can end the episode or keep looking round the
 ### Colleagues in the room
 
 The training room is a working office. During a full episode a colleague may walk over and ask the learner something, such as whether to open an attachment or let someone in. What the learner says, or does not say, plays out in front of them and shows up in the debrief as a short card. These moments are not scored; only the inbox, queue or set of items is. A colleague who asks a question waits a short while, then goes ahead without an answer. If the learner was away from the desk and never heard the question, the debrief does not mention it. If they heard it and did not answer, the card says only that the colleague got no answer and went ahead. Staff often ask "what was that person doing?", so it helps to tell them in advance.
+
+### If a learner is stuck {#lab-sheets}
+
+Every episode and the opening brief has a lab sheet. Hacktivity shows it as "Lab Sheet" on the mission in a course and as "Walkthrough" in game events. The full and spot-it versions share one sheet. The checks have none.
+
+Each sheet has a "Stuck? Hints, Stage by Stage" section. Every stage opens with a visible hint, then collapsed Nudge sections, with the Steps last and collapsed. Learners open one at a time and go back to the game. The sheets never say which item is a fake or what the debrief says.
+
+Point stuck learners there before you step in. If something looks broken rather than hard, report it (see [Reporting a problem](#reporting)). The closing "What You Did" section ties each sign to workplace advice and suits a team meeting after the course.
 
 ### Spot-it versions
 
@@ -116,22 +124,22 @@ Five fictional companies host the episodes: Brightwell Foods, Tarrowby Logistics
 |---|---|---|---|---|---|---|
 | E1 | Invoice fraud | Brightwell Foods | Finance | Sends one look-alike invoice email, then guards the payments inbox | ~15 min | ~8 min |
 | E2 | CV lures | Tarrowby Logistics | HR and recruitment | Uses a real vacancy to send one job-application lure, then sorts the recruitment inbox | ~15 min | ~8 min |
-| E3 | Help desk password resets | Quayholt Insurance | IT service desk | Rings the service desk as a locked-out manager, looks up what is public while on hold, picks the hour to send sign-in prompts, then works the service desk queue | ~13 min | ~9 min |
+| E3 | Help desk password resets | Quayholt Insurance | Anyone who answers a phone at work | Rings the service desk as a locked-out manager, looks up what is public while on hold, picks the hour to send sign-in prompts, then works the service desk queue | ~13 min | ~9 min |
 | E4 | Executive impersonation | Merrin & Sallow Architects | Executive assistants and PAs | Poses as a travelling managing partner, then covers the PA's inbox and voicemail | ~15 min | ~8 min |
 | E5 | Fake sign-in pages | Quayholt Insurance | All staff | Builds a look-alike sign-in page and sends one email, then tells real sign-in pages from fakes | ~15 min | ~8 min |
 | E6 | Texts and QR codes | Tarrowby Logistics | Staff with a work phone | Sends one fake parking text, then sorts texts and printed QR notices on a phone | ~16 min | ~8 min |
 | E7 | Cloned voices and the CEO | Brightwell Foods | All staff (the cross-role finale) | Writes one urgent payment request in the chief executive's name, then covers the finance office's phone and inbox, where a cloned voice turns up | ~16 min | ~8 min |
 | E8 | After the click | Quayholt Insurance | All staff | Sits in a stranger's chair for the hour after a colleague's click, then becomes that colleague and chooses what to do at the minute they noticed, then covers for a second colleague and sorts the signs in his account | ~12 min | ~8 min |
-| E9 | Passwords and password managers | Tarrowby Logistics | All staff | Sees how public details and a reused password open accounts, then defends their own account | ~15 min | ~8 min |
+| E9 | Passwords and password managers | Tarrowby Logistics | All staff | As the attacker, builds a guess list from a colleague's public details and watches a reused password open his account, then locks down their own account | ~15 min | ~8 min |
 | E10 | Fake downloads and checks | Quayholt Insurance | All staff | Builds a fake "verify you are human" check, then sorts a morning of web pages, prompts and downloads | ~15 min | ~8 min |
 | E11 | Misdirected data | Carrholme Services | All staff | Tries to get someone's pay sent to them using a payroll file sent to the wrong desk, sees where the file went, sends the figures again properly, then sorts a desk inbox | ~14 min | ~10 min |
 | E12 | Visitors and tailgating | Merrin & Sallow Architects | All staff | As the attacker, in a courier's hi-vis, tries the front desk, then covers reception | ~15 min | ~8 min |
 | E13 | The AI assistant | Brightwell Foods | All staff | As the attacker, writes a supplier brief for the firm's AI assistant, then works beside the assistant | ~15 min | ~8 min |
 | E14 | Social media and oversharing | Merrin & Sallow Architects | All staff | Finds what one colleague's public posts give away, then sorts a feed and an inbox | ~15 min | ~8 min |
-| E15 | Shadow IT | Tarrowby Logistics | All staff | Sees where Friday-deadline shortcuts led six months on, can try the attacker's side with an unlabelled USB stick, then sorts USB sticks and shortcut messages | ~15 min | ~8 min |
+| E15 | Shadow IT | Tarrowby Logistics | All staff | Makes the quick calls anyone would under a Friday deadline, sees where each shortcut led six months on, can try the attacker's side with an unlabelled USB stick, then matches shortcuts to the approved way and sorts USB sticks and messages | ~15 min | ~8 min |
 | E16 | Insider risk | Quayholt Insurance | All staff | Makes a week's ordinary calls during a leaver's last week, sees where each led, takes the seat of the person who sent the offer, then raises a concern as facts, not a verdict | ~17 min | ~8 min |
 | E17 | Acceptable use | Tarrowby Logistics | All staff | Starts as an outsider with a free file converter on a shared PC and one file to take, then sits at that desk and sorts everyday "can I?" questions against the firm's rules, and a short inbox | ~16 min (one version) | n/a |
-| E18 | Password guessing at scale | Merrin & Sallow Architects | All staff | Sees how attackers try one common password across every account at once, then tells genuine security alerts from fakes | ~15 min | ~8 min |
+| E18 | Password guessing at scale | Merrin & Sallow Architects | All staff | As the attacker, sprays one common password across every account at once and runs a stolen breach list, then tells genuine security alerts from fakes | ~15 min | ~8 min |
 | E19 | Malware, ransomware and updates | Quayholt Insurance | All staff | Consequence episode: everyday calls at a desk, and where they led | ~15 min | ~8 min |
 | E20 | Working away from the office | Tarrowby Logistics | Staff who work away from the office | As the attacker, sets up a box in a café that copies its Wi-Fi, then works a day on the road (a train, the café, a hotel, a morning at home) and sorts safe networks and sign-in pages | ~15 min | ~8 min |
 
@@ -212,7 +220,7 @@ In almost every defend half and check, **Report** or its equivalent (Escalate on
 
 Every debrief has a reporting box (headed "How to report here" unless you give your route its own heading). When the debrief goes back over an item the learner reported, it adds a line beginning "At work, that means:", taken from the first option in your route. The box shows the route set for the course. The "At work, that means:" line appears only when a route has been set; where none has, learners see the general default box and no such line. Set your route so it matches what your staff should really do.
 
-You build the route from up to four standard options, filling in your own details, plus an optional "anything else" paragraph:
+You build the route from the standard options below, filling in your own details, plus an optional "anything else" paragraph:
 
 - Use the Report button in your mail app
 - Forward it to an address, then delete it
@@ -276,4 +284,5 @@ If someone on your team may struggle with any of these, try the course with them
 - [ ] Show staff the course trailer or an episode trailer from the Cyber Aware courses page before launch.
 - [ ] Check your privacy notice covers what the course records and who can see it.
 - [ ] Play the opening brief and one episode yourself.
+- [ ] Tell staff where the lab sheet for each episode is, and that they should open it before asking you for the answer.
 - [ ] Tell staff it is practice at fictional companies, that nothing real is asked for, that reporting when unsure is never wrong, that colleagues in the training room may walk over and ask them things, and roughly how long to set aside.
