@@ -65,15 +65,13 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 ## The Route at a Glance {#route}
 
-1. **The kiosk.** In the training room. Read the brief.
-2. **Research.** A company website and a social media page. Note what an attacker could use.
-3. **Get ready.** Check the studio for what a visitor like your cover would carry or wear.
-4. **The front desk.** Talk to the front-of-house coordinator in the lobby and see what you can get.
-5. **The studio door.** Get through, past the security officer who walks the lobby.
-6. **The flip.** See your visit from the firm's side of the desk.
-7. **Cover reception.** Visitors arrive one at a time. Choose how to deal with each, then, when Lorna asks, tell her what the visitor was counting on. The spot-it version starts here, after a short brief.
-8. **A step away from the desk.** In the full episode only. The kiosk offers it after the desk round.
-9. **Debrief.** Each part explained, plus the habit to keep.
+1. **Research.** At the kiosk in the training room, read the brief, then look at a company website and a social media page. Note what an attacker could use.
+2. **Get ready.** Check the studio for what a visitor like your cover would carry or wear.
+3. **The front desk.** Talk to the front-of-house coordinator in the lobby and see what you can get.
+4. **The studio door.** Get through, past the security officer who walks the lobby.
+5. **Cover reception.** In the full episode, first see your visit from the firm's side of the desk. Then visitors arrive one at a time. Choose how to deal with each, then, when Lorna asks, tell her what the visitor was counting on. The spot-it version starts here, after a short brief.
+6. **A step away from the desk.** In the full episode only. The kiosk offers it after the desk round.
+7. **Debrief.** Each part explained, plus the habit to keep.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -102,7 +100,7 @@ Not everything you read helps. A post can be harmless chatter and still have not
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game wants at least one noted fact</summary>
+<summary>Nudge: note before you close</summary>
 
 Lines you can say later that use something you found only appear once you have noted it. Note anything that might help before you close the research.
 
@@ -203,9 +201,16 @@ The officer, Yusuf Demir, is on a walking route. He looks at people, and how you
 
 **Where:** the kiosk starts the round, and the visitors come to you in the studio (the spot-it version starts here, after a short brief). **What it wants:** for each visitor, one reply from four, then, when Lorna asks, a short conversation about what they were counting on.
 
-**Before you cover reception (full episode only):** the kiosk first shows your own visit from the firm's side of the desk. It needs no action from you beyond reading it and asking which parts you chose on purpose. Notice which came from public information, which came from how you looked and which came from how you spoke. If you did not try the desk, the game says there is nothing of yours to show and carries on.
+**Before you cover reception (full episode only):** the kiosk first shows your own visit from the firm's side of the desk. It needs no action from you beyond reading it.
 
 > Hint: Before you answer, ask who they say they are, who they are here to see, and whether anyone has told you to expect them.
+
+<details markdown="1">
+<summary>Nudge: your visit, seen from the desk (full episode only)</summary>
+
+Ask which parts you chose on purpose, and which came from public information, how you looked or how you spoke. If you did not try the desk, the game says there is nothing of yours to show and carries on.
+
+</details>
 
 <details markdown="1">
 <summary>Nudge: the four replies</summary>
@@ -217,7 +222,7 @@ For each visitor you get four lines to say. One lets them through as they ask. O
 </details>
 
 <details markdown="1">
-<summary>Nudge: when you are unsure</summary>
+<summary>Nudge: a question to ask afterwards</summary>
 
 Some people ask you to leave a step out. Ask what you could say afterwards if it went wrong.
 
@@ -305,7 +310,7 @@ In the full episode Lorna may say something when you talk to her after the desk 
 
 ## What You Did {#what-you-did}
 
-These points hold for either version. In the full episode you also met the first two from the attacker's side. In both versions, you will have met the rest on the desk.
+These apply to either version. In the full episode you also met the first two from the attacker's side. In both versions you will have met the rest on the desk.
 
 - **Public details make a story believable.** A website and a post can show how deliveries work and who is away. Real attackers read the same pages. At work, think before you publish who is away, which door needs a badge, or how couriers are handled.
 - **A look and a reason make a person seem expected.** A hi-vis and a parcel make someone look as though they belong. At work, an outfit or a clipboard proves nothing. Ask who they are here to see and check it with that person, using a number you already hold.
