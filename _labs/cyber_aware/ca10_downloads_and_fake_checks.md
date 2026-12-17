@@ -2,11 +2,11 @@
 title: "Fake Downloads and Checks (Cyber Aware, Episode 10)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware episode Fake downloads and checks, set at Quayholt Insurance. First you play the attacker: research what the company and its supplier make public, build a fake human-check page and send one short lure email. Then you swap seats and work through a morning of web pages that try to get you to download, paste, install, allow or call. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware episode Fake downloads and checks, set at Quayholt Insurance. First you play the attacker: research what the company and its supplier make public, build a fake human-check page and send one short lure email. Then you swap seats and work through a morning of web pages that ask you to do something on your own computer. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this episode you spend a training day at Quayholt Insurance. You start as the attacker. You look at what the company and one of its suppliers have made public, build a web page that pretends to be a quick human check, and send one short email to a colleague that leads to it. Nothing you build leaves the game.
 
-  Then you swap seats. You work through a morning of web pages, the kind that try to get you to download something, paste something, install something, allow something or ring a number. Each answer is explained as you go, and the genuine pages are in the mix with the rest.
+  Then you swap seats. You work through a morning of web pages, the kind that ask you to do something on your own computer. Each answer is explained as you go, and the genuine pages are in the mix with the rest.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "fake-downloads", "fake-checks", "clickfix", "malware", "social-engineering", "security-awareness", "safe-browsing", "break-escape", "game-based-learning"]
@@ -25,7 +25,7 @@ cybok:
 By the end of this episode you should be able to:
 
 - explain how an attacker uses public details about a company and its suppliers to make a fake page and a short email believable
-- look at a web page that asks you to download, paste, install, allow or call, and decide whether to carry on, report it or close it, using what is on the screen and not what the page says about itself
+- look at a web page that asks you to do something on your own computer, and decide whether to carry on, report it or take the trusted way, using what is on the screen and not what the page says about itself
 - say why reporting when you are unsure is always fine, and what to do if you think you have already followed a bad page
 
 ## How to Use This Sheet {#how-to-use}
@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer on a web page comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine, and it is never held against you. When a page turns out to have been genuine, the feedback says so and says what you could have looked at, so next time you can tell.
+> Tip: Reporting when you are unsure is always fine. When a page turns out to have been genuine, the feedback says so and says what you could have looked at, so next time you can tell.
 
 ## The Route at a Glance {#route}
 
@@ -115,9 +115,9 @@ There are two sets of pages to open. The company's has more than one page, and o
 </details>
 
 <details markdown="1">
-<summary>Nudge: not every detail will suit</summary>
+<summary>Nudge: what to look for</summary>
 
-Not every fact you find is equally useful. Some details are only worth noting if they match what your target already expects. Ask what a busy colleague would not question.
+Two things are worth noting: who you will email, and what the company and its supplier already do together.
 
 </details>
 
@@ -165,10 +165,10 @@ A page does not have to shout. Some pressure lines and some wordings sound like 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Choose the address the page lives at, using what you noted about the supplier and the company==.
+1. \==action: Choose the address your target already trusts most, which is the supplier's own, and not a lookalike or an unrelated one==.
 2. \==action: Choose the reason for the check that fits what your target is already waiting for==.
-3. \==action: Choose the pressure line that suits that reason==.
-4. \==action: Choose the wording of the step that reads like a routine instruction==.
+3. \==action: Choose the calm pressure line==.
+4. \==action: Choose the smooth step wording that reads like a routine instruction==.
 5. \==action: Confirm the page==.
 
 </details>
@@ -184,7 +184,7 @@ A page does not have to shout. Some pressure lines and some wordings sound like 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you four parts: a sender, a greeting, a reason for writing and a request. There are three reasons to choose from. Each part is a choice. A red-flag meter may show what your email would give away as you build it.
+The builder gives you five parts: a sender, a greeting, a subject, a reason for writing and a request. There are three reasons to choose from. Each part is a choice. A red-flag meter may show what your email would give away as you build it.
 
 **Learn it:** compare the reasons. One is tied to something your target is really waiting on, one is the same idea said calmly, and one has nothing to do with their day. Ask which an attacker needs and why.
 
@@ -202,9 +202,10 @@ Think about who your target already trusts and what they would do without a seco
 
 1. \==action: Choose the sender your target already trusts, using what you noted==.
 2. \==action: Choose the greeting==.
-3. \==action: Choose the reason for writing that ties to something your target is waiting for==.
-4. \==action: Choose the request that sends them to your page==.
-5. \==action: Send it==. You can send only one.
+3. \==action: Choose the subject that fits what your target handles day to day==.
+4. \==action: Choose the reason for writing that ties to something your target is waiting for==.
+5. \==action: Choose the request that sends them to your page==.
+6. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -219,7 +220,7 @@ Think about who your target already trusts and what they would do without a seco
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each part you see is one of your choices from the last two stages. Notice which came from public information and which came from sounding routine or in a hurry. These are the same choices a real attacker makes.
+Each part you see is one of your choices from the last two stages. Notice which came from public information and which came from sounding routine or in a hurry. These are the same choices a real attacker makes. What you see depends on how convincing your choices were. Either way, the morning of web pages carries on.
 
 </details>
 
@@ -233,7 +234,7 @@ Each part you see is one of your choices from the last two stages. Notice which 
 
 ### Stage 6: Work through a morning of web pages {#hints-pages}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each web page, one of three choices: carry on and trust it, report it, or delete it. Feedback comes straight after each answer, and you may be asked what gave a page away.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each web page, one of three choices: carry on, close and report the page, or go the trusted way instead. Feedback comes straight after each answer, and you may be asked what gave a page away.
 
 > Hint: Before you do anything on the page, ask where it is and what it wants you to do. Then ask whether that matches what you were trying to do a moment ago.
 
@@ -254,9 +255,9 @@ Some pages only want you to read something or use a service you already know. Ot
 </details>
 
 <details markdown="1">
-<summary>Nudge: carry on, report or delete?</summary>
+<summary>Nudge: carry on, report or go the trusted way?</summary>
 
-**Report** passes the page to the people whose job it is to look at it. It is fair whenever you are unsure, and it is never held against you. **Delete** gets rid of the page from your morning but warns nobody. An ordinary page that asks for nothing unusual does not need a report, and the feedback tells you when you did not need to.
+Closing and reporting a page passes it to the people whose job it is to look at it. It is fair whenever you are unsure. Going the trusted way means you leave the page and reach the service by a route you already know, such as a saved link or the company portal. A page you suspect is better reported. An ordinary page that asks for nothing unusual does not need a report, and the feedback shows what made it safe.
 
 </details>
 
@@ -274,10 +275,9 @@ For each page:
 
 1. \==action: Read the address at the top of the page==.
 2. \==action: Decide whether the page asks you to download something, install something, copy and paste something, allow something in your browser, or ring a number==.
-3. \==action: If it does, do not do any of it. Choose **Report** if you are unsure, or **Delete** if you are sure it is not for you. A page you suspect is better reported, because delete warns nobody==.
-4. \==action: If the page is the ordinary place you were already trying to use and asks for nothing unusual, choose to carry on and trust it==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed.
-6. \==action: Say what you noticed if you are asked, then read the explanation==.
+3. \==action: If it does, do not do any of it. Choose **close and report** if you are unsure, or **go the trusted way** if you want to reach the service by your own route. A page you suspect is better reported==.
+4. \==action: If the page is the ordinary place you were already trying to use and asks for nothing unusual, choose to carry on==.
+5. \==action: Say what you noticed if you are asked, then read the explanation==.
 
 </details>
 
@@ -287,21 +287,21 @@ For each page:
 
 **Where:** the kiosk, and in the full episode the office floor too. **What it wants:** reading, and an answer if a colleague asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the page away.
+> Hint: Read the debrief for the pages you missed first.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk always sends you into the office once the morning of pages is done. There is a Go button on the card and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends the kiosk reopens by itself after a short wait for the debrief.
+In the full episode the kiosk always sends you into the office once the morning of pages is done. There is a Go button on the card and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends the kiosk reopens by itself after a short wait for the debrief. If you do not get to the conversation, the kiosk may still reopen by itself after a while.
 
-In the spot-it version there is no step into the office. Niamh Doherty may have a word once you finish.
+In the spot-it version there is no step into the office. In both versions, Niamh Doherty may have a word if you talk to her once you have finished.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: In the full episode, when the kiosk sends you into the office, press **Go** and talk to the colleague who comes to find you==.
+1. \==action: In the full episode, when the kiosk sends you into the office, press **Go**, then talk to the colleague who calls you over==. If nobody does, check your task list for where to go.
 2. \==action: When the conversation ends, wait for the kiosk to reopen. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Open the panels the debrief offers==.
@@ -319,7 +319,7 @@ In the spot-it version there is no step into the office. Niamh Doherty may have 
 | A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The morning of web pages carries on regardless. |
 | The feedback says a genuine page did not need reporting | Reporting is always fine. The feedback shows what you could look at to be sure next time. |
 | A hint appears while a page seems to be waiting for you | Read it, then decide. You were never on a clock. |
-| The debrief shows a page you did not catch | The explanation under it says what gave it away. Read that. |
+| The debrief shows a page you did not catch | Read the explanation under it. |
 | The kiosk sends you to a colleague after the morning of pages (full episode) | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
@@ -341,4 +341,4 @@ If you played the full episode, you did the first four items as well as the rest
 - **You looked for the company's own way to get things.** Software that arrives from a pop-up, a pretend update or a download link you did not ask for is not how your organisation gives you software. At work, get software from the place your organisation provides, and ask if you cannot find it.
 - **You thought about alarms and phone numbers.** A page that says your computer is in trouble and asks you to ring a number is trying to put someone it controls on the line. At work, never ring a number from a page. Ring the service desk on the number you already have.
 - **You looked at permission requests.** A page that asks to show notifications, add an extension or reach your computer is asking for more than it needs to be useful. At work, say no, and ask the service desk if you are unsure.
-- **You chose between carrying on, reporting and deleting.** Reporting when you are unsure is always fine, and so is asking a colleague. Delete gets rid of a page but warns nobody. At work, use the reporting route your organisation gives you, and tell someone straight away if you think you have already followed a bad page. Being quick is thanked.
+- **You chose between carrying on, reporting and going the trusted way.** Reporting when you are unsure is always fine, and so is asking a colleague. Going the trusted way keeps you safe, but only reporting tells anyone else. At work, use the reporting route your organisation gives you, and tell someone straight away if you think you have already followed a bad page. Being quick is thanked.
