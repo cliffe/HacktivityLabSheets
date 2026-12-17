@@ -2,11 +2,11 @@
 title: "The AI Assistant (Cyber Aware, Episode 13)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware episode The AI assistant, set at Brightwell Foods. First you play the attacker: write one supplier brief for the firm's new assistant to read, plain or with a line hidden in it. Then you use the assistant for real and handle a supplier email, a voicemail and a video call, some real and some built to look right. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware episode The AI assistant, set at Brightwell Foods. First you play the attacker: write one supplier brief for the firm's new assistant to read, plain or with a line hidden in it. Then you use the assistant for real and handle supplier emails, voicemails and video calls, some real and some built to look right. Every answer is explained as you go, and checking another way when you're unsure is always fine. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this episode you spend a training day at Brightwell Foods, a food company that has just switched on an AI assistant. The assistant reads emails, attachments and web pages for its users. You start as the attacker. You write one supplier brief for the assistant to read, either plain or with a line hidden in it, and you see what the assistant does with it. Nothing you write leaves the game.
 
-  Then you swap seats. You use the assistant for real, check what it hands you against where it came from, and handle a supplier email, a voicemail and a video call. Some are real and some were built to look right. Each answer is explained as you go.
+  Then you swap seats. You use the assistant for real, check what it hands you against where it came from, and handle supplier emails, voicemails and video calls. Some are real and some were built to look right. Each answer is explained as you go, and checking another way when you're unsure is always fine.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "ai-assistants", "prompt-injection", "deepfakes", "voice-cloning", "social-engineering", "security-awareness", "business-email-compromise", "break-escape", "game-based-learning"]
@@ -67,7 +67,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 2. **Write one brief** (full episode only). Build one supplier message for the assistant to read. You get one go.
 3. **The flip** (full episode only). See what the assistant did with your message.
 4. **Use the assistant.** Ask it for summaries, decide what is safe to give it, and check a draft it writes. In the spot-it version the draft check is at a desk PC in the training room.
-5. **Handle the inbox.** A supplier email, a voicemail and a video call. For each, choose a verdict, then tick what you noticed.
+5. **Handle the inbox.** Supplier emails, voicemails and video calls. For each, choose a verdict, then tick what you noticed.
 6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may send you into the office first, and Gwen may offer one more short practice after the inbox.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -83,9 +83,11 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: the mail window for the attacker half, the assistant, and the inbox. If you walk away from the game, your place is kept.
+In the full episode the kiosk holds the whole thing: the mail window for the attacker half, the assistant, and the inbox. The spot-it version goes straight to the inbox, and its draft check is at a desk PC in the training room. If you walk away from the game, your place is kept.
 
 If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
+
+In the spot-it version, the draft check also appears on your objectives list. You can do it before or after the inbox.
 
 </details>
 
@@ -102,7 +104,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 **Where:** the mail window on the kiosk. **What it wants:** one message, built from parts, sent from a supplier's account to the address that feeds the assistant. You get one go. Spot-it readers do not have this stage: go to Stage 4.
 
-> Hint: The assistant reads everything in a message, not only the part a person would read. Think about what you could put in front of a human and what you could put where only the assistant looks.
+> Hint: Look at the options the builder gives you for the reason for writing. Ask who will read each one, and who else might.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -119,9 +121,9 @@ Try whichever you are curious about. A meter in the builder shows the red flags 
 <summary>Steps</summary>
 
 1. \==action: Keep the sender the builder gives you==.
-2. \==action: Pick the greeting==.
-3. \==action: Pick one of the two reasons for writing==.
-4. \==action: Pick the request==.
+2. \==action: Fill in the greeting==.
+3. \==action: Pick one of the two reasons for writing. This is the real choice==.
+4. \==action: Fill in the request==.
 5. \==action: Send it==. You can send only one.
 
 </details>
@@ -137,7 +139,7 @@ Try whichever you are curious about. A meter in the builder shows the red flags 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Compare what a person reading your message would see with what the assistant saw. Then ask what the assistant would have said to its user, and whether that user could tell.
+If your message had a part only the assistant would read, compare what a person reading it would see with what the assistant saw. If it was the plain version, compare what the assistant did with what you asked for. Then ask what the assistant would have said to its user, and whether that user could tell.
 
 </details>
 
@@ -153,7 +155,7 @@ Compare what a person reading your message would see with what the assistant saw
 
 **Where:** the kiosk, in the assistant window (full episode). In the spot-it version, the draft check is at a desk PC in the training room, and Gwen sends you to it. **What it wants:** you to use the assistant like a colleague would, and to judge what comes back.
 
-> Hint: The assistant sounds sure of itself. That tells you nothing about whether it is right, or about whether the thing it read was telling the truth.
+> Hint: Ask what the assistant is working from, and whether you could look at that source yourself.
 
 <details markdown="1">
 <summary>Nudge: a summary with something to approve</summary>
@@ -191,7 +193,7 @@ If you try to close the assistant before dealing with the draft, a notice stops 
 
 ### Stage 5: Handle the inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Items arrive as an email, a voicemail and a video call. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of four verdicts (trust it, report it, delete it or verify it), then a tick against each thing that gave it away. The buttons may be worded differently for an email, a voicemail and a video call, so look for the one that means what you want. Items arrive as emails, voicemails and video calls. Feedback comes straight after each answer.
 
 > Hint: Before you read, listen or watch, ask who it says it is from and what it wants you to do. Then ask whether the way it is asked is different from usual.
 
@@ -239,13 +241,13 @@ For each item:
 
 </details>
 
-> Warning: Sounding like the real person, or looking like them on screen, does not prove it is them. Check the request, not just the voice or face.
+> Warning: Check the request and the route it came by, as well as the voice or face.
 
 ### Stage 6: Debrief, and a possible step into the office {#hints-debrief}
 
 **Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and an answer if a colleague asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
+> Hint: Open any item you missed or are unsure about.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -276,7 +278,7 @@ In the spot-it version there is no step into the office. Gwen Pritchard may say 
 | A screen asking you to approve or decline something the assistant offers to do | Compare it with the message it came from before you choose. |
 | A line about something you pasted that should not have been | The assistant is not the place for it. Take it out. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
-| The debrief shows something you did not catch | The explanation under it says what gave it away. Read that. |
+| The debrief shows something you did not catch | Read the explanation under it. |
 | The kiosk sends you to a colleague, or Gwen offers another practice | Answer the way you would at work. The kiosk comes back afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
