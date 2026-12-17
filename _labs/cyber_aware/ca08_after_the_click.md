@@ -52,7 +52,7 @@ You are on a training day at Quayholt Insurance. Anjali Rao, the information sec
 | You see | Version | What to read |
 |---|---|---|
 | A brief about sitting in a stranger's chair for the hour after a colleague's click, then being that colleague, then covering a second colleague's account | Full episode | Every stage below |
-| A brief about covering a colleague's account after she clicked a convincing email | Spot-it version | Stages 1, 5 and 6 (the kiosk shows a short brief first, and there is no step into the room after the account stage) |
+| A brief about covering a colleague's account after she clicked a convincing email | Spot-it version | Stages 1, 5 and 6 (the kiosk shows a short brief first, and there is no step away at any point) |
 
 ### How to Play {#how-to-play}
 
@@ -66,7 +66,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 1. **The kiosk.** In the training room. Read the brief. (The spot-it version starts here with a short brief of its own.)
 2. **The first hour.** Full episode only. You are signed in to a claims handler's account for one hour, making one move at a time.
-3. **A step into the room.** Full episode only. The kiosk may send you to talk to Anjali before it carries on.
+3. **A step into the room.** Full episode only. The kiosk offers a step into the room, to talk to Anjali before it carries on. You can take it or carry on without it.
 4. **The other side.** Full episode only. You are the colleague, at the minute she noticed. You choose what you would do, and see what is left in her account afterwards.
 5. **Sort the signs in an account.** Six items in a colleague's account. Choose Trust, Verify, Delete or Report, then tick what you noticed. Both versions.
 6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk asks you to step away from the screen first, and you can take it or carry on without it.
@@ -167,9 +167,9 @@ Nobody is told off in this conversation, whatever you say. Answer the way you wo
 
 ### Stage 4: The other side {#hints-flip}
 
-**Version:** full episode only. **Where:** the kiosk. **What it shows:** the same hour from the colleague's side, at the minute she noticed something was wrong, and what is left in her account afterwards. **What it wants:** reading, and a choice from you if the scene asks for one.
+**Version:** full episode only. **Where:** the kiosk. **What it shows:** the same hour from the colleague's side, at the minute she noticed something was wrong, and, if the hour got that far, what is left in her account. **What it wants:** reading, and a choice from you if the scene asks for one.
 
-> Hint: Read what the colleague has in front of her at that minute, and what is left in her account once the hour is over.
+> Hint: Read what the colleague has in front of her at that minute, and anything the scene shows of her account afterwards.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -214,7 +214,7 @@ A familiar name or address does not tell you the owner started it. Ask whether i
 <details markdown="1">
 <summary>Nudge: Report, Verify, Delete or Trust?</summary>
 
-**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because a report on an everyday item still takes a colleague's time.
 
 </details>
 
