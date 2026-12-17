@@ -257,9 +257,9 @@ For each page:
 
 ### Stage 7: Debrief, and a possible scene {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the training room too. **What it wants:** reading. In the spot-it version there is no scene.
+**Where:** the kiosk, and in the full episode, a short scene in the office that the kiosk offers you. **What it wants:** reading. In the spot-it version there is no scene.
 
-> Hint: Read the debrief at your own pace. It is there to be read, not passed.
+> Hint: Read the debrief at your own pace. It is there to be read.
 
 <details markdown="1">
 <summary>Nudge</summary>

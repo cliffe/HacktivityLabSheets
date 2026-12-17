@@ -40,7 +40,7 @@ Nothing here tells you which message in the inbox is a fraud or what the debrief
 
 ## Getting Started {#getting-started}
 
-You are on a training day at Merrin & Sallow. Thandiwe Moyo, the studio manager, welcomes you in the training room and sends you to the kiosk. The kiosk runs the whole episode.
+You are on a training day at Merrin & Sallow. Thandiwe Moyo welcomes you and sends you to the kiosk. The kiosk runs the whole episode.
 
 1. \==action: Start **Executive impersonation** (or **Executive impersonation: spot it**, the shorter version)==, and choose an avatar if asked.
 2. \==action: Talk to Thandiwe Moyo==, who explains what the day is for.
@@ -61,11 +61,13 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. The feedback on a real message you reported mentions that a report takes a colleague's time to look at. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
-1. **The kiosk.** In the training room. Read the opening brief.
+Spot-it readers start at step 5, after a short brief, and finish at step 6 with no office visit. Steps 1 to 4 are the full episode only.
+
+1. **The kiosk.** Read the opening brief.
 2. **Research.** The firm's website (people and events pages) and a social media page. Note what an attacker would use.
 3. **Write one email.** Build it from what you noted: a sender, a greeting, a reason for writing and a request.
 4. **The flip.** See your own email from the PA's side of the desk.
@@ -109,7 +111,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting, though not every fact you find is current, so prefer details that fit together. A fact only counts once you have noted it, so use the note option as you read.
 
 **Learn it:** write down one thing from each page that would make a fake message feel real. A name, a travel detail, a time and a job title each help the writer in a different way.
 
@@ -127,12 +129,12 @@ If you close the research browser while something useful is still on screen and 
 
 1. \==action: On the firm's site, open the people page and note the managing partner and her PA==.
 2. \==action: Note the PA's email address as well, so you know where to send==.
-3. \==action: Open the events page and note anything about the partner's trip or diary==.
-4. \==action: Open the social media page and note any post that shows where she is or what she is doing==.
+3. \==action: Open the events page and note the diary entry about the partner's trip==.
+4. \==action: Open the social media page and read the posts that show where she is or what she is doing==.
 
 </details>
 
-> Warning: Do not leave the noting out. Without the managing partner, her PA and a detail about her trip, the email builder has nothing believable to offer you.
+> Warning: Do not leave the noting out. Without the managing partner, her PA and the diary entry on the events page, the email builder has nothing believable to offer you.
 
 ### Stage 3: Write one email {#hints-write}
 
@@ -143,9 +145,9 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender (a name and an address), a greeting, one of three reasons for writing and one of two requests. Some reasons have a blank to fill with a detail you noted about the trip. A red-flag meter lists the red flags your email would raise as you build it, and the game's own hints say the same sort of thing: use someone he already trusts, tie it to something he is already expecting, and do not send it from your own address.
+The builder gives you a sender (a name and an address), a greeting, one of three reasons for writing and one of two requests. Some reasons have a blank to fill with a detail you noted about the trip. A red-flag meter lists the red flags your email would raise as you build it.
 
-**Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for very little. Ask yourself which an attacker needs. Notice too that a calm request can still be a fraud: the urgency lesson works both ways.
+**Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for very little. Notice too that a calm request can still be a fraud: the urgency lesson works both ways.
 
 </details>
 
@@ -216,7 +218,7 @@ Treat any request to pay, move money or change who gets paid as a request to be 
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing the person on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means ringing the person on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either. On a real message, the feedback mentions that a report takes a colleague's time, so check on a number you already hold first when you can.
 
 </details>
 
@@ -234,18 +236,18 @@ For each message:
 
 </details>
 
-> Warning: Sounding like the real person does not prove it is them. Check the request, not just the voice or the name.
+> Warning: Look at what a message asks for, not only at the voice or the name it carries.
 
 ### Stage 6: Debrief, and a possible step into the office {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and an answer if a colleague asks you something.
+**Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and a conversation if the kiosk sends you to a colleague.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Depending on how the inbox went, the kiosk may send you into the office before the debrief. If it does, follow it: a colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
+Depending on how the inbox went, the kiosk may send you into the office before the debrief. If it does, follow it and talk to the colleague it names. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
 
 In the spot-it version there is no step into the office. Thandiwe Moyo may say something once you finish.
 
@@ -266,20 +268,22 @@ In the spot-it version there is no step into the office. Thandiwe Moyo may say s
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
-| A message in the flip that there is nothing of yours to show | Your email did not go out. The inbox half carries on regardless. |
-| A red-flag meter in the email builder | It lists the red flags your email would raise. It is guidance only. |
-| The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
+| A reminder about something not noted when you close the research browser (full episode) | There is still something useful on screen. Note it before you leave. |
+| A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The inbox half carries on regardless. |
+| A red-flag meter in the email builder (full episode) | It lists the red flags your email would raise. It is guidance only. |
+| A note that reporting a real message takes a colleague's time (both versions) | Reporting is fine when you are unsure. Where you can, check on a number you already hold first. |
 | The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk sends you to a colleague after the inbox | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
+| The kiosk sends you to a colleague after the inbox (full episode) | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
 | A voicemail does not play | Check your volume or headphones, then tell your facilitator. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
 
-- **You used public details.** A name, a job title, a diary entry and a post about a trip were all on pages anyone can read. Real attackers do the same. At work, think before you publish who acts for your senior people, where they are travelling or when they will be out of reach.
-- **You borrowed a trusted name.** A sender's name and address can be forged, so a familiar name alone proves nothing. At work, read the address in full and compare it with the one you already hold. In your own mail, also look at the Reply-To address if your email program shows one: a reply can be sent somewhere other than where the message appeared to come from.
-- **You tied the request to something real.** A message that fits a trip you knew about is the hardest kind to doubt. At work, a request that fits perfectly still needs checking if it moves money.
-- **You met a copied voice.** A voice can be copied, and a familiar one lowers your guard. At work, ring the person back on a number you already hold before anything leaves the account, and never use a number from the message or the voicemail.
+The first three items below come from the attacker half, so they apply to the full episode. In the spot-it version you met the same tricks from the PA's side, in the inbox.
+
+- **Full episode: you used public details.** A name, a job title, a diary entry and a post about a trip were all on pages anyone can read. Real attackers do the same. At work, think before you publish who acts for your senior people, where they are travelling or when they will be out of reach.
+- **Full episode: you borrowed a trusted name.** A sender's name and address can be forged, so a familiar name alone proves nothing. At work, read the address in full and compare it with the one you already hold. In your own mail, also look at the Reply-To address if your email program shows one: a reply can be sent somewhere other than where the message appeared to come from.
+- **Full episode: you tied the request to something real.** A message that fits a trip you knew about is the hardest kind to doubt. At work, a request that fits perfectly still needs checking if it moves money.
+- **In both versions, you met a copied voice.** A voice can be copied, and a familiar one lowers your guard. At work, ring the person back on a number you already hold before anything leaves the account, and never use a number from the message or the voicemail.
 - **You looked for pressure and secrecy.** A deadline, a senior name or a request to leave finance out is how attackers stop you checking. At work, a request to bypass the usual approval is a reason to check, not to hurry.
 - **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
