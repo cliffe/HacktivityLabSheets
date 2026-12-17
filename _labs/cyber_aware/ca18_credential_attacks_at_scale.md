@@ -24,8 +24,8 @@ cybok:
 
 By the end of this episode you should be able to:
 
-- explain how an attacker turns public details about a workplace into a staff list and a word list, and why trying one password across many accounts avoids the lockouts that guard a single account
-- explain why a password you have used on more than one service puts every one of those accounts at risk once a single service leaks
+- explain how an attacker turns public details about a workplace into a staff list and a word list, and why trying one password across many accounts avoids the lockouts that guard a single account (full episode)
+- explain why a password you have used on more than one service puts every one of those accounts at risk once a single service leaks (full episode)
 - check an alert about your account without using anything the alert gives you, and say when to trust, verify or report it, remembering that reporting when you are unsure is always fine
 
 ## How to Use This Sheet {#how-to-use}
@@ -51,7 +51,7 @@ You are on a training day at Merrin & Sallow Architects. Ama Owusu, who looks af
 | You see | Version | What to read |
 |---|---|---|
 | A brief about gathering details from the practice's public pages and trying passwords across the whole staff | Full episode | Every stage below |
-| A brief about alerts arriving after a password-guessing campaign | Spot-it version | Stages 1 and 5 (the kiosk shows a short brief first, then the alerts, then the debrief) |
+| A brief about alerts arriving after a password-guessing campaign | Spot-it version | Stages 1, 5 and 6 (the kiosk shows a short brief first, then the alerts, then the debrief; there is no step into the office) |
 
 ### How to Play {#how-to-play}
 
@@ -68,7 +68,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 3. **Build and run the guessing** (full episode). A staff list, a word list, one password tried across every account, then a stolen list tried across many services.
 4. **The flip** (full episode). See what your run did, from the other side.
 5. **Sort the alerts.** A set of security alerts, some genuine and some fakes. Choose a verdict for each, then tick what you noticed.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may offer a step into the office first.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk offers a step into the office first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -118,7 +118,7 @@ Not every fact is useful, and not every post is worth noting. Ask what each one 
 <details markdown="1">
 <summary>Nudge: the game reminds you that something is not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. The guessing stage needs both halves: a list of who to try and a list of words to try. If a tool later says it is missing something, come back here and note what is missing.
+If you close the research browser while something useful is still on screen and not noted, a reminder stops you. The guessing stage needs both halves: a list of who to try and a list of words to try. If a tool later says it is missing something, tell your facilitator.
 
 </details>
 
@@ -138,7 +138,7 @@ If you close the research browser while something useful is still on screen and 
 
 **Where (full episode only):** the guessing tools on the kiosk. **What it wants:** a staff list, a word list, one password tried across every account, then a stolen list tried across many services.
 
-> Hint: A careful attacker avoids tripping the lock on any single account. Think about what each account would see if you tried only one password on it, and about how many accounts you could try that password on.
+> Hint: Think about what each account would see if you tried only one password on it, and about how many accounts you could try that password on.
 
 <details markdown="1">
 <summary>Nudge: the staff list and the word list</summary>
@@ -163,14 +163,12 @@ The game tells you what opened, so read that rather than guessing why. It is a s
 
 Some of the people at the practice use the same password in more than one place. A list stolen from another service can be tried on the practice's accounts. Look at which rows open and which do not, and ask what the rows that opened have in common.
 
-Near the end, the game may show you an example of a password made from unrelated words. Notice what happens when it is tried.
-
 </details>
 
 <details markdown="1">
 <summary>Nudge: the game says something is missing</summary>
 
-If you try to run the spray without a staff list, without a word list, or before choosing your guesses, the game says what is missing. Go back a step and sort it. You can return to the research stage to note anything you missed.
+If you try to run the spray without a staff list, without a word list, or before choosing your guesses, the game says what is missing. Go back a step and sort it. If a message does not make sense, tell your facilitator.
 
 </details>
 
@@ -211,14 +209,14 @@ Each item shown comes from something you did in the last two stages. Notice whic
 
 ### Stage 5: Sort the alerts {#hints-alerts}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each alert, a verdict, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each alert, a verdict (**Trust**, **Report**, **Verify**, or the option that gets rid of it), then a tick against each thing that gave it away. Feedback comes straight after each answer.
 
 > Hint: Before you read an alert, ask where it wants you to go and what it wants you to type. Then ask whether you could get to the same place without using anything the alert gave you.
 
 <details markdown="1">
 <summary>Nudge: the sender and the page</summary>
 
-An alert that looks like it comes from your own IT provider proves very little, because the name and the look are the easy parts to copy. Read the sender's address and any web address in the alert one character at a time, and compare them with the ones you already know. Some alerts arrive as a page rather than a message. Read the web address the page is on, not the heading it shows.
+The name and the look of an alert are the easy parts to copy, so a familiar name proves very little, including your own IT provider's. Read the sender's address and any web address in the alert one character at a time, and compare them with the ones you already know. If the alert is a page, read the web address it is on, not the heading it shows.
 
 **Learn it:** pick any alert in your own inbox and read the sender's address and any link aloud, one character at a time. You will find you normally read the name and ignore the address.
 
@@ -247,23 +245,23 @@ For each alert:
 2. \==action: Decide whether it asks you to type a password, sign in, confirm something or follow a link or number it supplies==.
 3. \==action: If it does, do not use the link or the number. Choose **Verify** and imagine going to the service yourself or ringing someone on a number from your own records==.
 4. \==action: If it is the ordinary kind of alert, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed. If the game offers **Delete**, it gets rid of a message but warns nobody, so an alert you suspect is better reported or checked.
+5. \==action: If you are not sure, choose **Report**==. It is always allowed. The option that gets rid of an alert warns nobody, so an alert you suspect is better reported or checked.
 6. \==action: Tick what you noticed, then read the explanation==.
 
 </details>
 
-> Warning: Looking like it came from your IT provider does not prove it did. Check the request, not just the look.
+> Warning: Look at what each alert asks you to do, and at the address it comes from.
 
 ### Stage 6: Debrief, and a possible step into the office {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and an answer if a colleague asks you something.
+**Where:** the kiosk, and in the full episode, the office floor if you take the step. **What it wants:** reading, and an answer if a colleague asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the alert away.
+> Hint: Read the debrief for the answers you missed, not the ones you got right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, the kiosk may offer you a step into the office before the debrief. You can take it or carry on, and the wording of the offer can differ from run to run. If you take it, a colleague is waiting, and what happens next plays out in front of you. Answer the way you would at work. The kiosk reopens by itself once the conversation is over, after a short pause.
+In the full episode, the kiosk offers you a step into the office before the debrief. You can take it or carry on, and the wording of the offer can differ from run to run. If you take it, a colleague is waiting, and what happens next plays out in front of you. Answer the way you would at work. The kiosk reopens by itself once the conversation is over, after a short pause.
 
 In the spot-it version there is no step into the office. Ama Owusu may say something once you finish.
 
@@ -272,7 +270,7 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If you take the step into the office, follow the prompt and talk to the colleague who is waiting==.
+1. \==action: If you take the step into the office, follow the prompt and talk to Lorna Easton, the colleague who is waiting==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
@@ -284,20 +282,20 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
-| A message from a guessing tool that something is missing | An earlier step is not finished. Go back and complete it. |
-| Rows in the stolen list that open and rows that do not | The ones that open share a password with another service. |
+| A reminder about something not noted when you close the research browser (full episode only) | There is still something useful on screen. Note it before you leave. |
+| A message from a guessing tool that something is missing (full episode only) | An earlier step is not finished. Go back and complete it. |
+| Rows in the stolen list that open and rows that do not (full episode only) | The ones that open share a password with another service. |
 | The feedback says a check would have done | A genuine alert still takes a colleague's time. Next time, verify first. |
-| An alert that arrives as a page | Read its web address, and ask what it wants you to type. |
+| An alert that shows a web address | Read the address, and ask what it wants you to type. |
 | The debrief shows an alert you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a step into the office after the alerts | Take it or carry on. If you take it, answer the way you would at work. |
+| The kiosk offers a step into the office after the alerts (full episode only) | Take it or carry on. If you take it, answer the way you would at work. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
 
-- **You used public details.** Names, an email pattern, a project, a motto and a place were all on pages anyone can read. Real attackers do the same. At work, think before you publish who works where and how your addresses are built, and do not build a password from anything about the workplace.
-- **You tried one password across many accounts.** A lockout counts failures on one account, so one guess across everyone slips under it. At work, a different password on every account means no guess works on more than one, and a request to your IT team to watch for many accounts failing at once is worth making.
-- **You ran a stolen list.** A password reused on another service opens every account that shares it once any one of them leaks. At work, use a unique password for every account, kept in a password manager, and turn on multi-factor authentication where it is offered.
-- **You saw why some passwords did nothing.** Words from a list and predictable changes get found. At work, a long passphrase of unrelated words, or a random one from a manager, is harder to guess.
+- **You used public details.** Names, an email pattern, a project, a motto and a place were all on pages anyone can read. Real attackers do the same. (Full episode only.) At work, think before you publish who works where and how your addresses are built, and do not build a password from anything about the workplace.
+- **You tried one password across many accounts (full episode only).** A lockout counts failures on one account, so one guess across everyone slips under it. At work, a different password on every account means no guess works on more than one, and a request to your IT team to watch for many accounts failing at once is worth making.
+- **You ran a stolen list (full episode only).** A password reused on another service opens every account that shares it once any one of them leaks. At work, use a unique password for every account, kept in a password manager, and turn on multi-factor authentication where it is offered.
+- **You saw why some passwords did nothing (full episode only).** Words from a list and predictable changes get found. At work, a long passphrase of unrelated words, or a random one from a manager, is harder to guess.
 - **You sorted alerts, real and fake.** An alert about your account can be a trick to make you type a password on someone else's page. At work, never use the link or number in an alert to check it: go to the service the way you normally do, or ring a number you already hold.
-- **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have typed a password on a page you now doubt. Being quick is thanked.
+- **You chose between trusting, verifying, reporting and getting rid of an alert.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have typed a password on a page you now doubt. Being quick is thanked.
