@@ -2,11 +2,11 @@
 title: "Social Media and Oversharing (Cyber Aware, Episode 14)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A short walkthrough for the Cyber Aware episode Social media and oversharing, set at Merrin & Sallow Architects. First you play the attacker: see what one colleague's public posts give away, then write one message built from them. Then you swap seats, spot the same tricks in a feed and in a set of direct messages, and close the gaps on the profile settings. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
+description: "A short walkthrough for the Cyber Aware episode Social media and oversharing, set at Merrin & Sallow Architects. First you play the attacker: see what one colleague's public posts give away, then write one message built from them. Then you swap seats, spot the same tricks in a feed, tighten the profile settings, then deal with your messages. Covers the full episode and its shorter spot-it version. Hints are layered and never name the answer unless you open the last one."
 overview: |
   In this episode you spend a training day at Merrin & Sallow Architects, a small studio. You start as the attacker. You look at what one colleague has posted in public, pin the details an attacker could use, and write one message to another colleague that leans on them. Nothing you write leaves the game.
 
-  Then you swap seats. You sort a feed of posts, deal with a set of direct messages, some genuine and some built to pull work details out of you, and close the gaps in the privacy settings on the profiles. Each answer is explained as you go.
+  Then you swap seats. You sort a feed of posts, close the gaps in the privacy settings on the profiles, then deal with a set of messages, some genuine and some built to pull work details out of you. Each answer is explained as you go.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "social-media", "oversharing", "osint", "social-engineering", "pretexting", "security-awareness", "privacy", "break-escape", "game-based-learning"]
@@ -51,7 +51,7 @@ You are on a training day at Merrin & Sallow Architects. Julian Sallow, one of t
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching one colleague's public posts and writing one message | Full episode | Every stage below |
-| A brief about going through a feed and your direct messages | Spot-it version | Stage 5 (the kiosk shows a short brief first, and the debrief comes at the end) |
+| A brief about going through a feed and your messages | Spot-it version | Stages 1, 5 and 7 |
 
 ### How to Play {#how-to-play}
 
@@ -63,13 +63,13 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 ## The Route at a Glance {#route}
 
-1. **The kiosk.** In the training room. Read the brief.
+1. **The kiosk.** In the training room. Read the brief. *(Both versions.)*
 2. **Research.** A colleague's public social media page. Pin the details an attacker could use. *(Full episode only.)*
 3. **Write one message.** Build it from what you pinned: a sender, a greeting, a reason and a request. *(Full episode only.)*
 4. **The flip.** See what your message did, from the other side. *(Full episode only.)*
-5. **Spot it and tighten up.** Sort a feed of posts, deal with your direct messages, and close the gaps in the profile settings. Both versions.
-6. **A step into the office.** After the defend stage, the kiosk may send you out onto the floor. *(Full episode only.)*
-7. **Debrief.** Each answer explained, and the habit to keep. Both versions.
+5. **Spot it and tighten up.** Sort a feed of posts, close the gaps in the profile settings, then deal with your messages. Both versions.
+6. **A conversation in the room.** After the defend stage, the kiosk may offer a short conversation with a colleague. *(Full episode only.)*
+7. **Debrief.** Each answer explained, and the habit to keep. *(Both versions.)*
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -77,14 +77,14 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 ### Stage 1: The kiosk {#hints-kiosk}
 
-**Where:** the training room, at the kiosk. **What it wants:** you to open it and read the brief. In the spot-it version, this is where the short brief appears.
+**Where:** the training room, at the kiosk. **Both versions.** **What it wants:** you to open it and read the brief. In the spot-it version, this is where the short brief appears.
 
 > Hint: The kiosk is the screen in the training room. Walk up to it and press E, or click it.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: your mail for the attacker half, the research page, the message builder, and later the feed, the direct messages and the profile settings. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode: your mail for the attacker half, the research page, the message builder, and later the feed, the profile settings and the messages. If you walk away from the game, your place is kept.
 
 If nothing happens when you press E, you may not be close enough. Step towards it until it is highlighted.
 
@@ -119,7 +119,7 @@ Not every post gives an attacker something to build with. Some are harmless chat
 <details markdown="1">
 <summary>Nudge: the game reminds you that something is not pinned</summary>
 
-If you leave the research page while something useful is still on screen and not pinned, a reminder stops you. To write a message you need to know who you are pretending to be and who you are writing to, so make sure the profile details are pinned as well as the posts.
+If you leave the research page while something useful is still on screen and not pinned, a reminder stops you. To write a message you need to know who you are pretending to be and who you are writing to, so make sure the profile details are pinned as well as the posts. The builder has little believable to offer without the colleague's own details and either a system the studio uses or a date they will be away.
 
 </details>
 
@@ -127,25 +127,25 @@ If you leave the research page while something useful is still on screen and not
 <summary>Steps</summary>
 
 1. \==action: Open the profile and pin the details in the bio block, the colleague's name and who they work with==.
-2. \==action: Read each post in turn and pin the ones that give a reference to a studio system or a date a person will be away==.
+2. \==action: Read each post in turn and pin the ones that give an attacker something to build a message from==.
 3. \==action: Close the page when you have what you need==.
 
 </details>
 
-> Warning: Do not leave pinning out. Without the colleague's details, a system the studio uses and a date they will be away, the message builder has little believable to offer you.
+> Warning: Do not leave pinning out. Without what you pin, the message builder has little believable to offer you.
 
 ### Stage 3: Write one message {#hints-write}
 
 **Where:** the mail window on the kiosk. **Full episode only.** Spot-it readers go to Stage 5. **What it wants:** one message, built from parts. You get one go.
 
-> Hint: A believable message is one the target already half expects. Think about whose name she trusts, and which details you pinned would make a request look routine.
+> Hint: A believable message is one the target already half expects. Which of the details you pinned would make a request look routine, and who would the person you are writing to already listen to?
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender, a greeting, a reason for writing and a request. Each part is a choice, and some of the reasons need the details you pinned to fill in. A red-flag meter lists the red flags your message would raise as you build it, and the game's own hints say the same sort of thing: use someone she already trusts, tie the message to something that fits, and do not make it hurried or secretive when you do not have to.
+The builder gives you a sender, a greeting, a reason for writing and a request. Each part is a choice, and some of the reasons need the details you pinned to fill in. The builder also shows a red-flag meter.
 
-**Learn it:** compare the reasons for writing. Some are urgent and some are calm. Ask yourself which sounds more like a real colleague, and why a message with no hurry in it can still be a fraud.
+**Learn it:** compare the reasons for writing. Some are urgent and some are calm. Ask yourself which sounds more like a real colleague.
 
 </details>
 
@@ -178,8 +178,7 @@ A message can sound relaxed, ask for something small and still be an attack. The
 <details markdown="1">
 <summary>Nudge</summary>
 
-What you see depends on what you sent. If something of yours reached its target, you see what it gave you. If it did not, the game says so and you carry on. Either way, the choices on screen are the same ones a real attacker would make.
-
+What you see depends on what you sent. If something of yours reached its target, you see what it gave you. If it did not, the game says so and you carry on.
 </details>
 
 <details markdown="1">
@@ -192,7 +191,7 @@ What you see depends on what you sent. If something of yours reached its target,
 
 ### Stage 5: Spot it, and tighten up {#hints-defend}
 
-**Where:** the kiosk. **Both versions.** The spot-it version starts here, after its short brief. **What it wants:** you to work through a feed of posts, deal with your direct messages and close the gaps in the profile settings. Feedback comes straight after each answer. Your kiosk shows the order, and it is worth following the order it gives.
+**Where:** the kiosk. **Both versions.** The spot-it version starts here, after its short brief. **What it wants:** you to work through a feed of posts, close the gaps in the profile settings, then deal with your messages. Feedback comes straight after each answer. Your kiosk shows the order, and it is worth following the order it gives.
 
 > Hint: For each thing in front of you, ask what it gives away, and to whom. Then ask whether the person on the other end is who they say they are, and how you could tell.
 
@@ -206,25 +205,25 @@ The feed is a set of situations, each of which you sort into one of a small numb
 </details>
 
 <details markdown="1">
-<summary>Nudge: the direct messages</summary>
+<summary>Nudge: the profile settings</summary>
 
-Read who the message says it is from, then look at everything the message shows about that sender, not only the name. A name you recognise proves very little, because the name is the easy part to copy. Then ask what the message wants from you. A message that asks for work details, wants something kept quiet, or arrives from a new contact with a familiar name is a reason to slow down. A genuine message usually survives a check by a route you already know, such as asking the person in the next room or ringing a number from your own records.
+Each setting controls one kind of detail that a stranger can see. When you change one, think about what an attacker could use it for. In the full episode, the settings close the gaps you used yourself, so think back to what helped you most.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: the messages</summary>
+
+Read who the message says it is from, then look at everything the message shows about that sender, not only the name. A name you recognise proves very little, because the name is the easy part to copy. Then ask what the message wants from you. A genuine message usually survives a check by a route you already know, such as asking the person in the next room or ringing a number from your own records.
 
 **Learn it:** a message that knows a few real facts about you has not proved who it is. Anyone can read the same public posts.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: Report or Trust?</summary>
+<summary>Nudge: Report, Delete or Trust?</summary>
 
-**Report** passes the message to the people whose job it is to look at it. It is always fair when you are unsure, and the game never treats it as a serious mistake. A message that asks for nothing unusual from someone you already know does not need a report. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported than deleted. The game tells you after each answer.
-
-</details>
-
-<details markdown="1">
-<summary>Nudge: the profile settings</summary>
-
-Each setting controls one kind of detail that a stranger can see. When you change one, think about what an attacker used it for and whether anyone you work with needs it to be public. In the full episode, the settings close the gaps you used yourself, so think back to what helped you most.
+**Report** passes a message to the people whose job it is to look at it. **Delete** gets rid of it and warns nobody. **Trust** says you are happy to act on it. The game explains each answer straight after you give it.
 
 </details>
 
@@ -232,22 +231,22 @@ Each setting controls one kind of detail that a stranger can see. When you chang
 <summary>Steps</summary>
 
 1. \==action: In the feed, read each situation and put it in the group you think fits==. Read the explanation after each one.
-2. \==action: In the direct messages, read the sender and what the message asks for==.
-3. \==action: If a message asks for work details, wants something kept quiet or comes from an account you cannot place, do not reply==. Choose **Report**, or check with the person by a route you already know before you decide.
-4. \==action: If it is the ordinary kind of message from someone you know, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed.
-6. \==action: Tick what gave each message away, then read the explanation==.
-7. \==action: Open the profile settings and change the ones that would give a stranger something to use==. Leave alone any that need to stay as they are.
+2. \==action: Open the profile settings and go through each one==. Read what it controls before you change it.
+3. \==action: In the messages, read the sender and what each message asks for==.
+4. \==action: If a message asks for work details, wants something kept quiet or comes from an account you cannot place, do not reply==. Choose **Report**, or check with the person by a route you already know before you decide. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
+5. \==action: If it is the ordinary kind of message from someone you know, asking for nothing unusual, choose **Trust**==.
+6. \==action: If you are not sure, choose **Report**==. It is always allowed.
+7. \==action: Tick what gave each message away, then read the explanation==.
 
 </details>
 
 > Warning: Knowing a few real details about you does not prove a message is genuine. Check the request and the sender, not just how well informed it sounds.
 
-### Stage 6: A step into the office {#hints-stepaway}
+### Stage 6: A conversation in the room {#hints-stepaway}
 
-**Where:** the office floor, after the defend stage. **Full episode only.** The spot-it version has no step into the office, so spot-it readers go to Stage 7. **What it wants:** a short exchange with a colleague, if you take it.
+**Where:** the training room, after the defend stage. **Full episode only.** The spot-it version has no conversation here, so spot-it readers go to Stage 7. **What it wants:** a short exchange with a colleague, if you take it.
 
-> Hint: The kiosk may offer to send you out into the office. You can take it or turn it down and carry on, and there is nothing to prepare.
+> Hint: The kiosk may offer a short conversation with a colleague in the room. You can take it or turn it down and carry on, and there is nothing to prepare.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -259,7 +258,7 @@ If you take it, a colleague asks you something, and your answer plays out in fro
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk sends you into the office, follow the prompt and talk to the colleague it names==.
+1. \==action: If the kiosk offers the conversation, follow the prompt and talk to the colleague it names==. They are in the same room.
 2. \==action: Answer the way you would at work==.
 3. \==action: Wait for the kiosk to reopen. If it has not after a short while, walk back to it and press **E**==.
 
@@ -269,12 +268,12 @@ If you take it, a colleague asks you something, and your answer plays out in fro
 
 **Where:** the kiosk. **Both versions.** **What it wants:** reading.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave it away.
+> Hint: Read the debrief when it comes. It is the last stage, and nothing here is timed.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Open any panel the debrief offers that explains how the attack works.
+Take your time. Nothing needs doing in this stage except reading.
 
 </details>
 
@@ -282,8 +281,8 @@ Open any panel the debrief offers that explains how the attack works.
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
-3. \==action: Read the habit to keep==.
+2. \==action: Open any extra panel the debrief offers==.
+3. \==action: Read the closing advice==.
 
 </details>
 
@@ -292,9 +291,9 @@ Open any panel the debrief offers that explains how the attack works.
 | What you see | What it usually means |
 |---|---|
 | A reminder about something not pinned when you leave the research page | There is still something useful on screen. Pin it before you leave. |
-| A red-flag meter in the message builder | It lists the red flags your message would raise. It is guidance only. |
+| A red-flag meter in the message builder | It shows red flags the game sees in your message. Read it. |
 | A message in the flip that there is nothing of yours to show | Your message did not go out. The defend half carries on regardless. |
-| The kiosk offers to send you into the office after the defend stage | Take it or carry on. If you take it, answer the way you would at work. |
+| The kiosk offers a short conversation with a colleague after the defend stage | Take it or carry on. If you take it, answer the way you would at work. |
 | The feedback after a message | It says what gave it away, or why it was fine. Read that rather than guessing again. |
 | The debrief shows something you did not catch | The explanation under it says what gave it away. Read that. |
 | Something looks stuck or broken | Tell your facilitator. |
@@ -305,7 +304,8 @@ Open any panel the debrief offers that explains how the attack works.
 - **You borrowed a trusted name.** *(Full episode.)* A sender's name is the easy part to copy, so a familiar name alone proves nothing. At work, check an unexpected message from a colleague by asking them in person or ringing a number you already hold.
 - **You chose between calm and hurried.** *(Full episode.)* A message does not have to rush you to be an attack. At work, a message that fits perfectly still needs a check if it asks for something you would not normally hand over.
 - **You sorted what a post gives away.** *(Both versions.)* A lanyard in a photo, a screen behind someone, a leave date or a pet's name each look harmless alone. At work, check the background before you post, and leave out dates when you will be away from the building.
+- **You tightened the settings.** *(Both versions.)* Public profiles are easy to read and easy to copy from. At work, review who can find you, who can see your posts, and whether your security-question answers can be found on your own profile.
 - **You met messages that fish for work details.** *(Both versions.)* A message does not need a link or an attachment to be an attack. At work, if someone you do not know asks about systems, colleagues or routines, report it, even if it sounds friendly.
 - **You met an account in a senior person's name.** *(Both versions.)* A new account, with few connections, using a partner's name is a classic fake. At work, check any new contact claiming to be a senior colleague by a route you already know, before you tell them anything.
-- **You tightened the settings.** *(Both versions.)* Public profiles are easy to read and easy to copy from. At work, review who can find you, who can see your posts, and whether your security-question answers can be found on your own profile.
 - **You chose between Trust, Report and Delete.** *(Both versions.)* Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have already answered a message you now doubt. Being quick is thanked.
+- **You saw how the attack works.** *(Full episode.)* The debrief can open a panel on how a message like yours is put together from public details. At work, treat anything you post as material for exactly that.
