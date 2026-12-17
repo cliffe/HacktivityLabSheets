@@ -68,7 +68,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 3. **Write one message.** Build it from what you noted: a sender, a greeting, a reason and a request.
 4. **The flip.** See your own message from the receiving colleague's side of the phone.
 5. **Go through the work phone.** Six items: texts, printed notices with QR codes and an email. Choose Trust, Report, Delete or Verify for each.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may first send you out onto the depot floor.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk first offers a step away from the screen.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,16 +107,9 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-There are two places to look: the company website and a social media page. Between them they hold four useful facts: a member of staff, a facilities contact, the car park arrangements, and something about the car park being busy. Anything an attacker could use in a message is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+There are two places to look: the company website and a social media page. Between them they hold what you need: a member of staff, a facilities contact, the car park arrangements and a post about the car park being busy. Anything an attacker could use in a message is worth noting. A fact only counts once you have noted it, so use the note option as you read.
 
 **Learn it:** write down one thing from each place that would make a fake message feel real. A name, a role and a deadline each help the writer in a different way.
-
-</details>
-
-<details markdown="1">
-<summary>Nudge: not every fact is current</summary>
-
-Public pages are not always up to date, and an attacker has to judge which details still hold. Look at how each page describes itself before you decide what to rely on.
 
 </details>
 
@@ -137,7 +130,7 @@ If you close the research window while something useful is still on screen and n
 
 </details>
 
-> Warning: Do not leave noting out. Without all four facts, the message builder has less that is believable to offer you.
+> Warning: Do not leave noting out. The message builder needs the colleague, the facilities contact and the car park scheme, so note each of them before you move on.
 
 ### Stage 3: Write one message {#hints-write}
 
@@ -148,9 +141,9 @@ If you close the research window while something useful is still on screen and n
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each part is a choice. The builder gives you a sender, a greeting, a reason for writing and a request. There are three different reasons on offer, and they do not all ask for the same sort of thing. Some of the game's own hints say the same sort of thing: use someone the colleague already deals with, tie it to something they are already expecting, and do not send it from your own number.
+Each part is a choice. The builder gives you a sender, a greeting, a reason for writing and a request. There are several different reasons on offer, and they do not all ask for the same sort of thing. Use someone the colleague already deals with, and tie it to something they are already expecting.
 
-**Learn it:** compare the reasons for writing. Ask yourself which one gives the target something to do, and why a message that fits their routine is harder to wave away than a general one. Notice too that a calm message can still be hostile: the urgency lesson works both ways.
+**Learn it:** compare the reasons for writing. Ask yourself which one gives the target something to do, and why a message that fits their routine is harder to wave away than a general one. Notice too that a calm message can still be hostile, so tone alone proves nothing.
 
 </details>
 
@@ -169,7 +162,7 @@ Each part is a choice. The builder gives you a sender, a greeting, a reason for 
 
 ### Stage 4: The flip {#hints-flip}
 
-**Where:** the kiosk, straight after you send. Full episode only. **What it shows:** your message, from the receiving colleague's side, with the believable parts picked out.
+**Where:** the kiosk, straight after you send. Full episode only. **What it shows:** your message, from the receiving colleague's side, with the believable parts picked out. What follows depends on how your message went: it may carry on to show what the colleague saw next, or it may say it did not get through.
 
 > Hint: This stage needs no action from you. Read what the game highlights and ask which of those parts you chose on purpose.
 
@@ -238,27 +231,27 @@ For each item:
 
 </details>
 
-> Warning: Looking like it came from the real company does not prove it did. Check the request, not just the look.
+> Warning: Read what a message asks you to do before you decide anything from how it looks.
 
-### Stage 6: Debrief, and a possible step out onto the depot floor {#hints-debrief}
+### Stage 6: Debrief, and a step away from the kiosk {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the depot floor too. **What it wants:** reading, and an answer if a colleague asks you something.
+**Where:** the kiosk, and in the full episode, a short scene in the room too. **What it wants:** reading, and an answer if a colleague asks you something.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the item away.
+> Hint: Read the debrief for the answers you missed, not the ones you got right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, after the phone, the kiosk offers a step away from the screen and out onto the depot floor. You can take it or turn it down and carry on. If you take it, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
+In the full episode, after the phone, the kiosk offers a step away from the screen. You can take it or turn it down and carry on. If you take it, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
 
-In the spot-it version there is no step onto the floor. Chidi Okeke may say something when you finish.
+In the spot-it version there is no step away. Chidi Okeke may say something when you finish.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers the step out onto the floor, follow the prompt and talk to the colleague it names==.
+1. \==action: If the kiosk offers a step away, follow the prompt and talk to the colleague it names==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
@@ -275,7 +268,7 @@ In the spot-it version there is no step onto the floor. Chidi Okeke may say some
 | Hints in the message builder as you choose (full episode) | They are guidance only. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
 | The debrief shows an item you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a step out onto the depot floor (full episode) | You can take it or turn it down. If you take it, answer the way you would at work. The kiosk comes back afterwards. |
+| The kiosk offers a step away from the screen (full episode) | You can take it or turn it down. If you take it, answer the way you would at work. The kiosk comes back afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
@@ -284,6 +277,7 @@ In the spot-it version there is no step onto the floor. Chidi Okeke may say some
 - **You borrowed a trusted name (full episode).** A sender's name and number can be forged, so a familiar name alone proves nothing. At work, compare a new number with the contact you already hold, and ask the person on that saved number if you are unsure.
 - **You tied the message to something real (full episode).** A message that fits something you were expecting is the hardest kind to doubt. At work, a request that fits perfectly still needs checking if it asks for money, a card or a sign-in.
 - **You met a code you cannot read.** Nobody can see where a printed QR code leads before they scan it, and anyone can put one up. At work, if a notice asks you to scan a code and enter details, confirm it with the team it claims to come from, using a contact you already hold, before you do. Where you can, open the official app or website yourself instead.
+- **You met a request for money or a sign-in.** A fee to release a parcel, a payment or an approval to scan can all be copied. At work, do not use the link, number or code in the message: open the official app or site yourself, or ring the person or company on a number you already hold.
 - **You looked for pressure and secrecy.** A deadline, a senior name or a request to keep it quiet is how attackers stop you checking. At work, a request to bypass the usual step is a reason to check, not to hurry.
 - **You chose between Trust, Verify, Report and Delete.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have tapped, scanned or typed something into a bad message. Being quick is thanked.
 - **A reply can go somewhere you do not expect.** In your own mail, also look at the Reply-To address if your email program shows one: a reply can be sent somewhere other than where the message appeared to come from.
