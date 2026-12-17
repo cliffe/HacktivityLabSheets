@@ -138,8 +138,8 @@ For each message:
 1. \==action: Read who it says it is from, and check it where you can: the full address, the number, or the address in the address bar==.
 2. \==action: Decide whether it asks you to change bank details, approve something you did not start, give a code or password, pay or act in a hurry, keep quiet or skip a step, or use a number or link other than the one you hold==.
 3. \==action: If it does, do not reply, do not use any number or link in it and do not approve anything. Choose the answer that checks it another way, and imagine checking with the person on a number from your own records==.
-4. \==action: For a call or voicemail, even from someone you know, check by ringing back on a number you already hold before you act. A genuine caller will not mind. For an ordinary email or text from a known contact, asking for nothing unusual, choose the answer that trusts it==.
-5. \==action: If you are not sure, choose the answer that reports it==. It is always allowed. Deleting gets rid of a message but warns nobody, so for an email, call or voicemail you suspect, reporting or checking is better. For a sign-in prompt you did not start, refusing it is right, and then tell your service desk.
+4. \==action: For a call or voicemail, even from someone you know, choose the answer that checks it another way, and imagine ringing back on a number you already hold before you act. A genuine caller will not mind. For an ordinary email or text from a known contact, asking for nothing unusual, choose the answer that trusts it==.
+5. \==action: If you are not sure, choose the answer that reports it==. It is always fine. Deleting gets rid of a message but warns nobody, so for an email, call or voicemail you suspect, reporting or checking is better. For a sign-in prompt you did not start, refusing it is right, and then tell your service desk.
 6. \==action: Choose each thing you noticed, then read the explanation==.
 
 </details>
@@ -188,5 +188,5 @@ Graham Whitfield may have a word when you talk to him again afterwards.
 - **You looked for pressure and secrecy.** A deadline, a senior name or a request to keep it quiet is how attackers stop you checking. At work, a request to skip the usual approval is a reason to check, not to hurry.
 - **You treated a change to payment details as a request to check.** At work, ring the supplier on a number you already hold before any change to bank details, and never use a number from the message.
 - **You did not mistake a real message for a trick.** Plenty of real messages are short, late or inconvenient. At work, check first, and a check that comes back clean needs no more fuss.
-- **You did not take a familiar voice as proof.** A voice or a name on a call or voicemail can be copied. At work, hang up and ring back on a number from your own records, and tell the person if the request was to move money or share a code.
+- **You did not take a familiar voice as proof.** A voice on a call or voicemail can be copied, and so can a name. At work, end the call or ignore the voicemail, then contact the person on a number you already hold, and report it if the request was to move money or share a code.
 - **You chose between trusting, checking, reporting and deleting.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
