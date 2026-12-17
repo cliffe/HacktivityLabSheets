@@ -50,7 +50,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 ![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
 
-> Tip: Allow about 45 to 60 minutes for a first run. The handler warns you that you have about an hour before the last bell, after which the circle starts the rite without you. A good stopping point for a class is the moment you have two inked marks on each person you mean to name, and before you knock anyone down (see the route below).
+> Tip: Allow about an hour for a first run. The handler warns you that you have about an hour before the last bell, which opens the way below whether or not you have finished the case. Nothing is taken from you when it rings, but you go down with whatever you have proved so far. A good stopping point for a class is the moment you have two inked marks on each person you mean to name, and before you knock anyone down (see the route below).
 
 ### How to Play
 
@@ -62,7 +62,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 - **The mark picker.** Each card has three small buttons: a question mark (undecided), a shield (you think they are in the circle) and a tick (you think they are clear). These are your own notes. They change nothing in the world: the call is made by knocking someone down (see Accusing, below).
 - **The Quests page.** Members ask for errands. Each one is listed here with its steps. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
-- **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It shows the passwords and PINs the night has recorded, in full, so you can sign in as that member on the foyer portal PC and read how they appear online.
+- **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, so you can sign in as that member on the foyer portal PC and read how they appear online.
 - **Goodwill.** Every member has a mood towards you. Favours and small talk raise it; pushing, prying and getting caught lower it. More on this below, because it drives most of the mission.
 
 > Warning: Starting a fight with a member counts as accusing them. The game asks you to confirm first. Do not swing at anyone you have not got two marks on.
@@ -96,7 +96,7 @@ Three warnings sit on the gauge, and each one makes what waits below worse:
 | Eye | Dagon is awake below. |
 | Skull | The rite has begun: the water is at the top of the gauge. |
 
-Pile up enough bad calls, or let the last bell go, and the rite starts without you. Weak information has a cost, so do not accuse people to fill the board.
+Pile up enough bad calls and what waits below gets worse; the last bell opens the way down whether you are ready or not. Weak information has a cost, so do not accuse people to fill the board.
 
 ## How people treat you
 
@@ -109,16 +109,17 @@ Each member has a mood shown as a small pip on their card and in their chat.
 | Friendly | Talking and helping as normal. |
 | Wary | You pushed or were caught. They still talk, but give less. |
 | Cold | They have stopped giving you anything new. Small talk, a favour and accusing them all still work. |
-| Burned | They tell you nothing more tonight, and a wrong accusation or a fight puts them here. Their friends hear why. |
+| Burned | They tell you nothing more tonight. Pushing them too far, again and again, puts them here. Their one friend hears why. |
+| Wronged | You knocked them down and were wrong. They stop talking to you and their card shows a Wronged stamp. |
 
 What moves it:
 
 - Small talk and doing someone a good turn raise it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
-- Getting **caught** costs goodwill: using the lockpick, or opening their machine, while they can see you. Once per catch, up to a limit for the evening. Being seen in a room, or examining something openly, is not a catch. The game does not stop to warn you the first time, so watch the pip on their card.
-- Friends talk. Push one member too far and their friends cool towards you as well. This happens once, it never chains, and Kwame the barman stays out of it.
-- Handing back a thing they lost can thaw someone one step, from Cold back to Wary or from Wary back to Friendly. It never brings anyone back from Burned.
-- A wrong accusation burns the person you named.
+- Getting **caught** costs goodwill: using the lockpick, or opening their machine, while they can see you. Being seen in a room, or examining something openly, is not a catch. Do not count on a warning the first time, so watch the pip on their card.
+- Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
+- Handing back a thing they lost can thaw someone a step. It does not bring anyone back from Burned.
+- A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. An errand finished for a cultist feeds the rite, so check the board before you hand anything over.
 
@@ -136,9 +137,9 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 ![The lost-property box in the cloakroom]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
-1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom (east of the foyer, behind the cloak hatch) has the lost-property box, and Gwen holds the brass key on her ribbon.
-2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That thaws them one step, and it works once per person.
-3. The lost-property box is different: it only takes items. Filing a lost item in it thanks you and thaws Gwen alone, and it uses the item up.
+1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom, off the foyer, has the lost-property box.
+2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That can thaw them a step.
+3. The lost-property box is different: it only takes items. Filing a lost item in it is meant for Gwen, and it uses the item up.
 4. A thaw shows as a short narrator note and a warmer greeting. Burned does not come back; use another route for that clue.
 
 </details>
@@ -150,7 +151,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 3. **Read the key.** The circle's signs are four marks, one per slot. A member is in the circle when two of the four are inked on their card. One mark proves nothing.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
 5. **Accuse.** Knock down the members who show two marks. Leave the rest alone. Three clean slots clear a member.
-6. **Go below and end it.** Open the handler's thread and choose **Go below**, or wait for the last bell, then take the stair down and settle the rite at the tide gate.
+6. **Go below and end it.** The way down opens in three ways: you help two honest members by finishing their errands, you **Report in** to the handler once everyone is unmasked, or the last bell rings. Then take the stair down and settle the rite at the tide gate.
 
 ## Stuck? Hints, Stage by Stage
 
@@ -275,9 +276,10 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Leaving some of Kwame's fridge food near them also draws them off.
+1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from Kwame's fridge may draw some people off too.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
-3. \==action: Confirm the slot on the board== before you count it.
+3. \==action: Check the cloakroom coat pockets==. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
+4. \==action: Confirm the slot on the board== before you count it.
 
 </details>
 
@@ -290,7 +292,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Nudge: the logs and machines</summary>
 
-The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the cloakroom card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag burns it, and that route closes. The slot has other routes, so one burn does not leave it stuck.
+The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the cloakroom card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The slot has other routes, so one burn does not leave it stuck.
 
 </details>
 
@@ -355,7 +357,7 @@ Ask the teller what they could have seen, then go and find the receipt, log, pri
 <details markdown="1">
 <summary>Nudge</summary>
 
-Three things close a route. A witness who goes Cold, or who refuses to show you something, closes their own route and no one else's. A log you burned with a wrong flag is shut. A wrong call makes the circle tidy up: the narrator says "Someone's been tidying up. Evidence you hadn't found yet is gone." One fact you had not yet found is lost at its place, and going back there shows you nothing new. A place whose facts you already hold tells you "Nothing here you don't already have." That means you are done there, not that it has failed. Find the fact another way. If a Cold member was your only lead, hand back something they lost (Gwen's items go in the lost-property box) to thaw them.
+Three things close a route. A witness who goes Cold, or who refuses to show you something, closes their own route and no one else's. A log you burned with a wrong flag is shut. A wrong call makes the circle tidy up: the narrator says "Someone has been at the evidence. Your board shows what was lost." You may also see "Someone has been at the evidence:" followed by a name and a slot, and "It may turn up elsewhere." One fact you had not yet found is lost at its place, and going back there shows you nothing new. A place whose facts you already hold tells you "Nothing here you don't already have." That means you are done there, not that it has failed. Find the fact another way. If a Cold member was your only lead, hand back something they lost (Gwen's items are meant for the lost-property box) to thaw them.
 
 </details>
 
@@ -399,7 +401,7 @@ A member is in the circle when two of the four marks on **The circle's signs** a
 
 ### Going below: the rite at the tide gate {#hints-finale}
 
-**Where:** through the vestry, down the stair, once the case is closed or the last bell has gone. **What it needs:** put Dagon down, then close the tide gate.
+**Where:** through the vestry, down the stair, once the way below has opened. **What it needs:** put Dagon down, then close the tide gate.
 
 ![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor around him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
 
@@ -408,14 +410,14 @@ A member is in the circle when two of the four marks on **The circle's signs** a
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Open the handler's thread and choose **Go below** when it is offered. If you reported in earlier, he tells you how many of the circle you have put down. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit. If you wait too long the last bell rings and the rite starts without you.
+Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish errands for two honest members and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked: if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook also has a **Finish** button, and it opens the way too ("The way below opens; the night isn't over."). A wrong knock-out does not open the way by itself. Once it opens the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the fight</summary>
 
-You can block and strike. On touch, the buttons are bottom-right: tap **Punch** (tap again quickly for a jab, jab, cross combo) and hold **Block**. On desktop, right-click or press **F** to punch and hold **Q** to block. Mashing the attack loses against the strongest form of Dagon, so time your blocks to his wind-ups and break off to hit.
+You can block and strike. The on-screen controls and the game's control hints show the punch and block buttons for your device, and a quick run of punches chains into a combo. Mashing the attack loses against the strongest form of Dagon, so time your blocks to his wind-ups and break off to hit.
 
 Who you meet below depends on your calls:
 
@@ -448,10 +450,10 @@ Who you meet below depends on your calls:
 | A pencilled "Heard from &lt;name&gt;" line | Hearsay. It does not fill a slot. Confirm it against something you can read or see. |
 | A lead that names a place | Hearsay with an address. Go and look; what you find decides the slot. |
 | A lead gives you nothing, or the board says "Nothing here you don't already have." | One route is closed (a witness went Cold or refused, a log burned, or the circle tidied up after a wrong call), or you already hold everything there. The slot has another route: try another clue type, place or person, or thaw a Cold member. |
-| "Someone's been tidying up…" | Your first wrong accusation warned the circle, and evidence you had not found is gone. |
+| "Someone has been at the evidence…" | A wrong accusation warned the circle, and evidence you had not found is gone. Your board shows what was lost. |
 | "Ready to hand over. You cannot take it back." | Both steps of an errand are done. Check the member's card before you decide. |
 | A member's greeting turns curt | Their mood dropped to Wary or Cold. Ease off and look for a favour. |
-| A member stops giving you anything new | Cold. Hand back lost property to thaw them. A wrong accusation or a fight makes it Burned, which is final. |
+| A member stops giving you anything new | Cold. Hand back lost property to thaw them. Burned is final. A member you wrongly knocked down shows Wronged and stays silent. |
 | "NOT ARMED" at the tide gate | Dagon is still standing. Put him down, then the gate will close. |
 
 ## What You Did
