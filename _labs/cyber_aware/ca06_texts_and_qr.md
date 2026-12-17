@@ -130,7 +130,7 @@ If you close the research window while something useful is still on screen and n
 
 </details>
 
-> Warning: Do not leave noting out. The message builder needs the colleague, the facilities contact and the car park scheme, so note each of them before you move on.
+> Warning: Note everything the message will need. The message builder needs the colleague, the facilities contact and the car park scheme, so note each of them before you move on.
 
 ### Stage 3: Write one message {#hints-write}
 
