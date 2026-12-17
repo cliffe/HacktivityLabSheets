@@ -45,7 +45,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 1. \==action: Launch **The Eldritch Hacker lodge** from your course or event and press **Start**==.
 2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five suspects, how to name someone, the three warnings on your tide gauge, and the tide.
 3. \==action: Take the quay steps up to the chapel door==. It shuts behind you and does not open outward, so you are in for the night.
-4. \==action: Open your casebook first==. It holds the key (the circle's signs), a card for each of the five members, and a Quests page.
+4. \==action: Open your casebook first==. It holds the counting rule (the circle's signs), a card for each of the five members, and a Quests page.
 5. \==action: Walk the foyer and say hello to the staff before anything else==. They set the scene and warm you up for the members.
 
 ![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
@@ -58,7 +58,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 - **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up.
 - **Computers.** A PC opens as a desktop with its apps. Closing an app takes you back to that PC's desktop, not out into the room, so you can open the next app straight away. On a login screen, **Add Postit** saves a note and leaves you on the login screen to carry on signing in.
-- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The key is the panel headed **The circle's signs** at the top of the board. Read it carefully.
+- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The panel headed **The circle's signs** at the top of the board gives the counting rule: two marks put someone in the circle, three clean slots clear them. It does not say which find counts as a mark in each slot; the **Mark wanted** line in each slot section below does.
 - **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two marks.
 
 ![The casebook at the start: the circle's signs, the Quests panel with its Below now line, and the four slot icons]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
@@ -153,7 +153,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Note who is friends with whom, and take the errands they offer.
 2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route.
-3. **Read the key.** It is the panel headed **The circle's signs** at the top of the board: two marks put someone in the circle, three clean slots clear them, and one mark proves nothing.
+3. **Read the counting rule.** The panel headed **The circle's signs** at the top of the board says two marks put someone in the circle, three clean slots clear them, and one mark proves nothing. Which find is a mark in each slot is in the **Mark wanted** lines of the slot sections below.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
 5. **Accuse.** Knock down the members who show two marks. Leave the rest alone. Three clean slots clear a member.
 6. **Go below and end it.** The way down opens in three ways: you help two honest members by finishing their errands, you **Report in** to the handler once everyone is unmasked, or the last bell rings. Then take the stair down and settle the rite at the tide gate.
@@ -378,14 +378,14 @@ Three things close a route. A witness who goes Cold, or who refuses to show you 
 
 ### Accusing: two marks on one card {#hints-accuse}
 
-**Where:** to the member's face. **What it needs:** two inked marks on the card, as the key says.
+**Where:** to the member's face. **What it needs:** two inked marks on the card.
 
 > Hint: Marks on the board are notes, not calls. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-A member is in the circle when two marks from **The circle's signs** panel are inked on their card. Any two will do, and you do not need more. If a card has one mark, you are not done: find another route, or leave that member alone. Three clean slots (a slot filled with something that is not a mark) clear a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
+A member is in the circle when two marks are inked on their card: the "Mark wanted" find from any two of the slot sections above. Any two will do, and you do not need more. If a card has one mark, you are not done: find another route, or leave that member alone. Three clean slots (a slot filled with something that is not a mark) clear a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
 
 **The Deduced stamp:** a card has room for only so many marks across the whole board. Once every other card is full, a missing mark can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
 
