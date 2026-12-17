@@ -26,8 +26,8 @@ By the end of this episode you should be able to:
 
 - explain what someone can do in a colleague's account in the first hour after a click, and why that hour matters
 - say what to tell the people who handle reports, and when, if you think you have clicked something you should not have
-- look at activity in an account (messages sent, approval prompts, resets, files) and tell what is ordinary from what the owner could not have started
-- say when to trust, verify or report, and why reporting when you are unsure is always fine
+- look at activity in an account and tell what is ordinary from what the owner could not have started
+- say when to trust, verify, delete or report, and why reporting when you are unsure is always fine
 
 ## How to Use This Sheet {#how-to-use}
 
@@ -67,9 +67,9 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 1. **The kiosk.** In the training room. Read the brief. (The spot-it version starts here with a short brief of its own.)
 2. **The first hour.** Full episode only. You are signed in to a claims handler's account for one hour, making one move at a time.
 3. **A step into the room.** Full episode only. The kiosk may send you to talk to Anjali before it carries on.
-4. **The other side.** Full episode only. You are the colleague, at the minute she noticed. Choose what to do.
-5. **Sort the signs in an account.** Six items in a colleague's account. Choose Trust, Verify or Report, then tick what you noticed. Both versions.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may first ask you to step away from the screen.
+4. **The other side.** Full episode only. You are the colleague, at the minute she noticed. You choose what you would do, and see what is left in her account afterwards.
+5. **Sort the signs in an account.** Six items in a colleague's account. Choose Trust, Verify, Delete or Report, then tick what you noticed. Both versions.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk asks you to step away from the screen first, and you can take it or carry on without it.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -101,16 +101,25 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 ### Stage 2: The first hour {#hints-hour}
 
-**Version:** full episode only. Spot-it readers go straight to Stage 5. **Where:** the kiosk. **What it wants:** you to take the role of someone who has got into a claims handler's account, and make moves in it, one at a time, while she carries on with her day.
+**Version:** full episode only. Spot-it readers go straight to Stage 5. **Where:** the kiosk. **What it wants:** you to take the role of someone who has got into a claims handler's account, and make moves in it, one at a time, while she carries on with her day. You are also asked what you would do as her at the minute she noticed.
 
-> Hint: You are looking at an account that is not yours, and the hour does not last. Look at what each move would give you, and what you would still have once you were locked out.
+> Hint: You are looking at an account that is not yours, and the hour does not last. Look at what each move would give you.
 
 <details markdown="1">
 <summary>Nudge: the moves</summary>
 
-The scene offers a handful of moves, such as reading her mail, setting up a rule, replying to someone, resetting a password, adding a phone number, copying things out and sending a message. Each one takes some of the hour. You will not have time for all of them, so choosing is part of the point.
+The scene offers a handful of moves, such as reading her mail, setting up a rule, replying to someone, resetting a password, adding a phone number, copying things out and sending a message. Each one takes some of the hour. You will not have time for all of them, so choosing matters.
 
-**Learn it:** for each move, ask what it would do for you if you were the attacker. Some give you information. Some let you in again later. Some only matter while the owner is away from her desk.
+**Learn it:** for each move, ask what it would do for you if you were the attacker, and whether it still matters when the hour is over.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: how the scene moves along</summary>
+
+You make one move, read what came back, then make the next. If you cannot see how to start a move, look for the list of things you can do and pick from it. If you cannot see how to leave the scene, look for a control that closes it.
+
+Around the end of the hour, the scene also puts you in the colleague's seat at the minute she noticed something was wrong, and asks what you would do about it. There is no trick answer, so choose the way you would at work. If the game offers to let you try a different choice afterwards, it is fine to take it. Comparing them is useful.
 
 </details>
 
@@ -127,11 +136,12 @@ The owner is not frozen. Her status changes as the hour goes on, and some moves 
 1. \==action: Read what the scene shows you about the account==, then choose a move.
 2. \==action: Read what the move did and what it took from the hour==, then choose the next one.
 3. \==action: Carry on until the hour ends==, whether it runs out or is cut short.
-4. \==action: Read the summary of what happened==, then continue.
+4. \==action: When the scene asks what you would do as the colleague, read her situation and choose the one you would really do==.
+5. \==action: Read the summary of what happened==, then continue.
 
 </details>
 
-> Warning: Do not rush to the end. The summary is built from the moves you chose.
+> Warning: Do not rush. Take your time between moves.
 
 ### Stage 3: A step into the room {#hints-world}
 
@@ -142,7 +152,7 @@ The owner is not frozen. Her status changes as the hour goes on, and some moves 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Nobody is told off in this conversation, whatever you say. Answer the way you would at work, and answer honestly about what you did. The kiosk comes back by itself after the conversation, or you can walk back to it yourself.
+Nobody is told off in this conversation, whatever you say. Answer the way you would at work, and choose the line you would really say. The kiosk comes back by itself after the conversation, or you can walk back to it yourself.
 
 </details>
 
@@ -157,16 +167,16 @@ Nobody is told off in this conversation, whatever you say. Answer the way you wo
 
 ### Stage 4: The other side {#hints-flip}
 
-**Version:** full episode only. **Where:** the kiosk. **What it shows:** the same hour from the colleague's side, at the minute she noticed something was wrong. **What it wants:** one choice from you.
+**Version:** full episode only. **Where:** the kiosk. **What it shows:** the same hour from the colleague's side, at the minute she noticed something was wrong, and what is left in her account afterwards. **What it wants:** reading, and a choice from you if the scene asks for one.
 
-> Hint: Read what the colleague has in front of her at that minute, then choose what you would do if it were you.
+> Hint: Read what the colleague has in front of her at that minute, and what is left in her account once the hour is over.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-There is no trick answer. The scene plays the next hour out for whichever choice you make, and it shows you what is left once it ends. Choose the way you would at work, not the way you think the game wants.
+If the scene asks you what you would do, there is no trick answer. Choose the way you would at work, not the way you think the game wants. If you have already made that choice, there may be nothing more to choose here.
 
-If the game offers to let you try a different choice afterwards, it is fine to take it. Comparing them is how the point sinks in.
+If the game offers to let you try a different choice, it is fine to take it. Comparing them is useful.
 
 </details>
 
@@ -174,21 +184,21 @@ If the game offers to let you try a different choice afterwards, it is fine to t
 <summary>Steps</summary>
 
 1. \==action: Read the colleague's situation==.
-2. \==action: Choose what to do==. Pick the one you would really do.
-3. \==action: Read how the hour goes==, then continue.
+2. \==action: If the scene asks what to do, choose the one you would really do==.
+3. \==action: Read what the scene shows of her account, if it shows one==, then continue.
 
 </details>
 
 ### Stage 5: Sort the signs in an account {#hints-signs}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of six items in a colleague's account, one of **Trust**, **Verify** or **Report**, then a tick against each thing that gave it away. Feedback comes straight after each answer. In the full episode the colleague is Ayaan. In the spot-it version it is Hana.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of six items in a colleague's account, one of **Trust**, **Verify**, **Delete** or **Report**, then a tick against each thing that gave it away. Feedback comes straight after each answer. In the full episode the colleague is Ayaan. In the spot-it version it is Hana.
 
 > Hint: Someone else is, or may be, inside this account. For each item ask whether its owner could have done it or asked for it, and whether it is the kind of thing that normally happens at that time.
 
 <details markdown="1">
-<summary>Nudge: the items are not all messages</summary>
+<summary>Nudge: look at the kind of item</summary>
 
-The account holds more than one kind of thing. Depending on the version, you may see messages from clients or colleagues, confirmations of changes, a prompt on a phone, or a page that appears on a screen, alongside routine notices. Treat each one on its own. Do not assume they are linked, and do not assume a routine-looking one is safe or an alarming-looking one is bad.
+In the full episode the account holds more than one kind of thing: messages, a prompt on a phone, a page on a screen. In the spot-it version you are sorting messages only. Treat each one on its own. Do not assume they are linked, and do not assume a routine-looking one is safe or an alarming-looking one is bad.
 
 **Learn it:** look at the time, the place and the device a prompt names. Then ask whether you were doing anything that would have started it.
 
@@ -197,14 +207,14 @@ The account holds more than one kind of thing. Depending on the version, you may
 <details markdown="1">
 <summary>Nudge: the sender looks right</summary>
 
-A name you recognise proves very little, because the name is the easy part to copy. Check where the message really came from, and whether it fits something you were expecting. Then check whether it asks you to use a contact route other than the one you already hold.
+A familiar name or address does not tell you the owner started it. Ask whether it fits something she was doing, and whether it asks you to use a contact route other than the one you already hold.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: Report, Verify or Trust?</summary>
+<summary>Nudge: Report, Verify, Delete or Trust?</summary>
 
-**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because every report takes a colleague's time.
 
 </details>
 
@@ -218,31 +228,32 @@ For each item:
 3. \==action: If the answer is no, do not reply, do not approve anything and do not open anything in it. Choose **Report**==.
 4. \==action: If it is the ordinary kind of item that fits a normal day and asks for nothing unusual, choose **Trust**==. If it is ordinary but you want to be sure, choose **Verify** and imagine checking by another route.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Think before you choose **Delete**==. It gets rid of an item but warns nobody, so an item you suspect is better reported or checked.
+7. \==action: Tick what you noticed, then read the explanation==.
 
 </details>
 
 > Warning: Looking like something the account normally does proves nothing. Check who started it, not how it looks.
 
-### Stage 6: Debrief, and a possible step away from the screen {#hints-debrief}
+### Stage 6: Debrief, and a step away from the screen {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the training room too. **What it wants:** reading, and a conversation if the kiosk sends you to Anjali.
+**Where:** the kiosk, and in the full episode, the training room too. **What it wants:** reading, and in the full episode a short look at something in the training room if you take it. The kiosk offers it on every run, and you can take it or carry on without it.
 
-> Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the item away.
+> Hint: Read the debrief, starting with the items you did not get right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, depending on how the account stage went, the kiosk may ask you to step away from the screen and talk to Anjali Rao before the debrief. If it does, follow it. The kiosk comes back by itself after a short while.
+In the full episode the kiosk asks you to step away from the screen before the debrief. The card sends you to look at something in the training room, so follow it and watch what happens there. The kiosk reopens by itself after a short wait.
 
-In the spot-it version there is no step away from the kiosk. Anjali Rao may say something if you talk to her once you have finished.
+In the spot-it version there is no step away from the kiosk.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk asks you to step away, follow the prompt and talk to Anjali Rao==.
+1. \==action: If the kiosk asks you to step away and you want to, follow the card and watch what happens in the training room==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Open any panel that explains how the attack works, if the debrief offers one==.
@@ -255,7 +266,7 @@ In the spot-it version there is no step away from the kiosk. Anjali Rao may say 
 | What you see | What it usually means |
 |---|---|
 | The first-hour scene ends before you expected | The owner or the desk caught on. That is part of the scene. Read the summary. |
-| The kiosk asks you to step away and talk to Anjali | The kiosk is offering a short spoken exercise. Answer the way you would at work. The kiosk comes back afterwards. |
+| The kiosk asks you to step away before the debrief | The kiosk is sending you to look at something in the training room. Follow the card and watch what happens. The kiosk comes back by itself after a short wait. |
 | The feedback says a check would have done | A report on an everyday item still takes a colleague's time. Next time, verify first. |
 | The debrief shows an item you did not catch | The explanation under it says what gave it away. Read that. |
 | Something looks stuck or broken | Tell your facilitator. |
@@ -267,4 +278,4 @@ In the spot-it version there is no step away from the kiosk. Anjali Rao may say 
 - **Full episode: you chose what to do at the minute she noticed.** The first move you make changes how big the problem gets. At work, report what you saw, when, and what you have done since. Leave the device and the message as they are, because they help find everyone else the same page caught.
 - **You looked at activity the owner could not have started.** Messages sent that the owner did not write, a reset or a new phone number she did not ask for, and anything else she could not have started. At work, never approve a prompt you did not start, and report it the same day.
 - **You checked by another route.** A message cannot vouch for itself. At work, ring the person on a number you already hold, not one in the message, before you act on a request that changes money, access or accounts.
-- **You chose between Trust, Verify and Report.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
+- **You chose between Trust, Verify, Delete and Report.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on a bad message. Being quick is thanked.
