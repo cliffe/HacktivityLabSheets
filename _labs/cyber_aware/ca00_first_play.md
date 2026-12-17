@@ -33,6 +33,7 @@ By the end of this introduction you should be able to:
 1. Play the introduction first. It takes about 5 minutes.
 2. If you get stuck, open **Stuck? Hints, Stage by Stage** and find your stage. Each stage has a hint you can read straight away, then collapsed sections: a **Nudge**, and **Steps** last. Open one at a time and go back to the game after each.
 3. Read **What You Did** when you have finished.
+
 > Note: Quayholt Insurance is a fictional company and everything in the introduction is practice. The people, accounts and posts are made up, and the course never asks for anything real.
 
 ## Getting Started {#getting-started}
@@ -46,6 +47,7 @@ You arrive in the training room at Quayholt Insurance. Anjali Rao, the security 
 ### How to Play {#how-to-play}
 
 Walk with the arrow keys or WASD, or click or tap where you want to go. Press E to interact with a person or object. In conversations, the number keys pick a choice and Space continues. Esc closes a window.
+
 > Tip: There is no way to fail. If you are worried about making a wrong call, say so to Anjali. She has an answer.
 
 > Tip: Other people in the room are there to talk to. You do not need to speak to all of them, but they are friendly.
@@ -107,6 +109,7 @@ If Anjali does not seem to have anything new to say, talk to her again after the
 <summary>Nudge: what to note</summary>
 
 A fact only counts once you have noted it, so use the note option as you read. You are looking for details that would make a message pretending to be this colleague feel believable: what they do, where they will be and when.
+
 **Learn it:** pick one fact and ask what message a stranger could write with it.
 
 </details>
