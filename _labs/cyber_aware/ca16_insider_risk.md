@@ -6,7 +6,7 @@ description: "A short walkthrough for the Cyber Aware episode Insider risk, set 
 overview: |
   In this episode you spend a training day at Quayholt Insurance, in the week a long-serving colleague is leaving. Insider risk means harm that comes from people who already have access. It is mostly accidental and only sometimes deliberate. You start by making this week's ordinary calls, a handful of short situations from the leaver's last week. Then you see where each call led, and take the seat of the person outside the company who sent the offer. Nothing you do leaves the game.
 
-  Then you swap seats. You start by writing up a concern the way a security team would like to receive it, then sort a short set of messages that reach a member of staff that week, some ordinary and some not. Each answer is explained as you go, and you are never asked to investigate anyone.
+  Then you swap seats. First you write up a concern the way a security team would like to receive it, then you sort a short set of messages that reach a member of staff that week, some ordinary and some not. Each answer is explained as you go, and you are never asked to investigate anyone.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying what you met to advice you can use at work.
 tags: ["cyber-aware", "insider-risk", "access-control", "incident-reporting", "social-engineering", "security-awareness", "human-factors", "break-escape", "game-based-learning"]
@@ -60,7 +60,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. Read the feedback after each answer.
 
-> Tip: If you are unsure about a message, reporting it is always allowed. You are never asked to investigate anyone.
+> Tip: If you are unsure about a message, reporting it is always fine. You are never asked to investigate anyone.
 
 ## The Route at a Glance {#route}
 
@@ -220,7 +220,7 @@ The messages do not all arrive the same way, and the way one arrives does not te
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means contacting someone through a route you already hold, such as the service desk number you know or your own manager, and not through anything in the message. **Report** passes the message to the people whose job it is to look at it. Verify only helps when there is a route you already hold to the sender. Report is always allowed when you are unsure. An everyday request that comes through the usual route and asks for nothing unusual does not need either, and the feedback explains what each choice does. The game may ask you to confirm your choice before it shows the feedback.
+**Verify** means contacting someone through a route you already hold, such as the service desk number you know or your own manager, and not through anything in the message. **Report** passes the message to the people whose job it is to look at it. Verify only helps when there is a route you already hold to the sender. Report is always fine when you are unsure. An everyday request that comes through the usual route and asks for nothing unusual does not need either, and the feedback explains what each choice does. The game may ask you to confirm your choice before it shows the feedback.
 
 </details>
 
@@ -238,7 +238,7 @@ Then, for each message:
 2. \==action: Decide whether it asks you to share a sign-in or approve something you did not start, to send work files to a personal account, to keep quiet, or to go round the usual route==.
 3. \==action: If it does, do not do it. Choose **Report**, or choose **Verify** and imagine contacting the person or the service desk through a route you already hold==.
 4. \==action: If it is the ordinary kind of request, through the usual route, asking for nothing unusual, choose **Trust**==.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
+5. \==action: If you are not sure, choose **Report**==. It is always fine. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
 6. \==action: Tick what gave it away where the game offers ticks, confirm if it asks, then read the explanation==.
 
 </details>
@@ -295,4 +295,4 @@ If you played the spot-it version, you did the concern form, the message set and
 - **If you took the visits to the office, you dealt with a leaver's desk and a printout (full episode).** Things have owners: the leaver's own, the company's and the clients'. At work, return equipment through IT, put work other people need in the handover, and use confidential waste for paper that holds client information.
 - **You saw the sender's side (full episode).** One message can go to many people, and only one of them needs to say yes. At work, treat a report as a service to the people who did not see it.
 - **You wrote up a concern (full episode and message set).** What was offered, when, where and by whom is something the team can check. A view about a person is not. At work, give the team the facts you have, and leave the investigating to them. Nobody is in trouble for being approached, and nobody is a suspect for having a hard week.
-- **You sorted messages (full episode and message set).** Reporting when you are unsure is always allowed, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on something you should not have.
+- **You sorted messages (full episode and message set).** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have acted on something you should not have.
