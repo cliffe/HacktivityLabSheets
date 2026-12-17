@@ -130,7 +130,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the team page and note the warehouse manager and the role you need==.
+1. \==action: On the company site, open the team page and note the warehouse manager and his role==.
 2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one in a forum. A post that adds nothing can stay un-noted==.
 3. \==action: Read the about page, and note any year or date==.
 4. \==action: Close the research browser==.
@@ -203,7 +203,7 @@ Whatever happened in the guesser, the game now shows what an attack looks like f
 
 A sign-in approval request is not a notice. It means someone has just tried to sign in to your account. Think about whether that was you, and where you were a minute ago.
 
-**Learn it:** ask yourself what you would do at work if your phone buzzed three times in a row with a sign-in request you did not start.
+**Learn it:** ask yourself what you would do at work if your phone kept asking you to approve a sign-in you did not start.
 
 </details>
 
@@ -246,9 +246,9 @@ For each password choice:
 
 </details>
 
-> Warning: A prompt that looks real and a message that looks official prove nothing. Check what it wants, not just how it looks.
+> Warning: Check what an item asks you to do, not just how it looks.
 
-### Stage 6: Debrief, and a step onto the office floor (full episode) {#hints-debrief}
+### Stage 6: Debrief, and in the full episode a step onto the office floor {#hints-debrief}
 
 **Where:** the kiosk, and in the full episode, the kiosk offers a short scene on the office floor. **What it wants:** reading, and a short scene if you take it.
 
@@ -290,7 +290,7 @@ In the spot-it version there is no step onto the office floor.
 
 - **You used public details.** In the full episode, a team, a pet and a post were all on pages anyone can read. Attackers do the same. At work, think before you use your own pet, team or year in a password, and before you post something personal you also use to prove who you are.
 - **You saw what reuse does.** In the full episode, one password that was used in more than one place opened a work account without any clever trick. At work, use a different password for every account, so a leak at one place opens nothing else. A password manager is the practical way to keep that many.
-- **You looked at prompts you did not start.** A sign-in request you did not start means someone else has your password. At work, deny it, change that password, and tell your service desk. Never approve a prompt to make it stop.
+- **You looked at sign-in prompts.** A sign-in request you did not start means someone else has your password. At work, deny it, change that password, and tell your service desk. Never approve a prompt to make it stop.
 - **You checked a message that claimed to be IT.** A name or number in the message is chosen by the sender. At work, ring the service desk on a number you already hold, and never read out or type a code to someone who contacted you first.
 - **You weighed password choices.** Length and unpredictability beat clever substitutions. At work, choose three or four random words for the few passwords you have to remember, and keep the rest in a password manager. Turn on a second step for sign-in wherever it is offered, and prefer a passkey where you can. If not, an app is better than a text message, but still not the strongest.
 - **You thought about answers and shared logins.** Made-up answers to security questions cannot be found on a social page, and a password on a note is a password anyone can read. At work, do not share logins, and ask rather than borrow one.
