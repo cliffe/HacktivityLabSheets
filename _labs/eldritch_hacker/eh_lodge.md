@@ -58,15 +58,16 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 - **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up.
 - **Computers.** A PC opens as a desktop with its apps. Closing an app takes you back to that PC's desktop, not out into the room, so you can open the next app straight away. On a login screen, **Add Postit** saves a note and leaves you on the login screen to carry on signing in.
-- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The key sits on its own page, headed **The circle's signs**. Read it carefully.
+- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The key is the panel headed **The circle's signs** at the top of the board. Read it carefully.
 - **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two marks.
+
 ![The casebook at the start: the circle's signs, the Quests panel with its Below now line, and the four slot icons]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
 
 ![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
 
 - **The Quests page.** Members ask for errands. Each one is listed here with its steps. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
-- **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, so you can sign in as that member on the foyer portal PC and read how they appear online.
+- **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, shown in full here (the end-of-night report masks them), so you can sign in as that member on the foyer portal PC and read how they appear online.
 - **Goodwill.** Every member has a mood towards you. Favours and small talk raise it; pushing, prying and getting caught lower it. More on this below, because it drives most of the mission.
 
 > Warning: Starting a fight with a member counts as accusing them. The game asks you to confirm first. Do not swing at anyone you have not got two marks on.
@@ -120,9 +121,9 @@ What moves it:
 
 - Small talk and doing someone a good turn raise it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
-- Getting **caught** costs goodwill: using the lockpick, or opening their machine, while they can see you. Being seen in a room, or examining something openly, is not a catch. Do not count on a warning the first time, so watch the pip on their card.
+- Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. The game gives no warning the first time, so watch the pip on their card. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
-- Handing back a thing they lost can thaw someone a step. It does not bring anyone back from Burned.
+- Handing back a thing they lost can thaw someone: once per person, one step, and only if they have cooled to Wary or Cold. It does not bring anyone back from Burned.
 - A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. An errand finished for a cultist feeds the rite, so check the board before you hand anything over.
@@ -141,9 +142,9 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 ![The lost-property box in the cloakroom]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
-1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom, off the foyer, has the lost-property box.
-2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That can thaw them a step.
-3. The lost-property box is different: it only takes items. Filing a lost item in it is meant for Gwen, and it uses the item up.
+1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her card-mail errand), or use the lockpick.
+2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That thaws them one step, once per person, and only while they are Wary or Cold. A Friendly owner is unchanged.
+3. The lost-property box is different: it only takes items. Filing a lost item in it thaws Gwen alone, once, under the same conditions, and it uses the item up.
 4. A thaw shows as a short narrator note and a warmer greeting. Burned does not come back; use another route for that clue.
 
 </details>
@@ -152,7 +153,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Note who is friends with whom, and take the errands they offer.
 2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route.
-3. **Read the key.** The circle's signs are four marks, one per slot. A member is in the circle when two of the four are inked on their card. One mark proves nothing.
+3. **Read the key.** It is the panel headed **The circle's signs** at the top of the board: two marks put someone in the circle, three clean slots clear them, and one mark proves nothing.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
 5. **Accuse.** Knock down the members who show two marks. Leave the rest alone. Three clean slots clear a member.
 6. **Go below and end it.** The way down opens in three ways: you help two honest members by finishing their errands, you **Report in** to the handler once everyone is unmasked, or the last bell rings. Then take the stair down and settle the rite at the tide gate.
@@ -280,9 +281,9 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from Kwame's fridge may draw some people off too.
+1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from the fridge behind Kwame's bar, put out near where people are sitting, draws the peckish off too.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
-3. \==action: Check the cloakroom coat pockets==. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
+3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish her card-mail errand), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
 4. \==action: Confirm the slot on the board== before you count it.
 
 </details>
@@ -296,7 +297,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Nudge: the logs and machines</summary>
 
-The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the cloakroom card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The slot has other routes, so one burn does not leave it stuck.
+The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the cloakroom card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
 
 </details>
 
@@ -370,21 +371,21 @@ Three things close a route. A witness who goes Cold, or who refuses to show you 
 
 1. \==action: Work out which kind of dead end it is==: a member gone Cold or refusing, a log you burned, a place that was tidied up after a wrong call, or a place you have already emptied.
 2. \==action: Try another clue type for the same slot==, or another place or person who holds the same fact.
-3. \==action: Thaw a Cold member== by dropping their own lost item near them. For Gwen, file it in the lost-property box.
+3. \==action: Thaw a Cold member== by dropping their own lost item near them (once per person, one step). For Gwen, file it in the lost-property box (cloakroom, east of the foyer, locked).
 4. If the circle tidied up after a wrong call, that fact is gone for tonight. Use a different route to it.
 
 </details>
 
 ### Accusing: two marks on one card {#hints-accuse}
 
-**Where:** to the member's face. **What it needs:** two inked marks on the card, out of the four on the key.
+**Where:** to the member's face. **What it needs:** two inked marks on the card, as the key says.
 
-> Hint: Marks on the board are only evidence. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
+> Hint: Marks on the board are notes, not calls. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-A member is in the circle when two of the four marks on **The circle's signs** are inked on their card. Any two will do, and you do not need all four. If a card has one mark, you are not done: find another route, or leave that member alone. Three clean slots (a slot filled with something that is not a mark) clear a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
+A member is in the circle when two marks from **The circle's signs** panel are inked on their card. Any two will do, and you do not need more. If a card has one mark, you are not done: find another route, or leave that member alone. Three clean slots (a slot filled with something that is not a mark) clear a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
 
 **The Deduced stamp:** a card has room for only so many marks across the whole board. Once every other card is full, a missing mark can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
 
@@ -414,14 +415,14 @@ A member is in the circle when two of the four marks on **The circle's signs** a
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish errands for two honest members and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked: if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook's footer says the same thing in short: when you have the circle read, tell your handler. A wrong knock-out does not open the way by itself. Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
+Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish errands for two honest members and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked (it appears once someone has been handed in or revealed): if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook's footer says the same thing in short: when you have the circle read, tell your handler. A wrong knock-out does not open the way by itself. Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the fight</summary>
 
-You can block and strike. The on-screen controls and the game's control hints show the punch and block buttons for your device, and a quick run of punches chains into a combo. Mashing the attack loses against the strongest form of Dagon, so time your blocks to his wind-ups and break off to hit.
+You can block and strike. **F** or right-click punches (jab, jab, cross in a quick run), hold **Q** to block, and **E** punches a hostile NPC. On a touch screen use the Punch and Block buttons at the bottom right. Esc, then Controls, lists them all. Mashing the attack loses against the strongest form of Dagon, so time your blocks to his wind-ups and break off to hit.
 
 Who you meet below depends on your calls:
 
