@@ -6,7 +6,7 @@ description: "A short walkthrough for the Cyber Aware episode Password guessing 
 overview: |
   In this episode you spend a training day at Merrin & Sallow Architects, a design practice. You start as the attacker. You read what the practice has made public, build a staff list and a word list from it, try one password across every account at once, then run a stolen breach list against many services. Nothing you do leaves the game, and no real password is ever typed.
 
-  Then you swap seats. After a campaign like yours, the alerts start to arrive: lockouts, sign-in alerts and breach warnings, some genuine and some fakes. You sort them. Each answer is explained as you go.
+  Then you swap seats. After a campaign like yours, alerts about your accounts start to arrive, some genuine and some fakes. You sort them. Each answer is explained as you go.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each thing you saw to advice you can use at work.
 tags: ["cyber-aware", "password-spraying", "credential-stuffing", "passwords", "multi-factor-authentication", "social-engineering", "security-awareness", "break-escape", "game-based-learning"]
@@ -168,7 +168,7 @@ Some of the people at the practice use the same password in more than one place.
 <details markdown="1">
 <summary>Nudge: the game says something is missing</summary>
 
-If you try to run the spray without a staff list, without a word list, or before choosing your guesses, the game says what is missing. Go back a step and sort it. If a message does not make sense, tell your facilitator.
+If you try to run the spray without a staff list, without a word list, or before choosing your guesses, the game says what is missing. Go back to that step in the tool and sort it. If a message does not make sense, tell your facilitator.
 
 </details>
 
@@ -216,7 +216,7 @@ Each item shown comes from something you did in the last two stages. Notice whic
 <details markdown="1">
 <summary>Nudge: the sender and the page</summary>
 
-The name and the look of an alert are the easy parts to copy, so a familiar name proves very little, including your own IT provider's. Read the sender's address and any web address in the alert one character at a time, and compare them with the ones you already know. If the alert is a page, read the web address it is on, not the heading it shows.
+The name and the look of an alert are the easy parts to copy, so a familiar name proves very little. Read the sender's address and any web address in the alert one character at a time, and compare them with the ones you already know. If the alert is a page, read the web address it is on, not the heading it shows.
 
 **Learn it:** pick any alert in your own inbox and read the sender's address and any link aloud, one character at a time. You will find you normally read the name and ignore the address.
 
@@ -283,7 +283,7 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 | What you see | What it usually means |
 |---|---|
 | A reminder about something not noted when you close the research browser (full episode only) | There is still something useful on screen. Note it before you leave. |
-| A message from a guessing tool that something is missing (full episode only) | An earlier step is not finished. Go back and complete it. |
+| A message from a guessing tool that something is missing (full episode only) | An earlier step in the tool is not finished. Complete it, or tell your facilitator if you cannot. |
 | Rows in the stolen list that open and rows that do not (full episode only) | The ones that open share a password with another service. |
 | The feedback says a check would have done | A genuine alert still takes a colleague's time. Next time, verify first. |
 | An alert that shows a web address | Read the address, and ask what it wants you to type. |
@@ -296,6 +296,6 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 - **You used public details.** Names, an email pattern, a project, a motto and a place were all on pages anyone can read. Real attackers do the same. (Full episode only.) At work, think before you publish who works where and how your addresses are built, and do not build a password from anything about the workplace.
 - **You tried one password across many accounts (full episode only).** A lockout counts failures on one account, so one guess across everyone slips under it. At work, a different password on every account means no guess works on more than one, and a request to your IT team to watch for many accounts failing at once is worth making.
 - **You ran a stolen list (full episode only).** A password reused on another service opens every account that shares it once any one of them leaks. At work, use a unique password for every account, kept in a password manager, and turn on multi-factor authentication where it is offered.
-- **You saw why some passwords did nothing (full episode only).** Words from a list and predictable changes get found. At work, a long passphrase of unrelated words, or a random one from a manager, is harder to guess.
+- **You may have seen why some passwords did nothing (full episode only).** Words from a list and predictable changes get found. At work, a long passphrase of unrelated words, or a random one from a manager, is harder to guess.
 - **You sorted alerts, real and fake.** An alert about your account can be a trick to make you type a password on someone else's page. At work, never use the link or number in an alert to check it: go to the service the way you normally do, or ring a number you already hold.
 - **You chose between trusting, verifying, reporting and getting rid of an alert.** Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you, and report early if you think you have typed a password on a page you now doubt. Being quick is thanked.
