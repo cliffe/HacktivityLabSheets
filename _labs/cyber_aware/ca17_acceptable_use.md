@@ -248,7 +248,7 @@ For each message:
 
 </details>
 
-> Warning: Looking like it came from a colleague or the company does not prove it did, and a real colleague can still ask for something the rules do not allow. Check the request, not just the look.
+> Warning: Looking like it came from a colleague or the company does not prove it did. Check the request, not just the look.
 
 ### Stage 7: Debrief, and Nilesh's question {#hints-debrief}
 
