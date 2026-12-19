@@ -8,7 +8,7 @@ overview: |
 
   You play a SAFETYNET agent who walks into HashChain Exchange as a visiting Financial Conduct Authority (FCA) supervisor. HashChain is the bank for every ENTROPY cell you have met so far. Your handler, Agent HaX, wants to know where the ransom and espionage payments from earlier missions ended up. You talk past a guard, meet the exchange's CTO Dr Irina Volkova, work out a door passphrase from a noticeboard and a wordlist, and then use the exchange's own settlement records to find the one cold-storage wallet that every cell draws on. The money decision is required. What happens to Dr Volkova is yours if you take it.
 
-  This sheet is a walkthrough: it says what to do, where and how, and keeps the theory to short boxes. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The work on the exchange's servers has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
+  This sheet gets you started, explains the ideas behind each in-game lock and puzzle with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to full steps. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The work on the exchange's servers has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
 tags: ["rfid", "cloning", "lockpicking", "physical-security", "social-engineering", "passphrases", "fingerprints", "cryptocurrency", "blockchain", "mixers", "financial-forensics", "money-laundering", "break-escape"]
 categories: ["safetynet"]
 redirect_from:
@@ -38,17 +38,21 @@ cybok:
 
 By the end of this lab you should be able to:
 
-- get through HashChain on the FCA cover, using the doors, badges and clues the building actually gives you
-- follow the ENTROPY money through the mixer to the cold-storage fund, then decide what happens to it
-- weigh what you hold about Dr Volkova, the evidence and the people on the floor, without treating any ending as a failure
+- talk past a guard on a cover story, and pick a lock only when the guard cannot see you
+- explain how an RFID badge is copied from across a desk, and what a defender can do about it
+- explain why a passphrase built from a house convention (a word plus a year) is weak, even when each part looks harmless
+- follow money through a mixer by matching deposits to credits using the fee and the minimum hold time
+- say how a fingerprint left on glass can open a biometric lock
+- weigh up the choices the case forces, about the money, the people you meet and the evidence you hold
 
-The game teaches by doing. This sheet is a walkthrough: it says what to do, where and how.
+The game teaches by doing. The questions are in this sheet, after the game.
 
 ## How to Use This Sheet {#how-to-use}
 
-1. Read **Getting Started**.
-2. Play. Use **The Route at a Glance** to see where you are heading.
+1. Read **Getting Started** and do the short warm-up. It takes a few minutes and saves you far more later.
+2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more. Use **The Route at a Glance** to see where you are heading.
 3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+4. After the game, work through **After the Game: Questions and Exercises**.
 
 The server work (the backend terminal in the server room) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/), so you can play the rest without it.
 
@@ -85,6 +89,33 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Warning: Your cover can be strained for the rest of the night. A guard who sees your picks, a staff member you knock out, a bad first impression with Dr Volkova and a second wrong slot at the custody console all do it. A strained cover is never a fail state, but doors that opened with a word stop opening with a word, and the debrief records it.
 
+### Warm-up: Your First Mixer Match {#warm-up}
+
+Do this before you reach the data centre. It uses made-up numbers, not anything from the game, and you can check it with a calculator or a shell.
+
+A made-up mixer called Pool X takes a **2% fee** on every output and holds every coin for at least **4 hours**. Someone deposits **$500,000 at 10:00**. Four credits appear in the pool's settlement ledger:
+
+```
+slot  time   credit
+A     11:30  $490,000
+B     15:10  $500,000
+C     14:20  $490,000
+D     14:45  $245,000
+```
+
+1. \==action: Work out the expected credit==: $500,000 less 2% is $490,000.
+2. \==action: Work out the earliest time==: 10:00 plus 4 hours is 14:00.
+3. \==action: Cross out each credit that fails==. Slot A has the right amount but arrived at 11:30, before the hold ended. Slot B has no fee taken. Slot D is the wrong amount. Slot C is the match.
+
+Check it in a shell:
+
+```bash
+awk 'BEGIN{printf "%.0f\n", 500000*(1-2/100)}'
+date -u -d '2031-03-04 10:00 UTC + 4 hours' '+%H:%M'
+```
+
+The first line prints `490000` and the second prints `14:00`. That is the whole method you need for the custody console. The real one uses three deposits instead of one, which makes a lucky match unlikely.
+
 ### The Route at a Glance {#route}
 
 1. Watch the briefing, then get past the Checkpoint Guard to the trading floor.
@@ -96,6 +127,82 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 7. Decide the fund. Dr Volkova's fate is yours if you want it. Finish anything you still want to read, then ask Agent HaX to bring you in.
 
 Optional along the way: the Blockchain Analysis Lab and Priya's write-up, Dr Volkova's office, the executive safe, the signing case, Dani Okonkwo, and the floor staff.
+
+## Concepts {#concepts}
+
+You do not need to read all of this before you play. Use it when you reach each idea, and again when you answer the questions afterwards.
+
+### Cover Stories and Guards {#cover}
+
+A cover story works when it explains why you are there and asks nobody to check. "Routine supervisory visit" works on a guard because regulators do turn up unannounced and nobody wants to be the person who turned one away. It fails the moment someone phones the organisation you claim to be from.
+
+A guard is also a sensor with a field of view. The game draws his cone of sight on the floor. Picking a lock takes time with your hands in plain view, so the question is never "can I pick it" but "is he looking". If you are caught picking, a cover story stops being believable, because honest visitors do not carry picks.
+
+To learn more in game, open your phone, choose **[Send me a field guide.]** then **[Lockpicking.]**. That option appears once you have met a lock you can pick.
+
+> Question: The cover story is "FCA visit, here to see the CTO". Name one thing that makes it believable and one thing a careful guard could do to break it in thirty seconds. Which of those is the weaker control for a real exchange?
+
+### RFID Badges: Copying From Across a Desk {#rfid}
+
+An RFID badge is a tiny chip that answers a reader over a short range. The reader checks what the chip says, not who is holding it. A cloner reads the chip's data and writes a duplicate, and the whole job takes a few seconds at conversational distance, which is the trap: a lanyard hanging open at someone's collar is a key you have handed out.
+
+The routine is the same as in earlier missions: read the card, save the copy, then emulate the saved card at the reader. If a door will not open, check you emulated the right card. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office, which wants her **CTO Access Badge**. The executive wing reader is beyond the data centre and wants the **Executive Access Badge**, which is a different card.
+
+To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
+
+> Question: The cloner works because the reader trusts whatever the chip says. Name one control that would still stop a cloned badge from opening the executive wing.
+
+### Predictable Passphrases {#passphrases}
+
+A passphrase policy is only as strong as the habit behind it. A house convention such as "a word from our industry plus the year" looks like a rule but works like a pattern: anyone who learns the pattern has cut the search from billions of possibilities to a short list. Convenience is what keeps these conventions alive. Nobody wants to be locked out at 3am.
+
+The server room door in this mission takes a typed passphrase. Two documents together describe it: the rule is pinned on a noticeboard, and a list of the words staff actually choose sits with the person who audits them. Neither is a secret on its own. Together they are the answer.
+
+A made-up example. Suppose a company's convention is `<bird, lowercase> + <year>`, the audit list says the commonest birds are `heron` and `otter`, and the notice is dated 2031:
+
+```
+heron2031
+otter2031
+```
+
+Two candidates, and the first one is a good place to start. Case matters, and so does the order of the parts.
+
+> Question: A company changes the year in the passphrase every January. Does that stop the problem? What would, and what does it cost the staff?
+
+### Following Money Through a Mixer {#mixer}
+
+A public blockchain records every transfer, but the names on it are wallet addresses, not people. An exchange is where addresses meet real accounts, which is why it is where investigators go. A **mixer** hides the link between money in and money out. It takes deposits, shuffles them through other coins and pools, and pays out later from somewhere else.
+
+A mixer hides the link but it does not hide the arithmetic. Two things leak:
+
+| What a mixer does | What it leaves behind |
+| --- | --- |
+| Takes a fee on every output | The credit is a known fraction smaller than the deposit |
+| Holds each coin for a minimum time | The credit can never land sooner than the hold |
+
+So to match a deposit to a credit, take the deposit less the fee and look for that exact amount landing no sooner than the hold. One match could be luck. Three deposits that all land in the same place is not.
+
+Here is the worked example from the warm-up, with a decoy added. Pool X takes 2% and holds for 4 hours. A deposit of $500,000 at 10:00 should come out as $490,000 at 14:00 or later. A credit of $490,000 at 11:30 is a decoy: right amount, too early. A credit of $500,000 at 15:10 is a decoy too: no fee was taken, so it cannot be this pool's output.
+
+The same logic scales up. In the mission the settlement log, the pool configuration and the deposit list are three separate documents. If you skipped the Blockchain Analysis Lab, the Settlement Tracer still lists the deposits. The skill is lining them up, doing the arithmetic yourself and ignoring labels. Someone has written in the margin of one list: *trust the money, not the label*.
+
+> Question: A second deposit of $200,000 goes into Pool X at 09:00. What credit would you look for, and from what time? Check it in a shell.
+
+> Question: Why does a mixer hold coins for a minimum time at all? What would an investigator find easier if it paid out immediately?
+
+### Fingerprints and Biometric Locks {#biometric}
+
+A biometric lock opens for a body feature, not a secret. A thumb reader compares what it sees with an enrolled print. A fingerprint is left wherever a hand has been, and a print on glass can be lifted: dust it so the ridges show, photograph or tape it, and compare it. The lock was built to stop people who do not have the thumb. It was not built for someone who has the thumb's trace.
+
+In the mission you carry a Fingerprint Kit (powder, brush, lifting tape). You dust a surface, lift what is there, and the comparison step asks you to match the print against a short list of candidates.
+
+> Question: A password can be changed after it leaks. What can you do after a fingerprint leaks? What does that say about using biometrics as the only control on something valuable?
+
+### PINs That Mean Something {#pins}
+
+A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission has an observation that says as much: a man this pleased with himself picks a number that means something to him. The clue is spread across the building, and each piece alone is vague. Read them together.
+
+> Question: You find a note saying "his safe is set to the year something happens". What two further pieces of information turn that into four digits?
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -472,6 +579,100 @@ Dani Okonkwo, on the trading floor, flagged the ENTROPY wallets in the **Daily T
 The **Cold Storage Procedure** note is in the data centre. It names the vault account that holds the slot index and release authorisations (the signing keys stay off that host) and warns that whoever holds them can order a cold wallet's coins released. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
 
 </details>
+
+## Try It on the Command Line (Optional) {#command-line}
+
+These short exercises let you practise the arithmetic behind the custody console, with your own made-up data, not anything from the game. Use any current Linux distribution with `awk`, `date` and `sort` available.
+
+### Fee and hold by hand and by tool {#cli-fee}
+
+\==action: Work out an expected credit and its earliest time==:
+
+```bash
+awk 'BEGIN{printf "%.0f\n", 500000*(1-2/100)}'
+date -u -d '2031-03-04 10:00 UTC + 4 hours' '+%d %b %H:%M'
+awk 'BEGIN{printf "%.0f\n", 1000000*(1-2.5/100)}'
+date -u -d '2031-03-04 21:30 UTC + 9 hours' '+%d %b %H:%M'
+```
+
+The first pair prints `490000` and `04 Mar 14:00`. The second prints `975000` and `05 Mar 06:30`: a $1,000,000 deposit at 21:30 with a 2.5% fee and a 9-hour hold lands the next morning.
+
+> Question: Change the fee to 1.5% and the hold to 6 hours and rerun both. What do you get for a $2,000,000 deposit at 22:00?
+
+### Matching credits in a made-up ledger {#cli-ledger}
+
+\==action: Write a small settlement ledger and filter it==:
+
+```bash
+printf '%s\n' \
+  'A 11:30 490000' \
+  'B 15:10 500000' \
+  'C 14:20 490000' \
+  'D 14:45 245000' > ledger.txt
+awk '$3 == 490000 && $2 >= "14:00" {print $1}' ledger.txt
+```
+
+This prints `C`. The time comparison works here because the times are zero-padded 24-hour strings, which sort the same way as the clock.
+
+> Question: Add a second deposit and a second ledger line for it. What would you add to the `awk` test to match both deposits to the same slot?
+
+### Building candidates from a convention {#cli-candidates}
+
+\==action: Combine a short list of words with a year for a made-up door==:
+
+```bash
+printf '%s\n' heron otter badger | while read w; do echo "${w}2031"; done
+```
+
+This prints `heron2031`, `otter2031` and `badger2031`.
+
+> Question: A convention with a list of five words and a year has only five candidates. How many candidates does a random eight-character lowercase password have? Why does that gap matter more than the year?
+
+## After the Game: Questions and Exercises {#after-the-game}
+
+Work through these after you finish. Use your own run: the server work was generated for you, and your ending may differ from a classmate's.
+
+### 1. Physical Access and Cover {#q-physical}
+
+> Question: You got past the Checkpoint Guard by talking, by picking or by force. What did each route cost you in cover, and how would a defender tell a real regulator from a convincing fake?
+
+> Question: Dr Volkova's badge was cloned from across a desk, or lent. What single control would have made the cloned badge useless on its own?
+
+> Action: Write a half-page physical access review for a small office, covering visitors, badges and a guard. Map each point to something you did in the game.
+
+### 2. Passphrases and Conventions {#q-passphrases}
+
+> Question: The server room door rule was written on a noticeboard and the staff list was in the CTO's own file. Which of those is the bigger mistake, and why?
+
+> Action: Write a passphrase policy for a small firm that keeps the convenience of an easy-to-remember phrase without the weakness of a fixed pattern. State what you give up.
+
+### 3. Following the Money {#q-money}
+
+> Question: Walk through how you found the fund: which documents or screens did you use, and what did each one contribute? Why was no single source enough?
+
+> Question: The mixer hid the link between deposit and credit, and the fee and the hold time gave it away. Name another property of a mixer or an exchange that could leak the same way.
+
+> Question: The custody console took one try per opening. What does that tell you about the exchange's expectations of who would be standing at it?
+
+> Action: Take a made-up mixer with a 3% fee and a 5-hour hold, invent two deposits and four credits, and swap with a classmate. Race to find the matching slot, and note which clue you used first.
+
+### 4. The Backend {#q-backend}
+
+> Question: Walk through the stages of the server work. For each, say what you did, what made it possible, and what a defender could have changed to stop you.
+
+> Question: Several accounts on the backend shared a password, and one account held the release authorisations for every cold wallet. For each, describe what a defender should have done.
+
+> Action: Write a short remediation plan for the exchange's backend, in order of priority, with one line on why each item is where it is.
+
+### 5. People, Evidence and Choices {#q-choices}
+
+> Question: What did you decide to do about the fund, and what did you know when you decided? Would you choose differently on a second run?
+
+> Question: Dr Volkova built the exchange's privacy tools believing in them, and the CEO switched off compliance reporting over her written objection. How much of the responsibility for what the mixer did is hers? How much is his?
+
+> Question: You could have knocked out the guard, Dani or Priya to save trouble. What did the game record when you did, and what does that cost model say about real operations?
+
+> Action: Write a short debrief of your own run, as if to Agent HaX. State the ending you reached, who was protected or harmed, what evidence you secured and what you left behind, and one thing you would do differently in a real investigation.
 
 ## What You Did {#what-you-did}
 
