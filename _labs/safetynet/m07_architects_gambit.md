@@ -6,7 +6,7 @@ description: "Play a browser-based crisis mission at a grid control facility: ch
 overview: |
   Four operations go live inside the same sixty seconds. SAFETYNET has one agent in range and one tactical team that can answer exactly one of the other three crises. The Architect's Gambit asks you to make that call, then break into a regional grid control facility outside Portland to stop a cascade sequence that could take the lights out across three states.
 
-  You play Agent 0x00, sent in alone. Director Netherton briefs you, Agent HaX supports you by phone, and the building is full of locks that each rest on a different weakness: a guard who has been bought, a badge reader that trusts any badge, a PIN written in a handover note, a key left in a tray, a password a nervous engineer knows, and a keypad whose code is a rule applied to a plate on a machine. The mission ends in a debrief that reads out what happened at the two crises you did not answer.
+  You play Agent 0x00, sent in alone. Director Netherton briefs you, Agent HaX supports you by phone, and the building is full of locks that each rest on a different weakness: a guard who has been bought, a badge reader that trusts any badge, a PIN written in a handover note, a key left in a tray, a password that turns up in more than one place, and a keypad whose code is a rule applied to a plate on a machine. The mission ends in a debrief that reads out what happened at the two crises you did not answer.
 
   This sheet gets you started, explains the ideas behind each in-game lock with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to full steps. The server work on the attack host has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
 tags: ["rfid", "badge cloning", "lockpicking", "insider threat", "weak authentication", "industrial control systems", "incident response", "triage", "break-escape"]
@@ -83,13 +83,13 @@ Use this to see where you are. The hints below follow the same order, and none o
 2. **Security checkpoint.** Ray Hollis stands between you and the operations floor. Needs: a way past him (words, a copy of his badge, or a fight).
 3. **Operations floor.** Read what the night shift left. Needs: the server-zone badge (his, a copy, or one printed at the badge station).
 4. **Server hall.** Elena Rodriguez, the Field Console (Kali) and the relay terminal. Needs: the badge.
-5. **Control room door.** A password door north of the server hall. Needs: the password.
-6. **Generator hall, then the cable vault.** A keyed door, then a keypad. Needs: the plant key or a pick, then a code worked out from a rule and a plate.
-7. **The man in the vault.** Thomas Park is cutting a cable run, and the Architect's calls keep the clock moving. Needs: the right page in your hand, before he finishes.
-8. **The control room.** Dr James Mercer, a sabotage you can reverse at the Feeder Reclose Panel, and the Cascade Control System.
-9. **Bring me in.** Sweep what you want, then ask HaX to put Netherton through.
+5. **Control room door.** A password door north of the server hall. Needs: the password. Open this before you put the operator login through the relay.
+6. **The control room.** Dr James Mercer, the signed casualty projection, a sabotage you can reverse at the Feeder Reclose Panel, and the Cascade Control System.
+7. **Generator hall, then the cable vault.** Optional. A keyed door, then a keypad. Needs: the plant key or a pick, then a code worked out from a rule and a plate.
+8. **The man in the vault.** Optional. Thomas Park is cutting a cable run. Needs: the right page in your hand, before he finishes.
+9. **Bring me in.** After the abort, the Architect signs off. Sweep what you want, then ask HaX to put Netherton through.
 
-Four things run on a clock: the Architect's calls to your phone, Park's cut, the window to move the team, and the cascade timer that starts once you submit the operator login flag at the relay. Most of them arrive as a call or a text from your phone, so keep it close.
+Several things run on a clock: the Architect's calls to your phone, Park's cut, the window to move the team, the cascade timer that starts once you submit the operator login flag at the relay, and the feeder clock if Mercer opens the breakers. Most of them arrive as a call or a text from your phone, so keep it close.
 
 ### How to Play {#how-to-play}
 
@@ -102,8 +102,7 @@ The building is a short chain of rooms. You start in the **security checkpoint**
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - **[Where do I stand?]** gives a read of the next step you have not done. It is always there.
-- **[I'm stuck on something.]** opens a menu of hints for the situation you are in, such as the vault keypad or the man in the vault.
-- **[Send me a field guide.]** lists the field guides on offer. A guide appears only once you have reached the obstacle it covers. For this sheet's game portion, those are the RFID cloning guide and the lockpicking guide.
+- **[I'm stuck on something.]** opens a menu of hints for the situation you are in, such as the vault keypad or the man in the vault. **[Send me a field guide.]** sits on that same menu. A guide appears only once you have reached the obstacle it covers. For this sheet's game portion, those are the RFID cloning guide and the lockpicking guide.
 
 > Tip: The four locked doors and the console in this building are each locked a different way. Before you try anything, ask what the lock is made of: a card, a key, a PIN, a password or a flag. Each wants a different kind of clue.
 
@@ -111,7 +110,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Warning: Some people here can be knocked out, and the game records it. Nothing in this sheet tells you whether to fight. The error table lists what each route costs you.
 
-> Tip: If a fight does start, face the person and press **F** to punch (keep pressing for a harder punch). **Hold Q** to block. You cannot walk while you are blocking, so let go of Q before you click away. Agent HaX reminds you of these keys when someone comes at you.
+> Tip: If a fight does start, face the person and press **F** to punch (keep pressing for a harder punch). **Hold Q** to block. You cannot walk while you are blocking, so let go of Q before you click away. Agent HaX sends these keys when the briefing closes, and again if someone comes at you before that tip has gone out.
 
 > Note: If you are knocked out, you wake up back in the security checkpoint where you started. The mission carries on, so walk back and try again, differently.
 
@@ -142,7 +141,7 @@ A badge reader checks that a card is valid. It cannot check who is holding it. I
 
 In this mission, the server hall reader accepts a **server-zone badge**. There is more than one way to come by one. Each leaves a different trail, and the debrief and ending notice some of them.
 
-To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**. It covers read, save and emulate.
+To learn more in game, open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The RFID cloning guide.]**. It covers read, save and emulate.
 
 > Question: A reader logs every badge it accepts. Name two things a defender could look for in that log that would show a cloned badge, as opposed to the real owner using it.
 
@@ -191,7 +190,7 @@ A pin-tumbler lock holds a row of spring-loaded pins that block the cylinder fro
 
 Too much tension jams every pin. Too little lets a set pin drop again. In the game, picking takes time out in the open, so the other half of the skill is choosing when to start.
 
-To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The lockpicking guide.]**.
+To learn more in game, open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The lockpicking guide.]**.
 
 > Question: A key left in a tray beside the door it opens defeats the lock entirely. Which would you rather have a site do about that: remove the key, or fit a better lock? Why?
 
@@ -308,9 +307,9 @@ Besides Hollis's own badge or a copy of it, the **Contractor Badge Station** beh
 
 **Learn it:** ==action: Write the date from the sheet as month then day, two digits each==, before you try the keypad. Check it against the worked example in the warm-up.
 
-If you would rather be pointed at the sheet by a person, one of the operators on the operations floor (Adaeze Okafor) will tell you that the supervisor wrote his handover on paper and left it on a desk out there. She does not tell you what is on it.
+If you would rather be pointed at the sheet by a person, one of the operators on the operations floor (Adaeze Okafor) will tell you the handover sheet is on the desk, and that they are the night supervisor's notes. She does not tell you what is on it.
 
-**To learn more in game:** on the operations floor, Agent HaX offers a field guide. Open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**.
+**To learn more in game:** on the operations floor, Agent HaX offers a field guide if you do not yet have a badge. Open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The RFID cloning guide.]**. If you have not yet read the handover sheet, her offer also names where the station PIN is written. If you have already read the sheet, she does not repeat that.
 
 </details>
 
@@ -340,7 +339,7 @@ Two operators, Adaeze Okafor and Gwen Pritchard, are still at their desks. They 
 
 The Architect takes an interest in this floor. The first time you walk in, your phone rings and he speaks to you, and you cannot hang up on him. About ten minutes after you commit the team, every screen on the floor goes red and the operators say it is not theirs. About thirty minutes after the commit, he tells Park to start. HaX texts you each time. None of it needs an answer from you, but it tells you the clock is moving.
 
-The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a tag that says PLANT / GEN HALL. It opens the generator hall. You also have a lock pick kit, so this is a convenience, not a requirement. The **Abandoned Operator Workstation** and the **Grid Situation Board** are read-only; they tell you the site is under remote control and nothing more.
+The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a tag that says PLANT / GEN HALL. It opens the generator hall. You also have a lock pick kit, so this is a convenience, not a requirement. The **Grid Situation Board** is read-only. The **Abandoned Operator Workstation** is read-only as a control, but read it: a sticky under the keyboard is one place the control room login is written.
 
 </details>
 
@@ -353,7 +352,7 @@ The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a t
 <details markdown="1">
 <summary>Nudge</summary>
 
-Elena Rodriguez was told this was a six-hour demonstration with nobody hurt. She knows the control room password and the vault keypad rule, but she does not hand them over for nothing. How she responds depends on how you ask. If you pressure her, she may leave the building and take both with her. If you listen first, ask what she was told, and put the other briefs in front of her, she may help.
+Elena Rodriguez was told this was a six-hour demonstration with nobody hurt. She knows the control room password and the vault keypad rule, but she does not hand them over for nothing. How she responds depends on how you ask. If you pressure her, she may leave the building. If you listen first, ask what she was told, and put the other briefs in front of her, she may help.
 
 The **Cabling Survey Note** on the rack door is hers. It says where the survey cable ran to.
 
@@ -371,7 +370,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 
 > Note: The server work has its own sheet, so you can play the rest of the building spoiler-free and tackle the attack host yourself. Open [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/) when you want the hints for the Field Console (Kali) and the four flags you submit at the SAFETYNET Relay Terminal.
 
-> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you submit the operator login flag at the relay, and the console that takes the abort, and Mercer's feeders, are in that room.
+> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you submit the operator login flag at the relay. Mercer's console, the casualty projection and the feeder panel are in that room.
 
 ### Comparing the Briefs {#hints-compare}
 
@@ -388,7 +387,7 @@ A second source comes either from Elena (if she opens up) or from a document the
 
 A wrong guess costs nothing; HaX says it does not match and the menu comes back.
 
-When the Architect rings, he gives you two ways to answer, to move or to hold. If you let it ring for a few minutes, HaX says you missed it, and the move is still on offer from his hub as **[Those numbers were understated. I want the team moved to Trojan Horse.]**. Once the window has shut, the same question becomes **[Can I still move the team to Trojan Horse?]** and the answer is no.
+When the Architect rings, he gives you two ways to answer: **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. HaX is on that call. If you let it ring, HaX says you missed it, and the move is still on offer from her hub as **[Those numbers were understated. I want the team moved to Trojan Horse.]**. Once the window has shut, the same question becomes **[Can I still move the team to Trojan Horse?]** and the answer is no.
 
 The window stays open for about 40 minutes from your commit, and it shuts early the moment you submit the operator login flag at the relay, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
 
@@ -404,12 +403,14 @@ The window stays open for about 40 minutes from your commit, and it shuts early 
 
 ![The password prompt on the SCADA control room door]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/13-control-room-password-door.png)
 
-> Hint: The door wants a password and nobody has left it lying around. Two people know it, and one of them is not a person.
+> Hint: The door wants a password. Elena knows it. So does a note left on the operations floor, and so does a capture from the attack host.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Elena Rodriguez knows it, and gives it if she chooses to help. The other source is a capture the relay terminal hands over once you have submitted the listener flag. The companion sheet covers that route.
+Elena Rodriguez knows it, and gives it if she chooses to help. It goes into your notes. A second sticky under the keyboard on the **Abandoned Operator Workstation** on the operations floor writes the same login. The third source is a capture the relay terminal hands over once you have submitted the listener flag. The companion sheet covers that route.
+
+If you try the door before you have the password, HaX names Elena and the listener. She does not name the workstation.
 
 The keypad is case-sensitive and reads capitals exactly as written.
 
@@ -420,7 +421,7 @@ The keypad is case-sensitive and reads capitals exactly as written.
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Ask Elena for the control room password== (she needs to have helped you first), or take it from the capture when the relay terminal produces it.
+1. \==action: Ask Elena for the control room password== (she needs to have helped you first), or \==action: read the second sticky under the keyboard on the Abandoned Operator Workstation==, or take it from the capture when the relay terminal produces it.
 2. \==action: Enter the password at the control room door== with the capitals exactly as given.
 3. \==action: Step inside==. Dr James Mercer is at the master console.
 
@@ -439,7 +440,7 @@ The keypad is case-sensitive and reads capitals exactly as written.
 
 Use the **Plant Maintenance Key** from the operations floor, or pick the lock. Picking takes time and attention. Read the lockpicking section in Concepts first if it is your first time.
 
-**To learn more in game:** Agent HaX offers the lockpicking guide when you enter the server hall, unless you already hold the key.
+**To learn more in game:** Agent HaX offers the lockpicking guide after Elena's chat has closed and the team redirect is settled, or when you enter the control room, unless you already hold the key. Open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The lockpicking guide.]**.
 
 **Learn it:** ==action: In the lockpicking guide, find the sentence about which pin binds first==, then watch for it in the minigame.
 
@@ -508,7 +509,7 @@ The vault also holds the **Trunk Cable Runs** (the splice that is newer than eve
 <details markdown="1">
 <summary>Steps</summary>
 
-Read the signed casualty projection on the console in the control room, then go back to the vault and put it in front of him from his talk menu, before he finishes. If you show up without it, backing off buys you a second visit, and he warns you there is no third. HaX will point you at the console if you ask. If he has already finished, you can ask who sent him or tell him to go, but the page no longer stops anything.
+Read the signed casualty projection on the console in the control room, then go back to the vault and put it in front of him from his talk menu, before he finishes. If you show up without it, backing off buys you a second visit, and he warns you there is no third. HaX will point you at the console if you ask. If he has already finished, you can ask who sent him or choose **[Let him go.]**. He takes the service stair and does not come back. The page no longer stops anything.
 
 1. \==action: Open the control room first and read the Signed Casualty Projection== on the console beside Dr Mercer. Pick it up.
 2. \==action: Go back down to the vault== with it in your inventory.
@@ -523,11 +524,11 @@ Read the signed casualty projection on the console in the control room, then go 
 
 ### The Control Room and the Console {#hints-console}
 
-**Where:** the SCADA control room. **Goal:** face Dr James Mercer, then put the abort in at the Cascade Control System.
+**Where:** the SCADA control room. **Goal:** face Dr James Mercer, then put the abort through the relay.
 
 ![The Cascade Control System after the sequence is aborted]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/31-cascade-console-open.png)
 
-> Hint: Mercer will talk if you let him, and he cannot help explaining himself. Once you submit the operator login flag at the relay, he stops talking and starts opening breakers. The console behind him will not take an abort until the work on the attack host is done.
+> Hint: Mercer will talk if you let him, and he cannot help explaining himself. Once you submit the operator login flag at the relay, he stops talking and starts opening breakers. The abort goes in with the root flag at the relay, not by typing at his console.
 
 <details markdown="1">
 <summary>Nudge: Mercer's sabotage</summary>
@@ -536,7 +537,7 @@ A few seconds after the operator login goes through the relay, the cascade clock
 
 The **Feeder Reclose Panel** is on the wall by the mimic board in the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock stops counting while you have a chat, your phone or a station open, and while a call from the Architect that you cannot close is on screen, so you cannot lose it by reading.
 
-If you miss it, the blocks Mercer dropped stay down: twelve substations south of the city go dark for about two hours until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works.
+If the feeder clock is nearly out, HaX texts that root comes first and the feeders are a bonus if you have the seconds. If you miss it, the blocks Mercer dropped stay down: twelve substations south of the city go dark until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works. After you close them, or after the clock runs out, Mercer will talk again.
 
 **Learn it:** ==action: Say in one sentence== what a defender gains from a physical reset button that software cannot press.
 
@@ -545,14 +546,14 @@ If you miss it, the blocks Mercer dropped stay down: twelve substations south of
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. The game records which, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
+Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. After that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the console</summary>
 
-The **Cascade Control System** is the only place the abort goes in. It stays locked until the host that drives the sequence is dealt with, which is the server work in the companion sheet. After that it unlocks, but you still have to walk into the SCADA room and open it yourself. When the abort lands, Agent HaX messages you to say it was accepted and the breakers are holding, so you do not have to guess from the clock alone. The **Cascade Countdown Display** in the same room shows the clock. Expect one more call from the Architect while the console is open; it runs for under a minute, you cannot close it early, and it ends by itself.
+The abort goes in when you put the root flag through the relay. The **Cascade Control System** then unlocks and shows the confirmation. If you open it before root, HaX says it takes nothing typed into it. When the abort lands, Agent HaX messages you. If the feeders are still closed she says the breakers are holding; if they were lost she names the twelve dark substations. The **Cascade Countdown Display** in the same room shows the clock. After the abort the Architect's sign-off call rings and cannot be missed. It cannot be closed early, and it ends by itself.
 
 </details>
 
@@ -564,7 +565,7 @@ The **Cascade Control System** is the only place the abort goes in. It stays loc
 
 ![Director Netherton's debrief]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/35-debrief-opening.png)
 
-> Hint: The night is not over until the grid is held and Mercer's feeders are dealt with. After that you can keep exploring. The plant and the vault stay open until you ask to be brought in, and then the building belongs to the police.
+> Hint: The night is not over until the abort is in and Mercer's feeders are dealt with. After that the Architect signs off, and you can keep exploring. The plant and the vault stay open until you ask to be brought in, and then the building belongs to the police.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -584,8 +585,8 @@ Several decisions run through the night and show up in the ending:
 
 - **The team.** Which operation you committed to, whether you changed your mind, and whether you declined when you could have. The debrief reads out what happened at the two crises you did not answer.
 - **Ray Hollis.** Talked round, cloned, fought, or left at his post.
-- **Elena Rodriguez.** Whether she turned, fled, or was knocked out depends on how you approached her.
-- **Thomas Park.** Talked down, knocked out, evaded, fought off, never found, or left to finish the cut.
+- **Elena Rodriguez.** Whether she turned, fled, was struck, or was knocked out depends on how you approached her.
+- **Thomas Park.** Talked down, knocked out, evaded, fought off, never found, left to finish the cut, or let go after the cut.
 - **Dr James Mercer.** Arrested, recorded, fought, or let go. Whether you reclosed the feeders he opened is read back too.
 - **How much you read.** The splice, the Tomb Gamma printout and the intercepted email are optional, and the debrief notices what you left behind.
 
@@ -606,20 +607,20 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | The vault keypad rejects the code on the standing note | That code is marked void; use the rule and the plate |
 | The vault keypad rejects your four digits | Check you used the last four characters of the serial, not the first four, and that the plate you read is the transfer switch's |
 | The control room door rejects the password | The keypad is case-sensitive; copy it exactly |
-| Elena has left | She was pressured; she is gone for good and the control room password has to come from the other source |
+| Elena has left | She was pressured; she is gone for good and the control room password has to come from the workstation sticky or the listener capture |
 | Park swings at you on the second visit | He warned you; show him the page or expect a fight |
 | You click and nothing opens, or you cannot walk, during a fight | You are blocking; release Q |
 | Punches do nothing | Face the person squarely and press F; keep pressing for the harder punch |
 | HaX warns that going live as the operator locks the team assignment | Submitting the operator login flag at the relay is seen, and the team can no longer be moved; move the team first if you mean to (the 40-minute window is the timer on your screen) |
 | Netherton asks to be put through and you want longer | Choose **[Not yet. I'm still looking.]**; the debrief only starts once you choose to bring it in, or after the quiet-time fallback |
 | The operators on the operations floor are gone | They leave once you have entered the generator hall or the SCADA control room; they are optional |
-| The Cascade Control System will not open | The attack host is still running; finish the server work (see the companion sheet), then walk to the SCADA room and open it |
+| The Cascade Control System will not open | The attack host is still running; finish the server work (see the companion sheet). The abort itself goes in with the root flag at the relay |
 | HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
 | The Feeder Reclose Panel says nothing to reset | Nothing is open yet, or you already closed them |
-| **[Bring me in.]** is missing from HaX's menu | The plant is not clear yet; hold the grid and deal with the feeders, then ask again |
+| **[Bring me in.]** is missing from HaX's menu | The abort is not in yet, or Mercer's feeders are still open; put the abort through, reclose the feeders if they are open, then ask again |
 | You woke up in the security checkpoint | You were knocked out; the mission carries on from the start room |
 
 ## Optional Side Content {#optional}
@@ -726,7 +727,7 @@ Work through these after you finish. Use your own run: your ending may differ fr
 - You worked out codes from a rule and a plate, and from a date in a note, and saw why standing notes go stale.
 - You raced a cut that an insider was making, and found that a casualty page only moves him before he finishes.
 - You reversed a physical sabotage at a reset panel that software could not press.
-- You chose what to do with the people you met, and read back what each choice cost.
+- You chose what to do with the people you met, and read back what each choice cost. The plant and the vault were optional; the debrief still notices what you left unread.
 
 ## Further Reading {#further-reading}
 
