@@ -271,7 +271,7 @@ Talk to Ffion Rees and sign in for your visitor badge. The conference-room door 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Staff leave their seats on a schedule you can nudge. When you finish talking to Ffion, Yusuf heads for the coffee station and Zainab follows a moment later. When you come back into reception from the hallway, Zainab goes for water at the hallway cooler and Yusuf joins her. Left alone, they get round to coffee after four or five minutes and to water after about a quarter of an hour. You can wait, or just carry on with your plan and notice it when it happens.
+Staff leave their seats on a schedule you can nudge. When Yusuf goes to the coffee station, Zainab goes with him. When you come back into reception from the hallway, Zainab goes for water at the hallway cooler. Left alone, they get round to coffee and water after a while. You can wait, or just carry on with your plan and notice it when it happens.
 
 What each trip does to her laptop on the glass table:
 
@@ -338,7 +338,7 @@ Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to
 
 Finish anything you want to do by day first (there is little). When you walk into the main hallway, a short scene plays: you leave with the afternoon's visitors and come back at eleven that night. From here on the building is shut, a guard is on patrol, and the server room and offices are the job.
 
-The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's card is saved, and the laptop in reception reads as lid shut, left for the night. The coffee station and cooler are unattended. Ffion is back at the desk "for her charger", and when you speak to her she asks whether Sterling is expecting you this late. Your answer is read back in the credits. It does not change the way through. After you answer, she packs up and leaves. A few seconds after the night scene HaX also texts that a SAFETYNET car is parked on the square and will tell you what it sees at the building's front doors. The office aim opens the first time you enter the executive wing at night, even if the network flags are still to do.
+The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's card is saved, and the laptop in reception reads as lid shut, left for the night. The coffee station and cooler are unattended. Ffion is back at the desk, saying "I only came back for my charger", and when you speak to her she asks whether Sterling is expecting you this late. Your answer is read back in the credits. It does not change the way through. After you answer, she packs up and leaves. A few seconds after the night scene HaX also texts that a SAFETYNET car is parked on the square and will tell you what it sees at the building's front doors. The office aim opens the first time you enter the executive wing at night, even if the network flags are still to do.
 
 </details>
 
