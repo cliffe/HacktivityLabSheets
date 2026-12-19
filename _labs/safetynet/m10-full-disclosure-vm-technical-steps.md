@@ -250,7 +250,7 @@ This stage is credentialed, not an exploit. The staging schedule lives in its ow
 
 **Learn it:** ==action: From the Stage 1 foothold, try to read the `staging` account's home== and watch it refuse with `Permission denied`. That is why you need the card, not the foothold.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is on the desk beside the console.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge.
 
 </details>
 
