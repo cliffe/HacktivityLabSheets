@@ -62,7 +62,7 @@ Every answer in this mission is generated for your game. Values such as the flag
 
 Your attack box is the Kali terminal in the server room. It is the only machine in the building that can reach the backup server's network. The backup server is the target. Its address is **172.16.0.3** and the Kali box is **172.16.0.2**.
 
-The game gives you four flags. You submit each one at the SAFETYNET Drop-Site Terminal, which sits in the same room. Each flag unlocks more of the game, and the last one opens the staging cache.
+The game gives you four flags. You submit the first three at the SAFETYNET Drop-Site Terminal, which sits in the same room, and each unlocks more of the game. The fourth is a code: you type it into the **ENTROPY Lockbox** in the rack, not the drop-site.
 
 1. \==action: Open the SAFETYNET Field Console in the server room==. This is the Kali box.
 2. \==action: Log in if the desktop asks you to==, using the login on the console's sticky note. This sheet does not repeat it.
@@ -306,7 +306,7 @@ Ghost's folder, `/root/.ghost_ops/`, holds a file that reads as scrambled charac
 1. \==action: Read the encoded operational log== in Ghost's folder with `cat /root/.ghost_ops/operational_log` over the root shell, and copy the encoded block.
 2. \==action: Open CyberChef== and paste the encoded block into **Input**.
 3. \==action: Try the **Magic** operation==, or add the decoding operation that matches the pattern you noted.
-4. \==action: Copy the flag from the decoded text==, which follows `LOCKBOX CODE:`, and submit it at the SAFETYNET Drop-Site Terminal.
+4. \==action: Copy the flag from the decoded text==, which follows `LOCKBOX CODE:`, and type it into the **ENTROPY Lockbox** in the server room rack. The drop-site will not take it.
 
 </details>
 
@@ -321,7 +321,7 @@ Ghost's folder, `/root/.ghost_ops/`, holds a file that reads as scrambled charac
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each flag you submit unlocks something in the game. The story can move on before the server is finished, but the ending needs all four flags. If one is missing, go back to the stage it came from.
+Each flag unlocks something in the game (the first three at the drop-site, the fourth at the lockbox). The story can move on before the server is finished, but the ending needs all four flags. If one is missing, go back to the stage it came from.
 
 </details>
 
