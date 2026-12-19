@@ -88,7 +88,7 @@ A first run takes about two hours, depending on how much you read and how much o
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time. The offline keys from the Emergency Store safe go into inventory as a USB drive. A toast that arrives while you are talking to someone waits until the conversation closes.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit** and the **SAFETYNET Field Kit**, which you plug in later in the server room. There is no badge that works on anything, which is the point of the mission.
 
@@ -382,7 +382,7 @@ Late in the night, on every route except offline-keys-only, you may see Hodan so
 <details markdown="1">
 <summary>Spoiler: Hodan on the ward</summary>
 
-After the first patient in Bay B has died and the restore aftermath has played (paid, free keys or both key sets), the first time you are on the Patient Ward Hodan walks in from the Ward Link carrying a bed pack, says "Bed pack for Bay B. Won't be long.", and walks out south towards the other bays. It happens once, only if you have not hurt her or the night staff and no Ward 3 emergency is live. From then she is no longer in the Night Handover room, and Ernesto and Hodan stop their exchanges there.
+After the first patient in Bay B has died (paid, free keys or both key sets), the first time you are on the Patient Ward Hodan walks in from the ward hall carrying a bed pack, says "Bed pack for Bay B. Won't be long.", and walks out towards the Ward Approach. On the combined route that first death comes about half a minute after the restore aftermath. It happens once, only if you have not hurt her or the night staff and no Ward 3 emergency is live. From then she is no longer in the Night Handover room, and Ernesto and Hodan stop their exchanges there.
 
 </details>
 
@@ -607,7 +607,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 
 The drop-site terminal takes only the first three flags. If you try the fourth there, it tells you the code is from Ghost's log and belongs to the lockbox in the rack. Enter it at the lockbox itself. Nothing in the hospital changes how it opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
 
-Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. The text about the key drive is different before and after you have chosen a recovery route: before, HaX points you at pairing it with the offline keys, after, there is no point and it only tells you what the log named. Opening the lockbox also starts the Ward 3 strike (see that stage), so be ready to go to the ward.
+Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. The text about the key drive is different before and after you have chosen a recovery route: before, HaX points you at pairing it with the offline keys, after, there is no point and it only tells you what the log named. Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
 
 **Learn it:** ==action: Read the Affiliate Handling Note slowly== and say what it tells you about how the attackers expected to deal with an outside responder, and which earlier moment in the night it explains.
 
@@ -623,7 +623,7 @@ Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one 
 
 </details>
 
-> Warning: Opening the lockbox arms the Ward 3 strike a few seconds later, so do not open it with something half-finished that you cannot leave.
+> Warning: Opening the lockbox arms the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys, so do not open it with something half-finished that you cannot leave.
 
 ### Who Sold Ghost This Hospital: The Seller Thread {#hints-seller}
 
@@ -691,7 +691,7 @@ If you cannot find the code, there is a second route. Behind the rack in the Ser
 
 1. \==action: Read the Estates Audit Snag List and the Hospital Founding Plaque==.
 2. \==action: Go to Emergency Store and enter the four-digit code on the PIN-Locked Safe==.
-3. \==action: Take the Offline Keys==.
+3. \==action: Take the Offline Keys==. They go into your inventory. If you open the safe again it says they are already there.
 
 </details>
 
@@ -723,15 +723,15 @@ The badge number you compare against comes from Ghost's operational log. The fou
 2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and an Estates note on it says one name is still missing from it.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
 4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you when the ENTROPY Lockbox opens. Then check the rota: the person on the post is not on it.
-5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person (that option needs the post log read as well).
+5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number, and the post log, the night rota, or the drill form from Val's wall safe. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
 
 </details>
 
-> Warning: On the phone, HaX only pushes back on a wrong name or a weak reason, and it costs nothing. Accusing someone to their face is different. Put it to Val, Dr. Kim or Gary without a document behind it and it is recorded as a wrong suspect. Dr. Kim and Gary both turn hostile and end the conversation, and Val ends the conversation. If you never name the insider, they find you at the Emergency Comms Relay and walk out past you.
+> Warning: On the phone, HaX only pushes back on a wrong name or a weak reason, and it costs nothing. Accusing someone to their face is different. Put it to Val, Dr. Kim or Gary without a document behind it and it is recorded as a wrong suspect. Dr. Kim and Gary both end the conversation, and Val ends the conversation. If you never name the insider, they find you at the Emergency Comms Relay and walk out past you.
 
 ### Ghost Reaches the Ward: Ward 3 {#hints-ward3}
 
-**Where:** the Patient Ward (Ward 3), and one other room. **When:** a few seconds after the **ENTROPY Lockbox** in the rack opens on the fourth flag (the drop-site takes only the first three). **Goal:** find the device Ghost has taken and get it off the network before the three-minute clock on screen runs out.
+**Where:** the Patient Ward (Ward 3), and one other room. **When:** a few seconds after the **ENTROPY Lockbox** in the rack opens on the fourth flag (the drop-site takes only the first three), unless you have already paid or already used Ghost's keys. **Goal:** find the device Ghost has taken and get it off the network before the three-minute clock on screen runs out.
 
 > Hint: Ghost has just shown they can reach the bedside. The lights in the ward have gone to emergency power and a clock labelled WARD 3 PUMP is running. Which device on that ward is on the network, and which one is hurting somebody?
 
@@ -766,7 +766,7 @@ If you are stuck, ask HaX **[Ghost says one of the Ward 3 pumps is theirs. Where
 <details markdown="1">
 <summary>Spoiler: what happens to Mrs Hargreaves afterwards</summary>
 
-On the offline-keys-only route, if she arrested on Ward 3 and you read the console's warning about her before you chose, she can die about twenty seconds after Bed 4's window closes. When she does, a **Drawn Curtain** appears at Bed 2 ("The curtain's drawn round Mrs Hargreaves. Her family's inside."), and it is still there after a reload. Sister Doyle says Mrs Hargreaves has died if you are on the ward, and Ms Chen in Bed 5 says the curtain has been drawn on your next walk onto the ward. The other Bay B deaths on the paid, free-keys and combined routes are told by Doyle's barks, with no curtain object.
+On the offline-keys-only route, if she arrested on Ward 3 and you read the console's warning about her before you chose, she can die about twenty seconds after Bed 4's window closes. When she does, a **Drawn Curtain** appears at Bed 2 ("The curtain's drawn round Mrs Hargreaves. Her family's inside."), and it is still there after a reload. Sister Doyle says Mrs Hargreaves has died if you are on the ward. Ms Chen in Bed 5, if you talk to her after that, says Mrs Hargreaves was talking to her at midnight. The Bay B deaths on the paid, free-keys and combined routes are told by Doyle's barks, with no Drawn Curtain object at Bed 2. On the combined route the first of those deaths comes about half a minute after the restore aftermath.
 
 </details>
 
@@ -783,7 +783,7 @@ On the offline-keys-only route, if she arrested on Ward 3 and you read the conso
 
 Once you have made progress on the backup server, HaX points you at the device in the IT Department if you have not already taken it. Pick it up and Ghost starts talking to you on its text screen. If you take it late, Ghost greets you with "You found it at last. I've been sending you messages for a while."
 
-Ghost reaches you in several places. After the second flag a text arrives about nine seconds later, and after the third about sixteen seconds later, each of which you can open from your phone or the device. At the Hospital Recovery Console, the first time you touch it once you hold a verified restore manifest, the terms play as a video call, and you can answer on the spot or say you need time. If you said you needed time, the next touch of the console asks again. After you choose how to recover, Ghost texts once more. The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Emergency Comms Relay.
+Ghost reaches you in several places. After the second flag a text arrives about nine seconds later, and after the third about sixteen seconds later, each of which you can open from your phone or the device. At the Hospital Recovery Console, the first time you touch it once you hold a verified restore manifest, a narrator line says "The recovery console rings. Ghost is calling.", then the terms play as a video call. Ghost's second pitch is the decision and its cost: send the board papers and Gary's warnings from the comms relay, and the keys leave Ghost a way back in. You can answer on the spot or say you need time. If you said you needed time, the next touch of the console asks again. After you choose how to recover, Ghost texts once more. On the paid route Ghost signs off with "That's all from me." On the other routes the sign-off is "Go and see to your ward." The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Emergency Comms Relay. Accepting the offer does not spare Ward 3 until those keys are used.
 
 The offer does not come during the Ward 3 emergency. It waits until the ward is safe.
 
@@ -793,9 +793,9 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 <summary>Recipe</summary>
 
 1. \==action: Pick up the Planted Network Device in the IT Department== and read what Ghost sends.
-2. \==action: Open the Hospital Recovery Console== once you hold the restore manifest. Ghost's video call starts.
+2. \==action: Open the Hospital Recovery Console== once you hold the restore manifest. The narrator says the console is ringing, then Ghost's video call starts.
 3. \==action: Listen to the terms all the way through==. If you close early it replays next time.
-4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the device answers "Connection held open." Refusing ends with Ghost saying you will pay them or do it slowly, and the screen going black.
+4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the screen answers "Connection held open." Refusing ends with Ghost saying you will pay them or do it slowly, then telling you the recovery console is still there, and the screen going black.
 
 </details>
 
@@ -805,23 +805,23 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 
 **Where:** the **Hospital Recovery Console** in the Server Room. **Goal:** choose how St. Catherine's recovers.
 
-![The clinical recovery console, choosing a restore source]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/30-recovery-console-decision.png)
+![The Hospital Recovery Console in the server room]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/30-recovery-console-decision.png)
 
 > Hint: The console shows what it still needs for each option. Read the list before you choose, and think about what each option costs, not only how fast it is.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The console lists three slots: the **Verified restore manifest**, the **Offline keys** and the **Attacker's key drive**, each shown as loaded or missing. It will not restore anything without the manifest, which is the restore point it can trust and comes from the server work. The escrow keys come from the Emergency Store safe. The attacker's key drive is in the **ENTROPY Lockbox** inside the rack, which opens on the fourth flag from the server work.
+The console lists three slots: the **Verified restore manifest**, the **Offline keys** and the **Attacker's key drive**, each shown as loaded or missing. It will not restore anything without the manifest, which is the restore point it can trust and comes from the server work. The offline keys come from the Emergency Store safe. The attacker's key drive is in the **ENTROPY Lockbox** inside the rack, which opens on the fourth flag from the server work. The free-keys tile stays marked as having no keys offered until you accept Ghost's offer.
 
 Pick a route and the console shows what it costs before you confirm, so read the bullets before you commit. In short:
 
-- **Pay the ransom.** The quickest, about 30 minutes, and it needs only the manifest. It costs £150,000, which pays for ENTROPY's next attack on another hospital, and Ghost walks away with no trail. Decryption goes host by host and Bay B's monitors come back last. The console expects one death.
+- **Pay the ransom.** The console tile is **Tell Dr Kim to pay**. The quickest, about 30 minutes, and it needs only the manifest. It costs £150,000, which pays for ENTROPY's next attack on another hospital, and Ghost walks away with no trail. Decryption goes host by host and Bay B's monitors come back last. The console expects one death. Paying also closes any unused Emergency Store safe tasks with **Aim closed**.
 - **Offline keys only.** Eight more hours on paper observations and nothing paid. The console expects three to five deaths. That is a long time for forty-seven patients. Bed 4 needs somebody on the ventilator bag, and if Bed 2 arrested on Ward 3, Sister Doyle warns that she will not last that long.
 - **Both key sets.** About four hours, nothing paid, and it needs the offline keys and the attacker's key drive together. The console expects two deaths in Bay B.
-- **Ghost's keys.** Under an hour and free, but only if you took Ghost's offer. Ghost keeps a way into the network, the keys cannot be checked, and you owe them a publication. The console expects one death.
+- **Ghost's keys.** The console tile is **Transmitted Keys (the Deal)** once the offer is accepted. Under an hour and free, but only if you took Ghost's offer. Ghost keeps a way into the network, the keys cannot be checked, and you owe them a publication. The console expects one death.
 
-Refusing to pay is not a single choice, it is whichever of the other routes you can actually reach. A short while after you decide, Ghost texts to say they want a word about it (about 12 seconds after a payment, about 36 seconds after any other route). Open the text to hear them out. A minute later Sister Doyle says what the choice did to Bay B (nobody speaks if you have knocked her out), and the ops board in the ward changes. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
+Refusing to pay is whichever of the other routes you can actually reach. A short while after you decide, Ghost texts to say they want a word about it (about 12 seconds after a payment, about 36 seconds after any other route). If you accepted the offer and then paid, that paid text says so. Open the text to hear them out. About a minute later the wards report in. Sister Doyle says what the choice did to Bay B if you are on the ward (nobody speaks if you have knocked her out), and the ops board in the ward changes. On the combined route the first Bay B death comes about half a minute after that. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
 
 </details>
 
@@ -835,7 +835,7 @@ Refusing to pay is not a single choice, it is whichever of the other routes you 
 
 </details>
 
-> Warning: The console refuses to restore with "No verified restore manifest" until you hold one. During a Ward 3 emergency it also says "Ward 3 first. The restore can wait until the ward is safe." Deal with the ward and try again. Open the companion sheet if you are stuck on the manifest.
+> Warning: The console refuses to restore with "No verified restore manifest" until you hold one. During a Ward 3 emergency it also says "Restore is on hold until Ward 3 is safe. The pump is on Ward 3, Bed 2." Deal with the ward and try again. Open the companion sheet if you are stuck on the manifest.
 
 > Note: What the console needs from the server work (the manifest and the other key material) is covered in the companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/).
 
@@ -850,9 +850,9 @@ Refusing to pay is not a single choice, it is whichever of the other routes you 
 <details markdown="1">
 <summary>Nudge</summary>
 
-You can transmit everything or keep it internal. If you found optional evidence on the way, the transmission carries it, and the list it prints includes the invoice you recovered from Ghost's folder (so the relay needs the second flag as well as the fourth). The terminal asks you to confirm either choice and lets you back out first. If you have not yet named the insider, expect to meet them here: as soon as you close the relay they step between you and the door, and that scene ends the mission. If you made Ghost a promise, this is where you keep it or break it. Afterwards, HaX debriefs you in person at headquarters. You choose the questions (who Ghost was, the link to ENTROPY, the phone call that pulled your booking, and the PIN Cracker if you found it, which brings in a hardware specialist), and then the cost of your choices is read back before the credits. Near the end HaX comes back to the seller of the way in, and the invoice and the sales letter from Dr. Kim's safe, if you found them, carry into Mission 3.
+You can transmit everything or keep it internal. The relay lists the base bundle as bullets. If you found optional evidence, one **Also loaded:** line names the invoice, the manifesto, or the insider if you named them publicly. The relay needs the second flag as well as the fourth. The terminal asks you to confirm either choice and lets you back out first. If you have not yet named the insider, expect to meet them here: as soon as you close the relay they step between you and the door, and that scene ends the mission. If you used Ghost's keys and then keep the evidence in, Ghost re-encrypts the pharmacy system. Afterwards, HaX debriefs you in person at headquarters. The cost of the route, the insider, and what happened to St. Catherine's is read back first. Then you choose the questions (who Ghost was, ENTROPY's structure, the link to ENTROPY, the phone call that pulled your booking, and the PIN Cracker if you found it, which brings in a hardware specialist). Asked about ENTROPY's structure, HaX says ENTROPY works in cells, Ghost runs Ransomware Incorporated, and the cell leaders answer to The Architect. Near the end HaX comes back to the seller of the way in, and the invoice and the sales letter from Dr. Kim's safe, if you found them, carry into Mission 3.
 
-If optional tasks are still open when you confirm a choice at the terminal, or when the debrief reaches its end, a box titled **Before the mission ends** lists them and asks "End the mission now, or keep going?", with the buttons **Keep going** and **End the mission now**. At the terminal, Keep going leaves you on the same confirm screen, so you can go and finish something and come back. At the end of the debrief, Keep going leaves the credits waiting: the objectives panel shows an **End the mission** button, and the credits start by themselves once nothing optional is open. Nothing is lost by choosing Keep going, and you can reload and still end it later.
+If optional tasks are still open when you close the relay after naming the insider, or when the debrief reaches its end, a box titled **Before the mission ends** lists them and asks "End the mission now, or keep going?", with the buttons **Keep going** and **End the mission now**. On a walk-out, the relay close waits for that scene first. At the terminal, Keep going leaves you on the same confirm screen, so you can go and finish something and come back. At the end of the debrief, Keep going leaves the credits waiting: the objectives panel shows an **End the mission** button, and the credits start by themselves once nothing optional is open. Nothing is lost by choosing Keep going, and you can reload and still end it later.
 
 One optional task appears late: **Tell Val what you found**. Once Val's booking trouble is behind you and you have either owned the backup server or named the insider, she has a new option ("I said I'd tell you what I found."). It is worth a moment of goodwill and clears the box.
 
@@ -863,7 +863,7 @@ One optional task appears late: **Tell Val what you found**. Once Val's booking 
 
 Several decisions run through the night, and each shows up in the ending:
 
-- **Gary.** Whether you promise to protect his record, and whether Dr. Kim's signed statement or the board's email about him come into it. If you never raise it, the board's account stands.
+- **Gary.** Whether you promise to protect his record, and whether Dr. Kim's signed statement or the board's email about him come into it. Kim's statement completes the optional task **Make sure Gary doesn't take the blame for this**. The toast for that note waits until the conversation closes. If you never raise it, the board's account stands.
 - **Dr. Kim and the board vote.** What you tell her to do about the ransom is remembered and read back against what you do at the console.
 - **Ward 3.** Whether you find the pump in time, by which route, and who you tie up on the way. The credits record it as found and isolated, cut at the source, patient arrested, or cut before they used it.
 - **The recovery console.** Time, money, patient risk and who keeps a way in all pull in different directions, and the console shows each cost before you confirm. Ghost's offer, if you take it, comes with a promise you can keep or break at the terminal.
@@ -906,7 +906,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | Ernesto or Hodan will not talk and one chases you in the Night Handover room | You hit one of them. They stay hostile in that room and neither takes a break again |
 | Nobody is at the boiler and you hear nothing | Both are between breaks, sitting at their tables. Breaks come every few minutes, and you hear them only while you are in the room |
 | A box titled "Before the mission ends" appears | Optional tasks are still open. End the mission now, or Keep going and use the End the mission button on the objectives panel later |
-| The console says "Ward 3 first" | The Ward 3 emergency is still live. Find and isolate the pump, then come back |
+| The console says "Restore is on hold until Ward 3 is safe" | The Ward 3 emergency is still live. Find and isolate the pump, then come back |
 | The Emergency Comms Relay says INCIDENT STATEMENT ON HOLD | Ward 3 is in an emergency, or you have not yet chosen how to recover. It opens once the ward is stable and the choice is made |
 | A pump dock only shows "nothing wrong with it" | The strike has not started. A pump is only on Ghost's rate during the three minutes |
 | The Emergency Comms Relay will not open | The server work is not finished, or you have not yet chosen a recovery option |
@@ -923,9 +923,9 @@ A small safe in the CTO Office, set into the wall behind a framed certificate. I
 </details>
 
 <details markdown="1">
-<summary>Handing Dr. Kim the escrow keys</summary>
+<summary>Handing Dr. Kim the offline keys</summary>
 
-Once you hold the Offline Keys, Dr. Kim has an option to take them from you. She says she now has something to put in front of the board besides a cheque. It is optional and does not change which recovery options open.
+Once you hold the Offline Keys, Dr. Kim has an option to take them from you. She says she now has something to put in front of the board besides a cheque. It is optional and does not change which recovery options open. The keys themselves sit in your inventory.
 
 </details>
 
