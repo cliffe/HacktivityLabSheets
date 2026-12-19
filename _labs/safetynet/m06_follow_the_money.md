@@ -6,7 +6,7 @@ description: "Play a browser-based infiltration mission to learn how investigato
 overview: |
   Criminal money leaves a trail, but the trail has gaps. A public blockchain shows a ransom going into an exchange and nothing about where it comes out. The exchange's own records close the gap, and getting to those records means getting past the people and the doors that guard them. Follow the Money puts both halves into one mission.
 
-  You play a SAFETYNET agent who walks into HashChain Exchange as a visiting Financial Conduct Authority (FCA) supervisor. HashChain is the bank for every ENTROPY cell you have met so far. Your handler, Agent HaX, wants to know where the ransom and espionage payments from earlier missions ended up. You talk past a guard, win over the exchange's CTO Dr Irina Volkova, work out a door passphrase from a noticeboard and a wordlist, read an analyst's write-up, and then use the exchange's own settlement records to find the one cold-storage wallet that every cell draws on. Two decisions at the end are yours: what happens to the money, and what happens to Dr Volkova.
+  You play a SAFETYNET agent who walks into HashChain Exchange as a visiting Financial Conduct Authority (FCA) supervisor. HashChain is the bank for every ENTROPY cell you have met so far. Your handler, Agent HaX, wants to know where the ransom and espionage payments from earlier missions ended up. You talk past a guard, meet the exchange's CTO Dr Irina Volkova, work out a door passphrase from a noticeboard and a wordlist, and then use the exchange's own settlement records to find the one cold-storage wallet that every cell draws on. The money decision is required. What happens to Dr Volkova is yours if you take it.
 
   This sheet gets you started, explains the ideas behind each in-game lock and puzzle with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to full steps. Agent HaX hands out short in-game field guides as you reach each challenge; this sheet tells you how to get them. The work on the exchange's servers has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
 tags: ["rfid", "cloning", "lockpicking", "physical-security", "social-engineering", "passphrases", "fingerprints", "cryptocurrency", "blockchain", "mixers", "financial-forensics", "money-laundering", "break-escape"]
@@ -50,8 +50,8 @@ The game teaches by doing. The questions are in this sheet, after the game.
 ## How to Use This Sheet {#how-to-use}
 
 1. Read **Getting Started** and do the short warm-up. It takes a few minutes and saves you far more later.
-2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more.
-3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger nudge and a full set of steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more. Use **The Route at a Glance** to see where you are heading.
+3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
 4. After the game, work through **After the Game: Questions and Exercises**.
 
 The server work (the backend terminal in the server room) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/), so you can play the rest without it.
@@ -71,7 +71,7 @@ You do not need any prior knowledge before you start. The field guides teach eac
 
 ![The reception at the start]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/00-starting-room.png)
 
-Plan on a full session. For a 60-minute class, stop once you are through the server room door and have read the analyst's write-up in the Blockchain Analysis Lab, then pick up again next time. Your progress, evidence and unlocked rooms are kept between sessions.
+Plan on a full session. For a 60-minute class, stop once you are through the server room door, then pick up again next time. Your progress, evidence and unlocked rooms are kept between sessions.
 
 ### How to Play {#how-to-play}
 
@@ -83,7 +83,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 - Contextual hints, such as **[Where do I start on the money trail?]**, **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
 - Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]** and **[RFID cloning.]**.
 
-> Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. Irina's office and the executive wing are RFID readers. Check what a lock wants before you hunt for the answer.
+> Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
 
 > Tip: A password or PIN lock compares exactly what you type. Case matters and so do spaces. Copy values from a document rather than retyping them from memory.
 
@@ -116,6 +116,18 @@ date -u -d '2031-03-04 10:00 UTC + 4 hours' '+%H:%M'
 
 The first line prints `490000` and the second prints `14:00`. That is the whole method you need for the custody console. The real one uses three deposits instead of one, which makes a lucky match unlikely.
 
+### The Route at a Glance {#route}
+
+1. Watch the briefing, then get past the Checkpoint Guard to the trading floor.
+2. Meet Dr Irina Volkova and get the Password Dictionary List.
+3. Read the IT New Starter Checklist, then open the server room with the house passphrase.
+4. Do the backend work (companion sheet) until the drop-site pays the Door Controller Export, then open the data centre.
+5. Match the mixer deposits on the Settlement Tracer, then open the Custody Console for The Architect's Fund Allocation.
+6. Get the Executive Access Badge from Dr Volkova, enter the wing, get past Kemal Aydin, and confront Satoshi Nakamoto II.
+7. Decide the fund. Dr Volkova's fate is yours if you want it. Finish anything you still want to read, then ask Agent HaX to bring you in.
+
+Optional along the way: the Blockchain Analysis Lab and Priya's write-up, Dr Volkova's office, the executive safe, the signing case, Dani Okonkwo, and the floor staff.
+
 ## Concepts {#concepts}
 
 You do not need to read all of this before you play. Use it when you reach each idea, and again when you answer the questions afterwards.
@@ -134,7 +146,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 
 An RFID badge is a tiny chip that answers a reader over a short range. The reader checks what the chip says, not who is holding it. A cloner reads the chip's data and writes a duplicate, and the whole job takes a few seconds at conversational distance, which is the trap: a lanyard hanging open at someone's collar is a key you have handed out.
 
-The routine is the same as in earlier missions: read the card, save the copy, then emulate the saved card at the reader. If a door will not open, check you emulated the right card. Dr Volkova's office wants her **CTO Access Badge**. The executive wing wants the **Executive Access Badge**, which is a different card.
+The routine is the same as in earlier missions: read the card, save the copy, then emulate the saved card at the reader. If a door will not open, check you emulated the right card. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office, which wants her **CTO Access Badge**. The executive wing reader is beyond the data centre and wants the **Executive Access Badge**, which is a different card.
 
 To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
 
@@ -172,7 +184,7 @@ So to match a deposit to a credit, take the deposit less the fee and look for th
 
 Here is the worked example from the warm-up, with a decoy added. Pool X takes 2% and holds for 4 hours. A deposit of $500,000 at 10:00 should come out as $490,000 at 14:00 or later. A credit of $490,000 at 11:30 is a decoy: right amount, too early. A credit of $500,000 at 15:10 is a decoy too: no fee was taken, so it cannot be this pool's output.
 
-The same logic scales up. In the mission the settlement log, the pool configuration and the deposit list are three separate documents. The skill is lining them up, doing the arithmetic yourself and ignoring labels. Someone has written in the margin of one list: *trust the money, not the label*.
+The same logic scales up. In the mission the settlement log, the pool configuration and the deposit list are three separate documents. If you skipped the Blockchain Analysis Lab, the Settlement Tracer still lists the deposits. The skill is lining them up, doing the arithmetic yourself and ignoring labels. Someone has written in the margin of one list: *trust the money, not the label*.
 
 > Question: A second deposit of $200,000 goes into Pool X at 09:00. What credit would you look for, and from what time? Check it in a shell.
 
@@ -188,7 +200,7 @@ In the mission you carry a Fingerprint Kit (powder, brush, lifting tape). You du
 
 ### PINs That Mean Something {#pins}
 
-A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission has an observation that says as much: a man this pleased with himself picks a number that means something to him. The clue is spread across three places, and each one alone is vague. Read them together.
+A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission has an observation that says as much: a man this pleased with himself picks a number that means something to him. The clue is spread across the building, and each piece alone is vague. Read them together.
 
 > Question: You find a note saying "his safe is set to the year something happens". What two further pieces of information turn that into four digits?
 
@@ -308,7 +320,7 @@ The lock compares exactly what you type. No space between the parts, and no capi
 
 ### The Blockchain Analysis Lab {#hints-lab}
 
-**Where:** the Blockchain Analysis Lab, east off the trading floor. **Clue:** the **ENTROPY Transaction Network Analysis**. **Goal:** take Priya Raghavan's write-up.
+**Where:** the Blockchain Analysis Lab, east off the trading floor. The door opens with no lock. **Clue:** the **ENTROPY Transaction Network Analysis**. **Goal:** take Priya Raghavan's write-up. This stage is optional: the Settlement Tracer in the data centre can match the same deposits. Agent HaX's slot hint still asks for the write-up if you have not taken it.
 
 ![Priya Raghavan's transaction analysis, with the three deposits]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/07-blockchain-lab-writeup.png)
 
@@ -374,7 +386,9 @@ Open the Door Controller Export from your inventory and look for the line that n
 
 ### The Transaction Server and the Custody Console {#hints-console}
 
-**Where:** the data centre. **Clues:** the **Settlement Tracer** on the **Financial Transaction Server** and the three deposits from Priya's write-up. **Lock wants:** a four-digit slot number, **one try per opening**.
+**Where:** the data centre. **Clues:** the **Settlement Tracer** on the **Financial Transaction Server**, and the three deposits from Priya's write-up if you took it. **Lock wants:** a four-digit slot number, **one try per opening**.
+
+A mixer takes a fee on every output and holds each coin for a minimum time. Match a deposit by taking the amount less the fee, then looking for that credit landing no sooner than the hold. One match could be luck. Three deposits that land in the same slot is not.
 
 > Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: use the Settlement Tracer to match the three deposits to the credits they became and read off the slot they share. If you take the server attack on the backend instead, that work may give you the slot as well. The game's own lines do not name the fund's slot, so this sheet does not rely on it. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
 
@@ -387,7 +401,7 @@ Open the Door Controller Export from your inventory and look for the line that n
 
 Use the **Settlement Tracer** screen on the Financial Transaction Server. Its POOL RULES panel shows the mixer's fee and its minimum hold, and a short note explains how analysts match a deposit to its credit. You pick one of Priya's deposits, then pick the credit you think it became. The server's files (the settlement log, the pool configuration and the slot index) are there to read as well. The labels in the slot index say nothing useful, so trust the arithmetic.
 
-For each deposit in Priya's write-up, work out the amount less the fee, and the earliest time it could come out. Find the credit of that amount, at or after that time. Several credits will look right for one deposit; only one slot appears for all three. A credit that lands too early, or has no fee taken, or fits just one deposit, is a decoy. The tracer refuses a withdrawal inside the hold and tells you how soon after the deposit it was, which is a quick way to learn what the hold means. Matching all three deposits completes the trace objective.
+For each of the three deposits, work out the amount less the fee, and the earliest time it could come out. Find the credit of that amount, at or after that time. Several credits will look right for one deposit; only one slot appears for all three. A credit that lands too early, or has no fee taken, or fits just one deposit, is a decoy. The tracer refuses a withdrawal inside the hold and tells you how soon after the deposit it was, which is a quick way to learn what the hold means. Matching all three deposits completes the trace objective. If you skipped the lab, the tracer still lists the deposits you need.
 
 **Learn it:** ==action: Work out the largest deposit by hand== with a calculator, then check it against the tracer before you touch the others. Do the same for the other two.
 
@@ -404,7 +418,7 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 <summary>Steps</summary>
 
 1. \==action: Open the Settlement Tracer== and write down the fee and the minimum hold from POOL RULES.
-2. \==action: For each of Priya's three deposits, work out the amount less the fee== and the earliest time it could land.
+2. \==action: For each of the three deposits, work out the amount less the fee== and the earliest time it could land.
 3. \==action: Pick the deposit, then the credit of exactly that amount at or after that time==. Write down the slot for each.
 4. \==action: Find the slot that appears for all three deposits==.
 5. \==action: Enter that slot number at the Custody Console== (one try per opening).
@@ -424,7 +438,7 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 
 Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
 
-Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Lift and Stairs".
+An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Lift and Stairs". To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
 
 The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
@@ -450,7 +464,7 @@ The clock starts here. Once you have found the fund and hold the release authori
 <details markdown="1">
 <summary>Nudge</summary>
 
-Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
+Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. Repeat visits cycle a short refusal; the routes stay the same. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
 
 **Learn it:** ==action: Watch one full loop of his cone== from the west door before you decide.
 
@@ -473,19 +487,19 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 
 ![Confronting Satoshi Nakamoto II in his office]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/16-satoshi-confrontation.png)
 
-> Hint: Two decisions close the mission: what happens to the money, and what happens to Dr Volkova. Read what you are holding before you decide either.
+> Hint: The money decision closes the mission. What happens to Dr Volkova is still yours if you want it. Read what you are holding before you decide.
 
 <details markdown="1">
 <summary>Nudge: Satoshi Nakamoto II</summary>
 
-His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**, and the phone rings her. She can set out what freezing the wallet would cost against watching it. If you hang up early, the option stays on the menu and you can ring again.
+His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it. If you hang up early, the option stays on the menu and you can ring again.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: Dr Volkova</summary>
 
-You can turn her or detain her. Trust alone does not turn her: she wants proof. Show her Priya's write-up first (once you hold it and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**). If you cannot get that far, her own research notes or the Ledger Hold Log give you other ways in. Being pleasant without proof gets "Show me where the money went." Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions.
+You can turn her, detain her, or leave her undecided. Trust alone does not turn her: she wants proof of the fund page and of the mixer. Once you hold Priya's write-up and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**. If you matched the deposits on the tracer, or read the settlement log, her later menu offers those routes instead. Her own research notes or the Ledger Hold Log give other ways in. Being pleasant without proof gets "Being pleasant isn't proof of what my mixer moved. Show me where the money went, and who sent it." After the fund is shown she asks you to show it came through her mixer. If Satoshi is out cold, she says so; she does not treat him as already in custody. Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions. Leaving her undecided is allowed: the debrief records it.
 
 </details>
 
@@ -495,7 +509,8 @@ You can turn her or detain her. Trust alone does not turn her: she wants proof. 
 Several decisions run through the night and show up in the debrief and the credits:
 
 - **The fund.** Freeze it and the pending balances stop, but the advances are already gone and ENTROPY learns its bank is burned. Watch it and the balances reach the cells, and SAFETYNET maps every recipient. The debrief states the cost of each plainly.
-- **Dr Volkova.** She built the system and wrote that she cannot walk away. You can recruit her or hand her to the police.
+- **Dr Volkova.** She built the system and wrote that she cannot walk away. You can recruit her, hand her to the police, or leave her at her desk.
+- **Satoshi.** The debrief records whether he was detained, knocked out, or left in the office. If he was left, HaX says The Architect has other exchanges.
 - **The cover.** Whether your FCA story held all night, or strained, is recorded.
 - **Civilians and staff.** The guard, Dani Okonkwo, Priya Raghavan and the floor staff (Lerato Dlamini on the phones, Tomasz Wisniewski on support) are not ENTROPY. Lerato and Tomasz only chat; they hold no clues. You can knock them out to save trouble, but the game records it.
 - **How much you read.** The executive safe, the signing case and several documents are optional, and the debrief acknowledges what you left unread.
@@ -504,7 +519,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
-After you decide, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once both decisions are made and the server work is complete. HaX says the rest of the police are about twenty minutes out, so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, she reminds you of it before she lets you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
+After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out, so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, HaX reminds you of it before letting you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
 
 If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
 
@@ -519,10 +534,10 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | The data centre door rejects the PIN | The PIN comes from the Door Controller Export, not from a guess |
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
 | Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
-| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her Priya's write-up, or use her research notes or the Ledger Hold Log |
-| Kemal will not take the FCA line | Your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or the door |
+| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the fund and the mixer trace, or use her research notes or the Ledger Hold Log |
+| Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
 | The executive wing reader refuses a card | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one |
-| **[I'm done here. Bring me in.]** is not on the menu | One of the two decisions is outstanding, or the server work is unfinished |
+| **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished |
 
 ## Optional Side Content {#optional}
 
@@ -538,7 +553,7 @@ Her office is west off the trading floor and the door wants her CTO Access Badge
 <details markdown="1">
 <summary>The executive safe</summary>
 
-A four-digit safe in the CEO's office. The clue is spread across three rooms. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what year the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line that supplies the number. Read all three and the safe's four digits follow. If you reach Satoshi without them, Agent HaX's phone nudge points at the same three places. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
+A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is another place he looks every day. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
 
 **Learn it:** ==action: Work out the year yourself== from the margin line before you enter anything.
 
@@ -561,7 +576,7 @@ Dani Okonkwo, on the trading floor, flagged the ENTROPY wallets in the **Daily T
 <details markdown="1">
 <summary>Cold Storage Procedure and the HashChain Exchange Brochure</summary>
 
-The **Cold Storage Procedure** note is in the server room, alongside the drop-site items. It names the vault account that holds the slot index and release authorisations (the signing keys stay off that host) and warns that whoever holds them can order a cold wallet's coins released. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
+The **Cold Storage Procedure** note is in the data centre. It names the vault account that holds the slot index and release authorisations (the signing keys stay off that host) and warns that whoever holds them can order a cold wallet's coins released. The **HashChain Exchange Brochure** in the reception lobby is the public face: leadership, services and a tagline.
 
 </details>
 
@@ -633,7 +648,7 @@ Work through these after you finish. Use your own run: the server work was gener
 
 ### 3. Following the Money {#q-money}
 
-> Question: Walk through how you found the fund: which three documents did you use, and what did each one contribute? Why was no single document enough?
+> Question: Walk through how you found the fund: which documents or screens did you use, and what did each one contribute? Why was no single source enough?
 
 > Question: The mixer hid the link between deposit and credit, and the fee and the hold time gave it away. Name another property of a mixer or an exchange that could leak the same way.
 
@@ -658,6 +673,12 @@ Work through these after you finish. Use your own run: the server work was gener
 > Question: You could have knocked out the guard, Dani or Priya to save trouble. What did the game record when you did, and what does that cost model say about real operations?
 
 > Action: Write a short debrief of your own run, as if to Agent HaX. State the ending you reached, who was protected or harmed, what evidence you secured and what you left behind, and one thing you would do differently in a real investigation.
+
+## What You Did {#what-you-did}
+
+You talked past a guard on an FCA cover, or picked the trading-floor door while he looked away. You took Dr Volkova's wordlist and put it with the house passphrase rule. You used the exchange's own settlement records to match mixer deposits to one cold slot, then opened the fund. You copied or borrowed a badge, got past Kemal, and decided what happened to the money. Then you chose what to do about Dr Volkova, or left that choice open, and asked Agent HaX to bring you in.
+
+Each step was a failure of one control: a cover nobody checked, a badge that answers any reader, a passphrase built from a posted rule, and a mixer whose fee and hold still leak the trail.
 
 ## Further Reading {#further-reading}
 
