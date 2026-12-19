@@ -88,7 +88,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Warning: Each lock allows a limited number of tries before it stalls for a moment. Work the value out from the clue; do not guess digit by digit.
 
-> Note: The office has working staff in it. Two of them, Fatima Begum (recruitment) and Graham Whitfield (finance), sit at their desks in the main office. Both are bystanders with no connection to ENTROPY and nothing to give you. You can talk to them and they politely brush you off. Once you have spoken to Kevin or Maya, each has one extra line of office gossip about Derek, which is colour rather than a clue you need. They also take short breaks at the water cooler and chat there; that is atmosphere, not evidence. They leave the floor once you have read the ENTROPY Network Architecture document. Do not knock them out. Agent HaX tells you to stand down, and the end credits list each one as a bystander you knocked out.
+> Note: The office has working staff in it. Two of them, Fatima Begum (recruitment) and Graham Whitfield (finance), sit at their desks in the main office. Both are bystanders with no connection to ENTROPY and nothing to give you. You can talk to them and they politely brush you off. Once you have spoken to Kevin or Maya, each has one extra line of office gossip about Derek, which is colour rather than a clue you need. They also take short breaks at the water cooler and chat there; that is atmosphere, not evidence. Once you have been into the server room, Derek clears the floor: the next time you walk into the main office, Fatima says he is sending them home, and both walk out. That is Derek reacting to you, and you do not need to do anything about it. Do not knock them out. Agent HaX tells you to stand down, and the end credits list each one as a bystander you knocked out.
 
 ### Warm-up: Your First CyberChef Recipe {#warm-up}
 
@@ -286,20 +286,21 @@ Either route works:
 
 ![Inside Derek's office, with the computer, filing cabinet and safe in reach]({{ site.baseurl }}/assets/images/safetynet/m01_first_contact/06-dereks-office-player.png)
 
-> Hint: The sticky note on the monitor is the clue. What single thing is Derek sentimental about, and where might someone throw away a card about it?
+> Hint: Nothing on the screen gives the password away. What does Kevin say Derek uses in all his passwords, and where might someone throw away a card about it?
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The monitor's note says "Anniversary". An anniversary card in the break room recycling bin has the date circled, and says Derek keys dates month first, then day. Those four digits are the password here. This is the lesson of the mission in one object: reuse one memorable secret and it opens everything.
+Kevin tells you Derek uses his birthday or anniversary in everything. One of the encoded notes on Derek's desk, once decoded (see [The Encoded Notes and CyberChef](#hints-decode)), is a password reminder that names the anniversary. An anniversary card in the break room recycling bin has the date circled, and Agent HaX's hint says Derek keys dates month first, then day. Those four digits are the password here. This is the lesson of the mission in one object: reuse one memorable secret and it opens everything.
 
 </details>
 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Enter the anniversary date as the password== on Derek's computer.
-2. \==action: Read all the files on it==: the framing report, the recovered email, the personal note about his safe, and the contingency plan.
+1. \==action: Find the anniversary card in the break room recycling bin== and read the circled date.
+2. \==action: Enter it month first, then day,== as the password on Derek's computer.
+3. \==action: Read all the files on it==: the framing report, the recovered email, the personal note about his safe, and the contingency plan.
 
 </details>
 
@@ -350,7 +351,7 @@ The filing cabinet uses the anniversary date again. The storage closet safe uses
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Open the filing cabinet with the anniversary date== and take all three documents.
+1. \==action: Open the filing cabinet with the anniversary date== and take the three documents. Securing them is optional for finishing the mission, but the debrief and credits count what you took.
 2. \==action: Open the storage closet safe with the decoded Base64 code== to get the server address, username and the password list.
 3. \==action: Read the personal note on the computer, then open the personal safe with his birthday== for The Architect's letter.
 
@@ -416,14 +417,14 @@ The mission only closes once every server flag is in: the archive key, the two f
 <details markdown="1">
 <summary>Nudge: the confrontation</summary>
 
-Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path reaches an ending; the debrief and credits reflect what you did and who you protected along the way.
+Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works only as far as the evidence you lay out: Derek reacts to what you actually hold, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: stopping the attack</summary>
 
-After the confrontation Derek's launch device comes to you. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching shows as a failed mission.
+After the confrontation the launch device ends up with you. On most paths Derek hands it over and it goes straight into your inventory; if he goes down in a fight, he drops it on the break room floor, so ==action: pick it up==. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching shows as a failed mission.
 
 **To learn more:** the launch code comes from the server work. The companion sheet covers that stage if you do not have it yet.
 
@@ -491,7 +492,7 @@ Kevin's own workstation is in his office off the west hallway, with a sticky not
 <details markdown="1">
 <summary>Maya, the informant</summary>
 
-Maya in her office is the person who tipped off SAFETYNET. Talking to her fills in Patricia's story and Derek's behaviour, and Agent HaX asks you to protect her identity. Her notes are extra evidence.
+Maya in her office is the person who tipped off SAFETYNET; the unsent draft of her tip is still open on her monitor. Talking to her fills in Patricia's story and Derek's behaviour, and Agent HaX asks you to protect her identity. Her notes are extra evidence.
 
 Maya is not always at her desk. After your first conversation with her, she may leave her office for a short walk to the water cooler in the main office, and come back. If you find her away from her office, she will not discuss Derek in the open. Choose **Not here. I'll come to your office.**, then talk to her again once she is back at her desk. If she is not there yet, check another room for a minute and return.
 
