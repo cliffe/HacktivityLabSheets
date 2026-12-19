@@ -55,7 +55,7 @@ The stations are gated by the bunker's room locks, so the order is fixed by the 
 
 The flag values are generated for each game, so this sheet never gives one. It says where each flag sits and how to reach it.
 
-Three of the stages make you break in and one hands you a **found login**. The split matters, so keep it in mind as you go. The monitoring foothold (flag 1) and both climax hosts (flags 3 and 4) are **exploitation**: a flaw lets you in, no password needed. The staging schedule (flag 2) is **credentialed**: a sign-in card you pick up in the server hall opens a separate account. The release host (flag 3) is a mix: a second card (the operators' duty sheet) gives you a login, but it lands you a plain, non-admin shell that cannot read the flag, so the escape still does the real work. Root login over SSH is turned off on the release host and the core host, so there is no shortcut to root on either: the way up is the escape.
+Three of the stages make you break in and one hands you a **found login**. The split matters, so keep it in mind as you go. The monitoring foothold (flag 1) and both climax hosts (flags 3 and 4) are **exploitation**: a flaw lets you in, no password needed. The staging schedule (flag 2) is **credentialed**: a sign-in card you pick up in the server hall opens a separate account. The release host (flag 3) is a mix: a second find (the Operator's Duty Sheet) gives you a login, but it lands you a plain, non-admin shell that cannot read the flag, so the escape still does the real work. Root login over SSH is turned off on the release host and the core host, so there is no shortcut to root on either: the way up is the escape.
 
 ## Concepts {#concepts}
 
@@ -104,7 +104,7 @@ The `; id` after the name was meant to be part of a greeting. The shell ran it a
 
 ### Found Credentials and Credentialed Access {#credentials}
 
-Not every way in is a flaw. Sometimes you find a working username and password and simply sign in. On this network two of them turn up as cards in the bunker: a staging sign-in card and an operators' duty sheet. Using a credential you were not meant to have is its own class of access, separate from exploiting a bug.
+Not every way in is a flaw. Sometimes you find a working username and password and simply sign in. On this network two of them turn up in the bunker: the Schedule Copy Sign-in Card and the Operator's Duty Sheet. Using a credential you were not meant to have is its own class of access, separate from exploiting a bug.
 
 A found login matters because of **file permissions**. On Linux every file has an owner and a mode that says who may read it. A home directory set to mode `700` may be entered by its owner and by root, and by nobody else, so the files inside it follow the same rule. A file in one account's home is out of reach from a foothold on a different account, even on the same host. That is why a flag in one account's home cannot be read from a foothold on another: you need that account's login, or root.
 
@@ -246,18 +246,18 @@ Fingerprint the monitoring platform and note the software name and version. Look
 <details markdown="1">
 <summary>Nudge</summary>
 
-This stage is credentialed, not an exploit. The staging schedule lives in its own account (`staging`), whose home is locked down so the Stage 1 foothold cannot read it. In the server hall, by the release console, you pick up a staging sign-in card with that account's username and password. Sign in to the monitoring host with it, and read the schedule from the account's home: the release channels, the cells' early-access orders, and the first entries by city. The flag sits beside that text in the home.
+This stage is credentialed, not an exploit. The staging schedule lives in its own account (`staging`), whose home is locked down so the Stage 1 foothold cannot read it. In the server hall, at the release console, you pick up the Schedule Copy Sign-in Card with that account's username and password. Sign in to the monitoring host with it, and read the schedule from the account's home: the release channels, the cells' early-access orders, and the first entries by city. The flag sits beside that text in the home.
 
 **Learn it:** ==action: From the Stage 1 foothold, try to read the `staging` account's home== and watch it refuse with `Permission denied`. That is why you need the card, not the foothold.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is on the console desk.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is on the desk beside the console.
 
 </details>
 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Collect the staging sign-in card from the console desk in the server hall==, and read the username and password off it.
+1. \==action: Collect the Schedule Copy Sign-in Card at the release console in the server hall==, and read the username and password off it.
 2. \==action: Sign in to the monitoring host with that login, for example `ssh staging@<monitoring host>`==.
 3. \==action: Read the staging copy of the release schedule from the account's home directory==.
 4. \==action: Copy the flag from that account's home==, kept beside the schedule.
