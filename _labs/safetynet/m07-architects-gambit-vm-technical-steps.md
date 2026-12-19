@@ -37,7 +37,7 @@ cybok:
     keywords: ["attack trees", "kill chains"]
 ---
 
-> Note: This is the technical companion to the [Architect's Gambit walkthrough](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit/). Play the game there first. Come here when you reach the server room and want the server hints.
+> Note: This is the technical companion to the [Architect's Gambit walkthrough](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit/). Play the game there first. Come here when you reach the server hall and want the server hints.
 
 ## The Server Work {#server}
 
@@ -220,7 +220,7 @@ A default scan checks only the most common ports, so it can miss the one you wan
 
 **Where:** the attack box's terminal. **Goal:** the flag from the operator's home folder. **Submit:** the SAFETYNET Relay Terminal.
 
-> Hint: You now have two of the three things you need: an account name from the share and a password from the listener. Put them together and log in.
+> Hint: You now have two of the three things you need: an account name from the share and a password from the listener. Put them together and log in. The listener is not the only place that password turns up: it is the same one that opens the control room door, so if you found that in the building, you already have it.
 
 <details markdown="1">
 <summary>Nudge</summary>
