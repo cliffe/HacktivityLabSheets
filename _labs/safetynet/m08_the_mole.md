@@ -293,7 +293,7 @@ The Director will not let you near his keycard until you have talked to all thre
 
 </details>
 
-> Warning: Once you hold the door audit, each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Vector and Phantom have an apology in the game. Nightshade does not.
+> Warning: Once you hold the door audit, each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Two of the three suspects have an apology in the game. One does not.
 
 ### The Break Room: The Post-It, the Timeline and the Witness {#hints-break-room}
 
@@ -398,7 +398,7 @@ HaX's **[What does the Director need from me?]** option checks your progress and
 
 When you have all three, **[About the door audit, sir.]** becomes **[I can name the leak, sir.]**. Choose it and he asks for a name, with **[Not yet, sir]** as a way out. A name you have already filed is hidden.
 
-A wrong name gets a warning that tells you what you misread: for one man it says his row ends before the plan was opened, for the other that he was in the air when it opened. Check every row against the minute, not the man. A second wrong name costs more, and it takes a second trip to the Director, because the conversation closes after each wrong name. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
+A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more, and it takes a second trip to the Director, because the conversation closes after each wrong name. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
 
 The right name does not close it yet. He asks when the plan was opened, and if you have not found a clock he tells you which source has it. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that Dr Okafor's evaluation of the leak is sealed in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
 
@@ -565,7 +565,7 @@ HaX's **[Why isn't he in the interrogation room yet?]** option explains why the 
 
 The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. You can ask the questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page mid-scene, you come back to the list of topics rather than the opening.
 
-Before the final choice, the narrator says plainly what a court and a leash each cost, and the choice includes **[Not yet. There is something I want to finish first.]**. Nightshade waits, and you can walk out, finish anything else in the building and come back to the same choice, which then opens with one short line. If you have not yet heard where The Architect is, the choice also offers **[Wait. There are things I haven't asked him yet.]**, which takes you back to the questions. Once you pick an ending, the case closes and anything left undone stays undone.
+Before the final choice, the narrator says plainly what a court and a leash each cost, and the choice includes **[Not yet. There is something I want to finish first.]**. He waits, and you can walk out, finish anything else in the building and come back to the same choice, which then opens with one short line. If you have not yet heard where The Architect is, the choice also offers **[Wait. There are things I haven't asked him yet.]**, which takes you back to the questions. Once you pick an ending, the case closes and anything left undone stays undone.
 
 </details>
 
@@ -575,7 +575,7 @@ Before the final choice, the narrator says plainly what a court and a leash each
 Several decisions run through the mission and show up in the ending:
 
 - **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies (for Vector and Phantom). Both appear in the debrief and credits.
-- **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it, including a blow to Agent HaX in the break room. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
+- **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it, including a blow to Agent HaX in the break room if you strike her. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
 - **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest: after the scene has started and he has confessed, the credits and the debrief say he confessed on tape and was then knocked down, and the police get the file and the recording. **[Not yet.]** leaves the choice open and starts no ending.
 - **The debrief.** The Director asks about the warning he sealed a year ago. You can say he is not the one at fault, or press him to own the gap. Neither is scored as right or wrong.
 
@@ -611,10 +611,10 @@ Several decisions run through the mission and show up in the ending:
 | The Director says "Doors keep their own records. Bring me the door's." | You have not read the Badge Audit Printout yet |
 | The Director says "You've brought me a door. Bring me a clock." | You need the minute the plan was opened; read the Leak Timeline in the Break Room |
 | The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
-| The Director corrects your name with a line like "Vector's row ends before the plan was opened. Read it again." or "Phantom was in the air when that plan opened." | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
+| The Director corrects your name with a line about reading the row against the minute | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
 | The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Get root on the server and bring him the logs |
 | The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says which source has it if you have none |
-| HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Ask yourself who was still inside the lab when the plan opened |
+| HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Go back to the audit and the clock |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
 | The Visitor Badge Printer rejects the PIN | It is a four-digit facilities PIN, from the sticky note, and is not the safe's code. A correct PIN hands you the badge straight away |
 | The Director's Safe stays shut | The safe wants the Director's own service number, not a suspect's |
