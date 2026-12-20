@@ -122,7 +122,7 @@ Each member has a mood shown as a small pip on their card and in their chat.
 What moves it:
 
 - Small talk and doing someone a good turn raise it. Each small-talk topic repays goodwill once only, and reloading the game does not reset that, so asking again gains nothing.
-- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**: trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Weigh a trick before you try it.
+- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**: trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Ravi Menon is the exception: his trick is a favour for a favour, with no price and no **Try anyway**, as long as he has not gone Cold. Weigh a trick before you try it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
 - Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. The game gives no warning the first time, so watch the pip on their card. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
@@ -265,7 +265,7 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 
 </details>
 
-> Warning: A Cold person never offers their trick, and a short supply of goodwill turns it into a **Try anyway** gamble. Do the small talk first.
+> Warning: A Cold person never offers their trick, and a short supply of goodwill turns it into a **Try anyway** gamble (Ravi Menon's favour has no such gamble). Do the small talk first.
 
 ### The Where slot: who was at the vestry door at 21:13 {#hints-where}
 
