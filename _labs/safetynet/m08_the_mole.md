@@ -179,7 +179,7 @@ The common failures are the ones the game shows you. A secret is copied onto a s
 
 A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
 
-In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes about half a minute. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
+In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes about fifteen seconds. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
 
 When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
 
@@ -280,8 +280,7 @@ A first conversation with each of them counts as an interview. Ask the questions
 
 Phantom keeps a private notebook in Intelligence Analysis, and the room also has a tactical board from the night of the four attacks. Both are worth reading.
 
-The Director will not let you near his keycard until you have talked to all three. If you ask for access early, he names the ones you have not seen.
-
+The Director will not let you near his keycard until you have talked to all three. If you ask for access early, he says so, and names the ones you have not seen.
 </details>
 
 <details markdown="1">
@@ -294,7 +293,7 @@ The Director will not let you near his keycard until you have talked to all thre
 
 </details>
 
-> Warning: Each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Vector and Phantom have an apology in the game. Nightshade does not.
+> Warning: Once you hold the door audit, each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Vector and Phantom have an apology in the game. Nightshade does not.
 
 ### The Break Room: The Post-It, the Timeline and the Witness {#hints-break-room}
 
@@ -307,7 +306,7 @@ The Director will not let you near his keycard until you have talked to all thre
 
 The **Post-It On The Coffee Machine** carries two things facilities did not want to forget: a password and a PIN. They open the Security Archives door and the Visitor Badge Printer in the lobby. The **Leak Timeline (HaX's working notes)** on the table gives you the clock: the minute the operations plan was opened. Write it down. The case board never prints that minute for you, and the Director wants it before he will hear a name.
 
-The Off-Duty Agent in the corner has a short account of the morning. Treat it as one person's memory, not a log.
+The Off-Duty Agent in the corner tells you his account of the morning the first time you talk to him. Treat it as one person's memory, not a log.
 
 **Learn it:** ==action: Read the Leak Timeline and copy the minute the plan was opened onto paper== before you leave. A reading against a clock needs the clock.
 
@@ -318,11 +317,11 @@ The Off-Duty Agent in the corner has a short account of the morning. Treat it as
 
 1. \==action: Read the Post-It On The Coffee Machine==.
 2. \==action: Read the Leak Timeline (HaX's working notes)==.
-3. \==action: Talk to the Off-Duty Agent and ask what he saw that morning==.
+3. \==action: Talk to the Off-Duty Agent and listen to what he saw that morning==. If his story did not play, the hub offers **[What did you see that morning?]** until you have heard it.
 
 </details>
 
-> Note: The clock has a second source. After the server room, the **Server Access Log (excerpt)** gives a terminal and a time that tell you the same minute. The Analyst's Monitor on the Operations Floor shows an unsent chat that points you back to this room for the Archives password. It gives no password itself.
+> Note: The clock has other sources. In the server room, the **Server Access Log (excerpt)** gives a terminal and a time that tell you the same minute. Root on the repository server gives a log with the terminal and the times the plan was opened and closed, and no name on it. The Analyst's Monitor on the Operations Floor shows an unsent chat that points you back to this room for the Archives password. It gives no password itself.
 
 > Warning: The Off-Duty Agent keeps an eye on the lockers. See the locker stage before you try one.
 
@@ -362,7 +361,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 
 Each owner will hand over their locker key if you ask, but only after you have put the door audit to them. Once you have read the audit, each suspect has an option that starts from it. After that, **[Your locker in the break room. I want to see inside it.]** appears. The key opens that locker quietly.
 
-The pick kit also works, but the Off-Duty Agent is watching. If he sees you, he warns you, and you have a few minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
+The pick kit also works, but the Off-Duty Agent is watching. If you try one in his sight, he stops you ("You don't pick a locker with me sat right here"), tells you he will say he saw nothing, and a toast reminds you to wait until he leaves or use a key. HaX texts that you have about four minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
 
 The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a packed bag, a page from a recruitment document and a USB stick. The stick shows a file name and a long block of text.
 
@@ -393,15 +392,15 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 <details markdown="1">
 <summary>Nudge</summary>
 
-You need three things, in any order: the **Badge Audit Printout** (the door), the minute the plan was opened (the clock, from HaX's Leak Timeline or the Server Access Log excerpt) and a confirmed row. Vector or Nightshade can confirm their own row, because both are on the lab door. Phantom is not on that door, so asking him gets you nowhere.
+You need three things, in any order: the **Badge Audit Printout** (the door), the minute the plan was opened (the clock, from HaX's Leak Timeline, the Server Access Log excerpt or the repository server's root log) and a confirmed row. Vector or Nightshade can confirm their own row, because both are on the lab door. Phantom is not on that door, so asking him gets you nowhere.
 
 HaX's **[What does the Director need from me?]** option checks your progress and names the first thing missing, one step at a time. If you go to the Director too early, he turns you away with a line that depends on what is missing. Without the audit he says doors keep their own records. With the audit but no clock he sends you to HaX's timeline in the break room. With both but no confirmed row he sends you to Vector on the Operations Floor and Nightshade in the Crypto Lab.
 
 When you have all three, **[About the door audit, sir.]** becomes **[I can name the leak, sir.]**. Choose it and he asks for a name, with **[Not yet, sir]** as a way out. A name you have already filed is hidden.
 
-A wrong name gets a warning that tells you what you misread, for example to read the door against the minute rather than the man. A second wrong name costs more. If you hold the server's logs, he reads the box himself and names the leak for you. If you do not, he takes the audit over and the leak is tipped off.
+A wrong name gets a warning that tells you what you misread: for one man it says his row ends before the plan was opened, for the other that he was in the air when it opened. Check every row against the minute, not the man. A second wrong name costs more, and it takes a second trip to the Director, because the conversation closes after each wrong name. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
 
-The right name does not close it yet. He asks when the plan was opened. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that Dr Okafor's evaluation of the leak is sealed in his safe, and gives you the suite code if you have not read the code card.
+The right name does not close it yet. He asks when the plan was opened, and if you have not found a clock he tells you which source has it. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that Dr Okafor's evaluation of the leak is sealed in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
 
 If you walk out before the minute question, **[About when the plan was opened, sir.]** brings it back.
 
@@ -420,15 +419,15 @@ If you walk out before the minute question, **[About when the plan was opened, s
 
 </details>
 
-> Warning: A second wrong name tips the leak off if you have no server evidence, and the Director takes the audit away from you. With the server's logs he reads it himself instead, and that is on the record. **[Not yet, sir]** never counts as a wrong name.
+> Warning: A second wrong name tips the leak off if you have no server evidence, and the Director takes the audit back ("I am taking the audit back"). With the server's logs he reads it himself instead, and that is on the record. **[Not yet, sir]** never counts as a wrong name.
 
-If the Director is out of action (knocked out or hostile), HaX takes the reading from you by phone. Open your phone and choose **[I can name the leak.]**. It needs the audit and a clock. She asks who opened the plan and files whatever name you give as a report. A wrong name is recorded as a miss, the names stay open, and you can try another. There is no redial and no minute question. The right name closes the case board.
+If the Director is out of action (knocked out or hostile), HaX takes the reading from you by phone. Open your phone and choose **[I can name the leak.]**. It needs the audit and a clock. She asks who opened the plan and files whatever name you give as a report. A wrong name is recorded as a miss ("That's a miss, and it's on the record", then a question about who was still inside the lab when the plan opened), the names stay open, and you can try another. The miss is remembered in the debrief. There is no redial and no minute question. The right name closes the case board.
 
 HaX's **[Where would the door logs be?]** option points you at the Security Archives and the break room if you are missing a source.
 
-Once the case is closed with the Director, he gives you the code for the interrogation suite if you have not already read the code card, and points you at his safe. **[The suite code again, sir?]** repeats it.
+Once the case is closed with the Director, he gives you the code for the interrogation suite if you have not already read the code card, and points you at his safe. The code goes into your notes. **[The suite code again, sir?]** repeats it.
 
-> Tip: **[I have a name forming.]** at the Director's is a different thing. It records your instinct once you have talked to all three suspects, and he answers that an instinct is not evidence. It does not file anything on the case board.
+> Tip: **[I have a name forming.]** at the Director's is a different thing. It records your instinct once you have talked to all three suspects, and he answers that an instinct is not evidence. It does not file anything on the case board. If your first call was a hunch about a face, the debrief remembers that too.
 
 ### Getting Into the Server Room {#hints-server-room}
 
@@ -441,7 +440,7 @@ Once the case is closed with the Director, he gives you the code for the interro
 <details markdown="1">
 <summary>Nudge: the Director's card</summary>
 
-Talk to all three suspects first. Then go back to the Director. He turns to the window and leaves his lanyard within reach, and **[Step up beside him and let the cloner read his keycard.]** appears (if it does not, choose **[I'll need access.]** first). Choose it. The card has custom keys, so the cloner needs to crack them before it can read it, and that takes about half a minute while you stand beside him.
+Talk to all three suspects first. Then go back to the Director. He turns to the window and leaves his lanyard within reach, and **[Step up beside him and let the cloner read his keycard.]** appears (if it does not, choose **[I'll need access.]** first). Choose it. The card has custom keys, so the cloner needs to crack them before it can read it, and that takes about fifteen seconds while you stand beside him.
 
 Do it through that dialogue option. Opening the cloner from your inventory on its own shows "No keycards in inventory", because the clone only works on a card its holder is standing beside.
 
@@ -465,7 +464,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 2. \==action: Talk to the Director== (choose **[I'll need access.]** if the clone option is not showing).
 3. \==action: Choose **[Step up beside him and let the cloner read his keycard.]**==.
 4. \==action: In the cloner, crack the keys and run the attack, then press **Save**==.
-5. \==action: At the Server Room reader, open the cloner, choose **Director Netherton Keycard** from **Saved**, and emulate it==.
+5. \==action: At the Server Room reader, open the cloner, choose **Netherton Keycard** from **Saved**, and emulate it==.
 
 </details>
 
@@ -480,7 +479,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed. A warning comes as you walk in, and the mole learns of the visit four minutes later, unless you have already found his locker items or knocked him out. Do the server work and read the logs promptly, because the leak tidies up after that.
+> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and he may comment on it in the Crypto Lab. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you change room, unless you have already found his locker items or knocked him out. Do the server work and read the logs promptly.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -550,7 +549,7 @@ If the Director already named the leak on the evidence, he has given you the cod
 
 **Where:** the Interrogation Suite, south of the Crypto Lab. **Goal:** face the leak. The confrontation opens when you have named the leak on the evidence and all the server evidence has come through the Evidence Relay Terminal. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
-> Hint: You can open the suite door before the evidence is in. The room is empty then, and the wall reads "Awaiting evidence". Come back when HaX tells you the chain is complete.
+> Hint: You can open the suite door before the evidence is in. The room is empty then, and the wall reads "Awaiting evidence". Come back when HaX tells you the chain is complete. When it is, the scene starts by itself a few seconds after you step in, so give it a moment.
 
 <details markdown="1">
 <summary>Nudge: before you go in</summary>
@@ -566,7 +565,7 @@ HaX's **[Why isn't he in the interrogation room yet?]** option explains why the 
 
 The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. You can ask the questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page mid-scene, you come back to the list of topics rather than the opening.
 
-The final choice includes **[Not yet. There is something I want to finish first.]**. Nightshade waits, and you can walk out, finish anything else in the building and come back to the same choice. Once you pick an ending, the case closes and anything left undone stays undone.
+Before the final choice, the narrator says plainly what a court and a leash each cost, and the choice includes **[Not yet. There is something I want to finish first.]**. Nightshade waits, and you can walk out, finish anything else in the building and come back to the same choice, which then opens with one short line. If you have not yet heard where The Architect is, the choice also offers **[Wait. There are things I haven't asked him yet.]**, which takes you back to the questions. Once you pick an ending, the case closes and anything left undone stays undone.
 
 </details>
 
@@ -576,8 +575,8 @@ The final choice includes **[Not yet. There is something I want to finish first.
 Several decisions run through the mission and show up in the ending:
 
 - **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies (for Vector and Phantom). Both appear in the debrief and credits.
-- **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
-- **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest. **[Not yet.]** leaves the choice open and starts no ending.
+- **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it, including a blow to Agent HaX in the break room. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
+- **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest: after the scene has started and he has confessed, the credits and the debrief say he confessed on tape and was then knocked down, and the police get the file and the recording. **[Not yet.]** leaves the choice open and starts no ending.
 - **The debrief.** The Director asks about the warning he sealed a year ago. You can say he is not the one at fault, or press him to own the gap. Neither is scored as right or wrong.
 
 </details>
@@ -605,21 +604,22 @@ Several decisions run through the mission and show up in the ending:
 
 | You see | It usually means |
 | --- | --- |
-| The Director says "Not yet. Talk to all three first." | You have not seen all three suspects yet; he names the ones you have not |
+| The Director says "Not yet. I want all three to have seen you on the floor before anyone sees you at the server room." | You have not seen all three suspects yet. He says "So far, none of them has." if you have seen nobody, otherwise he names the ones you have not |
 | "No keycards in inventory" when you open the cloner | The clone only works from the Director's dialogue option, standing beside him |
 | "The cloner did not get a clean read." | You closed the cloner before pressing Save; choose the clone option again |
-| The Server Room reader refuses | Open the cloner at the reader, choose **Director Netherton Keycard** from **Saved**, and emulate it |
+| The Server Room reader refuses | Open the cloner at the reader, choose **Netherton Keycard** from **Saved**, and emulate it |
 | The Director says "Doors keep their own records. Bring me the door's." | You have not read the Badge Audit Printout yet |
 | The Director says "You've brought me a door. Bring me a clock." | You need the minute the plan was opened; read the Leak Timeline in the Break Room |
 | The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
-| The Director corrects your name with a line like "Read the door against the minute, not the man." | The name is wrong; go back to the audit and the clock. A second wrong name has a cost |
-| The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline or the access log |
-| HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open |
+| The Director corrects your name with a line like "Vector's row ends before the plan was opened. Read it again." or "Phantom was in the air when that plan opened." | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
+| The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Get root on the server and bring him the logs |
+| The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says which source has it if you have none |
+| HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Ask yourself who was still inside the lab when the plan opened |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
 | The Visitor Badge Printer rejects the PIN | It is a four-digit facilities PIN, from the sticky note, and is not the safe's code. A correct PIN hands you the badge straight away |
 | The Director's Safe stays shut | The safe wants the Director's own service number, not a suspect's |
 | The Interrogation Suite keypad refuses and no pick option appears | It is a PIN lock; the code comes from the safe's card or from the Director |
-| The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Use a suspect's key next time |
+| The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Wait until he leaves, or use a suspect's key next time |
 | CyberChef output is gibberish after one operation | It is layered; undo the outer layer first, then decode again |
 | The stick's file reads "0 bytes. Last written: tonight." | The file was wiped after the floor heard you were looking; the print on the casing is still there |
 | The Interrogation Suite is empty and the wall reads "Awaiting evidence" | You have not yet named the leak, or the server evidence is not all in |
@@ -671,7 +671,7 @@ Three sealed files sit in the safe, one on each suspect, each stopped by an orde
 
 Once you have found the door audit, a relief watch comes on at the duty desk: Julian Sallow (senior duty officer) and Agnieszka Duda (watch log-keeper). They give you no clue, item or task, and they are not suspects. Talk to them if you like. Every so often they walk to the water cooler together, and you may overhear them. Julian's **Duty Officer's Console** shows a short digest of the night's log if he has stepped away without locking it, and a lock screen otherwise. Neither opens anything you need.
 
-They react if trouble starts on the floor and go quiet. If you knock either out, they stay down, the cooler trips stop for good, and the Director's debrief and the credits mention it.
+They react if trouble starts on the floor and go quiet, and the Junior Analyst gives one line ("I saw that. I'm not saying a word to anyone.") and leaves the conversation. If you knock either officer out, they stay down, the cooler trips stop for good, and the Director's debrief and the credits mention it.
 
 </details>
 
@@ -698,7 +698,7 @@ Work through these after you finish. Use your own run: your choices and your end
 
 ### 2. Physical Access and Authentication {#q-access}
 
-> Question: The Director's card had custom keys and was still cloned in half a minute while he looked out of a window. What would actually have protected it, and what does that say about relying on the card alone?
+> Question: The Director's card had custom keys and was still cloned in seconds while he looked out of a window. What would actually have protected it, and what does that say about relying on the card alone?
 
 > Question: The Archives password, the badge printer PIN and the Director's safe code were all easier to find than they should have been. For each, say what went wrong and what the smallest fix would be.
 
