@@ -80,7 +80,7 @@ You move with the arrow keys or by clicking. Click objects, people and doors to 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**.
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
-- Contextual hints, such as **[Where do I start on the money trail?]**, **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
+- Contextual hints, such as **[Where do I start on the money trail?]** (early on), **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
 - Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]** and **[RFID cloning.]**.
 
 > Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
@@ -200,7 +200,7 @@ In the mission you carry a Fingerprint Kit (powder, brush, lifting tape). You du
 
 ### PINs That Mean Something {#pins}
 
-A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission has an observation that says as much: a man this pleased with himself picks a number that means something to him. The clue is spread across the building, and each piece alone is vague. Read them together.
+A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission follows the same habit. The clue is spread across the building, and each piece alone is vague. Read them together.
 
 > Question: You find a note saying "his safe is set to the year something happens". What two further pieces of information turn that into four digits?
 
@@ -436,9 +436,9 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 <details markdown="1">
 <summary>Nudge</summary>
 
-Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
+Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out, struck, or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
 
-An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Lift and Stairs". To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
+An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Wing". If you try the reader with only her office badge, it refuses, and before you have found the fund HaX texts "Reader says no. Message me if you want the why."; his phone option **[The executive wing reader won't take my badge.]**, offered once before the fund is found, then says whose badge it wants and where it is. She stops offering the badge once you have confronted Satoshi or knocked him out. To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
 
 The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
@@ -492,14 +492,14 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 <details markdown="1">
 <summary>Nudge: Satoshi Nakamoto II</summary>
 
-His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it. If you hang up early, the option stays on the menu and you can ring again.
+His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** he gives his own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: Dr Volkova</summary>
 
-You can turn her, detain her, or leave her undecided. Trust alone does not turn her: she wants proof of the fund page and of the mixer. Once you hold Priya's write-up and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**. If you matched the deposits on the tracer, or read the settlement log, her later menu offers those routes instead. Her own research notes or the Ledger Hold Log give other ways in. Being pleasant without proof gets "Being pleasant isn't proof of what my mixer moved. Show me where the money went, and who sent it." After the fund is shown she asks you to show it came through her mixer. If Satoshi is out cold, she says so; she does not treat him as already in custody. Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions. Leaving her undecided is allowed: the debrief records it.
+You can turn her, detain her, or leave her undecided. Trust alone does not turn her: she wants proof of the fund page and of the mixer. Once you hold Priya's write-up and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**. If you matched all three deposits on the tracer, or read the settlement log, her later menu offers those routes instead. Her own research notes or the Ledger Hold Log give other ways in. Being pleasant without proof gets "Being pleasant isn't proof of what my mixer moved. Show me where the money went, and who sent it." After the fund is shown she asks you to show it came through her mixer. If Satoshi is out cold, she says so; she does not treat him as already in custody. Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions. Leaving her undecided is allowed: the debrief records it.
 
 </details>
 
@@ -509,7 +509,7 @@ You can turn her, detain her, or leave her undecided. Trust alone does not turn 
 Several decisions run through the night and show up in the debrief and the credits:
 
 - **The fund.** Freeze it and the pending balances stop, but the advances are already gone and ENTROPY learns its bank is burned. Watch it and the balances reach the cells, and SAFETYNET maps every recipient. The debrief states the cost of each plainly.
-- **Dr Volkova.** She built the system and wrote that she cannot walk away. You can recruit her, hand her to the police, or leave her at her desk.
+- **Dr Volkova.** She built the system and wrote that she cannot walk away. You can recruit her, hand her to the police, or leave her at her desk. If you talked to her but never put SAFETYNET's offer to her, the debrief says you never told her who you were.
 - **Satoshi.** The debrief records whether he was detained, knocked out, or left in the office. If he was left, HaX says The Architect has other exchanges.
 - **The cover.** Whether your FCA story held all night, or strained, is recorded.
 - **Civilians and staff.** The guard, Dani Okonkwo, Priya Raghavan and the floor staff (Lerato Dlamini on the phones, Tomasz Wisniewski on support) are not ENTROPY. Lerato and Tomasz only chat; they hold no clues. You can knock them out to save trouble, but the game records it.
@@ -519,7 +519,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
-After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out, so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, HaX reminds you of it before letting you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
+After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out (if you ask again later, he says they are close now), so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, HaX reminds you of it before letting you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
 
 If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
 
@@ -529,14 +529,15 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 
 | You see | It usually means |
 | --- | --- |
-| The guard says he will be ringing whoever you named | He saw your pick. Leave and re-enter the lobby to reset him, but the cover stays strained |
+| The guard says he does not know who you are and will not take your word now | He saw your pick. Leave and re-enter the lobby to reset him, but the cover stays strained |
 | The server room door rejects your passphrase | One part is wrong. Check the word is the first on Dr Volkova's list, the year is on the checklist, and there are no spaces or capitals you added |
 | The data centre door rejects the PIN | The PIN comes from the Door Controller Export, not from a guess |
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
 | Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
 | Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the fund and the mixer trace, or use her research notes or the Ledger Hold Log |
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
-| The executive wing reader refuses a card | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one |
+| The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
+| The signing case reader stays red and says it is enrolled to one thumb | You have no lift of his print yet. Open the optional side content on the signing case |
 | **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished |
 
 ## Optional Side Content {#optional}
@@ -553,7 +554,7 @@ Her office is west off the trading floor and the door wants her CTO Access Badge
 <details markdown="1">
 <summary>The executive safe</summary>
 
-A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is another place he looks every day. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
+A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is a fourth source, one HaX does not name. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** gives a general steer first; ask again and it points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
 
 **Learn it:** ==action: Work out the year yourself== from the margin line before you enter anything.
 
@@ -562,7 +563,7 @@ A four-digit safe in the CEO's office. The clue is spread across the building. T
 <details markdown="1">
 <summary>The print on the press clipping and the signing case</summary>
 
-The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention.
+The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface.
 
 </details>
 
