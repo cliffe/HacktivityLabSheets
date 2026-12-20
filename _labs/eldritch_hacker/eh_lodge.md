@@ -3,7 +3,7 @@ title: "The Eldritch Hacker lodge: Walkthrough"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
 description: "A practical walkthrough for the harbour-town lodge mission: how to work the room, run members' errands, read the casebook, keep people on side, prove who serves the circle from two marks on one card, and finish what waits below."
-overview: "A focused walkthrough with a getting-started guide, a kit rundown, a route overview and stage-by-stage hints. It covers the social moves that open people up, members' errands and the Quests page, the casebook's four slots (Where, Online, Bag and Mail) and its two-marks key, what to do when a lead goes cold or the circle tidies up after a wrong call, and the fight at the end. No concepts section and no exercises; the ideas each step rests on appear as short boxes where they are needed."
+overview: "A focused walkthrough with a getting-started guide, a kit rundown, a route overview and stage-by-stage hints. It covers the social moves that open people up, the one signature trick each person has, members' errands and the Quests page, the casebook's four slots (Where, Online, Bag and Mail) and its two-marks key, what to do when a lead goes cold or the circle tidies up after a wrong call, and the fight at the end. No concepts section and no exercises; the ideas each step rests on appear as short boxes where they are needed."
 tags: ["social-engineering", "elicitation", "pretexting", "osint", "phishing", "deduction", "physical-security", "awareness", "break-escape"]
 categories: ["eldritch_hacker"]
 type: ["game-based-learning", "lab-sheet"]
@@ -65,7 +65,8 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 ![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
 
-- **The Quests page.** Members ask for errands. Each one is listed here with its steps. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you.
+- **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row says why.
+- **Phone calls.** Calls and the handler's thread keep the earlier lines on screen and scroll, so you can read back what was said. A call that needs a form from you pauses at the form and carries on when you close it.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
 - **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, shown in full here (the end-of-night report masks them), so you can sign in as that member on the foyer portal PC and read how they appear online.
 - **Goodwill.** Every member has a mood towards you. Favours and small talk raise it; pushing, prying and getting caught lower it. More on this below, because it drives most of the mission.
@@ -78,6 +79,7 @@ You start with more than your phone and your casebook. Open the handler's thread
 
 - **Lockpick.** Opens luggage locks and the lodge's few key locks. It will not work with the owner sitting right there, so get them to leave the room first (see the Bag stage).
 - **Fingerprint kit (powder, brush, lifting tape).** Two jobs. Dust a PIN pad to see which keys get pressed and narrow a code. Lift a print from a glass or cup to open the vestry reader, which wants the print of someone who is enrolled.
+- **Card copier.** Saves the data from a staff badge so the copy can open what the badge opens. It only works on a badge its owner lets you copy, so it is a tool for a conversation more than for the foyer.
 - **Two hardware keyloggers.** Clip one behind a desk keyboard while the owner is away. It records the password they type when they come back and unlock the screen; collect it and read the capture log.
 - **Raffle cards and the capture log.** Covered above: the raffle captures a login, the keyloggers capture a password, and both land on the capture log.
 
@@ -113,13 +115,14 @@ Each member has a mood shown as a small pip on their card and in their chat.
 |---|---|
 | Friendly | Talking and helping as normal. |
 | Wary | You pushed or were caught. They still talk, but give less. |
-| Cold | They have stopped giving you anything new. Small talk, a favour and accusing them all still work. |
-| Burned | They tell you nothing more tonight. Pushing them too far, again and again, puts them here. Their one friend hears why. |
+| Cold | They drop small talk and will not discuss their bag, and they give you nothing new. Handing back something they lost and accusing them still work. |
+| Burned | They tell you nothing more tonight, and the small talk and bag topics are gone too. Pushing them too far, again and again, puts them here. Their one friend hears why. |
 | Wronged | You knocked them down and were wrong. They stop talking to you and their card shows a Wronged stamp. |
 
 What moves it:
 
-- Small talk and doing someone a good turn raise it.
+- Small talk and doing someone a good turn raise it. Each small-talk topic repays goodwill once only, and reloading the game does not reset that, so asking again gains nothing.
+- A signature trick (see its stage below) costs a little goodwill. If a trick fails, the person usually shuts that route for the night, and some go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Weigh a trick before you try it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
 - Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. The game gives no warning the first time, so watch the pip on their card. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
@@ -152,7 +155,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 ## The Route at a Glance
 
 1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Note who is friends with whom, and take the errands they offer.
-2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route.
+2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route, and every person has one signature trick that opens another (optional, and it costs goodwill if it fails).
 3. **Read the counting rule.** The panel headed **The circle's signs** at the top of the board says two marks put someone in the circle, three clean slots clear them, and one mark proves nothing. Which find is a mark in each slot is in the **Mark wanted** lines of the slot sections below.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
 5. **Accuse.** Knock down the members who show two marks. Leave the rest alone. Three clean slots clear a member.
@@ -208,13 +211,61 @@ Each member's errand is listed on the Quests page with two steps. Prof. Quayle w
 <summary>Recipe</summary>
 
 1. \==action: Take the errand by talking to the member==. Some only open once enough members trust you, so do the easy talk first.
-2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it.
-3. \==action: Check the casebook after each step== to see which slot filled.
+2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it, sometimes from a move you made for another reason: opening the lectern cupboard (with a key or the lockpick) ticks "Open the lectern laptop".
+3. \==action: Check the casebook after each step== to see which slot filled. A row that has shut shows a dash on each step you had not done, so you know that route is gone.
 4. \==action: Decide whether to hand the item over== only after you have looked at that member's card. The item is a reward for an honest member, and a help to a cultist.
 
 </details>
 
 > Warning: Handing the finished item to a cultist unmasks them and raises the tide. If you are not sure about a member, finish the steps (the slots still fill) and keep the item.
+
+### A trick for each person {#hints-tricks}
+
+**Where:** in conversation with each member and each member of staff, usually after you have learned one thing about them. **What you want:** a second route to a fact on their card, by telling the right story.
+
+> Hint: Everyone here has one weak spot, and it is a story you tell, not a lock you pick. The option to try it appears in their chat once you know enough, and it is always optional.
+
+<details markdown="1">
+<summary>Nudge: the staff</summary>
+
+Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and a copy opens what the original opens. Look for what her badge opens, and for the reader that refuses you. Gwen's is **impersonation with a token**: something that looks like it belongs to someone else, handed over with confidence. Kwame's is **borrowed trust**: he vouches for you to someone he knows, if you give him a reason and have already met that person.
+
+**Learn it:** in each case the target is a person's habit, not a machine. Ask yourself what would make a stranger's request feel routine.
+
+</details>
+
+<details markdown="1">
+<summary>Nudge: the members</summary>
+
+Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves responds to a pretext built on the library's loan register. For Hargreaves and Quayle the trick and the plain show-me route are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
+
+**Learn it:** pretexting works when your story matches what the person already expects. Find out what each person expects before you try.
+
+</details>
+
+<details markdown="1">
+<summary>Steps: the staff</summary>
+
+1. \==action: Try the locked door log terminal in the office== first. It refuses you, and that refusal is the cue.
+2. \==action: Ask Siobhan about her night==. She mentions what her badge opens, and a new option appears to copy it. The option needs the card copier from your kit, and it goes once the log is open.
+3. \==action: Choose to copy the badge==. She may let you or may clip it inside her cardigan and refuse, which ends the route. You can cancel the copy screen at no cost. A saved copy costs a little goodwill.
+4. \==action: Pick up the claim ticket in the foyer and give it to Gwen==. It pays a fact on Delphine Oduya's card.
+5. \==action: Meet Ravi Menon first, then talk to Kwame about Ravi's glasses==. Kwame's option appears inside that topic. If it fails, Ravi hears about it.
+
+</details>
+
+<details markdown="1">
+<summary>Steps: the members</summary>
+
+1. \==action: Do Menon's small favour== (his quest step and the lost-property box point the way), then talk to him again for the thanks.
+2. \==action: Read the loan register on the library's reading table== before you talk to Hargreaves, and pick one route with her, not both.
+3. \==action: Praise Quayle's book== if you want the flattery route, and pick one route with her, not both.
+4. \==action: Learn what Oduya sells and where she deals==. The guest terminal in the foyer holds mail from collectors, and its account is given to you. Then offer yourself as a collector. If she turns you down she becomes careful and the route is shut.
+5. \==action: Offer Wrona the harbour-office story==. A failed try ends the chat, and he walks over to warn Gwen.
+
+</details>
+
+> Warning: A trick is a gamble with goodwill. If the person has gone Cold, or you are short on goodwill, the option may not be offered. Do the small talk first.
 
 ### The Where slot: who was at the vestry door at 21:13 {#hints-where}
 
@@ -232,7 +283,7 @@ The vestry reader logs which enrolled print opened the door, and when. The secre
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read the vestry reader's log and the office's own records==. If the office or its door log is shut, work the key safe: its wrong-PIN hint says to read the notice board for who Siobhan would read the code to, and that leads to her desk line on the foyer phone.
+1. \==action: Read the vestry reader's log and the office's own records==. The office door log refuses a card that is not on its list; the staff trick in the tricks stage is another way in. If the office or its door log is shut, work the key safe: its wrong-PIN hint says to read the notice board for who Siobhan would read the code to, and that leads to her desk line on the foyer phone.
 2. \==action: Read what members recorded==: the AV laptop in the hall, and photos on a member's phone.
 3. \==action: Confirm the slot on the board== before you count it. A member placed in the Great Hall or on the terrace was not at the door.
 
@@ -309,6 +360,13 @@ Two members have a way to the Mail slot that needs no machine at all, and member
 </details>
 
 <details markdown="1">
+<summary>Nudge: a password reset by phone</summary>
+
+Prof. Quayle's lectern laptop wants a password reset, and the reset runs through Siobhan's helpdesk, on the lodge desk phone line. This is **vishing**: you phone as someone with a reason to ask, and the helpdesk verifies you by questions. The call stops at a form that asks for what the helpdesk wants to hear. You get three tries. On the last one the call warns you. A third wrong answer burns the account and the errand: the Quests row shuts with a line that begins "Siobhan flagged the account...". Gather what you can about Quayle before you ring.
+
+</details>
+
+<details markdown="1">
 <summary>Nudge: a phone with a PIN</summary>
 
 Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your first meeting she says she always uses a date that matters to her for the PIN, and that she cannot remember which one. Find out which dates matter to her: people post them where they think nobody important is reading, and the handler said Tidings on the library catalogue PC is a place to start. The print kit can also narrow a code by showing which keys get pressed.
@@ -320,7 +378,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 
 1. \==action: Sign in on the front-desk PC and read the mail link log==. For the sign-in, use what you have collected: a captured login, a note near the desk, or a keylogger. If a flag is asked for, make sure the entry you flag is the odd one.
 2. \==action: Read the mail relay panel by the guest PC== in the foyer.
-3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first.
+3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning on the last).
 4. \==action: Use the second routes==: pick Menon's flight case in the hall for the printed message, or Wrona's duffel for the thermos, with the owner away.
 5. \==action: Work Hargreaves's phone== by finding the date she means, and open it with the PIN pad.
 6. \==action: Confirm the slot on the board== before you count it.
@@ -355,14 +413,14 @@ Ask the teller what they could have seen, then go and find the receipt, log, pri
 
 ### A lead has gone dead {#hints-out-of-reach}
 
-**What it means:** a place, person or clue that used to give you a fact now gives you nothing. Every slot on the board has at least one route that nothing can close, so a dead lead never leaves a slot stuck for good.
+**What it means:** a place, person or clue that used to give you a fact now gives you nothing. The casebook tells you in two ways. A slot marked **Gone quiet** (its card says "A source has gone quiet.") has lost one route and still has others. A slot marked **Out of reach** has lost every route, so stop looking for it and settle the card on the other slots.
 
-> Hint: A dead lead closes one route, not the whole slot. Look for the same fact from a different clue type, a different place or a different person.
+> Hint: A dead lead closes one route, not usually the whole slot. Look for the same fact from a different clue type, a different place or a different person.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Three things close a route. A witness who goes Cold, or who refuses to show you something, closes their own route and no one else's. A log you burned with a wrong flag is shut. A wrong call makes the circle tidy up: the narrator says "Someone has been at the evidence. Your board shows what was lost." You may also see "Someone has been at the evidence:" followed by a name and a slot, and "It may turn up elsewhere." One fact you had not yet found is lost at its place, and going back there shows you nothing new. A place whose facts you already hold tells you "Nothing here you don't already have." That means you are done there, not that it has failed. Find the fact another way. If a Cold member was your only lead, hand back something they lost (Gwen's items are meant for the lost-property box) to thaw them.
+Four things close a route. A witness who goes Cold, or who refuses to show you something, closes their own route and no one else's. A log you burned with a wrong flag is shut. A trick that failed, or a reset call you got wrong three times, closes that person's route for the night, and a trick you used closes its rival (take the trick or the show-me route, not both). A fourth cause is a wrong call, which makes the circle tidy up: the narrator says "Someone has been at the evidence. Your board shows what was lost." You may also see "Someone has been at the evidence:" followed by a name and a slot, and "It may turn up elsewhere." One fact you had not yet found is lost at its place, and going back there shows you nothing new. A place whose facts you already hold tells you "Nothing here you don't already have." That means you are done there, not that it has failed. Find the fact another way. If a Cold member was your only lead, hand back something they lost (Gwen's items are meant for the lost-property box) to thaw them.
 
 </details>
 
@@ -455,6 +513,9 @@ Who you meet below depends on your calls:
 | A pencilled "Heard from &lt;name&gt;" line | Hearsay. It does not fill a slot. Confirm it against something you can read or see. |
 | A lead that names a place | Hearsay with an address. Go and look; what you find decides the slot. |
 | A lead gives you nothing, or the board says "Nothing here you don't already have." | One route is closed (a witness went Cold or refused, a log burned, or the circle tidied up after a wrong call), or you already hold everything there. The slot has another route: try another clue type, place or person, or thaw a Cold member. |
+| A slot says "Gone quiet" | One source for that fact has closed (a Cold witness, a failed trick, a burned log). Other routes remain. |
+| A slot says "Out of reach" | Every route to that fact has closed. Settle the card on its other slots. |
+| A Quests row has dashes on its steps | The errand shut (burned, accused, case over or closed by the story). Steps you had not done are struck through. |
 | "Someone has been at the evidence…" | A wrong accusation warned the circle, and evidence you had not found is gone. Your board shows what was lost. |
 | "Ready to hand over. You cannot take it back." | Both steps of an errand are done. Check the member's card before you decide. |
 | A member's greeting turns curt | Their mood dropped to Wary or Cold. Ease off and look for a favour. |
@@ -467,12 +528,13 @@ Who you meet below depends on your calls:
 - **Pretexting.** Your cover as a prospective member, and each errand you took on, was a pretext: a story that let you move around, open things and ask questions without being challenged.
 - **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The guest mailbox on the foyer PC carries lures of the same kind, and the rite-moved message is one more.
 - **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. The free reading of the public forum on the catalogue PC is the OSINT half.
-- **Vishing, keyloggers and physical bypass.** You talked a code out of someone over the office line, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
+- **Vishing, keyloggers and physical bypass.** You talked a helpdesk into a password reset over the phone, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
+- **Signature tricks.** Each person had one weak spot: a badge you could clone (badge cloning), a favour that earned a favour (quid pro quo), praise (flattery), a buyer or harbour-office story (pretexting), a borrowed name (impersonation). A failed try cost goodwill and sometimes sent a warning to someone else.
 - **Weighing evidence.** You told proof from hearsay, confirmed or discarded what you were told, read the board's four slots, and learned that a wrong or thin call carries a real penalty at the finale.
 
 ### For defenders
 
-The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends.
+The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking.
 
 ## Further Reading
 
