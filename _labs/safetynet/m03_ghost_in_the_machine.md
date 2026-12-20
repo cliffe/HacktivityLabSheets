@@ -423,6 +423,8 @@ Terry patrols a short loop. He stands at his post facing the office door, then w
 
 Lying to Terry about Sterling, or telling him you are SAFETYNET, does not end the matter. He says he will go and speak to her and leaves the wing, so you get about twenty seconds of empty corridor. Then Sterling is alerted: HaX texts that a car has pulled up at the front, and Terry walks back in. A lie is challenged again on sight ("She sent nobody"); if you told him who you work for he comes back with a short excuse and you are not challenged a second time. Running from him in a confrontation also alerts her, because he radios her by name as he chases. Tackling him, waiting, bribing him or never meeting him does not.
 
+If Terry has already turned you back and you talk to him again, **[Wait, wait! Hear me out.]** gets you one offer: leave now and he won't call it in. Take it and the police stay out of it, though he won't talk the next time he catches you in the wing. Running or attacking from there is a fight, as above. If he has already rung it in, there is no offer, only an order to go.
+
 If you knock the guard out after he has gone to her (because you lied about Sterling or told him you are SAFETYNET), Sterling texts your phone herself, once, to say he has stopped answering his radio. Treat it as a sign she is alerted.
 
 An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you can stop the lies from becoming alerts, you keep both the time and the quiet.
