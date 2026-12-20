@@ -62,7 +62,7 @@ The server steps (the training-network stages and the four VM flags) are in the 
 
 ## Getting Started {#getting-started}
 
-You are a SAFETYNET field agent. The firm WhiteHat Security Services runs legitimate audits by day and Zero Day Syndicate's exploit marketplace by night. Zero Day sold the exploit that took down St. Catherine's Hospital. Your cover is a freelance penetration tester that Victoria Sterling, WhiteHat's CEO, is looking at as a recruit. That cover gets you an afternoon interview. The real work happens after dark, when you come back for the training network and the paper trail. Agent HaX runs you by phone; Nightshade handles the technical bridge from HQ.
+You are a SAFETYNET field agent. The firm WhiteHat Security Services runs legitimate audits by day and Zero Day Syndicate's exploit marketplace by night. Zero Day sold the exploit that took down St. Catherine's Regional. Your cover is a freelance penetration tester that Victoria Sterling, WhiteHat's CEO, is looking at as a recruit. That cover gets you an afternoon interview. The real work happens after dark, when you come back for the training network and the paper trail. Agent HaX runs you by phone; Nightshade handles the technical bridge from HQ.
 
 You do not need any prior knowledge before you start. The field guides teach each idea as you reach it.
 
@@ -79,7 +79,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once the da
 
 1. Sign in with Ffion, clone her staff badge, and open the conference room.
 2. Interview Sterling and clone her executive card at the whiteboard, then step into the main hallway to end the day.
-3. At night, open the server room with Sterling's card and take the four training-network flags (companion sheet). Ring HaX after the distcc flag.
+3. At night, open the server room with Sterling's card and take the four training-network flags (companion sheet). Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
 4. Enter the executive wing, get past Terry, pick Sterling's office, and work the computer, roster, drive and safe.
 5. See Danny, then settle with Sterling, or ring HaX if she is gone or knocked out. Hear the debrief.
 
@@ -244,7 +244,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 Talk to Ffion Rees and sign in for your visitor badge. The conference-room door off the main hallway is a staff card reader, and a visitor badge will not open it. Your RFID cloner can copy her **Staff Access Badge** while you stand close and chat. The clone option appears once the cloner has been explained to you (in the briefing, or when you ask HaX about cloning) or after you have tried the reader once.
 
-**Learn it:** ==action: Try the conference-room reader first with just your visitor badge== so you see it refuse, then go back to Ffion. The option to lean in and copy her badge is on her menu (she takes a call as you sign in and says she will buzz you through, but does not), and the optional **copy the staff badge** task shows in your objectives.
+**Learn it:** ==action: Try the conference-room reader first with just your visitor badge== so you see it refuse, then go back to Ffion. The option to lean in and copy her badge is on her menu (she takes a call as you sign in and says she will buzz you through, but does not), and the optional staff-badge cloning task shows in your objectives.
 
 **To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**.
 
@@ -308,7 +308,7 @@ If she gets back while you are reading, she says "That's my laptop. Can I help y
 <details markdown="1">
 <summary>Nudge</summary>
 
-Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to the board puts you next to her and starts the read. Keep her talking about the lab while it works. Play the curious recruit. If you push her with pointed or accusing questions she gets suspicious and steps away, and the read drops; if that happens, choose **[Drift back to the whiteboard]** and start again. After the chat closes, the cloner opens: run Darkside, which takes about thirty seconds. Closing the cloner cancels it.
+Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to the board puts you next to her and starts the read. Keep her talking about the lab while it works. Play the curious recruit. If you push her with pointed or accusing questions she gets suspicious and steps away, and the read drops; if that happens, choose **[Drift back to the whiteboard]** and start again. After the chat closes, the cloner opens: run Darkside, which takes about thirty seconds. The conversation only says the cloner has buzzed, so the next step comes from HaX's **[How do I clone these keycards?]** hint, not from Sterling. Closing the cloner cancels it. Each of Sterling's lab questions is offered once, so if one is gone, pick another.
 
 **Learn it:** ==action: Before the board, keep your questions to the work, not her buyers==. Suspicion is what breaks the read.
 
@@ -416,6 +416,8 @@ Terry patrols a short loop. He stands at his post facing the office door, then w
 
 Lying to Terry about Sterling, or telling him you are SAFETYNET, does not end the matter. He says he will go and speak to her and leaves the wing, so you get about twenty seconds of empty corridor. Then Sterling is alerted: HaX texts that a car has pulled up at the front, and Terry walks back in. A lie is challenged again on sight ("She sent nobody"); if you told him who you work for he comes back with a short excuse and you are not challenged a second time. Running from him in a confrontation also alerts her, because he radios her by name as he chases. Tackling him, waiting, bribing him or never meeting him does not.
 
+If you knock the guard out after running from him or telling him you are SAFETYNET, Sterling texts your phone herself, once, to say he has stopped answering his radio. Treat it as a sign she is alerted.
+
 An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you can stop the lies from becoming alerts, you keep both the time and the quiet.
 
 </details>
@@ -515,7 +517,9 @@ The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 fi
 
 Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
 
-Each choice shows in the building. Protected, he phones SAFETYNET, takes his coat and walks out to the car. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, he takes his coat and leaves. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
+The nameplate on his door reads Danny Foster, across the corridor from Sterling's office. Each choice shows in the building. Protected, he phones SAFETYNET, picks up a box file and the photo from his desk and leaves for the car. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, he stands and leaves.
+
+Once Danny is settled, or knocked out, HaX texts you one pointer back to Sterling, once. If HaX has already given you a next step, you will not get a second one for the same thing. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
 
 </details>
 
@@ -529,7 +533,7 @@ When the FTP flag goes in, HaX tells you the next hospital sells tonight and tha
 <details markdown="1">
 <summary>Nudge: Victoria Sterling</summary>
 
-Once all four flags are in, the confrontation can open; before that she is on a call with her back to the door and you back out. Hear HaX's revelation call as well: Settle Accounts waits for that call. HaX's hub then offers **[How do I play Sterling?]**. When you face her you can offer **[Work for us from inside. Feed us Phase 2, stay out of a cell.]** (this needs the Phase 2 drive from her desk as leverage), arrest her, or choose **[Go. I've got the evidence. No interview, no deal.]**. While something optional is still open (the whiteboard, the client roster, Danny, or the drive once you have found it) there is also **[Not yet. There's something I want to finish first.]**: it closes the conversation without choosing, and when you speak to her again you go straight back to the decision. Once nothing optional is left it no longer appears. Reloading the game while she is waiting for your answer also puts you back at the decision. Use it to read or collect anything you have left. Reading the transaction log and the catalogue first gives you more to put to her. Each path reaches an ending, and the debrief and credits reflect what you did and who you protected.
+Once all four flags are in, the confrontation can open; before that she is on a call with her back to the door and you back out. Hear HaX's revelation call as well: Settle Accounts waits for that call. The call ends with one next step and no more. If the leaving clock is already running, it says to move now; if Danny is still open, a text with the next name follows; otherwise, and only if her paper trail is unread, it points at her office. HaX's hub then offers **[How do I play Sterling?]**. When you face her you can offer **[Work for us from inside. Feed us Phase 2, stay out of a cell.]** (this needs the Phase 2 drive from her desk as leverage), arrest her, or choose **[Go. I've got the evidence. No interview, no deal.]**. While something optional is still open (the whiteboard, the client roster, Danny, or the drive once you have found it) there is also **[Not yet. There's something I want to finish first.]**: it closes the conversation without choosing, and when you speak to her again you go straight back to the decision. Once nothing optional is left it no longer appears. Reloading the game while she is waiting for your answer also puts you back at the decision. Use it to read or collect anything you have left. Reading the transaction log and the catalogue first gives you more to put to her. Each path reaches an ending, and the debrief and credits reflect what you did and who you protected.
 
 If Terry has alerted her and the **STERLING LEAVING** clock (eight minutes) runs out before you settle her, she has left. HaX texts that the car saw her go, the conference room is empty, and her fate is "escaped". You can still finish Danny and the paper, then choose **[I'm done in here. Bring me in.]** and **[On my way.]**; the debrief says you were too slow, not that she beat you in a conversation. Settling her fate by any route stops the clock.
 
@@ -571,7 +575,7 @@ After a recruit, arrest or let-go choice, ==action: finish anything you still wa
 | The guard turns hostile | He saw the pick in your hands; start a pick only when his back is turned |
 | Terry walks out of the wing and later comes back | You lied about Sterling or told him you are SAFETYNET, and he went to speak to her. HaX's car text tells you she has been alerted |
 | The market board reads SOLD, or LOT WITHDRAWN | SOLD: the sale clock ran out. LOT WITHDRAWN: Danny's site list reached SAFETYNET first |
-| The conference room is empty at night | The **STERLING LEAVING** clock ran out. Finish up, then ring HaX to be brought in |
+| The conference room is empty at night | Either the **STERLING LEAVING** clock ran out, or you knocked her out by day and SAFETYNET collected her quietly after the staff had gone (Ffion says she thinks Sterling has gone). Finish up, then ring HaX to be brought in |
 | The game asks whether you want to keep going before Sterling's choice or the bring-in | Optional objectives are still open; **Keep going** returns you to the choices, so read or collect what is left first |
 
 ## Optional Side Content {#optional}
