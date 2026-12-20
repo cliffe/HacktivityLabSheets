@@ -122,7 +122,7 @@ Each member has a mood shown as a small pip on their card and in their chat.
 What moves it:
 
 - Small talk and doing someone a good turn raise it. Each small-talk topic repays goodwill once only, and reloading the game does not reset that, so asking again gains nothing.
-- A signature trick (see its stage below) costs a little goodwill. If a trick fails, the person usually shuts that route for the night, and some go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Weigh a trick before you try it.
+- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**: trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Weigh a trick before you try it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
 - Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. The game gives no warning the first time, so watch the pip on their card. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
@@ -221,14 +221,14 @@ Each member's errand is listed on the Quests page with two steps. Prof. Quayle w
 
 ### A trick for each person {#hints-tricks}
 
-**Where:** in conversation with each member and each member of staff, usually after you have learned one thing about them. **What you want:** a second route to a fact on their card, by telling the right story.
+**Where:** in conversation with each member and each member of staff, once you have chatted with them and found one thing around the lodge. **What you want:** a second route to a fact, by telling the right story. A member's trick fills a fact on their own card; a staff trick fills a fact on a member's card or opens a log.
 
 > Hint: Everyone here has one weak spot, and it is a story you tell, not a lock you pick. The option to try it appears in their chat once you know enough, and it is always optional.
 
 <details markdown="1">
 <summary>Nudge: the staff</summary>
 
-Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and a copy opens what the original opens. Look for what her badge opens, and for the reader that refuses you. Gwen's is **impersonation with a token**: something that looks like it belongs to someone else, handed over with confidence. Kwame's is **borrowed trust**: he vouches for you to someone he knows, if you give him a reason and have already met that person.
+Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and a copy opens what the original opens. Look for what her badge opens, and for the reader that refuses you. Gwen's is **impersonation with a token**: something that looks like it belongs to someone else, handed over with confidence. Kwame's is a **deliberate false statement**, an elicitation technique: say something wrong about a regular, and a man proud of knowing his regulars will correct you with what he knows.
 
 **Learn it:** in each case the target is a person's habit, not a machine. Ask yourself what would make a stranger's request feel routine.
 
@@ -237,7 +237,7 @@ Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and 
 <details markdown="1">
 <summary>Nudge: the members</summary>
 
-Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves responds to a pretext built on the library's loan register. For Hargreaves and Quayle the trick and the plain show-me route are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
+Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves answers a **fellow-researcher pretext** built on what the library's loan register tells you. For Hargreaves and Quayle the trick and the plain show-me route are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
 
 **Learn it:** pretexting works when your story matches what the person already expects. Find out what each person expects before you try.
 
@@ -247,25 +247,25 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 <summary>Steps: the staff</summary>
 
 1. \==action: Try the locked door log terminal in the office== first. It refuses you, and that refusal is the cue.
-2. \==action: Ask Siobhan about her night==. She mentions what her badge opens, and a new option appears to copy it. The option needs the card copier from your kit, and it goes once the log is open.
-3. \==action: Choose to copy the badge==. She may let you or may clip it inside her cardigan and refuse, which ends the route. You can cancel the copy screen at no cost. A saved copy costs a little goodwill.
-4. \==action: Pick up the claim ticket in the foyer and give it to Gwen==. It pays a fact on Delphine Oduya's card.
-5. \==action: Meet Ravi Menon first, then talk to Kwame about Ravi's glasses==. Kwame's option appears inside that topic. If it fails, Ravi hears about it.
+2. \==action: Ask Siobhan whether it is a busy night for the office==. She mentions what her badge opens, and a new option appears to borrow it. The option needs the card copier from your kit, and it goes once the log is open.
+3. \==action: Choose to borrow the badge==. If she trusts you she holds it out for the copier. If not, **Try anyway** is a gamble: she may give in, at a cost in goodwill, or clip the badge inside her cardigan, which ends the route. You can cancel the copy screen at no cost and ask again.
+4. \==action: Pick up the cloakroom ticket in the foyer==, ask Gwen how the night is going, then tell her you are collecting the bag the ticket belongs to. It pays a fact on Delphine Oduya's card.
+5. \==action: Take Ravi Menon's errand and read the bar tab slip in the bar==, then ask Kwame whether anything there is worth a closer look. A new line lets you tell him something wrong about Ravi's bag, and he corrects you with the card he keeps on Ravi. If it fails, he rings Ravi and Ravi cools towards you.
 
 </details>
 
 <details markdown="1">
 <summary>Steps: the members</summary>
 
-1. \==action: Do Menon's small favour== (his quest step and the lost-property box point the way), then talk to him again for the thanks.
-2. \==action: Read the loan register on the library's reading table== before you talk to Hargreaves, and pick one route with her, not both.
-3. \==action: Praise Quayle's book== if you want the flattery route, and pick one route with her, not both.
-4. \==action: Learn what Oduya sells and where she deals==. The guest terminal in the foyer holds mail from collectors, and its account is given to you. Then offer yourself as a collector. If she turns you down she becomes careful and the route is shut.
-5. \==action: Offer Wrona the harbour-office story==. A failed try ends the chat, and he walks over to warn Gwen.
+1. \==action: Do Menon's small favour==: he mentions what he is missing and thinks it was handed in at the bar. Kwame's lost property under the bar opens once you have done his till errand. Give Ravi the item, then talk to him again for the thanks.
+2. \==action: Read the loan register in the library and ask Hargreaves what she is studying==. A new line lets you pose as someone after the same book. Pick one route with her, not both.
+3. \==action: Read Quayle's book in the library and ask her how long she has been chair==. A new line lets you praise the book. Pick one route with her, not both.
+4. \==action: Ask Oduya how the book trade is, and find out where she sells==, from her or from what you read around the lodge. Then offer yourself as a collector. If she turns you down, the route is shut. A fake collector message that has already reached her makes her want more goodwill first.
+5. \==action: Read the notice board in the foyer and ask Wrona what a harbour pilot does==. A new line lets you claim the harbour office sent you. A failed try ends the chat, and he walks over to warn Gwen.
 
 </details>
 
-> Warning: A trick is a gamble with goodwill. If the person has gone Cold, or you are short on goodwill, the option may not be offered. Do the small talk first.
+> Warning: A Cold person never offers their trick, and a short supply of goodwill turns it into a **Try anyway** gamble. Do the small talk first.
 
 ### The Where slot: who was at the vestry door at 21:13 {#hints-where}
 
@@ -362,7 +362,7 @@ Two members have a way to the Mail slot that needs no machine at all, and member
 <details markdown="1">
 <summary>Nudge: a password reset by phone</summary>
 
-Prof. Quayle's lectern laptop wants a password reset, and the reset runs through Siobhan's helpdesk, on the lodge desk phone line. This is **vishing**: you phone as someone with a reason to ask, and the helpdesk verifies you by questions. The call stops at a form that asks for what the helpdesk wants to hear. You get three tries. On the last one the call warns you. A third wrong answer burns the account and the errand: the Quests row shuts with a line that begins "Siobhan flagged the account...". Gather what you can about Quayle before you ring.
+Prof. Quayle's lectern laptop wants a password reset, and the reset runs through Siobhan's helpdesk, on the lodge desk phone line. This is **vishing**: you phone as someone with a reason to ask, and the helpdesk verifies you by questions. The call stops at a form that asks for what the helpdesk wants to hear. You get three tries. After the second wrong answer the call warns you that the next one counts. A third wrong answer burns the account and the errand: the Quests row shuts with a line that begins "Siobhan flagged the account...". Gather what you can about Quayle before you ring.
 
 </details>
 
@@ -378,7 +378,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 
 1. \==action: Sign in on the front-desk PC and read the mail link log==. For the sign-in, use what you have collected: a captured login, a note near the desk, or a keylogger. If a flag is asked for, make sure the entry you flag is the odd one.
 2. \==action: Read the mail relay panel by the guest PC== in the foyer.
-3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning on the last).
+3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning before the last).
 4. \==action: Use the second routes==: pick Menon's flight case in the hall for the printed message, or Wrona's duffel for the thermos, with the owner away.
 5. \==action: Work Hargreaves's phone== by finding the date she means, and open it with the PIN pad.
 6. \==action: Confirm the slot on the board== before you count it.
@@ -529,12 +529,12 @@ Who you meet below depends on your calls:
 - **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The guest mailbox on the foyer PC carries lures of the same kind, and the rite-moved message is one more.
 - **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. The free reading of the public forum on the catalogue PC is the OSINT half.
 - **Vishing, keyloggers and physical bypass.** You talked a helpdesk into a password reset over the phone, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
-- **Signature tricks.** Each person had one weak spot: a badge you could clone (badge cloning), a favour that earned a favour (quid pro quo), praise (flattery), a buyer or harbour-office story (pretexting), a borrowed name (impersonation). A failed try cost goodwill and sometimes sent a warning to someone else.
+- **Signature tricks.** Each person had one weak spot: a badge you could clone (badge cloning), a favour that earned a favour (quid pro quo), praise (flattery), a buyer, researcher or harbour-office story (pretexting), a borrowed name (impersonation), and a wrong claim the barman could not leave uncorrected (a deliberate false statement, a kind of elicitation). A trick was free with someone who trusted you; forcing one cost goodwill, and a failed try sometimes sent a warning to someone else.
 - **Weighing evidence.** You told proof from hearsay, confirmed or discarded what you were told, read the board's four slots, and learned that a wrong or thin call carries a real penalty at the finale.
 
 ### For defenders
 
-The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking.
+The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking. Correcting a stranger's wrong claim about someone hands over the true version, so let it pass.
 
 ## Further Reading
 
