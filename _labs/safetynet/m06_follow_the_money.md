@@ -80,7 +80,7 @@ You move with the arrow keys or by clicking. Click objects, people and doors to 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**.
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
-- Contextual hints, such as **[Where do I start on the money trail?]**, **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
+- Contextual hints, such as **[Where do I start on the money trail?]** (early on), **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
 - Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]** and **[RFID cloning.]**.
 
 > Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
@@ -200,7 +200,7 @@ In the mission you carry a Fingerprint Kit (powder, brush, lifting tape). You du
 
 ### PINs That Mean Something {#pins}
 
-A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission follows the same habit: the CEO is the kind of man who picks a number that means something to him. The clue is spread across the building, and each piece alone is vague. Read them together.
+A four-digit PIN has ten thousand possibilities, but people do not pick at random. They pick dates, years and numbers that mean something to them. The executive safe in this mission follows the same habit. The clue is spread across the building, and each piece alone is vague. Read them together.
 
 > Question: You find a note saying "his safe is set to the year something happens". What two further pieces of information turn that into four digits?
 
@@ -436,9 +436,9 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 <details markdown="1">
 <summary>Nudge</summary>
 
-Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
+Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out, struck, or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
 
-An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Wing". If you try the reader with only her office badge, it refuses, and before you have found the fund HaX texts "Reader says no. Message me if you want the why."; his phone option **[The executive wing reader won't take my badge.]** then says whose badge it wants and where it is. She stops offering the badge once you have confronted Satoshi or knocked him out. To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
+An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Wing". If you try the reader with only her office badge, it refuses, and before you have found the fund HaX texts "Reader says no. Message me if you want the why."; his phone option **[The executive wing reader won't take my badge.]**, offered once before the fund is found, then says whose badge it wants and where it is. She stops offering the badge once you have confronted Satoshi or knocked him out. To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
 
 The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
@@ -536,7 +536,7 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
 | Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the fund and the mixer trace, or use her research notes or the Ledger Hold Log |
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
-| The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** explains where the spare is |
+| The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
 | The signing case reader stays red and says it is enrolled to one thumb | You have no lift of his print yet. Open the optional side content on the signing case |
 | **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished |
 
@@ -554,7 +554,7 @@ Her office is west off the trading floor and the door wants her CTO Access Badge
 <details markdown="1">
 <summary>The executive safe</summary>
 
-A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is another place he looks every day. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
+A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is a fourth source, one HaX does not name. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** gives a general steer first; ask again and it points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
 
 **Learn it:** ==action: Work out the year yourself== from the margin line before you enter anything.
 
