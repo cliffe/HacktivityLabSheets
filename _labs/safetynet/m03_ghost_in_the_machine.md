@@ -225,7 +225,14 @@ The fix for the first is cheap: lock the screen every time you stand up, however
 
 ### One Supplier in a Network {#entropy}
 
+Read this after you have recovered Sterling's records: it names who sits behind her.
+
+<details markdown="1">
+<summary>Who Zero Day answers to (story spoiler)</summary>
+
 The records you recover describe Zero Day as a supplier, not an attacker: it arms the cells that run the attacks, and it answers to figures above it ("0day", and above them "The Architect"). The transaction log and the catalogue show a Phase 2 aimed at infrastructure. Taking Sterling off the board closes this supplier's front; it does not end the network behind her. Keep that in mind at the end.
+
+</details>
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
