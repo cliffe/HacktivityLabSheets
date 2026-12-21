@@ -39,7 +39,7 @@ cybok:
 
 The raid on Tomb Gamma runs across a small network. You get one attack box, and there are three targets.
 
-- **The attack box** is a Kali Linux machine, the only box you attack from. HaX's field console is racked in three places (**Field Console (Gate)** at the forward post, **Field Console (Server Hall)** and **Field Console (Core)**), and all three open the same attack box. The desktop login is on HaX's sticky note on the console.
+- **The attack box** is a Kali Linux machine, the only box you attack from. HaX's field console is racked in three places (**Field Console (Gate)** at the forward post, **Field Console (Kali)** in the server hall and **Field Console (Core)**), and all three open the same attack box. The desktop login is on HaX's sticky note on the console.
 - **The security monitoring host** is where the bunker's cameras and door systems report. It carries the first two flags, but on two separate accounts reached two different ways: the first by breaking into the monitoring platform, the second by a login you find in the bunker.
 - **The release host** runs the release service inside a container.
 - **The core host** runs a service inside an older confined area, and sits beneath Tesseract's own console.
@@ -49,7 +49,7 @@ There are four flags, one at each station, and each station takes one flag. The 
 1. **The monitoring foothold** goes in at the **gate terminal**, up at the forward post.
 2. **The staging schedule** goes in at the **release console** in the server hall.
 3. **The release host** goes in at the **sealed section's hatch**, at the east end of the server hall.
-4. **The core host** goes in at the **core host terminal**, once you are in the core.
+4. **The core host** goes in at the **core host terminal**, the desk nearest the door you came in by, once you are in the core. The field console beside it is the wrong desk for the flag.
 
 The stations are gated by the bunker's room locks, so the order is fixed by the game, not by the network. Submit each flag at its own station: a flag put in at the wrong terminal is read as a hint, not an answer.
 

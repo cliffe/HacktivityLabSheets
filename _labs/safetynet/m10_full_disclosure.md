@@ -181,7 +181,7 @@ The night ends with up to three decisions: what happens at his console, what hap
 
 Stopping the release has its own cost. If the Architect's backdoor into other people's systems is still open when you stop him, its queue goes out at that moment. Closing it first at the release console in the server hall costs you nothing, and HaX tells you the backdoor is open if you ask what is still live.
 
-The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and a deal. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. You then have about ten seconds to decide. Hold fire and he is arrested; fire and it is lethal force. If the ten seconds run out the key turns, HaX holds the doors, and he is arrested anyway.
+The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and a deal. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. A ten-second count shows on screen, and HaX tells you to keep your gun on him and not to stand down until she says the purge is off. That happens about five seconds in. Hold fire and he is arrested. Fire before she says it is off and it is lethal force; fire after "Purge is off." and, with his hands empty, it is an execution, which the game treats as a separate ending.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -224,7 +224,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 
 **Where:** the blast tunnel and the security office. **Goal:** reach the security office, answer the duty handset and take the stair down.
 
-> Hint: The inner door opens as you reach it. The duty handset rings; answer it.
+> Hint: The inner door opens as you reach it. The duty handset rings; answer it. The **Take the call** task stays locked on your list until you are in the security office.
 
 ![The blast tunnel, with the guard post, the guard's green sight cone and your agent standing outside it]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/02-blast-tunnel-guard-post.png)
 
@@ -232,7 +232,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 <summary>Steps</summary>
 
 1. \==action: Go down the blast tunnel==; the inner door opens on a clean approach.
-2. \==action: Answer the duty handset in the security office==; HaX opens the stair down afterward.
+2. \==action: Take the call on the duty handset in the security office==; HaX opens the stair down afterward.
 
 </details>
 
@@ -251,7 +251,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Clone Imran's card the usual way (read, crack if needed, save, emulate at the reader), or talk him into opening it. If neither works for you, pick the Fitter's Locker back in the security office; the Spare Power-Room Card is inside. In the power room, the fitter Wendell cuts the power if you name the gallery shutter and tell him to cut it; if he will not, cut it by hand. Either way, HaX confirms the gallery shutter is down. After his cut he rings the hall and sends the next shift home.
+Clone Imran's card the usual way (read, crack if needed, save, emulate at the reader), or talk him into opening it. If neither works for you, pick the Fitter's Locker back in the security office; the Spare Power-Room Card is inside. In the power room, the fitter Wendell cuts the power if you name the gallery shutter and tell him to cut it; if he will not, cut it by hand at the isolator on the wall by the old board. HaX gives that as one instruction: key first, then the breaker, and the third breaker from the left on the top row feeds the shutter. Either way, HaX confirms the gallery shutter is down. After his cut he rings the hall and sends the next shift home.
 
 The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip that is Base64 (see **Optional Side Content** below). It is optional.
 
@@ -269,6 +269,8 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 
 > Note: Who stands in the power room depends on Mission 4. By default it is the fitter, Wendell. If Voltage got away at the end of Mission 4, he is here instead, at his own switchgear, and the shutter stays live until he stands down. You can talk him down with the **Casualty Sheet** (he is the engineer who knows its figure is wrong), or, if you lifted his thumbprint from the **Bypass Panel** with the Fingerprint Kit, by naming it. Either way he isolates the shutter himself and goes out quietly. Knocking him down and cutting it by hand works too, at a cost in the credits.
 
+> Warning: If Voltage is in the power room, "Not yet." or a failed attempt to talk him round (an argument that loses him) makes him lift his handset and ring the gallery, then go quiet. Fonoti, the lock guard, says so when you first speak to him: the power room rang about you, and he is watching.
+
 ### Find the Release {#hints-release}
 
 **Where:** the server hall. **Goal:** submit the release console flag and the hatch flag.
@@ -283,14 +285,14 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 1. \==action: Pick up the **Schedule Copy Sign-in Card** from under the release console==. Read it; its login opens the staging copy. How to use it is in the companion. The **Operator's Duty Sheet** by the racks is the second find, for the hatch.
 2. \==action: Submit the flag at the release console==.
 3. \==action: Submit the flag at the sealed hatch==.
-4. \==action: Optionally use the release console controls== to close the backdoor or kill a head-start share.
+4. \==action: Optionally use the **Release Console: Share Controls**== to close the backdoor or kill a head-start share. It is a separate object from the **Field Console (Kali)**, the hall's VM console.
 5. \==action: If Ghost rings after the hatch flag, decide whether to take their help with the Gallery Stair==.
 
 </details>
 
 > Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in the companion. The staging schedule you read here names the cities and the head-start buyers.
 
-> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Without the team, each guard gives one warning before it comes to blows; you can back off once and come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Without the team, each guard gives one warning before it comes to blows; you can back off once, and the guard returns to patrol. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and the next sighting after that is the fight, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
 
 > Note: On the Mission 2 route where you refused Ghost's deal, Ghost rings again after the hatch flag. They are not in the bunker: they can open the lock on the Gallery Stair, and opening it is the first trace of them anyone has. "Open it. I'll take your help." opens the stair. If you do not already hold their code or Fonoti's name from the first call, they also name the guard who carries the card. "No. HaX can open it without you." leaves the stair to HaX. If the ring is missed, press Call on Ghost's thread.
 
@@ -305,7 +307,7 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 <details markdown="1">
 <summary>Nudge</summary>
 
-Read the door log at the security office monitoring desk once the gate flag is in. It names a badge at the core's service door at a key minute. Check that badge's owner against where they were: HaX's "Who was where at ten past?" gives the alibi. The Bench Log: Outgoing, on a clipboard in the workshop, is the third source, and "Who signed for the case?" follows from it. No accusation is offered until you have read both the door log and the bench log. HaX then reminds you the call is yours.
+Read the door log at the security office monitoring desk once the gate flag is in. It names a badge at the core's service door at a key minute. HaX's phone takes the sleeper topics one at a time: "The door log." first, then "Who signed for the case?" once you have read the Bench Log: Outgoing (the clipboard in the workshop), then "Who was where at ten past?", which gives the alibi. If you read the log while the phone was jammed, the sign-out topic waits on the door log. "I know who WREN is." is not offered until you have read both the door log and the bench log. Face to face, the line that puts the sign-out sheet to Kowalczyk also needs the sign-out read. HaX then reminds you the call is yours.
 
 You can name the sleeper on the phone to HaX or face to face. Name them from the evidence, not from a face. A wrong name sends an officer back and warns the real sleeper. A wrong name on Malhotra keeps his relay down; "Bring Malhotra back." appears once you have named the right person, and only before the gallery stair. A second wrong name closes the hunt.
 
@@ -345,13 +347,13 @@ The sleeper is Kowalczyk. While the hunt is live she turns up in the security of
 <details markdown="1">
 <summary>Nudge</summary>
 
-Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear.
+Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear. If he has already barked "Not my door" at you over the pad, he still challenges you if he sees you at it afterwards.
 
 The **Keypad Job Sheet** at the gallery's monitor post says the lock was reset to the night-shift card the guard carries. It does not give the code. Fonoti carries the **Gallery Shift Code Card**, and Pieter Vos, the buyer waiting in the gallery, has a **Visitor's Code Card**. On some Mission 2 routes Ghost can also give you the outer lock's code on the first call. Decide what to do about the head-start share before you open the lock: a live share goes out the moment that lock opens.
 
 Fonoti hands his card over only if you give him a reason, and the reason has to be true of your night. The Gallery Shift Rota from the Records Cupboard, a word from Ghost, or Victoria's sending you can each do it, and so can Vos having sold him out. With no reason, he says so and keeps the card. If the cracker is running inside his cone, "Shift change. Orders from upstairs." works once; push it, or pick the fight, and he turns hostile. While a head-start share is still live, Fonoti also tells you, the first time he speaks to you or challenges you, that something gets sent out when the lock opens. Take that as your last warning about the share.
 
-Vos offers you his card in a deal labelled as the easiest way in: he walks, and his name stays off your report. You can refuse, or you can try to arrest him instead. While Fonoti is still up, the arrest option tells you Fonoti will fight you, and once you arrest Vos his offer is closed. If you learned of his second buyer, the one he skims from, that knowledge opens the core door without a deal. If Victoria Sterling is in the gallery and you trust her while Zero Day's share is still live, she opens the lock and sells the raid, and that share goes out as the door opens. Which of these you pick is up to you; the game tells you the cost of each as you go.
+Vos offers you his card in a deal labelled as the easiest way in: he walks, and his name stays off your report. You can refuse, or you can try to arrest him instead. While Fonoti is still up, the arrest option tells you Fonoti will fight you, and once you arrest Vos his offer is closed. If Zero Day's share is live (or traced) when you take his offer, Vos warns you that his delivery then comes now instead of at four and asks you to confirm with "Let him go." or "Not yet." Victoria, if she is there, tells you at the first meeting that Vos is not coming and Zero Day gave her his slot. If you learned of his second buyer, the one he skims from, that knowledge opens the core door without a deal. If Victoria Sterling is in the gallery and you trust her while Zero Day's share is still live, she opens the lock and sells the raid, and that share goes out as the door opens. Which of these you pick is up to you; the game tells you the cost of each as you go.
 
 The stair into the gallery is signposted: if it stays shut, your objective and the door's own hint say which of the shutter, the release console and the hatch you are missing, and a toast tells you when it opens.
 
@@ -370,7 +372,7 @@ The stair into the gallery is signposted: if it stays shut, your objective and t
 
 ![The outer lock's PIN keypad with four empty digits, before anything is entered]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/08-gallery-outer-lock-keypad.png)
 
-> Warning: The gallery jams HaX, so her hints stop until the outer lock is open. Gather the sleeper evidence and anything else you want before you go up. The head start is set for four on the story clock, and it actually goes the moment you open the outer lock. The release console in the server hall is your last chance to stop a live share before that.
+> Warning: The gallery jams HaX, so her hints stop until the outer lock is open. Texts and calls that would reach you in the gallery are held while the jam lasts and arrive once it clears, so a missing message is not a lost one. Gather the sleeper evidence and anything else you want before you go up. The head start is set for four on the story clock, and it actually goes the moment you open the outer lock. The release console in the server hall is your last chance to stop a live share before that.
 
 ### The Core: The Case and the Three Exchanges {#hints-core}
 
@@ -383,14 +385,14 @@ The stair into the gallery is signposted: if it stays shut, your objective and t
 <details markdown="1">
 <summary>Nudge</summary>
 
-The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core terminal (the server work is in the companion). Once the last flag is in and HaX has spoken, the Seattle count starts in the corner of the screen. His conversation reopens: he says he will wait, and the first ending warning sits on "Go on, then." and "Step away from the console first." Then the case, then three exchanges. One of those arguments needs the **Core Host: File Index** on the desk. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
+The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core host terminal, the desk nearest the door you came in by (the field console beside it is the wrong one; he says so if you go there first, and that the Seattle count has not started). The server work is in the companion. Once the last flag is in and HaX has spoken, the Seattle count starts in the corner of the screen. His conversation reopens: he says he will wait, and the first ending warning sits on "Go on, then." and "Step away from the console first." Then the case, then three exchanges. One of those arguments needs the **Core Host: File Index** on the desk. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read the **Core Access Code** envelope on the desk beside the host terminal== (the companion explains what it opens), and submit the core flag at the core terminal.
+1. \==action: Read the **Core Access Code** envelope on the desk beside the host terminal== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
 2. \==action: Read the **Core Host: File Index** on the same desk== if you want the argument that uses it.
 3. \==action: Hear the Architect's case==, then work through the three exchanges.
 
@@ -467,7 +469,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>The margin note and the bench terminal</summary>
 
-The Margin Strip pinned beside the Casualty Sheet in the workshop is Base64. Decode it at the CyberChef Workstation: it is the Architect's analyst correcting his casualty figure, and it carries the password for the Bench Terminal: Casualty Model, which holds her corrected model. Once you have read the model, Dr Abena Asante in the server hall has a line about it ("You left your corrected figures on the bench terminal."), and you can use it with the Architect. After Wendell cuts the shutter she may also say he rang the hall and her shift has gone home. If you completed Mission 2, HaX nudges you to recognise the Base64 shape.
+The Margin Strip pinned beside the Casualty Sheet in the workshop is Base64. Decode it at the CyberChef Workstation: it is the Architect's analyst correcting his casualty figure, and it carries the password for the Bench Terminal: Casualty Model, which holds her corrected model. Once you have read the model, Dr Abena Asante in the server hall has a line about it ("You left your corrected figures on the bench terminal."), and you can use it with the Architect. Having Imran explain the sheet to you is enough to open the casualty-sheet lines with Asante, Voltage and the Architect, as reading the sheet is. After Wendell cuts the shutter she may also say he rang the hall and her shift has gone home. If you completed Mission 2, HaX nudges you to recognise the Base64 shape.
 
 </details>
 

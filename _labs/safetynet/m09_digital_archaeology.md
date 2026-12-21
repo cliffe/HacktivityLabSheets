@@ -6,7 +6,7 @@ description: "Play a browser-based after-hours infiltration of a records archive
 overview: |
   The Season 1 finale begins. A courier carried the Architect's order to a records archive in Helena, Montana: burn Helena before the Publication. Tonight the archive's director is feeding a shredder box by box, and the paper that names the man behind ENTROPY is somewhere in her restricted stacks. You have until Task Force Null lands to get in, take the restricted series before it is ash, and follow the paper to the person who signed the order.
 
-  You play Agent 0x00. You slip in after hours, set up a field terminal in the reading room, clone the director's stacks card and lift her print off a rubber stamp while she talks across the counter, open her biometric plan cabinet, crack a safe whose code she reused from a date on her own lease, and decode a Vigenere-locked salvage cage with the shelf marks painted on the wall. A recruiter rings mid-job and offers a codename for the price of a tape deck. Late in the night the story turns, the man behind the order rings your handler's line, and a 90-second clock starts on the last server's wipe. Then there is a decision about a vendor notice, and a debrief.
+  You play Agent 0x00. You slip in after hours, set up a field terminal in the reading room, clone the director's stacks card and lift her print off a rubber stamp while she talks across the counter, open her biometric plan cabinet, crack a safe whose code she reused from a date on her own lease, and decode a Vigenere-locked salvage cage with the shelf marks painted on the wall. A recruiter rings mid-job and offers a codename for the price of a tape deck. Late in the night the story turns, the man behind the order rings your handler's line, and a two-minute clock starts on the last server's wipe. Then there is a decision about a vendor notice, and a debrief.
 
   This sheet gets you started, gives a one-page route through the night, explains the ideas behind each lock with small worked examples you can check by hand, and has a stage-by-stage set of hints for when you are stuck, from a gentle nudge up to the exact steps. The work on the two servers (the catalogue server and Tomb Beta's server) has its own companion sheet. There are moral choices and more than one ending; the hints help you understand what you hold, not which choice to make.
 tags: ["insider-threat", "physical-access", "rfid", "cloning", "fingerprints", "biometrics", "lockpicking", "pin-cracking", "vigenere", "polyalphabetic-cipher", "cyberchef", "social-engineering", "vulnerability-disclosure", "break-escape"]
@@ -69,9 +69,9 @@ Plan on about an hour for the game itself, plus the time the server work takes y
 
 ![The loading dock at the start, with your agent standing among the pallets]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/00-starting-room.png)
 
-> Note: A clock shows in the corner. It is story time in UTC. It starts at 04:45 (that is 22:45 at night in Helena, Montana) and moves with the night, then jumps to 10:00 at the debrief. Phone messages are stamped with it. Nothing fails if you take your time, with one exception: once, near the end, a separate 90-second count appears on screen. It only starts when you tell your handler you understand, so you can read, rest and plan before you do.
+> Note: A clock shows in the corner. It is story time in UTC. It starts at 04:45 (that is 22:45 at night in Helena, Montana) and moves with the night, then jumps to 10:00 at the debrief. Phone messages are stamped with it. Nothing fails if you take your time, with one exception: once, near the end, a separate two-minute (120-second) count appears on screen. It only starts when you tell your handler you understand, so you can read, rest and plan before you do.
 
-> Tip: A natural stopping point for a 60-minute class is once you have opened the director's office and hold the tape store card. The salvage cage, the late-night scenes and the debrief make a good second session. Do not stop in the middle of the 90-second count.
+> Tip: A natural stopping point for a 60-minute class is once you have opened the director's office and hold the tape store card. The salvage cage, the late-night scenes and the debrief make a good second session. Do not stop in the middle of the two-minute count.
 
 ### The Route at a Glance {#route}
 
@@ -83,7 +83,7 @@ Plan on about an hour for the game itself, plus the time the server work takes y
 6. **Director's office.** Open the floor safe with a six-digit code. Take the Reading, the tape store card and the lease file.
 7. **Tape room and salvage cage.** Decode the coded line with the key from the shelf marks and open the salvage cage keypad.
 8. **Tomb Beta.** Submit the owner flag (HaX's scene) and the control flag at the drop link, then take the Architect's call.
-9. **The 90-second count.** Pull Tomb Beta's uplink in the server closet before the count reaches nought.
+9. **The two-minute count.** Pull Tomb Beta's uplink in the server closet before the count reaches nought.
 10. **Bring me in.** Finish anything optional, then ask HaX to bring you in for the debrief and the credits.
 
 ### How to Play {#how-to-play}
@@ -226,7 +226,7 @@ Two documents in the restricted area carry the same handwriting: an old training
 
 ### The Choices and Their Cost {#choices}
 
-This mission puts several decisions in front of you, and it tells you the cost before you answer. A recruiter offers a codename in exchange for letting a tape deck wipe; you can take the name, take it and double-cross her, refuse and pull her file, or refuse and take the recordings instead. Later you answer your handler in the identity scene, and decide whether to send a vendor a notice about a flaw that four hundred sites still run. Near the end there is a different kind of choice: a remote wipe starts on the last server, and you have 90 seconds to decide what to save. That one is a matter of priorities, not right and wrong. None of these is scored right or wrong. The hints help you understand what each choice holds; they do not pick for you.
+This mission puts several decisions in front of you, and it tells you the cost before you answer. A recruiter offers a codename in exchange for letting a tape deck wipe; you can take the name, take it and double-cross her, refuse and pull her file, or refuse and take the recordings instead. Later you answer your handler in the identity scene, and decide whether to send a vendor a notice about a flaw that four hundred sites still run. Near the end there is a different kind of choice: a remote wipe starts on the last server, and you have two minutes to decide what to save. That one is a matter of priorities, not right and wrong. None of these is scored right or wrong. The hints help you understand what each choice holds; they do not pick for you.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -247,7 +247,7 @@ Find the stage you are on. The stages are in the order most players meet them, a
 <details markdown="1">
 <summary>Nudge</summary>
 
-The quick way is north through the open shutter into the open stacks. The night guard, Cody Old Coyote, challenges you on sight; any cover story passes, and telling him the truth sends him off to his truck.
+The quick way is north through the open shutter into the open stacks. The night guard, Cody Old Coyote, challenges you on sight; any cover story passes, and telling him the truth sends him off to his truck. If you gave a cover story he checks back once, with a line like "Still auditing?", and after that he leaves you alone.
 
 The other way is west: pick the dock office door (an easy key lock; Cody carries the only key) and talk to the clerk, Noor Haddad, at the front desk. The staff door behind the desk is card-locked. Noor's card is a simple EM4100 badge: choose the option to lean in over her list and the cloner copies it from her belt, then emulate it at the staff door. If you warned her in time in an earlier mission she hands you the card instead. Whichever way you treat her shows in the credits, so decide what you need from her before you start. Either route reaches the reading room.
 
@@ -356,7 +356,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 
 </details>
 
-> Warning: If Victoria's people are helping you from an earlier mission, a maintenance code can open the gate instead of the clone. Either route gets you in.
+> Warning: If Victoria's people are helping you from an earlier mission, once you have reached the restricted stacks HaX's phone offers **[Can Victoria's people get me through that gate?]**, and a maintenance code opens the gate instead of the clone. Either route gets you in.
 
 ### Match the Hand {#hints-hand}
 
@@ -373,7 +373,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 
 </details>
 
-> Note: If you never make the match, the identity scene after the owner flag completes the task for you, but only if you are holding Nightshade's file.
+> Note: If you have not made the match by the time the owner flag goes in, HaX asks the same question at the start of the identity scene, with the same three answers. A wrong pick there ends the call with a pointer back to the pages; message HaX again when you are sure and she asks once more.
 
 ### The Ledger Flag and the Recruiter's Call {#hints-recruiter}
 
@@ -384,11 +384,11 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 <details markdown="1">
 <summary>Nudge</summary>
 
-Submit the ledger flag at the drop terminal (the server work is in the companion), then open HaX's text about the ledger. Once you have read the ledger and are out of the cage, the recruiter rings on a voiced, forced call (when you leave, or about fifteen seconds after you enter another room). If it has not rung after a minute or so, HaX tells you to leave the cage and walk the building. She offers WREN's codename in exchange for letting a tape deck wipe. You have four answers, and the game states the cost of each before you commit:
+Submit the ledger flag at the drop terminal (the server work is in the companion), then open HaX's text about the ledger. Once you have read the ledger and are out of the cage, the recruiter rings on a voiced, forced call (when you leave, or about fifteen seconds after you enter another room). If it has not rung after a minute or so, HaX tells you to leave the cage and walk the building. She says one of the agents flying to Montana is hers, and offers the name in exchange for letting the tape deck in the director's office wipe. The task list calls this "Hear out the Recruiter's call". You have four answers, and the game states the cost of each before you commit:
 
 - take the name and let the deck wipe
 - take the name and pull her file anyway (a double-cross)
-- refuse, and pull her file
+- refuse, and pull her file (the Recruiter's own file, her network)
 - refuse, and pull the Alpha recordings instead
 
 None is scored right or wrong. Answer, then make the deck choice she asks for. The office opens after the call.
@@ -420,7 +420,9 @@ None is scored right or wrong. Answer, then make the deck choice she asks for. T
 
 Read the **Rent Ledger** and the lease file on the desk. Both carry the same date in two forms: the ledger header and the lease's written-out date. The safe wants that date as six digits. If you would rather not hunt for it, the **PIN Cracker (Kowalczyk's)** opens the safe by force.
 
-Inside are the **Reading** (several pages), the **Key Card, Tape Store**, and the master destruction schedule. Take the card; you need it for the tape room.
+The safe's own hint says it takes six digits and that everything in the office is dated. After the deck choice, HaX's phone also has a **[The floor safe.]** topic. Ask it more than once: each answer goes a little further, and the last one tells you how the date is written, so stop sooner if you want to keep the rest to yourself.
+
+Inside are the **Reading** (several pages), the **Key Card, Tape Store**, a small **Padlock Key, Crate BETA**, and the master destruction schedule. Take the card; you need it for the tape room.
 
 **Learn it:** ==action: Write the date from the lease out as six digits== before you try the safe. Decide whether it is day, month, year or month, day, year from how the ledger header is written.
 
@@ -431,7 +433,7 @@ Inside are the **Reading** (several pages), the **Key Card, Tape Store**, and th
 
 1. \==action: Read the **Rent Ledger** and the lease file== for the date.
 2. \==action: Enter the date as six digits on the **Floor Safe**==, or use the PIN Cracker.
-3. \==action: Take the **Reading** and the **Key Card, Tape Store**==.
+3. \==action: Take the **Reading**, the **Key Card, Tape Store** and the **Padlock Key, Crate BETA**==.
 
 </details>
 
@@ -466,7 +468,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 
 </details>
 
-> Warning: A wrong key gives wrong letters, not an error. If the output is gibberish, check the key against the Bay 12 row letter for letter.
+> Warning: A wrong key gives wrong letters, not an error. If the output is gibberish, check the key against the Bay 12 row letter for letter. The keypad's own hint also says that letter case counts, so copy the decoded word as CyberChef shows it.
 
 ### The Server Work in the Salvage Cage {#hints-tomb-beta}
 
@@ -478,7 +480,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 <summary>Steps</summary>
 
 1. \==action: Use the **Field Kit Link** to set up your kit at the rack==.
-2. \==action: Pick the padlock on the **Crate, Stencilled BETA** and read the **Enrolment Binder, Tomb Beta**== inside. The note in its back cover is what the companion's server work starts from.
+2. \==action: Open the padlock on the **Crate, Stencilled BETA**, with the key from the director's safe or by picking it, and read the **Enrolment Binder, Tomb Beta**== inside. The note in its back cover is what the companion's server work starts from.
 3. \==action: Submit the Tomb Beta owner flag at the **Tomb Beta Drop Link**==.
 4. \==action: Submit the Tomb Beta control flag at the drop link==.
 
@@ -497,7 +499,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 
 The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. The control flag brings a text from HaX about the hour read, and then a call from the Architect's man that you hear, not just read.
 
-You can also decide the vendor notice. Sending it starts a fix for the four hundred sites that run the flaw; holding it keeps the flaw open. HaX's phone carries the choice as "[His notice.]".
+You can also decide the vendor notice. Sending it starts a fix for the four hundred sites that run the flaw, and SAFETYNET stops seeing what Critical Mass does through it; holding it keeps the flaw open and the watch running. HaX's phone carries the choice as "[His notice.]", with "[Hold it for now.]" as the other answer. That row appears once the identity scene is done.
 
 </details>
 
@@ -510,16 +512,16 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 
 </details>
 
-### The 90-Second Wipe {#hints-race}
+### The Two-Minute Wipe {#hints-race}
 
 **Where:** the open stacks and the server closet. **Goal:** keep Tomb Beta's list of defences before the count runs out.
 
-> Hint: After the call, HaX warns that Tomb Beta is wiping itself. When you tell her you understand, a 90-second count starts on screen. Think about where the last server's link to the outside lives, and which room that is.
+> Hint: After the call, HaX warns that Tomb Beta is wiping itself. When you tell her you understand, a two-minute count starts on screen. Think about where the last server's link to the outside lives, and which room that is.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it is how you keep the full list of defences. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
+The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
 
 If you miss it you still finish the mission, but with less of the list.
 
@@ -528,7 +530,7 @@ If you miss it you still finish the mission, but with less of the list.
 <details markdown="1">
 <summary>Spoiler: what the race decides</summary>
 
-Beating the count keeps Tomb Beta's full defences list. Losing it means the full list goes with the wipe, and Netherton says the bunker team will be guessing at Gamma's doors. The result carries into Mission 10 as one of the things the bunker team has to work with. The option to be brought in is hidden while the count runs, so you cannot leave early.
+Beating the count keeps Tomb Beta's full defences list. Losing it means the full list goes with the wipe, and Netherton says the bunker team will be guessing what he has built and where. The result carries into Mission 10 as one of the things the bunker team has to work with. The option to be brought in is hidden while the count runs, so you cannot leave early.
 
 </details>
 
@@ -552,7 +554,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 
 1. \==action: Finish anything you still want to read or do==. Optional tasks stay open until the debrief.
 2. \==action: Choose **[Bring me in.]** on HaX's phone==. A "Before the mission ends" box asks whether to keep going or end the mission now. Choose to end it, then confirm once more.
-3. \==action: Report to Netherton in the hangar==. If you are not ready, choose **[Give me a minute, sir.]**. Nothing changes, and the debrief reopens the next time you enter the room.
+3. \==action: Report to Netherton in the hangar==. If you are not ready, choose **[Give me a minute, sir.]**. Nothing changes, and Netherton tells you to let HaX know when you are ready. Choose **[Bring me in.]** on her phone again to reopen the debrief (it also reopens if you reload the game).
 4. \==action: Watch the credits==, which list what you did and what you left.
 
 </details>
@@ -570,7 +572,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 | The drop terminal refuses the Tomb Beta flags | Those two go to the drop link in the salvage cage, not the reading-room terminal |
 | The restricted stacks stay shut | The catalogue flag is not in yet; set up the field laptop and submit it at the drop terminal |
 | The recruiter has not rung | You have not read the ledger and stepped out of the cage yet; leave the cage and walk to another room |
-| **[Bring me in.]** is missing from HaX's phone | The 90-second wipe count is running; pull Tomb Beta's uplink in the server closet first |
+| **[Bring me in.]** is missing from HaX's phone | The two-minute wipe count is running; pull Tomb Beta's uplink in the server closet first |
 | The Wipe Console or the Alpha deck controller seems to do nothing | They are optional side objects (Jesse Tran's wipe in the server closet, the Alpha Tape Deck Controller in the director's office), not part of the race |
 
 ## Optional Side Content {#optional}
@@ -594,7 +596,7 @@ If you pulled the Alpha recordings from the recruiter's deck, the tape store's r
 <details markdown="1">
 <summary>The shredder and the tape wipe</summary>
 
-Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files; talking her down needs Nightshade's file in your hand, and knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters let you talk him off it, and without them you can knock him out. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
+Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage, and the shredder is audible in the cage when it does. Talking her down needs Nightshade's file in your hand, and knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters give you something to say to him, and without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
 
 </details>
 
@@ -662,7 +664,7 @@ Work through these after you finish. Use your own run: your choices and your end
 
 > Question: In the identity scene you answered your handler. What did you say to her, and what would you have needed to know to answer differently?
 
-> Question: With 90 seconds on the clock you could keep only one thing. What did you go for, what did you leave, and how did you decide so fast?
+> Question: With two minutes on the clock you could keep only one thing. What did you go for, what did you leave, and how did you decide so fast?
 
 > Action: Write a short debrief of your own run, as if to Agent HaX. State what you saved from the bins, what you did with the recruiter's offer, whether you sent the notice, and one thing you would do differently.
 
@@ -678,7 +680,7 @@ These questions are about the work you did on the two servers. The steps are in 
 
 ## What You Did {#what-you-did}
 
-You got into a records archive after hours, cloned a card across a counter, lifted a thumbprint off a stamp, matched a handwriting sample, and worked a six-digit safe out from the director's own paperwork. You decoded a Vigenere line with a key painted on a wall, took two servers with the companion sheet, and finished with a 90-second race to keep the last server's defences list. Along the way you chose what to save from the bins, how to answer a recruiter, and whether to send a vendor notice. Your credits record each of those.
+You got into a records archive after hours, cloned a card across a counter, lifted a thumbprint off a stamp, matched a handwriting sample, and worked a six-digit safe out from the director's own paperwork. You decoded a Vigenere line with a key painted on a wall, took two servers with the companion sheet, and finished with a two-minute race to keep the last server's defences list. Along the way you chose what to save from the bins, how to answer a recruiter, and whether to send a vendor notice. Your credits record each of those.
 
 ## Further Reading {#further-reading}
 
