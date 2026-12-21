@@ -341,7 +341,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 
 ### The Mail slot: what they did with the mail {#hints-mail}
 
-**Where:** the mail client on a laptop, the mail relay panel by the guest PC in the foyer, the mail link log on the front-desk PC, a member's phone, and a few printed or kept things in bags and cases. **Mark wanted:** the member followed the rite-moved link. Other entries (they did not open it, or they deleted it) are clues that rule it out.
+**Where:** the mail client on a laptop, the mail relay panel by the guest PC in the foyer, the mail link log on the front-desk PC (on Gwen's counter), a member's phone, and a few printed or kept things in bags and cases. **Mark wanted:** the member followed the rite-moved link. Other entries (they did not open it, or they deleted it) are clues that rule it out.
 
 > Hint: Someone sent a message about the rite. This slot is about who acted on it. Mail leaves traces in more places than a mailbox.
 
@@ -376,7 +376,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Sign in on the front-desk PC and read the mail link log==. For the sign-in, use what you have collected: a captured login, a note near the desk, or a keylogger. If a flag is asked for, make sure the entry you flag is the odd one.
+1. \==action: Read the mail link log on the front-desk PC==, on Gwen's counter in the foyer. It is left signed in, so there is nothing to crack. If a flag is asked for, make sure the entry you flag is the odd one.
 2. \==action: Read the mail relay panel by the guest PC== in the foyer.
 3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning before the last).
 4. \==action: Use the second routes==: pick Menon's flight case in the hall for the printed message, or Wrona's duffel for the thermos, with the owner away.
