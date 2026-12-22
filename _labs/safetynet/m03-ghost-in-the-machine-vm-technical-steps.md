@@ -74,7 +74,7 @@ The two field guides have the step-by-step workflow for each. In game, open your
 
 Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last. The Recipe names the tools and the steps, never a flag value.
 
-> Tip: Every command in this section runs in the attack box's terminal, which the Training Lab Terminal opens. Nothing here needs you to leave the server room except the drop-site, where the flags go.
+> Tip: Every command in this section runs in the attack box's terminal, which the Training Lab Terminal opens. The drop-site, where the flags go, is in the same room. The one trip elsewhere is to Sterling's office, for the shift number in Stage 3.
 
 ### Getting Onto the Attack Box {#hints-vm-attack-box}
 

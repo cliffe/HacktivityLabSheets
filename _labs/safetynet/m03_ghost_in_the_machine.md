@@ -79,7 +79,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once the da
 
 1. Sign in with Ffion, clone her staff badge, and open the conference room.
 2. Interview Sterling and clone her executive card at the whiteboard, then step into the main hallway to end the day.
-3. At night, open the server room with Sterling's card and take the four training-network flags (companion sheet). Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
+3. At night, open the server room with Sterling's card and take the four training-network flags (companion sheet). The price-list flag wants a shift number from Sterling's computer, so do the office work in step 4 before that one, or use ROT13 Brute Force. Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
 4. Enter the executive wing, get past Terry, pick Sterling's office, and work the computer, roster, drive and safe.
 5. See Danny, then settle with Sterling, or ring HaX if she is gone or knocked out. Hear the debrief.
 

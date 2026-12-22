@@ -534,7 +534,7 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 <details markdown="1">
 <summary>Nudge</summary>
 
-This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen it. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
+This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen it, until the second server flag is in. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
 
 </details>
 
