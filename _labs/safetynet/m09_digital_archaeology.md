@@ -548,7 +548,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 <details markdown="1">
 <summary>Nudge</summary>
 
-The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
+The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. The night guard stops challenging you once the count has started, so you can run.
 
 You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet, and not already after you, he warns you once to leave his uplink alone. The warning does not stop you or cost you time. Pull the lead anyway and the wipe stops, then he attacks you: fight him or walk out.
 
@@ -581,7 +581,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 2. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
 3. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
 4. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.
-5. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there. If you are knocked out you wake in the loading dock and the count keeps running.
+5. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there.
 6. \==action: Go back to HaX's phone== once the wipe is settled. **[Bring me in.]** is hidden while the count runs.
 
 </details>
