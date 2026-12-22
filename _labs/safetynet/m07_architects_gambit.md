@@ -110,7 +110,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Warning: Some people here can be knocked out, and the game records it. Nothing in this sheet tells you whether to fight. The error table lists what each route costs you.
 
-> Tip: If a fight does start, face the person and press **F** to punch (keep pressing for a harder punch). **Hold Q** to block. You cannot walk while you are blocking, so let go of Q before you click away. Agent HaX sends these keys when the briefing closes, and again if someone comes at you before that tip has gone out.
+> Tip: If a fight does start, face the person and press **F** (or the Punch button on a touch screen) to punch (keep pressing for a harder punch). **Hold Q** (or the Block button) to block. You cannot walk while you are blocking, so let go of Q before you click away. Agent HaX sends these keys when the briefing closes, and again if someone comes at you before that tip has gone out.
 
 > Note: If you are knocked out, you wake up back in the security checkpoint where you started, or in the server hall once you have been in there. The mission carries on, so walk back and try again, differently.
 
