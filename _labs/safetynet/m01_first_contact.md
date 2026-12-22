@@ -80,6 +80,7 @@ You move with the arrow keys or by clicking. Click objects, people and doors to 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Derek's office is locked, how do I get in?]**, **[Lockpicking guidance]** and **[How do I decode these notes?]**. Each appears once you are in the right situation. More appear once you reach the server room; the companion sheet covers those.
+- **[What now?]**, which is always there. Agent HaX answers with the next step for where you are in the mission, so try it first when you are not sure where to go.
 - Field guides, the in-universe lab sheets. Each is offered by a phone message when you reach the relevant challenge, then handed over when you ask for it. The exact options are listed in the stages below.
 
 > Tip: The locks in the office want an exact value. A PIN is four digits. A password is case-sensitive, with no extra spaces or words. If you are sure you decoded something correctly and the lock still refuses it, check what you actually typed.
@@ -417,7 +418,7 @@ The mission only closes once every server flag is in: the archive key, the two f
 <details markdown="1">
 <summary>Nudge: the confrontation</summary>
 
-Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works only as far as the evidence you lay out: Derek reacts to what you actually hold, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
+Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. If you have already been into the server room, Agent HaX texts you after that first brush-off to say which file he is waiting for. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works only as far as the evidence you lay out: Derek reacts to what you actually hold, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
 
 </details>
 
@@ -435,7 +436,7 @@ After the confrontation the launch device ends up with you. On most paths Derek 
 
 Two decisions run through the mission and show up in the ending:
 
-- **Kevin.** Derek's contingency plan frames Kevin for the breach. Once you have read it, talk to Kevin again: in his conversation you can warn him, leave the evidence for investigators to clear him, or report what the planted files say. Doing nothing is also a choice, and it is settled at the debrief. The forensic details on the planted files (a flagged header mismatch, two sessions at once, a marketing manager filing IT reports) show the frame is Derek's work. Agent HaX will tell you the logs were filed by Derek if you go to accuse Kevin.
+- **Kevin.** Derek's contingency plan frames Kevin for the breach. Once you have read it, talk to Kevin again: in his conversation you can warn him, leave the evidence for investigators to clear him, or report what the planted files say. Doing nothing is also a choice, and it is settled at the debrief. The forensic details on the planted files (a flagged header mismatch, two sessions at once, a marketing manager filing IT reports) show the frame is Derek's work. Agent HaX will tell you the logs were filed by Derek if you go to accuse Kevin. If you want her view before you decide, choose **Derek's framing Kevin. What do I do?** in her thread; it is there once you have read the contingency plan, until you settle Kevin's case or confront Derek.
 - **Civilians.** Sarah, Kevin, Maya and the two staff in the main office, Fatima Begum and Graham Whitfield, are not ENTROPY. You can knock Sarah and Kevin out to take their items (and Maya too, though she carries nothing), but the end credits record it, and Maya is the informant whose intelligence you lose if she goes down. Fatima and Graham carry nothing you need, so knocking them out gains you nothing. Agent HaX tells you to stand down, the staff stop using the water cooler, and the end credits list them as bystanders you knocked out.
 
 None of these are scored as right or wrong by the game; they change who is safe at the end.
@@ -451,7 +452,7 @@ After you decide, ==action: finish the launch device==. If you abort, Agent HaX 
 | "Incorrect" on a PIN or password lock | The value is not exact, or you have the wrong clue for this lock |
 | A lock stalls after several tries | You are guessing; work the value out from its clue and wait a moment |
 | Maya only offers "Not here. I'll come to your office." | She is away from her office, on a short walk; talk to her again once she is back at her desk |
-| Derek brushes you off in the break room | You have not read the ENTROPY Network Architecture document yet; finish the server work first |
+| Derek brushes you off in the break room | You have not read the ENTROPY Network Architecture document yet; finish the server work first. Once you have been in the server room, Agent HaX texts you what is missing |
 | Agent HaX has no debrief option | You have not reported Operation Shatter yet, or have not finished the launch device |
 | The mission will not close after the debrief call | A server flag is still missing. The ending needs all four: the archive key, the two flags for the SAFETYNET Drop-Site Terminal, and the launch code. Check your objectives |
 | CyberChef output is gibberish | You used the wrong recipe: Base64 text through ROT13, or the reverse |
@@ -485,7 +486,14 @@ Besides Derek's safe, the storage closet holds a backup copy of the maintenance 
 <details markdown="1">
 <summary>Kevin's office</summary>
 
-Kevin's own workstation is in his office off the west hallway, with a sticky note beside the password. His out-of-office note and IT incident log are there too. The files on his machine are part of the frame-up that the moral-threads spoiler describes.
+Kevin's own workstation is in his office off the west hallway, with a sticky note beside the password. His out-of-office note is there too. The files on his machine are part of the frame-up that the moral-threads spoiler describes.
+
+</details>
+
+<details markdown="1">
+<summary>Kevin's paper log in the IT room</summary>
+
+Kevin keeps a paper **IT Incident Log** in the IT room, near the IT Monitoring Station. ==action: Take it==: it is his own record of the server room problems he has flagged, and it counts towards the full set of evidence at the debrief. Read it from your inventory whenever you like. A paper copy you carry stays the same whatever happens to the logs on the office screens, so treat it as the record of what Kevin saw.
 
 </details>
 
