@@ -120,6 +120,8 @@ The attack box's own address tells you the subnet. Print it and note the number 
 
 **Learn it:** ==action: Work out the subnet by hand== from an address and its prefix length.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -147,6 +149,8 @@ The note says the admin login is on a card in the IT on-call lockbox in the serv
 **Learn it:** ==action: Before you scan, write down the paths you expect a CMS to use for its login==, then check the scan's results against your list.
 
 **To learn more in game:** ask Agent HaX on the phone for the Bludit CMS guide. It is offered once you reach the server room. While the recon flag is still out, **[Where do I stand?]** tells you to map the subnet; ask it again and HaX adds a pointer towards what the portal does not link.
+
+**To learn more:** for the scans, read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
 
 </details>
 
@@ -176,6 +180,8 @@ Check the admin login by hand in a browser on the attack box before you use it i
 
 **Learn it:** ==action: Check the credentials by hand first==. A tool that fails on bad credentials tells you less than the page does.
 
+**To learn more:** read the published [Bludit CMS Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/bludit-cms-exploitation/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -204,6 +210,8 @@ The username on the lockbox card is also a Linux account on the server. The pass
 
 **Learn it:** ==action: Read the permission string from `ls -l` before you try to open a file in a home directory==. The owner's letters tell you who can get in.
 
+**To learn more:** read the published [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -228,6 +236,8 @@ The username on the lockbox card is also a Linux account on the server. The pass
 `su` asks for the target account's own password, not yours. It only prompts properly from a real terminal, which is why Stage 2 asks you to upgrade the shell first. Ask for a login shell so that you land in the manager's home directory, type the password from the lockbox card when it asks, and then confirm who you are before you read anything.
 
 **Learn it:** ==action: Run `id` straight after the switch==, and say which account you are now and what it could not do a minute ago.
+
+**To learn more:** read the published [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/) field guide.
 
 </details>
 
@@ -256,6 +266,8 @@ The username on the lockbox card is also a Linux account on the server. The pass
 `sudo -l` lists the rules for the account you are in. Read every line. One rule lets the account run one program as root without a password. Think about what that program can do from inside itself, and look up the program's escape on GTFOBins. The file the flag sits in reads as one unbroken block of letters and digits: it is Base64, and you decode it once you are root.
 
 **Learn it:** ==action: Read a sudo rule before you run anything under it==. Write down which user it runs as, whether it needs a password, and which file it names.
+
+**To learn more:** read the published [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide.
 
 </details>
 
