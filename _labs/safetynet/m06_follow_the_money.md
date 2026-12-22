@@ -126,7 +126,7 @@ The first line prints `490000` and the second prints `14:00`. That is the whole 
 6. Get the Executive Access Badge from Dr Volkova, enter the wing, get past Kemal Aydin, and confront Satoshi Nakamoto II.
 7. Decide the fund. Dr Volkova's fate is yours if you want it. Finish anything you still want to read, then ask Agent HaX to bring you in.
 
-Optional along the way: the Blockchain Analysis Lab and Priya's write-up, Dr Volkova's office, the executive safe, the signing case, Dani Okonkwo, and the floor staff.
+Optional along the way: the Blockchain Analysis lab and Priya's write-up, Dr Volkova's office, the executive safe, the signing case, Dani Okonkwo, and the floor staff.
 
 ## Concepts {#concepts}
 
@@ -184,7 +184,7 @@ So to match a deposit to a credit, take the deposit less the fee and look for th
 
 Here is the worked example from the warm-up, with a decoy added. Pool X takes 2% and holds for 4 hours. A deposit of $500,000 at 10:00 should come out as $490,000 at 14:00 or later. A credit of $490,000 at 11:30 is a decoy: right amount, too early. A credit of $500,000 at 15:10 is a decoy too: no fee was taken, so it cannot be this pool's output.
 
-The same logic scales up. In the mission the settlement log, the pool configuration and the deposit list are three separate documents. If you skipped the Blockchain Analysis Lab, the Settlement Tracer still lists the deposits. The skill is lining them up, doing the arithmetic yourself and ignoring labels. Someone has written in the margin of one list: *trust the money, not the label*.
+The same logic scales up. In the mission the settlement log, the pool configuration and the deposit list are three separate documents. If you skipped the Blockchain Analysis lab, the Settlement Tracer still lists the deposits. The skill is lining them up, doing the arithmetic yourself and ignoring labels. Someone has written in the margin of one list: *trust the money, not the label*.
 
 > Question: A second deposit of $200,000 goes into Pool X at 09:00. What credit would you look for, and from what time? Check it in a shell.
 
@@ -320,7 +320,7 @@ The lock compares exactly what you type. No space between the parts, and no capi
 
 ### The Blockchain Analysis Lab {#hints-lab}
 
-**Where:** the Blockchain Analysis Lab, east off the trading floor. The door opens with no lock. **Clue:** the **ENTROPY Transaction Network Analysis**. **Goal:** take Priya Raghavan's write-up. This stage is optional: the Settlement Tracer in the data centre can match the same deposits. Agent HaX's slot hint still asks for the write-up if you have not taken it.
+**Where:** the lab east off the trading floor, signed **Blockchain Analysis**. The door opens with no lock. **Clue:** the **ENTROPY Transaction Network Analysis**. **Goal:** take Priya Raghavan's write-up. This stage is optional: the Settlement Tracer in the data centre can match the same deposits. Agent HaX's slot hint still asks for the write-up if you have not taken it.
 
 ![Priya Raghavan's transaction analysis, with the three deposits]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/07-blockchain-lab-writeup.png)
 
@@ -338,7 +338,7 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Walk east from the trading floor into the Blockchain Analysis Lab==.
+1. \==action: Walk east from the trading floor into the Blockchain Analysis lab==.
 2. \==action: Take the ENTROPY Transaction Network Analysis== and read it.
 3. \==action: Write down each deposit's amount and time==.
 4. \==action: Talk to Priya Raghavan== and ask **[How would you follow money through a mixer?]**.
@@ -492,7 +492,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 <details markdown="1">
 <summary>Nudge: Satoshi Nakamoto II</summary>
 
-His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** he gives his own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
+His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. If you have not found the fund by then, the question waits: once you have, his menu offers **[About the fund. I'm ready to decide.]**. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** he gives his own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
 
 </details>
 
@@ -537,7 +537,7 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the fund and the mixer trace, or use her research notes or the Ledger Hold Log |
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
 | The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
-| The signing case reader stays red and says it is enrolled to one thumb | You have no lift of his print yet. Open the optional side content on the signing case |
+| The signing case reader stays red and says it is enrolled to one thumb | You have not lifted his print yet. Open the optional side content on the signing case |
 | **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished |
 
 ## Optional Side Content {#optional}
