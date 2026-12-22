@@ -222,7 +222,16 @@ distcc runs compile jobs for any machine that can reach it, and this version doe
 > Hint: Each flag goes into the drop-site terminal on its own. The ending needs all four.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Drop-Site Terminal in the server room, in any order. Each one ticks its own objective. If the confrontation will not open, count the objectives: one of the four is not in yet. A flag is refused if it was copied with a space or a missing character.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Walk back to the drop-site terminal in the server room==.
 2. \==action: Submit each flag you have, one at a time==, copying each from where you found it.
