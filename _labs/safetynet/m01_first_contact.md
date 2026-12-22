@@ -392,7 +392,7 @@ Use Kevin's server room keycard on the reader. Inside is the IT Audit Station, t
 <details markdown="1">
 <summary>Nudge</summary>
 
-Submit the decryption key at the ENTROPY Encrypted Archive to open it. Inside are three documents: the Architect's authorisation, the ENTROPY Network Architecture and the Operation Shatter Target Database. Reading the network architecture is the reveal that ENTROPY is far bigger than Derek. Then open your phone and choose **I discovered what ENTROPY is planning - Operation Shatter** in Agent HaX's thread to report it. You must report before she will take your debrief call.
+Submit the decryption key at the ENTROPY Encrypted Archive to open it. Inside are three documents: the Architect's authorisation, the ENTROPY Network Architecture and the Operation Shatter Target Database. Reading the network architecture is the reveal that ENTROPY is far bigger than Derek. Then open your phone and choose **Shatter is fake emergency alerts to millions. They expect people to die.** in Agent HaX's thread to report it. You must report before she will take your debrief call.
 
 The mission only closes once every server flag is in: the archive key, the two flags you submit at the SAFETYNET Drop-Site Terminal, and the launch code at the end. The companion sheet covers finding them.
 
