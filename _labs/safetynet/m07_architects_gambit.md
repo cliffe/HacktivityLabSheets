@@ -272,7 +272,7 @@ Whichever operation you pick, the game records it and the debrief reads it back.
 
 Hollis challenges you on sight. A bluff about being on a contractor list fails. Pressing him on the money rattles him but does not move him. The thing that does move him is paperwork that names him: the **Shift Handover Sheet** on the operations floor holds a line about a badge print history that could only have come from his login. The **Audited Visitor Log** on the checkpoint desk asks the same question without answering it.
 
-If you back off ("Back off. I'm leaving.") he lets you go for now and is jumpier when you return. You can still read the sheet and come back. If the Architect has called you before you return, he has rung Hollis's desk too: Hollis tells you a voice on the phone said you are SAFETYNET, and the contractor-list bluff is gone for good. The paperwork still works on him. If he is cornered and you tell him you are stepping back, that counts as dealing with him for the objective, but he stays at his desk and nothing is resolved between you.
+If you back off ("Back off. I'm leaving.") he lets you go for now and is jumpier when you return. You can still read the sheet and come back. If you return without his badge or a copy, after the Architect has first called you, he has rung Hollis's desk too: Hollis tells you a voice on the phone said you are SAFETYNET, and the contractor-list bluff is gone for good. The paperwork still works on him. If he is cornered and you tell him you are stepping back, that counts as dealing with him for the objective, but he stays at his desk and nothing is resolved between you.
 
 **Learn it:** ==action: Read the visitor log first, then the handover sheet==. Note what each one lets you say to him that you could not say before.
 
@@ -546,14 +546,14 @@ If the feeder clock is nearly out, HaX texts that root comes first and the feede
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. About a minute after you leave, he says he is not waiting to be arrested: that is your warning. Shortly after that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
+Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. Once the abort is in, if you leave the control room he stays for only a short while; come back inside that window and the choice is still there. About a minute after you leave, he says he is not waiting to be arrested: that is your warning. Shortly after that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the console</summary>
 
-The abort goes in when you put the root flag through the relay. The **Cascade Control System** then unlocks and shows the confirmation. If you open it before root, HaX says it takes nothing typed into it. When the abort lands, Agent HaX messages you. If the feeders are still closed she says the breakers are holding; if they were lost she names the twelve dark substations. The **Cascade Countdown Display** in the same room shows the clock. After the abort the Architect's sign-off call rings and cannot be missed. It cannot be closed early, and it ends by itself.
+The abort goes in when you put the root flag through the relay. The **Cascade Control System** then unlocks and shows the confirmation. If you open it before root, HaX says it takes nothing typed into it. When the abort lands, Agent HaX messages you. If the feeders are still closed she says the breakers are holding; if they were lost she says the twelve substations went dark. The **Cascade Countdown Display** in the same room shows the clock. After the abort the Architect's sign-off call rings and cannot be missed. It cannot be closed early, and it ends by itself.
 
 </details>
 
@@ -618,7 +618,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
-| The lights dip in every room at once | Park's cut has gone through and the site backup is offline; the game carries on |
+| The lights dip in every room at once | Either Park's cut has gone through (the site backup is offline) or the clock ran out and Seattle has gone dark; HaX or the Grid Situation Board tells you which, and the game carries on |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
 | The Feeder Reclose Panel says nothing to reset | Nothing is open yet, or you already closed them |
 | **[Bring me in.]** is missing from HaX's menu | The abort is not in yet, or Mercer's feeders are still open; put the abort through, reclose the feeders if they are open, then ask again |
