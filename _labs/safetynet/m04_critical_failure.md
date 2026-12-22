@@ -582,6 +582,7 @@ Each step was a failure of one control. An old card that answers anyone, a lock 
 ## Further Reading {#further-reading}
 
 - The SAFETYNET field guides handed out in this mission, published online: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/), [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/) and [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/).
+- Background on dusting, lifting and fingerprint readers: [SAFETYNET Field Guide: Fingerprints](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/fingerprint-lifting/).
 - The companion [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m04-critical-failure-vm-technical-steps/) sheet, for the server work in the engineering workshop.
 - The CyberChef documentation and wiki, and its Magic operation for recognising unknown encodings.
 - The Cyber Security Body of Knowledge (CyBOK) chapters on Cyber-Physical Systems Security, on Authentication, Authorisation and Accountability, and on Applied Cryptography.
