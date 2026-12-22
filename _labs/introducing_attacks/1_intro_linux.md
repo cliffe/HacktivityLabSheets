@@ -40,7 +40,7 @@ However, we aim to provide a well planned and fluent experience. If you notice a
 
 This includes some important information about how to use the lab environment and how to troubleshoot during lab exercises. Read through this now before continuing.
 
-> Note: **Doing this lab in Break Escape?** Talk to the instructor first. After that, your notepad has a card with the commands for this lab. Start the VMs at the terminals in the first room, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
+> Note: **Doing this lab in Break Escape?** Talk to the instructor first. Ask for the command reference card: it lists the commands for this lab and goes in your notepad. Start the VMs at the terminals in the first room, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
 
 > Action: For all of the labs in this module, start by logging into Hacktivity.
 > Sign up for the module, claim a set of VMs for lab 1, and start your VMs.

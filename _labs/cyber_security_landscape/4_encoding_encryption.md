@@ -30,7 +30,7 @@ cybok:
 
 The purpose of this lab is to familiarise students with common encoding schemes, hash algorithms, basic OpenSSL and Gnu Privacy Guard (GPG).
 
-> Note: **Doing this lab in Break Escape?** Talk to the instructor first. After that, your notepad has a card with the commands for this lab. Start the VM at the terminal in the VM Lab Room, through the north door, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
+> Note: **Doing this lab in Break Escape?** Talk to the instructor first. Ask for the command reference card: it lists the commands for this lab and goes in your notepad. Start the VM at the terminal in the VM Lab Room, through the north door, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
 
 ## Introduction to Encoding and Encryption
 
