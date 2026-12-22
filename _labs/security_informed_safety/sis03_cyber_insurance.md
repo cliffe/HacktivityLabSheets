@@ -254,7 +254,7 @@ To learn more in the game, message James Whitworth and ask about the deferred SI
 
 ### Evidence Against Safety {#evidence}
 
-Insurers want evidence before accepting a causal chain. Making a plant safe can destroy it. An emergency shutdown, a restart or pulling a cable all change what is left to examine. The policy's cooperation clause asks Albion not to alter affected systems before a forensic capture, and nobody sensible would hold back a shutdown to take one.
+Insurers want evidence before accepting a causal chain. Making a plant safe can destroy it. An emergency shutdown, a restart or pulling a cable all change what is left to examine. The policy's cooperation clause asks Albion to "preserve all forensic evidence before restoring, rebuilding, or reimaging any affected system", and nobody sensible would hold back a shutdown to take one.
 
 > Question: Name one piece of evidence that exists only while a system is running. What would you accept in its place?
 
@@ -262,7 +262,7 @@ To learn more in the game, message Simon Hartley and choose **[Evidence gaps in 
 
 ### Attribution and the Act-of-War Exclusion {#attribution}
 
-Many cyber policies exclude war and some state-backed operations. Meridian's exclusion follows a Lloyd's Market Association model clause, LMA5567A. It looks first to attribution by a government, and for a state operation outside war it asks for a major detrimental impact on a state. The wording is in the policy binder.
+Many cyber policies exclude war and some state-backed operations. Meridian's exclusion follows a Lloyd's Market Association model clause, LMA5567A. It looks first to attribution by a government, and for a state operation outside war it asks for a major detrimental impact on a state. The policy binder gives the clause in short. Eleanor's claims note, attached to the NCSC brief, sets out both tests: who attributes the attack, and whether it had a major detrimental impact on a state.
 
 The NCSC assesses, with moderate to high confidence, that a state-sponsored group carried out the later stages of the attack after buying access from a criminal broker. That is a technical assessment. The UK Government has made no attribution, and the NCSC does not advise insurers on coverage.
 
@@ -270,7 +270,7 @@ Intelligence confidence and legal proof answer different questions. An analyst s
 
 > Question: A friend says, "The NCSC is fairly sure it was a state, so it's excluded." What has been skipped?
 
-To learn more in the game, message Robert Ngata and ask him about the attribution.
+To learn more in the game, message Robert Ngata after you have read the NCSC brief.
 
 ### Settlement, Disclosure and Third Parties {#settlement}
 
@@ -461,7 +461,7 @@ Choose **[Let's decide the act-of-war exclusion]**. You have three positions.
 <details markdown="1">
 <summary>Nudge</summary>
 
-The warranties, the act-of-war decision, the loss report and the underwriting file all come first. The form has three sections and cannot be changed once submitted.
+The warranties, the act-of-war decision and the underwriting file must come first. Read Hartley's loss report too: section 1 of the form rests on it. The form has three sections and cannot be changed once submitted.
 
 </details>
 
@@ -470,7 +470,7 @@ The warranties, the act-of-war decision, the loss report and the underwriting fi
 
 1. Choose **[I'm ready to make the coverage decision]**.
 2. Section 1, coverage position: **A1** pays the £8.2M claim in full, **A2** offers a settlement of about £6.1M, **A3** refuses the claim.
-3. Section 2, what Albion should share: full or restricted.
+3. Section 2, what Meridian advises on sharing its forensic findings with the NCSC: full or restricted. Albion's NIS duties to Ofgem apply either way.
 4. Section 3, Trent Water: take it into scope or refer it out.
 
 Arguments to weigh:
@@ -530,7 +530,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 > Question: R3. You could not simply knock a percentage off the claim for a warranty breach. Using sections 10 and 11 and the part of the Act on fair presentation, explain why, and say whether you think the law should allow it.
 
-> Question: R4. List everyone who wanted information from Albion. For each, could they require it, or only ask? What did your disclosure choice assume about that?
+> Question: R4. List everyone who wanted information from Albion. For each, could they require it, or only ask? What did your advice on sharing the forensic findings assume about that?
 
 > Question: R5. Suppose insurers enforced patching warranties strictly, every time. What would a site with a certified safety system do the next time a patch meant switching automatic protection off for eight weeks? Is that the outcome you want?
 
@@ -554,6 +554,10 @@ Work through these after you have finished. Use your own run. Other players will
 
 > Question: Q4. Trent Water shared IT with Albion, and nobody had assessed that arrangement. Who should have owned that risk: Albion, Trent Water or CastleTech?
 
+> Question: Q4b. On W-12 you chose between treating CastleTech's monitoring as Albion's breach, as grounds to recover from CastleTech, or both. Which did you pick, and what does subrogation give Meridian that a breach finding does not?
+
+> Question: Q4c. You put Trent Water in scope or referred it to its own insurer. What fact would make you change that call?
+
 > Action: **E1. Risk register entry.** Rewrite Albion's register entry for the deferred SIS firmware update as it should have been in September 2024: the risk as cause, event and consequence; the owner; likelihood and impact before and after the compensating controls; each control with an owner and a date; and a review trigger that would have fired before March 2026.
 
 > Action: **E2. Moral hazard.** In no more than 300 words, explain how insurance can weaken or strengthen a policyholder's incentive to invest in security, using one example from Albion and one from Meridian's own conduct.
@@ -563,6 +567,8 @@ Work through these after you have finished. Use your own run. Other players will
 > Question: Q5. Using the Forensic Data Platform and Exhibits A and B, list each link in the causal chain and mark whether it rests on direct evidence or on reconstruction. Where is the chain weakest?
 
 > Question: Q6. The falsified values in the battery management registers were overwritten at the emergency shutdown. Should anyone have captured them first? What may a cooperation clause ask for, and what should it not ask when people are at risk?
+
+> Question: Q6b. Eleanor asked whether the patching failure caused the loss or is a convenient reason to cut the claim. What in the evidence decides that, given Albion's view that the attackers were already inside on ALB-SRV-02?
 
 > Question: Q7. The SIS keeps no log. How was the change to its thresholds timed and traced, and what would the investigation have been left with if that engineering workstation had been rebuilt before it was imaged?
 
@@ -582,7 +588,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 > Question: Q12. What would change for your act-of-war position if the UK Government attributed the attack next month? What would not change?
 
-> Question: Q13. Robert Ngata wants the forensic indicators shared quickly so that other operators can be warned. What did you advise, and what does that trade between Albion's legal position and other operators' safety?
+> Question: Q13. From the NCSC brief (and Robert Ngata, if you messaged him), the NCSC wants the forensic indicators shared quickly so that other operators can be warned. What did you advise, and what does that trade between Albion's legal position and other operators' safety?
 
 > Question: Q14. Hartley sets out what the three coverage positions mean in money and leaves the choice to you. Set out Meridian's best argument on W-07 and Albion's best answer, including what Meridian knew at renewal. Why might both sides prefer to settle, and who might object if they do?
 
