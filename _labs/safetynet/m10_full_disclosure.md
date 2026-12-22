@@ -65,7 +65,7 @@ You do not need any prior knowledge before you start. The one new decode (Base64
 1. \==action: Start the Break Escape mission **Full Disclosure**==.
 2. \==action: Watch the briefing at the forward post, then close it==. Take the aside that follows; it opens the search for the sleeper.
 3. \==action: Talk to Director Netherton== about Nightshade in the van, and make the tether choice.
-4. \==action: Open your phone whenever you are unsure==. Agent HaX reads your progress and answers from where you are. Her hub shows at most five choices, and it changes as the night goes on. "Where are we?" tells you the next place to go, and "Field guide." gives the short guide for the server you are on, once that stage's console has been used.
+4. \==action: Open your phone whenever you are unsure==. Agent HaX reads your progress and answers from where you are. Her hub shows at most five choices, and it changes as the night goes on. "Where are we?" tells you the next place to go, and "Field guide." gives the short guide for the server you are on, once that stage's console has been used, or the fingerprint guide once you have dusted the keypad.
 
 The mission takes about 100 to 110 minutes. Your progress is kept between sessions.
 
@@ -358,7 +358,7 @@ The sleeper is Kowalczyk. While the hunt is live she turns up in the security of
 <details markdown="1">
 <summary>Nudge</summary>
 
-Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear. If he has already barked "Not my door" at you over the pad, he still challenges you if he sees you at it afterwards.
+Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. Once you have dusted it, HaX also offers a guide to dusting, lifting and comparing fingerprints: choose **[Field guide.]** and it arrives on your workstation. It says nothing about this keypad's code. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear. If he has already barked "Not my door" at you over the pad, he still challenges you if he sees you at it afterwards.
 
 The **Keypad Job Sheet** at the gallery's monitor post says the lock was reset to the night-shift card the guard carries. It does not give the code. Fonoti carries the **Gallery Shift Code Card**, and Pieter Vos, the buyer waiting in the gallery, has a **Visitor's Code Card**. On some Mission 2 routes Ghost can also give you the outer lock's code on the first call. Decide what to do about the head-start share before you open the lock: a live share goes out the moment that lock opens.
 
