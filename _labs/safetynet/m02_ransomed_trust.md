@@ -607,7 +607,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 
 The drop-site terminal takes only the first three flags. If you try the fourth there, it tells you the code is from Ghost's log and belongs to the lockbox in the rack. Enter it at the lockbox itself. Nothing in the hospital changes how it opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
 
-Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. The text about the key drive is different before and after you have chosen a recovery route: before, HaX points you at pairing it with the offline keys, after, there is no point and it only tells you what the log named. Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
+Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. If you have not yet chosen a recovery route, taking the key drive gets a text about pairing it with the offline keys. HaX also texts you a badge number from Ghost's log: at once if the Ward 3 strike is not coming, and otherwise a little while after the ward emergency is over (not if you have already named the insider). Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
 
 **Learn it:** ==action: Read the Affiliate Handling Note slowly== and say what it tells you about how the attackers expected to deal with an outside responder, and which earlier moment in the night it explains.
 
@@ -710,7 +710,7 @@ Once your booking has been pulled, go back to Bernie and ask whether anyone has 
 
 Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same.
 
-The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number when it opens, so you cannot finish this stage until the server work gets that far.
+The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe), so you cannot finish this stage until the server work gets that far.
 
 **Learn it:** ==action: Make a list of every name and number== you have found, and cross off anyone a document rules out. Then ask which document would be hardest for the person to have faked.
 
@@ -722,8 +722,8 @@ The badge number you compare against comes from Ghost's operational log. The fou
 1. \==action: Read the Night Handover Board==, then take Val's Pocket Notebook from Val.
 2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and an Estates note on it says one name is still missing from it.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
-4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you when the ENTROPY Lockbox opens. Then check the rota: the person on the post is not on it.
-5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number, and the post log, the night rota, or the drill form from Val's wall safe. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
+4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one). Then check the rota: the person on the post is not on it.
+5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number and the Night Security Post Log; the rota or the drill form from Val's wall safe is not enough. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
 
 </details>
 
