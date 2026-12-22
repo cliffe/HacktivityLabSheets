@@ -108,7 +108,7 @@ Most of the hospital's people stay where the story needs them. Two night workers
 | Who | Where | What they do |
 | --- | --- | --- |
 | Bernie Nwosu, Dr. Kim | Reception, the CTO Office | Stay at their posts |
-| Sister Doyle, Nurse Raval | Patient Ward | Stay at their beds, until Ghost's strike on Ward 3 (see the Ward 3 stage) |
+| Sister Doyle, Nurse Raval | Patient Ward | Doyle stays by Bed 2; Raval walks a round of the beds. Both matter in Ghost's strike on Ward 3 (see the Ward 3 stage) |
 | Val Okonkwo, the security officer | Main Corridor and the Security Office | Patrols near her checkpoint (see the Val stage) |
 | Gary Whitlock | IT Department | Never leaves his chair. Sips from a cold mug at his desk |
 | Ernesto Bautista, night porter | Night Handover room (east table) | Waits there for radio calls. Breaks at the boiler, the water cooler and the microwave |
@@ -373,7 +373,7 @@ Their talk is the sort a night shift has, about lab runs on foot and a bed list 
 
 If you talk to either of them, they take you for whoever you say you are.
 
-Late in the night, on every route except offline-keys-only, you may see Hodan somewhere else. See the spoiler below. They know nothing about the booking, the override or the badges, and they give you nothing.
+Late in the night, on every route except offline-keys-only, you may see Hodan somewhere else. See the spoiler below. They know nothing about the override or the badges and they give you no item, code or task. Once your booking has been pulled, Hodan has something she noticed earlier in the night, if you think to ask her.
 
 **Learn it:** ==action: Write down every object in the room you could walk out with== and who, if anyone, would have noticed. Hodan comments once when you take the laptop ("Clerk'll want that back. Just saying."), and that is all.
 
@@ -534,7 +534,7 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 <details markdown="1">
 <summary>Nudge</summary>
 
-This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen it, until the second server flag is in. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
+This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen it, until you use it, name the insider, open the safe or enter the fourth flag at the lockbox. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
 
 </details>
 
