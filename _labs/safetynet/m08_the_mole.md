@@ -381,6 +381,32 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 
 > Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, the next time you walk into a room the USB stick has been wiped and the holdall emptied. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
 
+<details markdown="1">
+<summary>Spoiler: what happens once you hold the door and the clock</summary>
+
+The leak reads door logs too. Once you have read the Badge Audit Printout and you hold a clock (the Leak Timeline, the Server Access Log excerpt or the root log from the server), Nightshade leaves the Crypto Lab the next time you walk into any room other than the lobby, the Break Room or the Interrogation Suite. If that room is the Crypto Lab, you see him walk out past you.
+
+He goes to the main lobby and waits by ATHENA's desk. As you come through, ATHENA tells you that your door log for tonight is being read, from her desk. He does not answer if you talk to him. A few seconds later he walks back through the Crypto Lab towards the Break Room and his locker.
+
+If you follow him into the Break Room before he has finished, you find him at locker 0x47 with the holdall down. You get one choice, and each option says what it costs:
+
+- **[Put it back, 0x47. (He'll know he's caught.)]**
+- **[Say nothing. Let him finish. (The bag goes with him.)]**
+
+Closing the conversation without choosing counts as letting him finish. HaX steps out of the Break Room while this happens and comes back afterwards. Either way he walks back to his bench, and the confrontation, the debrief and the credits each say what your choice cost. Neither option stops you finishing the mission, and neither is scored as right or wrong.
+
+If you go somewhere else instead, he clears the locker unseen a short time after you enter the next room: the USB stick is wiped and the holdall emptied, as with any other tip-off, and in the confrontation he tells you how he knew.
+
+Other cases:
+
+- If you have already opened his locker and looked inside, or he has already tidied it, he only reads your log at the desk and then walks back to his bench.
+- If you have already named him, ATHENA suspends his access at the desk and he walks back to his bench to wait.
+- While he is away from his bench he will not confirm his row on the audit. Vector can, or you can wait until he is back.
+- The tip-off warnings above hold until he moves. After that, what happens at the locker takes their place.
+- Knocking him down or fighting him in the lobby or the Break Room ends the walk. It is recorded like any other blow struck before the evidence is in.
+
+</details>
+
 ### Reading the Door Audit: Naming the Leak {#hints-naming}
 
 **Where:** the Director's office. **Goal:** give the Director a name on the evidence, then file it on the Leak Inquiry case board. This does not need the server.
@@ -576,6 +602,7 @@ Several decisions run through the mission and show up in the ending:
 
 - **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies (for Vector and Phantom). Both appear in the debrief and credits.
 - **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it, including a blow to Agent HaX in the break room if you strike her. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
+- **The locker.** If you followed the leak to locker 0x47 once you held the door and the clock (see the spoiler in the locker stage), you either made him put the bag back or let him empty it. Each has a cost, and he names it in the confrontation, the Director names it in the debrief and the credits record it. If he cleared the locker while you were elsewhere, that is recorded instead.
 - **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest: after the scene has started and he has confessed, the credits and the debrief say he confessed on tape and was then knocked down, and the police get the file and the recording. **[Not yet.]** leaves the choice open and starts no ending.
 - **The debrief.** The Director asks about the warning he sealed a year ago. You can say he is not the one at fault, or press him to own the gap. Neither is scored as right or wrong.
 
@@ -731,6 +758,8 @@ These questions are about the work you did in the server room. The steps are in 
 > Question: Did you accuse anyone aloud before you had the evidence? What did it cost, and would you do it differently on a second run?
 
 > Question: The Director sealed a warning about the leak a year ago and told himself it was prudence. What did you tell him in the debrief, and what did you know when you decided?
+
+> Question: Did the leak act on anything you did before the confrontation? What did you see, what did you choose, and what did it cost you in the debrief?
 
 > Question: You chose what happened to the leak. What did you weigh, and what did you not know that you would have wanted to?
 
