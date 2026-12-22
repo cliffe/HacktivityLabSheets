@@ -214,7 +214,35 @@ The username on the lockbox card is also a Linux account on the server. The pass
 
 </details>
 
-> Warning: Switching accounts with `su` from the exploit shell is not the route here, because it can fail even with a proper terminal. Log in from the attack box instead.
+> Tip: There is a second route to the same file that never leaves the shell you already have. The next stage covers it.
+
+### Stage 3, Second Route: Switch Account from the Foothold {#hints-vm-su}
+
+**Where:** the shell you got in Stage 2, on the portal's server. **Goal:** become the manager's account from that shell with `su`, and read the same staging manifest.
+
+> Hint: You are already on the server, as the web service's account. Linux lets one account switch to another if it knows that account's password. You hold that password from the lockbox card.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+`su` asks for the target account's own password, not yours. It only prompts properly from a real terminal, which is why Stage 2 asks you to upgrade the shell first. Ask for a login shell so that you land in the manager's home directory, type the password from the lockbox card when it asks, and then confirm who you are before you read anything.
+
+**Learn it:** ==action: Run `id` straight after the switch==, and say which account you are now and what it could not do a minute ago.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Check you still have a proper terminal== in the Stage 2 shell. If `su` complains that it must be run from a terminal, repeat the `python3 -c 'import pty; pty.spawn("/bin/bash")'` step.
+2. \==action: Run `su - <username>`==, using the account name from the lockbox card, and type the card's password at the prompt. Nothing is echoed as you type.
+3. \==action: Confirm the switch with `id` and `pwd`==, then list the home directory with `ls -la`.
+4. \==action: Read the manifest it holds and submit the flag at the SAFETYNET Drop-Site Terminal==.
+
+</details>
+
+> Warning: Type the password at the prompt. Do not put it on the command line, where it would be stored in the shell history. If the prompt does not appear, you do not have a proper terminal yet.
+
 
 ### Stage 4: The Root Flag {#hints-vm-root}
 
