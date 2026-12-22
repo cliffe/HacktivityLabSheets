@@ -879,7 +879,7 @@ The draft is a list of statements, some already ticked as Marcus's guesses. Each
 
 - Take out anything nobody has checked. Ofgem plan their response around what you tell them, so an unchecked cause or entry route can send them the wrong way. Click a ticked statement to untick it. When you press **Check my report**, the feedback explains what is wrong with a ticked statement. Changing a tick clears the feedback, so check again after each change.
 - Put in what you do know, using the statements offered. You need at least four facts.
-- Where something is still open, say so with a "not yet known" statement. Ofgem will ask what you do not know, so the draft has to say. Once you have found an answer, the old "not yet known" version for it is out of date: do not leave it ticked.
+- Where something is still open, say so with a statement from the draft's **Not yet known** list. Ofgem will ask what you do not know, so the draft has to say. Once you have found an answer, the old "not yet known" version for it is out of date: do not leave it ticked.
 - A conclusion the evidence does not support (a named attack type, or "Incident contained, no further risk") is worse than none.
 
 Press **Check my report**. When it says the draft is ready, **Done** appears.
@@ -903,8 +903,8 @@ The countdown on screen is the NIS clock. If it runs out, nothing locks: Helen t
 1. \==action: Read the **NIS Notification Form**==.
 2. \==action: Message Marcus and choose **[About the NIS notification.]**==. The draft opens on a landing screen: press **Start**.
 3. \==action: Remove what is not established, add what is, and add a "not yet known" statement for each open question==. Press **Check my report**, then **Done**.
-4. \==action: Message Marcus and choose **[The draft's ready to go.]**==. If the draft would not close, he reopens it on **[Open the draft again.]**.
-5. \==action: Choose **[Send it now with what we've got. We'll update it as we go.]** or **[Hold it until we know how far they got, so the report is accurate.]**==. If you hold it, he asks once more: **[Fine. Send what we know.]** or **[No. We wait.]**. While you are holding, **[Not yet. Still holding.]** keeps it held.
+4. \==action: Message Marcus again==. He asks whether to send it. If he shows his other options first, choose **[The draft's ready to go.]**. If the draft would not close, he reopens it on **[Open the draft again.]**.
+5. \==action: Choose **[Send it now, as an initial report.]** or **[Hold it until we know how far they got.]**==. If you hold it, he asks once more: **[Fine. Send what we know.]** or **[No. We wait.]**. While you are holding, **[Not yet. Still holding.]** keeps it held. **[Not yet. Something else first.]** puts the question off without deciding.
 6. If the draft still had a mistake in it, Marcus says so after sending. Ofgem have the notice either way, and the debrief covers it.
 
 </details>
@@ -985,7 +985,7 @@ The closing credits list what you decided at each point. ==action: Note them dow
 | Tom: "Rang Marcus. He hasn't heard about it, so I can't act yet. Get him to message me." | Marcus has not signed off yet. Message him, then go back to Tom |
 | Marcus: "The form's on the clipboard by the workshop door. Read it, then message me." | Read the **NIS Notification Form** first. On a repeat he says "Clipboard by the workshop door. Read it first, then message me." |
 | Marcus: "Back to my draft. I didn't keep your earlier changes." | You closed the draft with the X. It starts again from Marcus's version |
-| "Ofgem will ask what we don't know yet. The draft doesn't say." | The draft is missing a "not yet known" statement for something still open. Add one |
+| "Ofgem will ask what we don't know yet. Look down the Not yet known list again." | The draft is missing a "not yet known" statement for something still open. Add one |
 | "Nearly there. The draft still leaves something out." | You have fewer than four facts in the draft. Add what you have established |
 | "Nobody has seen a ransom note or an encrypted file. Ofgem would plan for the wrong attack." | You ticked the ransomware conclusion. Take it out |
 | "Nobody knows how far they got. Ofgem would stop watching for more." | You ticked "Incident contained, no further risk". Take it out |
