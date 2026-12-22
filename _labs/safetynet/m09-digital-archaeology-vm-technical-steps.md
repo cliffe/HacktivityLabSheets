@@ -310,7 +310,7 @@ Flags 1 and 2 come from the catalogue server and go in at the **SAFETYNET Drop T
 <summary>Recipe</summary>
 
 1. \==action: Walk to the SAFETYNET Drop Terminal in the reading room==, and submit the catalogue index flag and then the ledger flag, one at a time, each copied from where you found it.
-2. \==action: Go to the salvage cage and open the Tomb Beta Drop Link==, once you have used the Field Kit Link there.
+2. \==action: Go to the salvage cage and open the Tomb Beta Drop Link==.
 3. \==action: Submit the owner flag, then the control flag==, one at a time.
 4. \==action: Check the objectives panel== for all four before you go on.
 

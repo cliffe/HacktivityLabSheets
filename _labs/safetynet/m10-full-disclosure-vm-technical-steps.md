@@ -48,7 +48,7 @@ There are four flags, one at each station, and each station takes one flag. The 
 
 1. **The monitoring foothold** goes in at the **gate terminal**, up at the forward post.
 2. **The staging schedule** goes in at the **release console** in the server hall.
-3. **The release host** goes in at the **sealed section's hatch**, at the east end of the server hall.
+3. **The release host** goes in at the **sealed section's hatch**, in the server hall.
 4. **The core host** goes in at the **core host terminal**, the desk nearest the door you came in by, once you are in the core. The field console beside it is the wrong desk for the flag.
 
 The stations are gated by the bunker's room locks, so the order is fixed by the game, not by the network. Submit each flag at its own station: a flag put in at the wrong terminal is read as a hint, not an answer.
@@ -348,7 +348,7 @@ The access code on the **Core Access Code** envelope on the desk beside the fiel
 <details markdown="1">
 <summary>Nudge</summary>
 
-Work out which box each flag came from, then walk to the station that names it. The foothold on the monitoring host goes in at the **gate terminal** at the forward post. The staging schedule goes in at the **release console** in the server hall. The release host's flag goes in at the **sealed section's hatch**, at the east end of the server hall. The core host's flag goes in at the **core host terminal** in the core, not at the field console beside it. Each one you submit ticks its own objective, and opens the way on in the game.
+Work out which box each flag came from, then walk to the station that names it. The foothold on the monitoring host goes in at the **gate terminal** at the forward post. The staging schedule goes in at the **release console** in the server hall. The release host's flag goes in at the **sealed section's hatch**, in the server hall. The core host's flag goes in at the **core host terminal** in the core, not at the field console beside it. Each one you submit ticks its own objective, and opens the way on in the game.
 
 **Learn it:** ==action: Note, as you collect each flag, which box it came from and which station takes it==.
 
@@ -359,7 +359,7 @@ Work out which box each flag came from, then walk to the station that names it. 
 
 1. \==action: Submit flag 1 at the gate terminal== in the forward post, copied from the monitoring host's status note.
 2. \==action: Submit flag 2 at the release console== in the server hall, copied from the staging schedule.
-3. \==action: Submit flag 3 at the sealed section's hatch==, at the east end of the server hall, copied from the release host.
+3. \==action: Submit flag 3 at the sealed section's hatch==, in the server hall, copied from the release host.
 4. \==action: Submit flag 4 at the core host terminal== in the core, copied from the sealed archive on the core host.
 5. \==action: Check the objectives panel== for all four after each submission.
 
