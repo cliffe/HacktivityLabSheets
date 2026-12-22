@@ -285,9 +285,31 @@ From the www-data shell, run `sudo -l`. It lists one tool the account may run as
 
 ### Submitting the Four Flags {#hints-vm-submit}
 
-> Tip: Submit each flag as soon as you find it. The Evidence Relay Terminal takes flags from the repository server.
+**Where:** the Evidence Relay Terminal, in the server room. **Goal:** submit each of the four flags once.
 
-Copy each flag exactly as it appears in the output.
+> Hint: One terminal takes all four flags, one at a time. Copy each flag from where you found it, and check the objectives after each one.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+All four flags come from the same repository server, so they all go in at the Evidence Relay Terminal, in any order. Each one you submit ticks its own objective. If a flag is refused, compare it with the text you copied: a flag needs the whole line, with nothing added at either end.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Walk to the Evidence Relay Terminal in the server room== and open it.
+2. \==action: Submit the exposure flag, then the credentials flag, the account flag and the root flag==, one at a time, each copied from the file or output where you found it.
+3. \==action: Check the objectives panel== for all four submitted.
+
+</details>
+
+> Warning: Do not retype a flag from memory. Paste it from the output, with no spaces at either end.
+
+> Tip: Submit each flag as soon as you find it, not all at the end.
 
 ## Try It on the Command Line (Optional) {#command-line}
 
