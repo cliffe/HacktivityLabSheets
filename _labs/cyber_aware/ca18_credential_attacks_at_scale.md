@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer with the alerts comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a genuine alert still takes a colleague's time to look at.
+> Tip: Reporting when you are unsure is always fine. A genuine alert still takes a colleague's time to look at, and the feedback says so.
 
 ## The Route at a Glance {#route}
 
@@ -107,18 +107,18 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The website has a page about the people, a contact page, a page about projects, a home page and a page about visiting. A social media page shows posts by one member of staff. Anything an attacker could use is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The website has a page about the people, a contact page, a page about projects, a home page and a page about visiting. A social media page shows posts by one member of staff; you do not need to note anything there. On the website, anything an attacker could use is worth noting. A fact only counts once you have noted it, so as you read, click a line marked **Pin** to note it; it then shows **Noted**.
 
-Not every fact is useful, and not every post is worth noting. Ask what each one would help you build: a list of who to try, or a list of what to try.
+Not every fact is useful. Ask what each one would help you build: a list of who to try, or a list of what to try.
 
 **Learn it:** write down one thing from the people page and one thing from the home or projects pages that you could turn into a password guess. Then ask yourself how many of your colleagues' passwords such a list would cover.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: something is not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. The guessing stage needs both halves: a list of who to try and a list of words to try. If a tool later says it is missing something, tell your facilitator.
+Nothing warns you when you close the research pages. The guessing stage needs both halves: a list of who to try and a list of words to try. If a tool says something is missing, close it and press **Back to research**, note it, then open the guesser again.
 
 </details>
 
@@ -128,7 +128,7 @@ If you close the research browser while something useful is still on screen and 
 1. \==action: Open the people page and note the staff==.
 2. \==action: Open the contact page and note how the practice's email addresses are built==.
 3. \==action: Open the projects page, the home page and the visit page, and note the project, the motto and the place that staff talk about==.
-4. \==action: Open the social media page and read the posts, noting any that help==.
+4. \==action: Open the social media page and read the posts. You do not need to note anything here==.
 
 </details>
 
@@ -143,7 +143,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge: the staff list and the word list</summary>
 
-The staff list is made from the names you noted and the way the practice builds its email addresses. The word list is made from the words you noted, shaped the way people shape passwords: a word with a number, a capital, a season or a year on the end. Look at how each guess is built from a word, because that is what a real attacker would do.
+The staff list is made from the names you noted and the way the practice builds its email addresses. The word list is made from the words you noted, shaped the way people shape passwords: a website word with a year, number or symbol on the end, or a season and a year. Look at how each guess is built from a word, because that is what a real attacker would do.
 
 **Learn it:** think of the last password you changed. Was it a real word with a number on the end, or something that is not in any list?
 
@@ -152,7 +152,7 @@ The staff list is made from the names you noted and the way the practice builds 
 <details markdown="1">
 <summary>Nudge: the spray</summary>
 
-You choose which guesses to try, and the tool tries one guess across every account in turn. Compare that with trying many guesses on a single account. Ask yourself which of the two a lockout would catch, and which would pass for a few ordinary failed sign-ins.
+The tool tries each guess across every account in turn. Compare that with trying many guesses on a single account. Ask yourself which of the two a lockout would catch, and which would pass for a few ordinary failed sign-ins.
 
 The game tells you what opened, so read that rather than guessing why. It is a safe copy. No real account is touched.
 
@@ -168,19 +168,17 @@ Some of the people at the practice use the same password in more than one place.
 <details markdown="1">
 <summary>Nudge: the game says something is missing</summary>
 
-If you try to run the spray without a staff list, without a word list, or before choosing your guesses, the game says what is missing. Go back to that step in the tool and sort it. If a message does not make sense, tell your facilitator.
+If the staff list or word list is incomplete, the game says what is missing. Close the tool and press **Back to research** to find it. If a message does not make sense, tell your facilitator.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Build the staff list from the names and email pattern you noted==.
-2. \==action: Build the word list from the project, the motto and the place you noted==.
-3. \==action: Choose your guesses, then run the spray, one password across every account==.
-4. \==action: Read what opened==.
-5. \==action: Run the stolen list across the services it offers and read which rows opened==.
-6. \==action: Continue when the tool lets you==.
+1. \==action: Check the staff list and word list built from your notes==.
+2. \==action: Press **Try the next guess** until done, or **Run them all**==.
+3. \==action: Read what opened, in the spray and the stolen list==.
+4. \==action: Press **Finish and see the results**==.
 
 </details>
 
@@ -232,7 +230,7 @@ Ask what the alert wants. A real alert tells you something has happened. A fake 
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking another way, such as going to the service directly or ringing a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. A genuine alert that asks you to do nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking another way, such as going to the service directly or ringing a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. A genuine alert that asks you to do nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 
@@ -273,7 +271,7 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 1. \==action: If you take the step into the office, follow the prompt and talk to Lorna Easton, the colleague who is waiting==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: In the full episode, read the panels headed **Password spraying** and **Credential stuffing**==.
 5. \==action: Read the habit to keep==.
 
 </details>
@@ -282,8 +280,7 @@ In the spot-it version there is no step into the office. Ama Owusu may say somet
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser (full episode only) | There is still something useful on screen. Note it before you leave. |
-| A message from a guessing tool that something is missing (full episode only) | An earlier step in the tool is not finished. Complete it, or tell your facilitator if you cannot. |
+| A message from a guessing tool that something is missing (full episode only) | Something is not noted yet. Close the tool, press **Back to research**, note it, then open the guesser again. |
 | Rows in the stolen list that open and rows that do not (full episode only) | The ones that open share a password with another service. |
 | The feedback says a check would have done | A genuine alert still takes a colleague's time. Next time, verify first. |
 | An alert that shows a web address | Read the address, and ask what it wants you to type. |

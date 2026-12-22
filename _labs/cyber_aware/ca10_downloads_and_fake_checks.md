@@ -108,7 +108,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-There are two sets of pages to open. The company's has more than one page, and one of them lists people. The supplier's is a small site of its own. A fact only counts once you have noted it, so use the note option as you read.
+There are two sets of pages to open. The company's has more than one page, and one of them lists people. The supplier's is a small site of its own. A fact only counts once you have noted it (the **Pin** button), so pin facts as you read.
 
 **Learn it:** write down one thing from each set of pages that would make a fake page or email feel ordinary to the person getting it. A name, a routine and a service they already use each help in a different way.
 
@@ -122,9 +122,9 @@ Think about who you will email, and what the company and its supplier already do
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: nothing warns you on the way out</summary>
 
-If you leave the research pages while something useful is still on screen and not noted, a reminder may stop you. To write an email you need someone to send it to, so go back and note the colleague you will email.
+Nothing warns you when you close the research pages. If **Send** stays greyed out, go back and pin what is missing.
 
 </details>
 
@@ -134,11 +134,11 @@ If you leave the research pages while something useful is still on screen and no
 1. \==action: On the company's pages, open the one that lists people and note the colleague you will email==.
 2. \==action: Read the rest of the company's pages and note the facts about what the company and its supplier already use==.
 3. \==action: Open the supplier's small site and note anything that makes a page or an email from them feel normal==.
-4. \==action: Leave the research pages when you have noted a person and at least one fact from each set==.
+4. \==action: Leave the research pages when you have pinned a colleague and something their team was told recently, both from the company site==.
 
 </details>
 
-> Warning: Do not leave without noting the colleague you will email. Without a target and something real to tie the page and email to, the builders have nothing believable to offer you.
+> Warning: Do not leave without noting the colleague you will email. Without a target and something real to tie the email to, the email builder has nothing believable to offer you.
 
 ### Stage 3: Build the check page (full episode) {#hints-page}
 
@@ -169,11 +169,11 @@ A page does not have to shout. Some pressure lines and some wordings sound like 
 2. \==action: Choose the reason for the check that fits what your target is already waiting for==.
 3. \==action: Choose the calm pressure line==.
 4. \==action: Choose the smooth step wording that reads like a routine instruction==.
-5. \==action: Confirm the page==.
+5. \==action: Press **Score**, then **Put the page live**==.
 
 </details>
 
-> Warning: If a choice looks greyed out or the builder will not let you continue, go back to research and check that you noted a person and a fact from each set. If it still will not move, tell your facilitator.
+> Warning: If the email builder will not let you pick a recipient, or a card asks you to pin something first, go back to research and pin it. If it still will not move, tell your facilitator.
 
 ### Stage 4: Write one email (full episode) {#hints-email}
 
@@ -184,7 +184,7 @@ A page does not have to shout. Some pressure lines and some wordings sound like 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you five parts: a sender, a greeting, a subject, a reason for writing and a request. There are three reasons to choose from. Each part is a choice. A red-flag meter may show what your email would give away as you build it.
+The builder shows who it goes to and who it is from, then a subject, a greeting, a reason for writing (marked **Pretext**) and a request (**Ask**). You choose the recipient, the subject and one of three reasons. The greeting and request are written for you. A red-flag meter may show what your email would give away as you build it.
 
 **Learn it:** compare the reasons. One is tied to something your target is really waiting on, one is the same idea said calmly, and one has nothing to do with their day. Ask which an attacker needs and why.
 
@@ -200,11 +200,11 @@ Think about who your target already trusts and what they would do without a seco
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Choose the sender your target already trusts, using what you noted==.
-2. \==action: Choose the greeting==.
+1. \==action: Choose the recipient, using what you noted==.
+2. \==action: Check the greeting, which is written for you==.
 3. \==action: Choose the subject that fits what your target handles day to day==.
 4. \==action: Choose the reason for writing that ties to something your target is waiting for==.
-5. \==action: Choose the request that sends them to your page==.
+5. \==action: Read the **Ask**, which is written for you==.
 6. \==action: Send it==. You can send only one.
 
 </details>
@@ -292,7 +292,7 @@ For each page:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk always sends you into the office once the morning of pages is done. There is a Go button on the card and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends, or if you do not get to it, the kiosk reopens by itself after a short wait.
+In the full episode the kiosk always sends you into the office once the morning of pages is done. The card has one button, **See Darren at his desk** (or **Go and see Darren**), and no other choice, so the next step is to go. A colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. When the conversation ends, or if you do not get to it, the kiosk reopens by itself after a short wait.
 
 In the spot-it version there is no step into the office. In both versions, Niamh Doherty may have a word if you talk to her once you have finished.
 
@@ -301,10 +301,10 @@ In the spot-it version there is no step into the office. In both versions, Niamh
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: In the full episode, when the kiosk sends you into the office, press **Go**, then talk to the colleague who calls you over==. If nobody does, check your task list for where to go.
+1. \==action: In the full episode, when the kiosk sends you into the office, press **See Darren at his desk** (or **Go and see Darren**), then talk to the colleague who calls you over==. If nobody does, check your task list for where to go.
 2. \==action: When the conversation ends, wait for the kiosk to reopen. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panels the debrief offers==.
+4. \==action: Read the panels in the debrief==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -313,7 +313,6 @@ In the spot-it version there is no step into the office. In both versions, Niamh
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you leave the research pages (full episode) | There is still something useful on screen. Note it before you leave. |
 | A counter of giveaways in the page builder (full episode) | It shows how many things a careful visitor could notice. It is guidance only. |
 | A red-flag meter in the email builder (full episode) | It lists what your email would give away. It is guidance only. |
 | A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The morning of web pages carries on regardless. |

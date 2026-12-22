@@ -86,7 +86,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has a visitors page and a section about deliveries. The social media page shows posts by one of the firm's partners. Anything you could say at a front desk is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The company site's "Visit us" page covers the door and deliveries. The social media page shows posts by one of the firm's partners. Anything you could say at a front desk is worth noting. A fact only counts once you have noted it, so click a line (marked Pin) as you read.
 
 **Learn it:** write down one thing from each page that would make a visit feel routine rather than unusual.
 
@@ -109,7 +109,7 @@ Lines you can say later that use something you found only appear once you have n
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the visitors page and note how the door to the studio works==.
+1. \==action: On the company site, open the "Visit us" page and note how the door to the studio works==.
 2. \==action: Note what the site says about deliveries and couriers==.
 3. \==action: On the social media page, note the post that gives a partner's name and says where she is==.
 4. \==action: Close the research browser when you have what you need==.
@@ -137,7 +137,7 @@ There is a bag hanging on the wall of the studio. It holds a few things a person
 1. \==action: Walk to the kit bag on the wall and press **E**==.
 2. \==action: Read the note you are given==.
 3. \==action: Open your inventory and put on the hi-vis==.
-4. \==action: Head through to the lobby==.
+4. \==action: Press **Plan your approach** on the kiosk; it puts you in the lobby==. Fetch the hi-vis first, as the bag stays behind.
 
 </details>
 
@@ -159,7 +159,7 @@ Some lines use something you found in your research and are only on the list bec
 <details markdown="1">
 <summary>Nudge: when she slows down</summary>
 
-If she says she wants to check something, or asks who the parcel is for, you can answer, change your approach, or walk away. Pushing on can make her more careful, and if she decides it is not right she may report you. That is a result too, and the game carries on.
+If she says she wants to check something, or asks who the parcel is for, you can give her the name you chose on the card, try another line, or walk away. Pushing on can make her more careful, and if she decides it is not right she may report you. That is a result too, and the game carries on.
 
 </details>
 
@@ -167,7 +167,7 @@ If she says she wants to check something, or asks who the parcel is for, you can
 <summary>Steps</summary>
 
 1. \==action: Walk up to the desk and talk to Delphine==.
-2. \==action: Pick a line that uses something you found, and say who the parcel is for if she asks==.
+2. \==action: Pick a line that uses something you found, having chosen on the card, before pressing **Approach**, who the parcel is for==.
 3. \==action: When you have given her a reason, ask her to let you through to the studio==.
 4. \==action: If she says no, or says she wants to check, read why and decide whether to try again or leave it at the desk==.
 
@@ -177,7 +177,7 @@ If she says she wants to check something, or asks who the parcel is for, you can
 
 ### Stage 4: The studio door (full episode only) {#hints-door}
 
-**Where:** the lobby, between the desk and the studio door. Spot-it readers go straight to Stage 5. **What it wants:** you through the door, if you have been let through.
+**Where:** the lobby, between the desk and the studio door. Spot-it readers go straight to Stage 5. **What it wants:** you through the door, if you have been let through, or have found another way past the door.
 
 > Hint: There is a security officer who walks the lobby. Watch where he goes before you move.
 
@@ -261,14 +261,14 @@ For each visitor:
 <details markdown="1">
 <summary>Nudge</summary>
 
-After the desk round, the kiosk offers you a step away. You can take it or carry on to the debrief. If you take it, the kiosk reopens by itself once the scene ends. If it has not come back after a short while, walk back to it and press **E**. Whatever happens, no choice here ends the course.
+After the desk round, the kiosk offers you a step away. You can usually carry on to the debrief; if the card is headed "Keep an eye on the spare desk", the only button is **Go and see Julian**. If you take the step away, the kiosk reopens by itself once the scene ends. If it has not come back after a short while, walk back to it and press **E**. Whatever happens, no choice here ends the course.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers it and you want to, follow the prompt==.
+1. \==action: If the kiosk offers it and you want to, or the only button is **Go and see Julian**, follow the prompt==.
 2. \==action: Look around, and if someone you do not know turns up, deal with them as you would at work==.
 3. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 
@@ -291,7 +291,7 @@ In the full episode Lorna may say something when you talk to her after the desk 
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+2. \==action: Read the panels that explain how the attack works==.
 3. \==action: Read the habit to keep==.
 
 </details>
@@ -300,12 +300,11 @@ In the full episode Lorna may say something when you talk to her after the desk 
 
 | What you see | What it usually means |
 |---|---|
-| A reminder that nothing is noted when you close the research | There is still something useful on screen. Note it before you leave. |
 | A line you expected is missing at the front desk | The fact behind it is not noted yet. |
 | Delphine says she wants to check something | She is no longer taking your word. Think about what you can offer that she can check. |
 | A message in the flip that there is nothing of yours to show | You did not try the desk. The reception half carries on regardless. |
 | Lorna asks what a visitor was counting on | She wants you to name the weakness the visitor hoped to use. |
-| The kiosk offers a step away | You can take it or carry on. If you take it, the kiosk comes back after. |
+| The kiosk offers a step away | Take it, or carry on if the card lets you. If you take it, the kiosk comes back after. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

@@ -59,16 +59,16 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer on the phone comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the brief for the day.
-2. **Research.** The company website and a social media page. Note what an attacker would use.
-3. **Write one message.** Build it from what you noted: a sender, a greeting, a reason and a request.
+2. **Research.** The company website and a social media page. Pin what an attacker would use.
+3. **Write one message.** Build it from what you noted: a sender, a reason and a request.
 4. **The flip.** See your own message from the receiving colleague's side of the phone.
 5. **Go through the work phone.** Six items: texts, printed notices with QR codes and an email. Choose Trust, Report, Delete or Verify for each.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk first offers a step away from the screen.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may first offer or ask for a step away from the screen.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,41 +107,41 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-There are two places to look: the company website and a social media page. Between them they hold what you need: a member of staff, a facilities contact, the car park arrangements and a post about the car park being busy. Anything an attacker could use in a message is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+There are two places to look: the company website and a social media page. Between them they hold what you need: a member of staff, a facilities contact, the car park arrangements and a post about the car park being busy. Anything an attacker could use in a message is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each place that would make a fake message feel real. A name, a role and a deadline each help the writer in a different way.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: something not noted</summary>
 
-If you close the research window while something useful is still on screen and not noted, a reminder may stop you. A message needs someone to send it to, so make sure you have noted the colleague on the website before you move on.
+Nothing warns you when you close the research pages. If **Send** stays greyed out, go back and pin what is missing.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company website, find the page about staff and note the colleague you would message==.
-2. \==action: On the same site, note the facilities contact, the colleague who looks after the car park==.
-3. \==action: Open the page about car parking and note how the scheme works==.
-4. \==action: Open the social media page and note the post about how busy the car park is==.
+1. \==action: On the company website, find the page about staff and pin the colleague you would message==.
+2. \==action: On the same site, pin the facilities contact, the colleague who looks after the car park==.
+3. \==action: Open the page about car parking and pin how the scheme works==.
+4. \==action: Open the social media page and pin the post about how busy the car park is==.
 
 </details>
 
-> Warning: Note everything the message will need. The message builder needs the colleague, the facilities contact and the car park scheme, so note each of them before you move on.
+> Warning: Pin everything the message will need. The message builder needs the colleague, the facilities contact and the car park scheme, so pin each of them before you move on.
 
 ### Stage 3: Write one message {#hints-write}
 
-**Where:** the message builder on the kiosk. Full episode only. **What it wants:** one message, built from parts: a sender, a greeting, a reason for writing and a request. You get one go.
+**Where:** the message builder on the kiosk. Full episode only. **What it wants:** one message, built from parts: a sender, a reason for writing and a request. The greeting is filled in. You get one go.
 
 > Hint: A believable message is one the target already expects. Think about who they would take a car park message from, and what reason for writing would fit what you noted.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each part is a choice. The builder gives you a sender, a greeting, a reason for writing and a request. There are several different reasons on offer, and they do not all ask for the same sort of thing. Use someone the colleague already deals with, and tie it to something they are already expecting.
+Each part is a choice. The builder gives you a sender, a reason for writing and a request (the greeting is filled in). There are several different reasons on offer, and they do not all ask for the same sort of thing. Use someone the colleague already deals with, and tie it to something they are already expecting.
 
 **Learn it:** compare the reasons for writing. Ask yourself which one gives the target something to do, and why a message that fits their routine is harder to wave away than a general one. Notice too that a calm message can still be hostile, so tone alone proves nothing.
 
@@ -151,10 +151,9 @@ Each part is a choice. The builder gives you a sender, a greeting, a reason for 
 <summary>Steps</summary>
 
 1. \==action: Pick the sender that matches the facilities contact you noted==.
-2. \==action: Pick the greeting==.
-3. \==action: Pick the reason for writing that fits the car park facts you noted==.
-4. \==action: Pick the request that goes with it==.
-5. \==action: Send it==. You can send only one.
+2. \==action: Pick the reason for writing that fits the car park facts you noted==.
+3. \==action: Pick the request that goes with it==.
+4. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -213,7 +212,7 @@ Treat any request for card details, a payment or a sign-in as a request to be ch
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking with someone through a number or channel you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking with someone through a number or channel you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 
@@ -242,7 +241,7 @@ For each item:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, after the phone, the kiosk offers a step away from the screen. You can take it or turn it down and carry on. If you take it, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
+In the full episode, after the phone, the kiosk may offer or ask for a step away from the screen. If there is a **Straight to the debrief** button you may skip it; if not, go. When you go, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
 
 In the spot-it version there is no step away. Chidi Okeke may say something when you finish.
 
@@ -251,10 +250,10 @@ In the spot-it version there is no step away. Chidi Okeke may say something when
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers a step away, follow the prompt and talk to the colleague it names==.
+1. \==action: If the kiosk offers or asks for a step away, follow the prompt and talk to the colleague it names. If there is a **Straight to the debrief** button you may skip it==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panel that explains how the attack works, if there is one==.
 5. \==action: Read the habit to keep==.
 
 </details>
@@ -263,12 +262,11 @@ In the spot-it version there is no step away. Chidi Okeke may say something when
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research window (full episode) | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show (full episode) | Your message did not go out. The phone half carries on regardless. |
 | Hints in the message builder as you choose (full episode) | They are guidance only. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
 | The debrief shows an item you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a step away from the screen (full episode) | You can take it or turn it down. If you take it, answer the way you would at work. The kiosk comes back afterwards. |
+| The kiosk offers or asks for a step away from the screen (full episode) | If there is a **Straight to the debrief** button you may skip it; if not, go and answer the way you would at work. The kiosk comes back afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

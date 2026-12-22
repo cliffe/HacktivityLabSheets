@@ -59,15 +59,15 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
-1. **The kiosk.** In the training room. Read the training lead's email.
+1. **The kiosk.** In the training room. Read the brief.
 2. **Research.** Brightwell's website (team, suppliers and finance pages) and a social media page. Note what an attacker would use.
 3. **Write one email.** Build it from what you noted: a sender, a greeting, a subject, a reason and a request.
 4. **The flip.** See your own email from the payments team's side of the desk.
-5. **Sort the payments inbox.** Seven messages. Choose Trust, Report, Delete or Verify, then tick what you noticed.
+5. **Sort the payments inbox.** Seven messages. Choose Trust, Report, Delete or Verify. Trust locks straight away; the other three ask what you noticed.
 6. **Debrief.** Each answer explained, plus the habit to keep and how to report at your organisation. Sometimes the kiosk sends you into the office first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -78,7 +78,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 **Where:** the training room, at the kiosk (full episode). **What it wants:** you to open it and read the brief.
 
-> Hint: The kiosk is the screen against the wall. Walk up to it and press E, or click it.
+> Hint: The kiosk is the screen in the training room. Walk up to it and press E, or click it.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -93,8 +93,8 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <summary>Steps</summary>
 
 1. \==action: Walk to the kiosk and press **E**==.
-2. \==action: Open the email from the training lead==.
-3. \==action: Follow the on-screen prompt to start the research==.
+2. \==action: Read the brief and choose **Start**==.
+3. \==action: Choose **Open the browser**==.
 
 </details>
 
@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has three pages worth opening: the team page, a page about suppliers, and a finance update. The social media page shows posts by one member of the finance team. Anything an attacker could use in an email is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The company site has three pages worth opening: the team page, a page about suppliers, and a finance update. The social media page shows posts by one member of the finance team. Anything an attacker could use in an email is worth noting. A fact only counts once you have noted it, so as you read, choose any useful line (marked **Pin**). It then shows **Noted**.
 
 **Learn it:** write down one thing from each page that would make a fake email feel real. A name, an address, a reference number and a deadline each help the writer in a different way.
 
@@ -116,7 +116,7 @@ The company site has three pages worth opening: the team page, a page about supp
 <details markdown="1">
 <summary>Nudge: the game reminds you that something is not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. To write an email you also need someone to send it to, so go back and note the finance manager on the team page.
+If you close the research browser with something useful still not noted, a reminder pops up once. The browser still closes, so choose **Back to research** to return. To write an email you also need someone to send it to, so note the finance manager on the team page.
 
 </details>
 
@@ -141,7 +141,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender, a greeting, a subject, a reason for writing and a request. Each part is a choice. A red-flag meter lists the red flags your email would raise as you build it, and the game's own hints say the same sort of thing: use someone she already trusts, tie it to something she is already expecting, and do not send it from your own address.
+The builder gives you a sender, a greeting, a subject, a reason for writing (labelled **Pretext**) and a request (labelled **Ask**). The reason and the request are your choices; the other parts follow from them and from what you noted. A red-flag meter lists the red flags your email would raise as you build it. Use someone she already trusts, and tie it to something she is already expecting.
 
 **Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for nothing much. Ask yourself which an attacker needs, and why a request tied to a real, open invoice is harder to wave away than a general one. Notice too that a calm request can still be a fraud: the urgency lesson works both ways.
 
@@ -150,12 +150,11 @@ The builder gives you a sender, a greeting, a subject, a reason for writing and 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Set the **From** line to the supplier contact you noted, using the name and address from the website==.
-2. \==action: Pick the greeting==.
-3. \==action: Pick the subject that mentions the invoice you noted==.
-4. \==action: Pick a reason for writing that refers to the open invoice and asks for the payee details to change==.
-5. \==action: Pick a request that asks her to confirm once it is done==.
-6. \==action: Send it==. You can send only one.
+1. \==action: Check the **From** line shows the supplier contact you noted==.
+2. \==action: Under **Pretext**, pick the reason that refers to the open invoice and asks for the payee details to change==.
+3. \==action: Check the **Subject** now mentions the invoice==.
+4. \==action: Under **Ask**, pick the request to confirm once it is done==.
+5. \==action: Choose **Send**==. You can send only one.
 
 </details>
 
@@ -184,7 +183,7 @@ Each highlighted line is one of your choices from the last stage. Notice which o
 
 ### Stage 5: Sort the payments inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of seven messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of seven messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away (Trust has no ticks). Feedback comes straight after each answer.
 
 > Hint: Before you read the message, read who it says it is from and what it wants you to do. Then ask whether anything about the sender, the request or the way it is asked is different from usual.
 
@@ -207,7 +206,7 @@ Treat any request to change who gets paid as a request to be checked, however ca
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday invoice that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday invoice that asks for nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 
@@ -221,7 +220,7 @@ For each message:
 3. \==action: If it does, do not reply and do not use any number in it. Choose **Verify** and imagine ringing the contact on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Unless you chose **Trust**, tick what you noticed. Then read the explanation==.
 
 </details>
 
@@ -248,7 +247,7 @@ In the spot-it version there is no step into the office. Gwen Pritchard, the ser
 1. \==action: If the kiosk sends you into the office, follow the prompt and talk to Agnieszka Duda==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panel headed **Where that email leads** (**If one gets through** in the spot-it version)==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -257,7 +256,7 @@ In the spot-it version there is no step into the office. Gwen Pritchard, the ser
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
+| A reminder about something not noted when you close the research browser | There is still something useful to find. Choose **Back to research** and note it. |
 | A message in the flip that there is nothing of yours to show | Your email did not go out. The defend half carries on regardless. |
 | A red-flag meter in the email builder | It lists the red flags your email would raise. It is guidance only. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |

@@ -65,7 +65,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 1. **The kiosk.** In the training room. Read the brief. *(Both versions.)*
 2. **Research.** A colleague's public social media page. Pin the details an attacker could use. *(Full episode only.)*
-3. **Write one message.** Build it from what you pinned: a sender, a greeting, a reason and a request. *(Full episode only.)*
+3. **Write one message.** Build it from what you pinned: a sender and greeting (both set for you), then a subject, a reason for writing and a request to choose. *(Full episode only.)*
 4. **The flip.** See what your message did, from the other side. *(Full episode only.)*
 5. **Spot it and tighten up.** Sort a feed of posts, close the gaps in the profile settings, then deal with your messages. Both versions.
 6. **A conversation in the room.** After the defend stage, the kiosk may offer a short conversation with a colleague. *(Full episode only.)*
@@ -117,9 +117,9 @@ Not every post gives an attacker something to build with. Some are harmless chat
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not pinned</summary>
+<summary>Nudge: nothing warns you on the way out</summary>
 
-If you leave the research page while something useful is still on screen and not pinned, a reminder stops you. To write a message you need to know who you are pretending to be and who you are writing to, so make sure the profile details are pinned as well as the posts. The builder has little believable to offer without the colleague's own details and either a system the studio uses or a date they will be away.
+Nothing warns you when you close the research pages. If **Send** stays greyed out, go back and pin what is missing. The access reasons need both a date and the name of a system: without them, those lines can't be filled in.
 
 </details>
 
@@ -132,7 +132,7 @@ If you leave the research page while something useful is still on screen and not
 
 </details>
 
-> Warning: Do not leave pinning out. Without what you pin, the message builder has little believable to offer you.
+> Warning: Do not leave pinning out. The access reasons need both a date and the name of a system: without them, those lines can't be filled in.
 
 ### Stage 3: Write one message {#hints-write}
 
@@ -143,7 +143,7 @@ If you leave the research page while something useful is still on screen and not
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender, a greeting, a reason for writing and a request. Each part is a choice, and some of the reasons need the details you pinned to fill in. The builder also shows a red-flag meter.
+The builder gives you a sender and greeting (both set for you), then a subject, a reason for writing and a request to choose. Some of the reasons need the details you pinned to fill in. The builder also shows a red-flag meter.
 
 **Learn it:** compare the reasons for writing. Some are urgent and some are calm. Ask yourself which sounds more like a real colleague.
 
@@ -160,7 +160,7 @@ A message can sound relaxed, ask for something small and still be an attack. The
 <summary>Steps</summary>
 
 1. \==action: Open the mail window and start a new message==.
-2. \==action: Pick the sender and the greeting==.
+2. \==action: Pick a subject==.
 3. \==action: Pick a reason for writing. If it has gaps to fill, fill them with the details you pinned==.
 4. \==action: Pick a request==.
 5. \==action: Send it==. You can send only one.
@@ -237,7 +237,7 @@ Read who the message says it is from, then look at everything the message shows 
 4. \==action: If a message asks for work details, wants something kept quiet or comes from an account you cannot place, do not reply==. Choose **Report**, or check with the person by a route you already know before you decide. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
 5. \==action: If it is the ordinary kind of message from someone you know, asking for nothing unusual, choose **Trust**==.
 6. \==action: If you are not sure, choose **Report**==. It is always allowed.
-7. \==action: Tick what gave each message away, then read the explanation==.
+7. \==action: After Report or Delete, tick what gave the message away==. Then read the explanation.
 
 </details>
 
@@ -247,7 +247,7 @@ Read who the message says it is from, then look at everything the message shows 
 
 **Where:** the training room, after the defend stage. **Full episode only.** The spot-it version has no conversation here, so spot-it readers go to Stage 7. **What it wants:** a short exchange with a colleague, if you take it.
 
-> Hint: The kiosk may offer a short conversation with a colleague in the room. You can take it or turn it down and carry on, and there is nothing to prepare.
+> Hint: The kiosk may offer a short conversation with a colleague in the room. You can usually turn it down; if the card says something is going round the studio, the only button is **Go to Lorna's desk**. There is nothing to prepare.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -282,7 +282,7 @@ Take your time. Nothing needs doing in this stage except reading.
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Open any extra panel the debrief offers==.
+2. \==action: Read the panels in the debrief==.
 3. \==action: Read the closing advice==.
 
 </details>
@@ -291,10 +291,9 @@ Take your time. Nothing needs doing in this stage except reading.
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not pinned when you leave the research page | There is still something useful on screen. Pin it before you leave. |
 | A red-flag meter in the message builder | It shows red flags the game sees in your message. Read it. |
 | A message in the flip that there is nothing of yours to show | Your message did not go out. The defend half carries on regardless. |
-| The kiosk offers a short conversation with a colleague after the defend stage | Take it or carry on. If you take it, answer the way you would at work. |
+| The kiosk offers a short conversation with a colleague after the defend stage | Take it, or carry on if the card lets you. If you take it, answer the way you would at work. |
 | The feedback after a message | It says what gave it away, or why it was fine. Read that rather than guessing again. |
 | The debrief shows something you did not catch | The explanation under it says what gave it away. Read that. |
 | Something looks stuck or broken | Tell your facilitator. |

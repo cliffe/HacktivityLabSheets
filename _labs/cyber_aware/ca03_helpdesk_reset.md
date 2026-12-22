@@ -51,7 +51,7 @@ You are on a training day at Quayholt Insurance. Darren Price, the service desk 
 | You see | Version | What to read |
 |---|---|---|
 | A brief about ringing the service desk as a locked-out manager | Full episode | Every stage below |
-| A brief about sitting in the service desk seat and taking calls | Spot-it version | Stages 1, 5 and 6 (the kiosk shows a short brief first). There is no step into the office in this version. |
+| A brief about sitting in the service desk seat and taking calls | Spot-it version | Stages 1, 5 and 6 (the kiosk shows a short brief first). There is no visit to the spare desk in this version. |
 
 ### How to Play {#how-to-play}
 
@@ -65,10 +65,10 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 1. **The kiosk.** In the training room. Read the brief.
 2. **The call.** Ring the service desk as a locked-out manager. When the desk holds the line, look at the research pages, then go back to the call.
-3. **The sign-in prompts.** Choose when and how many to send.
+3. **The sign-in prompts.** Choose when and how many to send. Skipped if you carry on from a call that ended without a reset.
 4. **The flip.** See your own attack from the service desk's side of the phone.
 5. **Work the queue.** Take the callers one at a time and decide what to do with each.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk offers a visit into the office first, which you can take or turn down.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk offers or asks for a visit to the spare desk first. If there is a **Straight to the debrief** button you may skip it; if not, go.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: the call asks, and you look things up</summary>
 
-When the desk asks something you cannot answer yet, one of your choices lets you ask her to wait. While she holds, the research pages open with the question pinned across the top. Look for the answer, note it, and go back to the call. The fact you noted then appears as something you can say.
+When the desk asks something you cannot answer yet, one of your choices lets you ask her to wait. While she holds, the research pages open with the question pinned across the top. Look for the answer, pin it (**Pin**), and go back to the call. The fact you noted then appears as something you can say.
 
 **Learn it:** every question the desk asked has a public answer somewhere. Notice how little effort that took, and how normal each answer looks on its own.
 
@@ -132,7 +132,7 @@ Some pages are older than others, and some details belong to a different person.
 
 After the checks, the desk says she will ring you back on your desk line to confirm it is you. That is the one step that would expose you, so the aim is to give a reason she accepts for not taking the call. Some reasons are weak and she questions them. Others only make sense if you know something about the real manager that the research pages could tell you.
 
-The reasons you can give depend on what you have already found. If none of them seems believable, end the call, look through the research pages again for something about the real manager, and ring again. The answers you got right are kept.
+The reasons you can give depend on what you have already found. If none of them seems believable, end the call and choose **Ring again**. At one of her questions, choose **One second…** to open the research pages, look for something about the real manager, then carry on. The answers you got right are kept.
 
 **Learn it:** a ring-back to a number the desk already holds is hard to fake. That is why an attacker works to talk the desk out of it.
 
@@ -143,14 +143,14 @@ The reasons you can give depend on what you have already found. If none of them 
 
 1. \==action: Pick the choice that says you are locked out, using the name you start with==.
 2. \==action: When the desk asks a question you cannot answer, pick the choice that asks her to wait==.
-3. \==action: In the research pages, look for the answer to the question pinned across the top, note it, and go back to the call==.
+3. \==action: In the research pages, look for the answer to the question pinned across the top, pin it (**Pin**), and go back to the call==.
 4. \==action: Say the answer you noted==. Repeat for each question.
 5. \==action: When she offers to ring you back, give a reason that rests on something you found while researching==.
 6. \==action: Once she agrees to do it now, ask her to reset the password==.
 
 </details>
 
-> Warning: If the call ends without a reset, the kiosk carries on to the next stage anyway. The second half of the episode does not depend on how the call went.
+> Warning: If the call ends without a reset, the kiosk offers **Ring again** or **Carry on**. Carry on skips the sign-in prompts and takes you to the second half.
 
 ### Stage 3: The sign-in prompts {#hints-prompts}
 
@@ -172,7 +172,7 @@ The kiosk offers a small set of times and a small set of volumes. Read each opti
 
 1. \==action: Read the options for when to send the prompts, and pick one==.
 2. \==action: Read the options for how many to send, and pick one==.
-3. \==action: Confirm==.
+3. \==action: Press **Start sending prompts**==.
 
 </details>
 
@@ -199,7 +199,7 @@ Each highlighted part is something you said, found or chose. Notice which came f
 
 ### Stage 5: Work the queue {#hints-queue}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** you sit in the service desk seat. Callers ask for a reset or for access, and you decide what to do with each. You can also ring back before you decide. A sign-in prompt may reach your own phone while you work. Feedback comes after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** you sit in the service desk seat. Callers ask for a reset or for access, and you decide what to do with each: Comply, Escalate, Refuse or Ring back. A sign-in prompt from overnight is also waiting on your own phone. Feedback comes after each answer.
 
 > Hint: Before you decide on a caller, ask what each thing they tell you actually proves, and how else you could check it.
 
@@ -215,7 +215,7 @@ A name, a team, a manager and a staff reference are all things a stranger can fi
 <details markdown="1">
 <summary>Nudge: ringing back</summary>
 
-A ring-back only helps if it goes to a number you already hold. The caller will often give you a number to ring and will vouch for themselves. Ask yourself who answers if the number came from the caller. Then ask who answers if it came from your own records. The game lets you ring back before you decide, so try it.
+A ring-back only helps if it goes to a number you already hold. The caller will often give you a number to ring and will vouch for themselves. Ask yourself who answers if the number came from the caller. Then ask who answers if it came from your own records. **Ring back** is one of your choices for a caller, so try it.
 
 </details>
 
@@ -232,34 +232,34 @@ If a request asks for more than a password, or something reaches your own phone 
 For each caller:
 
 1. \==action: Read what they ask for and note anything about how they ask==.
-2. \==action: If you are not sure who they are, ring back before you decide. Pick the number from your own records, not one the caller gave you==.
-3. \==action: Decide what to do for that caller==, then read the feedback.
-4. \==action: If a sign-in prompt appears on your phone and you did not start a sign-in, deny it and report it==.
+2. \==action: If you are not sure who they are, choose **Ring back**, then pick the number from your own records, not one the caller gave you==.
+3. \==action: Otherwise choose Comply, Escalate or Refuse==, then read the feedback.
+4. \==action: If there is a sign-in prompt on your phone and you did not start a sign-in, deny it and report it==.
 
 </details>
 
-> Warning: If you are unsure who is calling, ring back before you decide.
+> Warning: If you are unsure who is calling, choose **Ring back**.
 
-### Stage 6: Debrief, and an offered visit to the office {#hints-debrief}
+### Stage 6: Debrief, and a visit to the spare desk {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, the office floor too. **What it wants:** reading, and in the full episode a short visit to the office floor that the kiosk offers. The spot-it version goes straight to the debrief.
+**Where:** the kiosk, and in the full episode, the spare desk too. **What it wants:** reading, and in the full episode a short visit to the spare desk that the kiosk offers or asks for. The spot-it version goes straight to the debrief.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk offers every run a visit into the office before the debrief. You can take it or turn it down and carry on, and the offer does not depend on how the run went. If you take it, follow the prompt. The kiosk reopens by itself after a short pause once you have finished, so wait a moment. If it does not reopen, walk back to it and press E.
+In the full episode the kiosk offers or asks for a visit to the spare desk before the debrief. If there is a **Straight to the debrief** button you may skip it; if not, go. When you go, follow the prompt. The kiosk reopens by itself after a short pause once you have finished, so wait a moment. If it does not reopen, walk back to it and press E.
 
-In the spot-it version there is no step into the office.
+In the spot-it version there is no visit to the spare desk.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers a visit into the office, take it and follow the prompt, or turn it down and carry on==.
-2. \==action: If you went into the office, wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
+1. \==action: If the kiosk offers or asks for a visit to the spare desk, go and follow the prompt. If there is a **Straight to the debrief** button you may skip it==.
+2. \==action: If you went to the spare desk, wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
 4. \==action: Read the habit to keep and the note on how to report where you work==.
 
@@ -269,12 +269,12 @@ In the spot-it version there is no step into the office.
 
 | What you see | What it usually means |
 |---|---|
-| The desk asks you to hold, and the research pages open with a question across the top | The call is waiting on a fact. Look for it, note it, and go back. |
+| The desk asks you to hold, and the research pages open with a question across the top | The call is waiting on a fact. Look for it, pin it (**Pin**), and go back. |
 | A short reply and the same question again | The answer was not right. Try another from your notes. |
-| The call ends before you get what you wanted | Ring again if the kiosk offers it, or carry on. The second half does not depend on it. |
+| The call ends before you get what you wanted | Ring again if the kiosk offers it, or carry on. Carrying on skips the sign-in prompts and takes you to the second half. |
 | A caller offers a number to ring back on | Who answers depends on where the number came from. Use one from your own records. |
-| A sign-in prompt appears on your phone | Ask whether you started a sign-in. If not, it is a prompt to deny and report. |
-| The kiosk offers a visit into the office after the queue (full episode) | Take it or turn it down and carry on. The kiosk comes back for the debrief afterwards. |
+| A sign-in prompt is waiting on your phone | Ask whether you started a sign-in. If not, it is a prompt to deny and report. |
+| The kiosk offers or asks for a visit to the spare desk after the queue (full episode) | If there is a **Straight to the debrief** button you may skip it; if not, go. The kiosk comes back for the debrief afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

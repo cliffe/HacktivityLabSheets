@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the sorting stages comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine, and so is asking IT. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine, and so is asking IT. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -225,7 +225,7 @@ A message that offers a favour, a shortcut or a quicker way round something is w
 <details markdown="1">
 <summary>Nudge: Report, Verify, Trust or Delete?</summary>
 
-**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because a report on something genuine takes a colleague's time.
+**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. Remember that a report on something genuine takes a colleague's time.
 
 </details>
 
@@ -254,7 +254,7 @@ For each item:
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk offers this after the inbox. You can take it up or turn it down and carry on to the debrief. If you take it up, you stay in the training room, where a colleague, Fatima Begum, comes to talk to you. What you tell her plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
+The kiosk offers this after the inbox. You can usually turn it down; if the card says something has happened on the floor, the only button is **Go and see Fatima**. If you take it up, you stay in the training room, where you talk to a colleague, Fatima Begum. What you say to them plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
 
 </details>
 
@@ -284,8 +284,8 @@ When you have finished the debrief, you can talk to Nilesh Solanki again. He may
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: In the full episode, open any panel that explains how the attacker's side works==.
-3. \==action: Read the habit to keep and the rule of thumb the debrief gives==.
+2. \==action: In the full episode, read the panels that explain how the attacker's side works==.
+3. \==action: Read the box headed **The habit to keep**==.
 
 </details>
 

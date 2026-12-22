@@ -64,11 +64,11 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the brief.
-2. **Research (full episode).** The company website (leadership, team and finance pages) and a social media page. Note what a scammer would use.
-3. **Write one email (full episode).** Build it from what you noted: a sender, a greeting, a reason and a request.
+2. **Research (full episode).** The company website (leadership, team and finance pages) and a social media page. Pin what a scammer would use.
+3. **Write one email (full episode).** Build it from what you noted: a sender, a subject, a greeting, a reason and a request.
 4. **The flip (full episode).** See your own email from the finance office's side of the desk.
-5. **Cover the phone and inbox.** Voicemails and emails are waiting. For each one, choose Trust, Report, Delete or Verify, then tick what you noticed.
-6. **A possible step into the office, then the debrief.** In the full episode the kiosk may offer a step into the office first. Then the debrief.
+5. **Cover the phone and inbox.** Voicemails and emails are waiting. For each one, choose Trust, Report, Delete or Verify. Unless you chose Trust, tick what you noticed.
+6. **A possible visit to a colleague's desk, then the debrief.** In the full episode the kiosk may first offer a call at a colleague's desk for you to listen in on. Then each answer is explained.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has three pages worth opening: one about the leadership, one about the team, and a finance news page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have saved it with the control next to it, so save each useful fact as you read.
+The company site has three pages worth opening: one about the leadership, one about the team, and a finance news page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake request feel real. A name, an address and a payment reference each help the writer in a different way.
 
@@ -121,23 +121,23 @@ Not every fact you find is current, and not every fact gives you something to pu
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: something not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. To write an email you need both someone to send it as and someone to send it to, so check you have noted the person you will pretend to be and the person who handles payments.
+Nothing warns you when you close the research browser. If **Send** stays greyed out, read the line beside it, choose **Back to research** and pin what is missing.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the leadership page and note the chief executive, with his email address==.
-2. \==action: Open the team page and note the accounts payable clerk==.
-3. \==action: Open the finance news page and note the open payment and its reference==.
-4. \==action: Open the social media page and read the chief executive's posts, noting any that tell you where he is==.
+1. \==action: On the company site, open the leadership page and pin the chief executive, with his email address==.
+2. \==action: Open the team page and pin the accounts payable clerk==.
+3. \==action: Open the finance news page and pin the open payment and its reference==.
+4. \==action: Open the social media page and read the chief executive's posts, pinning any that tell you where he is==.
 
 </details>
 
-> Warning: Do not leave without noting the chief executive, the payments clerk and the open payment. Without them the email builder has nothing believable to offer you.
+> Warning: Do not leave without pinning the chief executive, the payments clerk and the open payment. Without them the email builder has nothing believable to offer you.
 
 ### Stage 3: Write one email (full episode) {#hints-write}
 
@@ -148,7 +148,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you four parts: who it is from, a greeting, a reason for writing and a request. Only the reason gives you more than one option. The game may also offer hints and a red-flag meter as you build. Use someone she already trusts, tie the message to something she can find in her own work, and set the sender to the person you are pretending to be.
+You choose who it is from, a subject, a greeting, a reason (labelled **Pretext**) and a request (labelled **Ask**). The reason has more than one option, and so may the subject. The game may also offer hints and a red-flag meter as you build. Use someone she already trusts, tie the message to something she can find in her own work, and set the sender to the person you are pretending to be.
 
 **Learn it:** compare the two reasons for writing. One refers to a specific payment and one is more general. Ask yourself which would give a payments clerk something she could act on, and which she could wave off. Then ask what the request part adds that the reason does not.
 
@@ -160,8 +160,9 @@ The builder gives you four parts: who it is from, a greeting, a reason for writi
 1. \==action: Set the sender to the chief executive, using the name and address you noted==.
 2. \==action: Pick the greeting==.
 3. \==action: Pick a reason for writing that refers to the open payment you noted==.
-4. \==action: Pick a request that asks her to pay it==.
-5. \==action: Send it==. You can send only one.
+4. \==action: Pick a subject==.
+5. \==action: Pick a request that asks her to pay it==.
+6. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -190,7 +191,7 @@ Each highlighted part is one of your choices from the last stage. Notice which o
 
 ### Stage 5: Cover the phone and inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each voicemail and email, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each voicemail and email, one of **Trust**, **Report**, **Delete** or **Verify**, then, unless you chose Trust, a tick against each thing that gave it away. Feedback comes straight after each answer.
 
 > Hint: Before you decide, ask who it says it is from and what it wants you to do. Then ask whether anything about who is asking, what they want or the way they ask is different from usual.
 
@@ -213,7 +214,7 @@ Treat any request to move money, or to change who gets paid, as a request to be 
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a message was real, and what reporting it can cost.
 
 </details>
 
@@ -227,34 +228,34 @@ For each voicemail or email:
 3. \==action: If it does, do not use any number or address in it. Choose **Verify** and imagine ringing the person on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Unless you chose **Trust**, tick what you noticed. Then read the explanation==.
 
 </details>
 
 > Warning: Play or read each one all the way through before you choose, including any transcript. Pay attention to what is being asked.
 
-### Stage 6: A possible step into the office, then the debrief {#hints-debrief}
+### Stage 6: A possible visit to a colleague's desk, then the debrief {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, the office floor too. **What it wants:** reading, and an answer if someone asks you something.
+**Where:** the kiosk, and in the full episode, a colleague's desk too. **What it wants:** reading, and an answer if someone asks you something.
 
 > Hint: In the debrief, spend longest on the calls you were unsure about.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk offers a step into the office before the debrief. You can take it or turn it down and carry on. If you take it, someone asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk reopens by itself shortly after the conversation ends, ready for the debrief.
+In the full episode the kiosk offers you a call to listen in on at a colleague's desk before the debrief. Usually you can take it or turn it down. After some results the card offers only **Listen in**. If you take it, someone asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk reopens by itself shortly after the conversation ends, ready for the debrief.
 
-In the spot-it version there is no step into the office. The debrief follows the inbox directly.
+In the spot-it version there is no visit to a colleague's desk. The debrief follows the inbox directly.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers a step into the office, follow the prompt==. Take it if you would like to see how your answer plays out.
+1. \==action: If the kiosk offers you the call at a colleague's desk, follow the prompt==. Take it if you would like to see how your answer plays out, or if the card offers only **Listen in**.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panels that explain how the attack works==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -263,12 +264,11 @@ In the spot-it version there is no step into the office. The debrief follows the
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser (full episode) | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The defend half carries on regardless. |
 | A red-flag meter or hints in the email builder (full episode) | They are guidance as you build. |
-| The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
+| The feedback says a message was real and what flagging it cost | A real message still takes a colleague's time. Next time, verify first. |
 | The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a step into the office after the inbox (full episode) | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
+| The kiosk offers you a call at a colleague's desk after the inbox (full episode) | Answer the way you would at work. The kiosk comes back for the debrief afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

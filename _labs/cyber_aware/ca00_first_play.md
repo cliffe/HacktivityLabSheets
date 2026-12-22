@@ -108,7 +108,7 @@ If Anjali does not seem to have anything new to say, talk to her again after the
 <details markdown="1">
 <summary>Nudge: what to note</summary>
 
-A fact only counts once you have noted it, so use the note option as you read. You are looking for details that would make a message pretending to be this colleague feel believable: what they do, where they will be and when.
+A fact only counts once you have noted it, so as you read, click a line marked **Pin** to note it; it then shows **Noted**. You are looking for details that would make a message pretending to be this colleague feel believable: what they do, where they will be and when.
 
 **Learn it:** pick one fact and ask what message a stranger could write with it.
 
@@ -117,10 +117,9 @@ A fact only counts once you have noted it, so use the note option as you read. Y
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Walk to the training terminal and press **E**==.
-2. \==action: Open the colleague's profile page==.
-3. \==action: Read the posts and note each fact a stranger could use==.
-4. \==action: Close the terminal and talk to Anjali again==.
+1. \==action: Walk to the training terminal and press **E**==. The terminal opens on the colleague's profile.
+2. \==action: Read the three posts. Click a line marked **Pin** to note it; it then shows **Noted**==.
+3. \==action: Close the terminal and talk to Anjali again==.
 
 </details>
 

@@ -51,7 +51,7 @@ You are on a training day at Tarrowby Logistics. Fatima Begum, the recruitment l
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching a vacancy and the recruiter, then sending one application | Full episode | Every stage below |
-| A brief about covering the recruitment inbox while the recruitment lead is in interviews, with seven messages waiting | Spot-it version | Stages 5 and 6 (the kiosk shows a short brief first, and there is no step into the office) |
+| A brief about covering the recruitment inbox while the recruitment lead is in interviews, with seven messages waiting | Spot-it version | Stages 5 and 6 (the kiosk shows a short brief first, and there is no visit to a colleague) |
 
 ### How to Play {#how-to-play}
 
@@ -59,16 +59,16 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a genuine message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A genuine message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the brief.
-2. **Research.** The company website (team and careers pages) and a social media page. Note what an attacker would use.
+2. **Research.** The company website (**Our people** and careers pages) and a social media page. Pin what an attacker would use.
 3. **Write one application.** Build it from what you noted: a reason for writing, a request and a file to attach.
 4. **The flip.** See your own message from the recruitment team's side of the desk.
-5. **Sort the recruitment inbox.** Seven messages. Choose what to do with each, then tick what you noticed.
-6. **A step into the office, then the debrief.** The kiosk offers a short visit to the office floor first (full episode only). Then each answer is explained, with the habit to keep.
+5. **Sort the recruitment inbox.** Seven messages. Choose what to do with each. Unless you chose Trust, tick what you noticed.
+6. **A visit to a colleague, then the debrief.** The kiosk may send you to see a colleague in the training room first (full episode only). Then each answer is explained, with the habit to keep.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has a team page and a careers page. The social media page shows posts by one member of the recruitment team. The team page lists more than one person, and not everyone on it is useful to you. Anything an attacker could use in an application is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The company site has an **Our people** page and a careers page. The social media page shows posts by one member of the recruitment team. That page lists more than one person, and not everyone on it is useful to you. Anything an attacker could use in an application is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake application feel real. A name, a reference number and a habit each help the writer in a different way.
 
@@ -116,32 +116,32 @@ The company site has a team page and a careers page. The social media page shows
 <details markdown="1">
 <summary>Nudge: what the next stage needs</summary>
 
-To write the message you need someone to send it to, a reference for the vacancy, and the name of the person the vacancy reports to. If any of these is missing when you reach the builder, go back to the research and note it. The social media post is useful background for why an application would be welcome, but the builder does not need it to fill in a gap.
+To write the message you need someone to send it to, a reference for the vacancy, and the name of the person the vacancy reports to. If any of these is missing when you reach the builder, go back to the research and pin it. The social media post is useful background for why an application would be welcome, but the builder does not need it to fill in a gap.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the team page and note the recruiter==.
-2. \==action: On the same page, note the hiring manager==.
-3. \==action: Open the careers page and note the vacancy reference==.
-4. \==action: Open the social media page and read the post where the recruiter talks about receiving CVs. Note it too if it looks useful==.
+1. \==action: On the company site, open the **Our people** page and pin the recruiter==.
+2. \==action: On the same page, pin the hiring manager==.
+3. \==action: Open the careers page and pin the vacancy reference==.
+4. \==action: Open the social media page and read the post where the recruiter talks about receiving CVs. Pin it too if it looks useful==.
 
 </details>
 
-> Warning: Do not leave noting for later. Without the recruiter, the vacancy reference and the hiring manager, the email builder has nothing believable to offer you.
+> Warning: Do not leave pinning for later. Without the recruiter, the vacancy reference and the hiring manager, the email builder has nothing believable to offer you.
 
 ### Stage 3: Write one application {#hints-write}
 
-**Where:** the mail window on the kiosk (full episode only). **What it wants:** one message, built from parts: a sender, a greeting, a subject, a reason for writing, a request and a file to attach. You get one go.
+**Where:** the mail window on the kiosk (full episode only). **What it wants:** one message, built from parts: a reason for writing, a request and a file to attach. The sender, greeting and subject are filled in for you. You get one go.
 
 > Hint: A believable message is one the target already expects. Think about what a recruiter handles all day, and about how real applicants refer to a vacancy.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-You send from your own address, so the sender and greeting leave you little to decide. The choices that matter are the subject, the reason for writing, the request and the file. A red-flag meter is on screen as you build, and the game's own hints say the same: name the vacancy so the message reads as expected.
+The choices that matter are the reason for writing, the request and the file. A red-flag meter is on screen as you build, and the game's own hints say the same: name the vacancy so the message reads as expected.
 
 **Learn it:** compare the reasons for writing. Some use details you noted and some use none. Ask yourself why a message that names a real vacancy and a real hiring manager is harder to wave away than a general one. Compare the requests too, and how pressing each one sounds, then think about who you are writing to and what she is used to receiving.
 
@@ -159,12 +159,10 @@ Notice also that a calm, polite application can still carry something hostile. W
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Check that the sender is your own address and pick the greeting==.
-2. \==action: Pick the subject that refers to the vacancy==.
-3. \==action: Pick a reason for writing that has gaps for the vacancy reference and the hiring manager, and fill both from your notes==. If two reasons have gaps, read both and take the one that sounds like an ordinary application.
-4. \==action: Pick the calmer of the two requests==.
-5. \==action: Attach the Word CV, not the zip file==.
-6. \==action: Send it==. You can send only one.
+1. \==action: Pick a reason for writing that has gaps for the vacancy reference and the hiring manager, and fill both from your notes==. If two reasons have gaps, read both and take the one that sounds like an ordinary application.
+2. \==action: Pick the calmer of the two requests==.
+3. \==action: Attach the Word CV, not the zip file==.
+4. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -193,7 +191,7 @@ Each highlighted part is one of your choices from the last stage. Notice which o
 
 ### Stage 5: Sort the recruitment inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of seven messages, a choice of what to do with it, then a tick against each thing that gave it away. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of seven messages, a choice of what to do with it, then, unless you chose Trust, a tick against each thing that gave it away. Feedback comes straight after each answer.
 
 > Hint: Before you open an attachment, read who the message says it is from and what it wants you to do. Then ask whether it asks for anything beyond opening the file to read it.
 
@@ -218,7 +216,7 @@ Ask three things. Does reading need anything beyond opening it? Does the message
 <details markdown="1">
 <summary>Nudge: Report or Trust?</summary>
 
-**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. The feedback after each answer says when a check would have been enough.
+**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. Remember that a report on a routine item takes a colleague's time.
 
 </details>
 
@@ -232,35 +230,35 @@ For each message:
 3. \==action: If it asks for anything extra, do not do it. Choose **Report**, or imagine ringing the sender on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Unless you chose **Trust**, tick what you noticed. Then read the explanation==.
 
 </details>
 
 > Warning: A message that looks like a normal application does not prove the file is safe. Check what is asked of you, not just how it looks.
 
-### Stage 6: The office, then the debrief {#hints-debrief}
+### Stage 6: A visit to a colleague, then the debrief {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode the office floor too. **What it wants:** reading, and an answer if a colleague asks you something.
+**Where:** the kiosk, and in the full episode a visit to a colleague in the training room too. **What it wants:** reading, and an answer if a colleague asks you something.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
 
 <details markdown="1">
-<summary>Nudge: the step into the office</summary>
+<summary>Nudge: the visit to a colleague</summary>
 
-In the full episode, after the inbox, the kiosk offers a short step into the office. The wording of the offer depends on how the inbox went. Take it: a colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. The kiosk reopens by itself a short while after the conversation ends.
+In the full episode, after the inbox, the kiosk may send you to see a colleague in the training room. The wording depends on how the inbox went. If there is a **Straight to the debrief** button you may skip it. Otherwise go: a colleague asks you something, and your answer plays out in front of you. Answer the way you would at work. The kiosk reopens by itself a short while after the conversation ends.
 
-In the spot-it version there is no step into the office. Fatima Begum may say something if you talk to her once you finish.
+In the spot-it version there is no visit to a colleague. Fatima Begum may say something if you talk to her once you finish.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers a step into the office, press its go button, then find the colleague who calls you over and talk to them==.
+1. \==action: If the kiosk sends you to see a colleague, press its go button, then find the colleague who calls you over and talk to them==.
 2. \==action: Answer the way you would at work==.
 3. \==action: Wait for the kiosk to reopen. If it has not reopened after a short while, walk back to it and press **E**==.
 4. \==action: Read each item in the debrief==.
-5. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+5. \==action: Read the panel below your answers, if there is one==.
 6. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -270,11 +268,11 @@ In the spot-it version there is no step into the office. Fatima Begum may say so
 | What you see | What it usually means |
 |---|---|
 | A message in the flip that there is nothing of yours to show | Your message did not go out. The defend half carries on regardless. |
-| A red-flag meter in the email builder | It is guidance while you build your message. |
+| A red-flag meter in the email builder | It counts the warning signs in your message. Fewer means harder to spot. |
 | The feedback says a check would have done | A genuine message still takes a colleague's time. Next time, check first. |
-| A tick option that mentions being asked to switch something on | A file that needs a step from you before it can be read is a sign worth noting. |
+| A tick option “It wants a second step before I can see it” | A file that needs a step from you before it can be read is a sign worth noting. |
 | The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a step into the office after the inbox | Take it and answer the way you would at work. The kiosk reopens for the debrief afterwards. |
+| The kiosk sends you to see a colleague after the inbox | Go, and answer the way you would at work. The kiosk reopens for the debrief afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
