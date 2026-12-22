@@ -483,8 +483,6 @@ Read **Gary's Password List**. It lists a short run of passwords he describes as
 
 **Where:** the Main Corridor, then the **Security Office** at its west end, then the Server Room beyond. **Lock:** a key lock on the Security Office door (easy), with Val Okonkwo standing in front of it. **Goal:** get through the Security Office.
 
-![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
-
 > Hint: Whoever stands at that door decides if it opens tonight. A person can open it, a key can, a pick can. What does Val need to believe before she acts?
 
 <details markdown="1">
@@ -520,6 +518,8 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 1. \==action: Go to the Main Corridor and talk to Val Okonkwo==.
 2. \==action: Show her a lanyard (with a story that fits it), ask Bernie to vouch, or pick the route you prefer==.
 3. \==action: Walk through the Security Office to the west door==, the Server Room.
+
+![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
 
 </details>
 
@@ -570,8 +570,6 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 
 **Where:** inside the rack door in the Server Room, with the CyberChef Workstation next to it. **Clue:** **Printed Note, Taped Inside the Rack**.
 
-![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
-
 > Hint: The letters are wrong, but the word lengths and the spaces look right. Whoever wrote it was hiding it from a passing glance, not from you. Think about what simple cipher keeps word lengths.
 
 <details markdown="1">
@@ -589,6 +587,8 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 1. \==action: Take the CyberChef Workstation== from the Server Room.
 2. \==action: Paste the note into **Input**==.
 3. \==action: Add **ROT13**== (search for it) and read the output. Thirteen is the usual shift.
+
+![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
 
 **Learn it:** ==action: Decode the first word of the note by hand==, shifting each letter back 13 places, then check it in CyberChef.
 
