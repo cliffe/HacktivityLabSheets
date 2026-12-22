@@ -300,7 +300,7 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 <details markdown="1">
 <summary>Nudge</summary>
 
-Flags 1 and 2 come from the catalogue server and go in at the **SAFETYNET Drop Terminal** in the reading room. Flags 3 and 4 come from the Tomb Beta server and go in at the **Tomb Beta Drop Link** in the salvage cage. A flag put in at the wrong station is not accepted, and the reading-room terminal points you to the cage if you try. Each flag you submit ticks its own objective.
+Flags 1 and 2 come from the catalogue server and go in at the **SAFETYNET Drop Terminal** in the reading room. Flags 3 and 4 come from the Tomb Beta server and go in at the **Tomb Beta Drop Link** in the salvage cage. A flag put in at the wrong station is not accepted: the reading-room terminal only tells you it belongs to a later part of the job. Each flag you submit ticks its own objective.
 
 **Learn it:** ==action: Before you walk to a station, say which server the flag came from==, and so which station takes it.
 
