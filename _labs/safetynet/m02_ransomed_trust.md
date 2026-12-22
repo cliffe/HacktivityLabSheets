@@ -895,7 +895,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | The Security Office door does not open | Val has not opened it. Pass her, or pick it while she is walking away from it |
 | The server room reader refuses | You do not hold the Server Room Keycard. No key or pick works on that door |
 | Gary's Workstation rejects the password | An entry is mistyped or in the wrong case. Copy it exactly as it is written on the note |
-| The Emergency Store Safe rejects a code | The clue you used is about something else. Check the audit list and the plaque |
+| The PIN-Locked Safe in Emergency Store rejects a code | The clue you used is about something else. Check the audit list and the plaque |
 | The PIN Cracker shows amber but no green | The right digit is in the wrong slot. Move it |
 | CyberChef output is still gibberish after ROT13 | The text is not ROT13, or you ran it twice. Check the shape against the table |
 | Val says "Stay where you are" | Your cover has been pulled. Show her a pass, have Bernie vouch, or find another way |
