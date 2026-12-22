@@ -152,6 +152,8 @@ The target is on the same network as the attack box, so the box's own address te
 
 **Learn it:** ==action: Work out the network by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last one vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -174,6 +176,8 @@ The target is on the same network as the attack box, so the box's own address te
 The host publishes its exports to anyone who asks. Find the export, mount it read-only into an empty folder on the attack box, and list what is there. The share holds a file that names the operator account and carries this stage's flag. Note the account name. You will need it in stage 3.
 
 **Learn it:** ==action: Make an empty folder and list it before you mount anything==. Then list it again after mounting and compare the two listings.
+
+**To learn more:** read the published [NFS Shares and Open Ports](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/nfs-and-netcat-leaks/) field guide.
 
 </details>
 
@@ -202,6 +206,8 @@ A default scan checks only the most common ports, so it can miss the one you wan
 
 **Learn it:** ==action: Connect to a listener you start yourself== and read the first line it sends. The command-line section below does this on your own machine.
 
+**To learn more:** read the published [NFS Shares and Open Ports](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/nfs-and-netcat-leaks/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -229,6 +235,8 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 
 **Learn it:** ==action: Run `id -un`, `pwd` and `ls -la ~` on your own machine== and compare the output with what you expect. That is the check you will run at the prompt after you log in.
 
+**To learn more:** read the published [SSH Access and Bruteforce](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-bruteforce/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -255,6 +263,8 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 `sudo -l` lists the commands your account may run as root, and whether it needs a password. One allowed program is a text-processing tool. Many of those can run other commands. If this one can, a command you run through it runs as root. The flag sits in `/root`, which an ordinary user cannot read.
 
 **Learn it:** ==action: Run `awk 'BEGIN { print "hello" }'` on your own machine==, then change `print` to `system` with a command in it. Say what the output shows and who runs it.
+
+**To learn more:** read the published [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide.
 
 </details>
 
