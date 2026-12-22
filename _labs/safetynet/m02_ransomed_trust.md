@@ -331,7 +331,7 @@ Bernie Nwosu is the night coordinator, and she holds every mechanical override k
 
 ### Dr. Kim and the Way Through the Hospital {#hints-kim}
 
-**Where:** the Patient Ward, the Ward Link, the Main Corridor, then the Night Handover room and the CTO Office. **Goal:** find Dr. Sarah Kim, and learn what she can and cannot do.
+**Where:** the Patient Ward, the Ward Link, the Main Corridor, then the Night Handover room and the CTO Office. **Goal:** find Dr. Sarah Kim, and learn what she can and cannot do (the task to see her is optional).
 
 > Hint: Dr. Kim called you in. Find out what her authority is worth tonight, and look around the ward on the way.
 
@@ -342,7 +342,7 @@ From reception the route is east through the Ward Vestibule and Ward Approach, t
 
 Dr. Kim cannot authorise you, but she signs your paper badge and points you at Gary. Ask her about anything still offline in the building. She will not tell you the Boardroom keypad code ("Security asked me to keep that room shut tonight"), but her eyes go to the **Dr. Kim's Desk Diary** on her desk, which has it. The Estates Audit Snag List (item 20) says the same: the CTO keeps the code in her diary. Sister Doyle in the ward is optional. She is also the first person you meet who is not asking you for anything. While you are there, read the notice pinned up by the nurses' station: you will want it again later.
 
-Any red ransomware screen can be read. Reading one satisfies the task about identifying who you are up against.
+Any red ransomware screen can be read. Reading one completes the optional task about identifying who you are up against.
 
 </details>
 
@@ -607,7 +607,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 
 The drop-site terminal takes only the first three flags. If you try the fourth there, it tells you the code is from Ghost's log and belongs to the lockbox in the rack. Enter it at the lockbox itself. Nothing in the hospital changes how it opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
 
-Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. If you have not yet chosen a recovery route, taking the key drive gets a text about pairing it with the offline keys. HaX also texts you a badge number from Ghost's log: at once if the Ward 3 strike is not coming, and otherwise a little while after the ward emergency is over (not if you have already named the insider). Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
+Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. If you have not yet chosen a recovery route, taking the key drive gets a text about pairing it with the offline keys (it can wait until Ward 3 is quiet). HaX also texts you a badge number from Ghost's log: at once if the Ward 3 strike is not coming, and otherwise a little while after the ward emergency is over. That later text is left out if you have already read the Night Security Post Log; the number is still yours. Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
 
 **Learn it:** ==action: Read the Affiliate Handling Note slowly== and say what it tells you about how the attackers expected to deal with an outside responder, and which earlier moment in the night it explains.
 
@@ -710,7 +710,7 @@ Once your booking has been pulled, go back to Bernie and ask whether anyone has 
 
 Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same. If you try the keypad before you have the code, HaX sends a text, and the phone then offers **[Who'd have the boardroom code?]**.
 
-The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe), so you cannot finish this stage until the server work gets that far.
+The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe, and not at all if you have already read the post log, when the number shows in your phone choice instead), so you cannot finish this stage until the server work gets that far.
 
 **Learn it:** ==action: Make a list of every name and number== you have found, and cross off anyone a document rules out. Then ask which document would be hardest for the person to have faked.
 
@@ -722,7 +722,7 @@ The badge number you compare against comes from Ghost's operational log. The fou
 1. \==action: Read the Night Handover Board==, then take Val's Pocket Notebook from Val.
 2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and an Estates note on it says one name is still missing from it.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
-4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one). Then check the rota: the person on the post is not on it.
+4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one, unless you have already read the post log). Then check the rota: the person on the post is not on it.
 5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number and the Night Security Post Log; the rota or the drill form from Val's wall safe is not enough. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
 
 </details>
@@ -817,7 +817,7 @@ The console lists three slots: the **Verified restore manifest**, the **Offline 
 Pick a route and the console shows what it costs before you confirm, so read the bullets before you commit. In short:
 
 - **Pay the ransom.** The console tile is **Tell Dr Kim to pay**. The quickest, about 30 minutes, and it needs only the manifest. It costs £150,000, which pays for ENTROPY's next attack on another hospital, and Ghost walks away with no trail. Decryption goes host by host and Bay B's monitors come back last. The console expects one death. Paying also closes any unused Emergency Store safe tasks with **Aim closed**.
-- **Offline keys only.** Eight more hours on paper observations and nothing paid. The console expects three to five deaths. That is a long time for forty-seven patients. Bed 4 needs somebody on the ventilator bag, and if Bed 2 arrested on Ward 3, Sister Doyle warns that she will not last that long.
+- **Offline keys only.** Eight more hours on paper observations and nothing paid. The console expects three to five deaths (four to five if Bed 2 has arrested). That is a long time for forty-seven patients. Bed 4 needs somebody on the ventilator bag, and if Bed 2 arrested on Ward 3, Sister Doyle warns that she will not last that long.
 - **Both key sets.** About four hours, nothing paid, and it needs the offline keys and the attacker's key drive together. The console expects two deaths in Bay B.
 - **Ghost's keys.** The console tile is **Transmitted Keys (the Deal)** once the offer is accepted. Under an hour and free, but only if you took Ghost's offer. Ghost keeps a way into the network, the keys cannot be checked, and you owe them a publication. The console expects one death.
 
