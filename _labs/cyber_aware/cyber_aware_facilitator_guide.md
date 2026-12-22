@@ -2,7 +2,7 @@
 title: "Cyber Aware: Facilitator Guide"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "For the people who run Cyber Aware with their staff: training leads, HR and L&D teams, and IT managers. How the course runs (including the colleagues who walk over mid-episode and the weekly task at the end), what each episode covers and roughly how long it takes, what the before-and-after checks measure, what you can and cannot change in Hacktivity, how reporting works, and what the course does and does not yet offer for accessibility."
+description: "For the people who run Cyber Aware with their staff: training leads, HR and L&D teams, and IT managers. How the course runs (including the colleagues who ask for help along the way and the weekly task at the end), what each episode covers and roughly how long it takes, what the before-and-after checks measure, what you can and cannot change in Hacktivity, how reporting works, and what the course does and does not yet offer for accessibility."
 overview: |
   Cyber Aware is a security-awareness course made of short, browser-based episodes. Each one is set at a fictional company. In most episodes the learner first sees how a scam is put together, from the attacker's side, on a training exercise. Then they swap seats and sort the messages, calls, pages or visitors that arrive, and a debrief explains every answer. A short check before and after a course shows what changed.
 
@@ -19,7 +19,7 @@ cybok:
 
 ## Who This Guide Is For {#who}
 
-Play the attacker. Then stop the attack. That is the idea behind Cyber Aware: in most episodes your staff first run a scam against a fictional company, on a training exercise, then swap seats and defend against the same kind of attack in a working office where colleagues walk over and ask them things. Each episode is a short game in the browser.
+Play the attacker. Then stop the attack. That is the idea behind Cyber Aware: in most episodes your staff first run a scam against a fictional company, on a training exercise, then swap seats and defend against the same kind of attack in a working office where colleagues ask them things. Each episode is a short game in the browser.
 
 You run training for a team or an organisation and you are thinking of using Cyber Aware. This guide tells you what your staff will do, how long it is likely to take, what you will see afterwards, and which settings are yours to change. To see what the course feels like before you decide, Hacktivity has a Cyber Aware page and a courses page with a product trailer and trailers for most episodes (a few still show "Trailer coming").
 
@@ -41,7 +41,7 @@ What learners build stays at the level of the pattern: the kind of message, the 
 
 Treat this approach as a reasoned design choice. There is good evidence from security teaching that seeing the attacker's reasoning helps people defend, but no controlled study yet shows that a short attacker-view game makes non-technical staff safer. Your before-and-after checks are the way to see whether it works for your people.
 
-Some episodes mix the two. In Episodes 11 and 20 the learner plays the attacker first, then lives with the results. In Episodes 15 and 16 they make ordinary choices on a busy day and see where each led, then take a turn in the attacker's seat (in Episode 15 that turn is optional). Episode 19 has no attacker to play at all (see [Consequence episodes](#consequence-episodes)).
+Some episodes mix the two. In Episodes 11 and 20 the learner plays the attacker first (they can skip this in Episode 20), then lives with the results. In Episodes 15 and 16 they make ordinary choices on a busy day and see where each led, then take a turn in the attacker's seat (in Episode 15 that turn is optional). Episode 19 has no attacker to play at all (see [Consequence episodes](#consequence-episodes)).
 
 ## How a Course Runs {#course-flow}
 
@@ -56,15 +56,15 @@ A Cyber Aware course is a list of missions, meant to be played in the order show
 
 ### Inside a full episode
 
-Each full episode takes place in a company office, starting at a training kiosk, and steps through five parts:
+Each full episode takes place in a company office, starting at a training kiosk. Most step through five parts:
 
 1. **Brief.** The company, the role and the job for today.
-2. **Attack half.** The learner researches what the company has made public and builds one message, call or page. This half is never scored.
+2. **Attack half.** In a typical episode the learner researches what the company has made public and builds one message, call or page. This half is never scored.
 3. **Flip** (in most attacker-first episodes). The learner sees their own attack arrive in an inbox, from the target's side.
-4. **Defend half.** The learner sorts what arrives. For most items they choose Trust, Report, Delete or (on some) Verify; calls have Comply, Escalate, Refuse and sometimes Ring back; sign-in prompts have Approve, Deny or Deny and report; and a few cards have their own, such as Ask first. Then they tick what gave it away. This half is scored.
+4. **Defend half.** The learner sorts what arrives. For most items they choose Trust, Report, Delete or (on some) Verify; calls have Comply, Escalate, Refuse and sometimes Ring back; sign-in prompts have Approve, Deny or Deny and report; and a few cards have their own, such as Ask first. Unless they chose to go along with it (Trust, Comply or Approve), they then tick what gave it away. This half is scored.
 5. **Debrief.** Each answer is explained as the learner makes it; the debrief goes back over the items they got wrong or missed a clue on, sums up the real items, then gives the habit to keep, your organisation's way to report and, after a miss, a no-blame line.
 
-In the checks, reporting a real item is never marked down: a Report on a genuine message scores the same as trusting it. In three episodes (E1, E2 and E8) a Report on an everyday genuine item scores less than answering it or checking first, and the debrief says why: a real message still takes a colleague's time to check. It is never treated as a critical miss. In a few others, such as E4, E6, E9, E15 and E19, the feedback may say a quick check would have been enough, but the score does not change. The course still wants people who are unsure to report.
+In the checks, reporting a real item is never marked down: a Report on a genuine message scores the same as trusting it. In three episodes (E1, E2 and E8) a Report on an everyday genuine item scores less than answering it or checking first, and the debrief says why: a real message still takes a colleague's time to check. It is never treated as a critical miss. In other episodes the feedback may mention that a report takes a colleague's time, or that a quick check would do, but a report scores the same. The course still wants people who are unsure to report.
 
 The debrief opens with a short headline. The default bands are "Well done", "Getting there" and "Worth practising". Some answers count as critical, such as trusting a phish email, approving a sign-in prompt the learner did not start, or doing what an unchecked caller asks, because in real life they hand over the account. A critical miss keeps the round out of the top band.
 
@@ -72,7 +72,7 @@ When the debrief ends, the learner can end the episode or keep looking round the
 
 ### Colleagues in the room
 
-The training room is a working office. During a full episode a colleague may walk over and ask the learner something, such as whether to open an attachment or let someone in. What the learner says, or does not say, plays out in front of them and shows up in the debrief as a short card. These moments are not scored; only the inbox, queue or set of items is. A colleague who asks a question waits a short while, then goes ahead without an answer. If the learner was away from the desk and never heard the question, the debrief does not mention it. If they heard it and did not answer, the card says only that the colleague got no answer and went ahead. Staff often ask "what was that person doing?", so it helps to tell them in advance.
+The training room is a working office. In most full episodes, after the sorting and before the debrief, the learner may be sent to see a colleague who asks them something, such as whether to open an attachment or let someone in. What the learner says, or does not say, plays out in front of them and shows up in the debrief as a short card. These moments are not scored; only the inbox, queue or set of items is. A colleague who asks a question waits a short while, then goes ahead without an answer. If the learner was away from the desk and never heard the question, the debrief does not mention it. If they heard it and did not answer, the card says what came of it. (In Episode 16 the colleague checks for themselves instead of going ahead.) Staff often ask "what was that person doing?", so it helps to tell them in advance.
 
 ### If a learner is stuck {#lab-sheets}
 
@@ -84,7 +84,7 @@ Point stuck learners there before you step in. If something looks broken rather 
 
 ### Spot-it versions
 
-Every episode also has a **spot-it** version: no attack half, just the defend half and the debrief, in about 8 minutes (a few take 9 or 10). The exception is Episode 17 (acceptable use): it has one version, with its own short attacker opening, and takes about 16 minutes. The Refresher drills course is all twenty episodes, using the spot-it version of each (Episode 17 in its one version). They suit second-year learners and sessions under half an hour. A colleague may stop by with a short line at the end of a spot-it version.
+Every episode also has a **spot-it** version: no attack half, just the defend half and the debrief, in about 8 minutes (a few take 9 or 10). The exception is Episode 17 (acceptable use): it has one version, with its own short attacker opening, and takes about 16 minutes. The Refresher drills course is all twenty episodes, using the spot-it version of each (Episode 17 in its one version). They suit second-year learners and sessions under half an hour. At the end of a spot-it version, a colleague in the room may have a short line for the learner, who can talk to them to hear it.
 
 ### Consequence episodes {#consequence-episodes}
 
@@ -285,4 +285,4 @@ If someone on your team may struggle with any of these, try the course with them
 - [ ] Check your privacy notice covers what the course records and who can see it.
 - [ ] Play the opening brief and one episode yourself.
 - [ ] Tell staff where the lab sheet for each episode is, and that they should open it before asking you for the answer.
-- [ ] Tell staff it is practice at fictional companies, that nothing real is asked for, that reporting when unsure is never wrong, that colleagues in the training room may walk over and ask them things, and roughly how long to set aside.
+- [ ] Tell staff it is practice at fictional companies, that nothing real is asked for, that reporting when unsure is never wrong, that colleagues in the training room may ask them things, and roughly how long to set aside.
