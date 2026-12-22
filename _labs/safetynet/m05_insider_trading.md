@@ -177,6 +177,8 @@ Two things follow. A print is only as good as the lift, so a poor or smudged one
 
 In the mission, the key vault reader is enrolled to two people, and you will need to work out which print you can actually get hold of.
 
+To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The fingerprint guide.]**, once you have tried the key vault's reader.
+
 > Question: Why is a fingerprint reader weaker than it looks when a person drinks from a mug every day? What second factor would you add to the vault?
 
 ### Lockpicking {#lockpicking}
@@ -757,6 +759,7 @@ Work through these after you finish. Use your own run: your choices and your end
 ## Further Reading {#further-reading}
 
 - The SAFETYNET field guides handed out in this mission, published online: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/) and [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/).
+- Background on dusting, lifting and fingerprint readers: [SAFETYNET Field Guide: Fingerprints](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/fingerprint-lifting/).
 - The companion [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m05-insider-trading-vm-technical-steps/) sheet, for the server work.
 - The Cyber Security Body of Knowledge (CyBOK) chapters on Adversarial Behaviours, on Authentication, Authorisation and Accountability, and on Physical Layer and Telecommunications Security.
 - National Protective Security Authority (NPSA) guidance on insider risk, and CERT Insider Threat Center material on the signs and patterns of insider incidents.
