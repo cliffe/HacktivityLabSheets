@@ -95,7 +95,7 @@ Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit** and the **SA
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start?]**, **[Any tips for getting into the server room?]**, **[How do I get Gary to cooperate?]**, **[My booking's been pulled. What are my options?]** and **[I need the offline backup keys]**. There is always **[Remind me where we are.]** for a read of where you are.
-- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. The lockpicking guide is on offer from the start, the CyberChef guide after you have read a certain handwritten note, and the PIN oracle note once you find the device it explains. The exact options are listed in the stages below.
+- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. The lockpicking guide is on offer from the start, the CyberChef guide after you have read a certain coded note, and the PIN oracle note once you find the device it explains. The exact options are listed in the stages below.
 
 > Tip: Lock types in this hospital are few. A **key lock** opens with a key or a pick. A **PIN pad** wants four digits. A **password** box is case-sensitive, with no extra spaces. The **server room reader** wants a card that already exists, and nothing else will do.
 
@@ -250,7 +250,7 @@ So `Side door` becomes `5369646520646f6f72`. Only digits and the letters `a` to 
 | Mixed-case letters, digits, `+` or `/`, maybe trailing `=` | Base64 | From Base64 |
 | Only `0` to `9` and `a` to `f`, in pairs | Hex | From Hex |
 
-To learn more in game, open your phone and choose **[Send me a field guide.]** then **[The CyberChef guide.]**. It appears once you have read a certain handwritten note.
+To learn more in game, open your phone and choose **[Send me a field guide.]** then **[The CyberChef guide.]**. It appears once you have read a certain coded note.
 
 > Question: You find a note that reads `U3BhcmUga2V5`. Without decoding it, give two reasons you can be sure it is Base64 and not a shift cipher.
 
@@ -570,7 +570,7 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 
 **Where:** inside the rack door in the Server Room, with the CyberChef Workstation next to it. **Clue:** **Printed Note, Taped Inside the Rack**.
 
-![The handwritten note decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
+![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
 
 > Hint: The letters are wrong, but the word lengths and the spaces look right. Whoever wrote it was hiding it from a passing glance, not from you. Think about what simple cipher keeps word lengths.
 
