@@ -203,6 +203,109 @@ iconv -f EBCDIC-CP-GB fileEncoded.xyz -t ASCII
 
 > Hint: Use `man iconv` to understand the command options/switches...
 
+## More encodings and classic ciphers
+
+The challenges on your VM use a few more schemes than the ones above. For each one, learn how to spot it, how it works, and which [CyberChef](https://gchq.github.io/CyberChef/) operation reverses it. Type the operation name into CyberChef's search box and drag it into the Recipe area.
+
+==action: Work through each example below in CyberChef before you try the matching challenge==.
+
+### Morse code
+
+**Recognise it:** only dots and dashes, in short groups separated by spaces. A `/` marks a gap between words.
+
+**How it works:** each letter and digit has its own pattern, and common letters have short ones (`E` is a single dot).
+
+**Example:** `tea` becomes `- . .-`
+
+**CyberChef:** `From Morse Code`, with the letter delimiter set to Space.
+
+> Note: Morse has no upper or lower case, and no standard sign for curly brackets. Expect brackets to decode as something else or go missing, and put them back yourself.
+
+### Braille
+
+**Recognise it:** characters made of small raised-dot patterns, such as `⠅⠑⠞`.
+
+**How it works:** each character is a cell of up to six dots, two wide and three tall. Which dots are filled decides the letter. Punctuation is sometimes left as it is.
+
+**Example:** `kettle` becomes `⠅⠑⠞⠞⠇⠑`
+
+**CyberChef:** `From Braille`. The result may come out in capitals, so add `To Lower case`.
+
+### Octal
+
+**Recognise it:** a long run of digits with no 8 or 9 anywhere.
+
+**How it works:** octal is base 8. Here each character's ASCII value is written as exactly three octal digits, with nothing between them. `t` is 116 in decimal, which is 1×64 + 6×8 + 4, so `164`.
+
+**Example:** `tea` becomes `164145141`
+
+**CyberChef:** `From Octal` needs a gap between values. Put `Find / Replace` before it: find the regular expression `(\d{3})`, replace with `$1 ` (note the space). Then use `From Octal` with the Space delimiter.
+
+### ROT13
+
+**Recognise it:** text with a familiar shape, punctuation and all, but with scrambled letters.
+
+**How it works:** every letter moves 13 places along the alphabet, wrapping from Z back to A. The alphabet has 26 letters, so doing it twice gets you back where you started.
+
+**Example:** `teapot` becomes `grncbg`
+
+**CyberChef:** `ROT13`.
+
+### Caesar cipher
+
+**Recognise it:** like ROT13, but ROT13 doesn't make it readable.
+
+**How it works:** every letter moves the same number of places along the alphabet. That number, from 1 to 25, is the key. Digits and punctuation stay put.
+
+**Example:** with a key of 3, `teapot` becomes `whdsrw`
+
+**CyberChef:** `ROT13` with a different `Amount`. To undo a key of 3, use 23 (26 minus 3). `ROT13 Brute Force` shows every key at once.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+You know how the answer begins. Compare the first few letters of the scrambled text with `flag`.
+
+</details>
+
+### ASCII value shift
+
+**Recognise it:** a jumble of letters, digits and symbols, where even the brackets have changed.
+
+**How it works:** a Caesar cipher over all the printable characters. Each character has an ASCII value from 32 (space) to 126 (`~`). The key is added to the value, and results that run off the top wrap round to the bottom in steps of 94.
+
+**Example:** with a key of 5, `Tea!` becomes `Yjf&`. `T` is 84, plus 5 is 89, which is `Y`.
+
+**CyberChef:** `ROT47` with a custom `Amount`. To undo a key of 5, use 89 (94 minus 5).
+
+> Note: `ROT47` leaves spaces alone. If a space appears in the scrambled text, work that one character out by hand.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+You know the first character of the answer. Look up its ASCII value and the value of the first scrambled character (`man ascii` lists them).
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+Subtract the value of `f` from the value of the first scrambled character. If the result is negative, add 94. That is the key, so set `Amount` to 94 minus the key.
+
+</details>
+
+### Vigenère cipher
+
+**Recognise it:** letters only, with no brackets or punctuation. In these challenges the text comes in two parts joined by an underscore, `KEY_CIPHERTEXT`.
+
+**How it works:** a Caesar cipher whose shift changes from letter to letter. The key word sets the shifts (A = 0, B = 1 and so on) and repeats for as long as the message.
+
+**Example:** with the key `CUP`, the shifts are 2, 20, 15, then 2, 20, 15 again, and `TEAPOT` becomes `VYPRII`. Written as above, that is `CUP_VYPRII`.
+
+**CyberChef:** `Vigenère Decode`. Type the key into its `Key` box and give it only the part after the underscore.
+
+> Note: This cipher drops everything that isn't a letter and ignores case. Lower-case your answer and put the curly brackets back.
+
 ## Introduction to Cryptography and Encryption
 
 **Cryptography** is the study of secure communication in the presence of third parties, or "the art and science of concealing meaning" (Matt Bishop). The word "cryptography" is from Greek words meaning "secret writing". Cryptography can maintain data security in an insecure environment. Modern crypto employs complex math to achieve this. The emphasis of this lab is on implementation and system security, not the mathematics itself.
@@ -435,6 +538,8 @@ You will find all of the challenges in the user's home directory (e.g. /home/ran
 Mainly, there are four directories you need to work on, three under /home/user-name/{encoded, encrypted, secrets} and one under /srv.
 
 > Tip: Also, CyberChef (a nice and handy tool to explore cryptography) will be loaded automatically, feel free to use it for the CTF challenges or any other tool(s) if you wish.
+
+> Note: Not every flag is compulsory. The two in the `secrets` directory, and the second flag inside `protected.zip` (the one that is still encoded after you unzip it), are optional extra challenges. All the others are required, including the first, plain-text flag in the zip.
 
 > Flag: All of the flags in the form of: flag{astringofrandomwords} – all lowercase, so if the encoding method doesn't support case, you will need to convert yourself.
 
