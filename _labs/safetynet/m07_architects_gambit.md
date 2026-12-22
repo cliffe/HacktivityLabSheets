@@ -440,7 +440,7 @@ The keypad is case-sensitive and reads capitals exactly as written.
 
 Use the **Plant Maintenance Key** from the operations floor, or pick the lock. Picking takes time and attention. Read the lockpicking section in Concepts first if it is your first time.
 
-**To learn more in game:** Agent HaX offers the lockpicking guide after Elena's chat has closed and the team redirect is settled, or when you enter the control room, unless you already hold the key. Open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The lockpicking guide.]**.
+**To learn more in game:** Agent HaX offers the lockpicking guide when you first enter the server hall or the control room, unless you already hold the key. Open your phone, choose **[I'm stuck on something.]**, then **[Send me a field guide.]**, then **[The lockpicking guide.]**.
 
 **Learn it:** ==action: In the lockpicking guide, find the sentence about which pin binds first==, then watch for it in the minigame.
 
@@ -535,7 +535,7 @@ Read the signed casualty projection on the console in the control room, then go 
 
 A few seconds after the operator login goes through the relay, the cascade clock starts and Mercer acts. A "Breakers opening" clock appears on your screen, the board in the SCADA room turns red and a new optional aim appears: reclose the feeders. While it runs he will not talk to you ("Not now. The feeders are opening, and I am not going to stop them for you.").
 
-The **Feeder Reclose Panel** is on the wall by the mimic board in the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock stops counting while you have a chat, your phone or a station open, and while a call from the Architect that you cannot close is on screen, so you cannot lose it by reading.
+The **Feeder Reclose Panel** is a grey control pedestal by the right-hand wall of the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock stops counting while you have a chat, your phone or a station open, and while a call from the Architect that you cannot close is on screen, so you cannot lose it by reading.
 
 If the feeder clock is nearly out, HaX texts that root comes first and the feeders are a bonus if you have the seconds. If you miss it, the blocks Mercer dropped stay down: twelve substations south of the city go dark until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works. After you close them, or after the clock runs out, Mercer will talk again.
 
@@ -546,7 +546,7 @@ If the feeder clock is nearly out, HaX texts that root comes first and the feede
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. After that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
+Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. After that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Decide what happens to Mercer" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
 
 </details>
 
