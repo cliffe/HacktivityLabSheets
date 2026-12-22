@@ -203,7 +203,7 @@ A lead is not a case. Someone who is short of money and works evenings fits the 
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the person want: a card, a password, a reason, a fingerprint? And have I actually looked everywhere the last room offered?
 
@@ -225,7 +225,7 @@ Talk to Patricia Morgan. She gives you a visitor badge and explains what Securit
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go east into Patricia's office and talk to her==.
 2. \==action: Take the Visitor Badge==.
@@ -256,7 +256,7 @@ Dr Ruth Halloran in the research lab (west of the open-plan office) is worth ask
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Try the server-hallway door once with your visitor badge== so HaX offers the guide.
 2. \==action: Talk to Owen Gallagher and choose the option that leans over his log screen==.
@@ -286,7 +286,7 @@ The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Try the server-room door once== so HaX knows you have seen it.
 2. \==action: Talk to Owen and choose **[The server room wants a password.]**==. He refuses.
@@ -307,7 +307,7 @@ The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen
 > Hint: This room is more than a place to pass through. It holds two terminals, and a door on the north wall that leads on to the key vault.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Enter the password at the server-room door==.
 2. \==action: Walk in and look at the two terminals==.
@@ -333,7 +333,7 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Find Owen's badge number== on his swipes in the badge log, or on the cloned card's read-out.
 2. \==action: Type it into the lockbox keypad==.
@@ -361,7 +361,7 @@ With Patricia's log read, ask Owen whose badge was in the server hallway at 23:4
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Owen and choose **[Patricia's log has a crypto badge in the server hallway at 23:47. Whose?]**==.
 2. \==action: Take the After-Hours Badge Log (all doors) and read it==.
@@ -387,7 +387,7 @@ Ask Dr Halloran about her spare badge being in the server hallway at night. She 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Dr Halloran and choose **[Your spare badge has been through the server hallway at night. Four times.]**==.
 2. \==action: Read the Conference Lanyard on her monitor==.
@@ -413,7 +413,7 @@ Patricia holds vetting files on the cryptography team. Ask for them on her hub, 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: On Patricia's hub, choose **[I need your help with something.]** then ask for the vetting files on the cryptography team==.
 2. \==action: Read all three files==.
@@ -441,7 +441,7 @@ Ben Ashworth is on the list once you hold his folder, his notice or the badge lo
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ring Patricia and choose **[I know who it is.]**==, or \==action: talk to her in person and choose **[I think I know who it is.]**==.
 2. \==action: Pick a name from the list==.
@@ -483,7 +483,7 @@ The option to ask for the office appears once your evidence points at one person
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ask Patricia for the office, then ask Owen for **[I need into David Torres' office.]**==.
 2. \==action: Take the IT Spare Office Card==.
@@ -513,7 +513,7 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Use the Fingerprint Kit on the Mug in the suspect's office==.
 2. \==action: Lift the print and match it against the references==.
@@ -542,7 +542,7 @@ The **Upload Schedule** gives the window for tonight's upload and who is operati
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Upload Schedule==.
 2. \==action: Read the Data Package Manifest==.
@@ -615,7 +615,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 > Hint: Whatever you have not read in the vault is still there. When you are ready to leave, HaX is the way out.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Finish reading anything left in the vault== (the schedule, the manifest, the envelope).
 2. \==action: Open Agent HaX's thread and choose **[I'm done here. Call me.]**==; this appears once the insider's fate is set. HaX rings you, and names anything you have not read.

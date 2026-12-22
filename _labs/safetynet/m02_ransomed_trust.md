@@ -67,7 +67,7 @@ The game teaches by doing. The questions are in this sheet, after the game.
 
 The work on the hospital's backup server (the Kali Console, the Drop-Site Terminal and the flags) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/), so you can play the rest without it.
 
-> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** gives exact steps, and none of them prints a code or a name, so leave those closed until you have tried.
+> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** walks through the whole stage step by step, so leave those closed until you have tried. Even a Recipe never prints a flag, password, PIN or code: it tells you where to find it.
 
 ## Getting Started {#getting-started}
 
@@ -614,7 +614,7 @@ Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Get the fourth flag from the server work== (the companion sheet covers how).
 2. \==action: Enter it at the ENTROPY Lockbox in the rack==, not at the drop-site terminal.
@@ -645,7 +645,7 @@ The sales letter in **Dr. Kim's Safe** is a separate thing (see Optional Side Co
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Watch the briefing and ask HaX how they got in==, then take the job. The aim appears when you arrive.
 2. \==action: Read the Ransomware Incorporated Proposal in the Boardroom== (optional, and it points you at the server).

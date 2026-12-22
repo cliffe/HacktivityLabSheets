@@ -230,7 +230,7 @@ This mission puts several decisions in front of you, and it tells you the cost b
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in the order most players meet them, and the game lets you do several in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in the order most players meet them, and the game lets you do several in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want: a code, a card, a print, a password, a reading of the evidence? And have I actually looked everywhere the last room offered?
 
@@ -254,7 +254,7 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go north through the shutter into the open stacks==, and give the guard any answer when he challenges you.
 2. \==action: Carry on into the reading room==.
@@ -271,7 +271,7 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 ![The reading room, with the field laptop on the desk and the drop terminal against the wall]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/03-reading-room.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Click the **Field Laptop** in the reading room== to set up the drop terminal. HaX offers the catalogue field guide.
 2. \==action: Read the **Login Slip** stuck to the drop desk==. Keep it: the server work needs it, and HaX points you to it if you ask about the catalogue.
@@ -317,7 +317,7 @@ Her **Rubber Stamp** sits on the shelf by the hatch. Dust it with the Fingerprin
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Margaret Sorensen at the hatch== and keep the conversation going while the cloner reads her card; press **Save** when it finishes.
 2. \==action: Choose which item to pull from the bins== when she offers it.
@@ -348,7 +348,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Emulate the cloned card at the cage gate== and go in.
 2. \==action: Use the lifted print on the **Plan Cabinet**== and confirm it is the director's.
@@ -365,7 +365,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 > Hint: HaX scanned an old training notebook. Read it, then look again at the file you took from the cabinet.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the **Training Notebook (scan)** in the reading room== (the **Case File, Helena** points to it). Look at the margin hand.
 2. \==action: Open HaX's phone and choose **[The hand on Nightshade's file.]**==. If you have not read the notebook yet she sends you back to it.
@@ -396,7 +396,7 @@ None is scored right or wrong. Answer, then make the deck choice she asks for. T
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Submit the ledger flag at the drop terminal==.
 2. \==action: Answer the recruiter's call==, then make the deck choice.
@@ -429,7 +429,7 @@ Inside are the **Reading** (several pages), the **Key Card, Tape Store**, a smal
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the **Rent Ledger** and the lease file== for the date.
 2. \==action: Enter the date as six digits on the **Floor Safe**==, or use the PIN Cracker.
@@ -477,7 +477,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 > Hint: The rack in the cage is Tomb Beta's server. The drop link takes its two flags. The server work is in the companion.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Use the **Field Kit Link** to set up your kit at the rack==.
 2. \==action: Open the padlock on the **Crate, Stencilled BETA**, with the key from the director's safe or by picking it, and read the **Enrolment Binder, Tomb Beta**== inside. The note in its back cover is what the companion's server work starts from.
@@ -508,7 +508,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Submit the owner flag with Nightshade's file in your hand and take the call==, then answer your handler.
 2. \==action: Submit the control flag==, read HaX's text about the hour read, and stay on for the call.
@@ -560,7 +560,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 > Hint: Once the wipe is settled, HaX can bring you in. The debrief opens from her phone, and the game warns you before it ends the mission.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to read or do==. Optional tasks stay open until the debrief.
 2. \==action: Choose **[Bring me in.]** on HaX's phone, then choose it again to confirm==. If optional tasks are still open, a "Before the mission ends" box asks whether to keep going or end the mission now. Choose to end it.

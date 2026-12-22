@@ -228,7 +228,7 @@ Running From Base64 straight away on `ET9ipvOznKWmqN==` gives bytes that are not
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in the order most players meet them, and the game lets you do many of them in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in the order most players meet them, and the game lets you do many of them in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want: a code, a password, a card, a key, a reading of the evidence? And have I actually looked everywhere the last room offered?
 
@@ -254,7 +254,7 @@ Once, during the briefing, he gives you the **Leak Inquiry file**. It is the cas
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to ATHENA at the reception console== (optional).
 2. \==action: Go north and talk to Director Magnus Netherton==.
@@ -284,7 +284,7 @@ The Director will not let you near his keycard until you have talked to all thre
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Vector on the Operations Floor==. Ask where he was and what the odd hours are about.
 2. \==action: Talk to Phantom in Intelligence Analysis== (north of the Operations Floor). Read **Phantom's Off-Book Notes** while you are there.
@@ -313,7 +313,7 @@ The Off-Duty Agent in the corner tells you his account of the morning the first 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Post-It On The Coffee Machine==.
 2. \==action: Read the Leak Timeline (HaX's working notes)==.
@@ -341,7 +341,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go to the Security Archives and enter the password from the Post-It==.
 2. \==action: Read the Badge Audit Printout -- Leak Window==.
@@ -370,7 +370,7 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Badge Audit Printout== first (see the previous stage).
 2. \==action: Talk to each suspect and choose the option that starts from the door audit==.
@@ -436,7 +436,7 @@ If you walk out before the minute question, **[About when the plan was opened, s
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Badge Audit Printout== and the **Leak Timeline** (or the Server Access Log excerpt) for the clock.
 2. \==action: Take the audit to Vector or Nightshade== (their options start from the door audit) and let them confirm their own row. Phantom's confirmation does not count; he is not on the lab door.
@@ -485,7 +485,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 </details>
 
 <details markdown="1">
-<summary>Steps: the Director's card</summary>
+<summary>Recipe: the Director's card</summary>
 
 1. \==action: Talk to Vector, Phantom and Nightshade== (see the interviews stage).
 2. \==action: Talk to the Director== (choose **[I'll need access.]** if the clone option is not showing).
@@ -496,7 +496,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 </details>
 
 <details markdown="1">
-<summary>Steps: the printer</summary>
+<summary>Recipe: the printer</summary>
 
 1. \==action: Read the Post-It On The Coffee Machine== for the facilities PIN.
 2. \==action: Enter the PIN at the Visitor Badge Printer in the main lobby==. The **Printed Server-Zone Badge** goes straight into your inventory.
@@ -561,7 +561,7 @@ If the Director already named the leak on the evidence, he has given you the cod
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Personnel Print Job on the Operations Floor==.
 2. \==action: Enter the Director's service number on the Director's Safe== in his office.
@@ -620,7 +620,7 @@ Several decisions run through the mission and show up in the ending:
 > Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to read==.
 2. \==action: Talk to the Director when the debrief opens== and answer his questions.

@@ -226,7 +226,7 @@ There is no answer in the briefs that the game marks as correct. The debrief rea
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock want: a card, a key, a PIN, a password, a flag? And have I actually read everything in the last room?
 
@@ -250,7 +250,7 @@ Whichever operation you pick, the game records it and the debrief reads it back.
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Threat Desk Summary== in your inventory.
 2. \==action: Ask the Director about each operation== you want to hear more about.
@@ -314,7 +314,7 @@ If you would rather be pointed at the sheet by a person, one of the operators on
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go to the operations floor and read the Shift Handover Sheet==. Pick it up if you want it for Hollis.
 2. \==action: Work out the PIN== from the date the sheet mentions (month and day, four digits).
@@ -359,7 +359,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk in and talk to Elena Rodriguez== at the backup rack.
 2. \==action: Ask what she was told== and listen. The other options appear as she answers.
@@ -419,7 +419,7 @@ The keypad is case-sensitive and reads capitals exactly as written.
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ask Elena for the control room password== (she needs to have helped you first), or \==action: read the second sticky under the keyboard on the Abandoned Operator Workstation==, or take it from the capture when the relay terminal produces it.
 2. \==action: Enter the password at the control room door== with the capitals exactly as given.
@@ -447,7 +447,7 @@ Use the **Plant Maintenance Key** from the operations floor, or pick the lock. P
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go back to the operations floor and take the Plant Maintenance Key== from the supervisor's tray, if you have not already.
 2. \==action: Use the key on the generator hall door==, or \==action: use the Lock Pick Kit on it==.
@@ -473,7 +473,7 @@ If you have not met either of them, open your phone and choose **[I'm stuck on s
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Plant Maintenance Log== for the reset entry.
 2. \==action: Get the rule== from Hollis, Elena, or the document the relay terminal produces.
@@ -507,7 +507,7 @@ The vault also holds the **Trunk Cable Runs** (the splice that is newer than eve
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 Read the signed casualty projection on the console in the control room, then go back to the vault and put it in front of him from his talk menu, before he finishes. If you show up without it, backing off buys you a second visit, and he warns you there is no third. HaX will point you at the console if you ask. If he has already finished, you can ask who sent him or choose **[Let him go.]**. He takes the service stair and does not come back. The page no longer stops anything.
 

@@ -236,7 +236,7 @@ The records you recover describe Zero Day as a supplier, not an attacker: it arm
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** or **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or terminal want: a card, a password, a PIN, a flag? And have I actually looked everywhere the last room offered?
 
@@ -258,7 +258,7 @@ Talk to Ffion Rees and sign in for your visitor badge. The conference-room door 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Ffion Rees and sign in== to get your visitor badge.
 2. \==action: Choose **[Lean in and let the cloner read her badge.]**== (after the briefing's cloner explanation, trying the reader, or asking HaX about cloning).
@@ -293,7 +293,7 @@ If she gets back while you are reading, she says "That's my laptop. Can I help y
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Ffion, then close the conversation== so Yusuf is sent for coffee and Zainab follows.
 2. \==action: Watch the coffee station== and listen to the pair chat there.
@@ -322,7 +322,7 @@ Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Victoria Sterling== (this meets her).
 2. \==action: Choose **[Step to the whiteboard and let the cloner read her badge.]**== to go to the board and start the read.
@@ -358,7 +358,7 @@ The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's ca
 > Hint: This door wants Sterling's executive card, not the receptionist's. Inside is a terminal onto their training network and a drop-site terminal where flags are submitted.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Emulate the saved Executive Keycard at the server-room reader==.
 2. \==action: Walk in and approach the Training Lab Terminal==.
@@ -460,7 +460,7 @@ Pick the office door. The helpdesk slip on the monitor says the password was res
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Pick the office door==.
 2. \==action: Read the helpdesk slip on the monitor== for the password format.

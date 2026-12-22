@@ -206,7 +206,7 @@ A four-digit PIN has ten thousand possibilities, but people do not pick at rando
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What kind of answer does the lock or person want: a word, a number, a card, a decision? And have I actually looked everywhere the last room offered?
 
@@ -237,7 +237,7 @@ You can skip the conversation and pick the door. The guard patrols a short loop 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk north from the reception lobby to the security checkpoint==.
 2. \==action: Talk to the Checkpoint Guard== and give your cover as the Financial Conduct Authority, on a routine supervisory visit.
@@ -275,7 +275,7 @@ Agent HaX can help here: **[How do I play Volkova?]** explains how to turn her, 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Dr Volkova== and choose an opener.
 2. \==action: Keep talking until she is at ease==, then choose **[I'll need to test your password strength. What do people here actually use?]**.
@@ -307,7 +307,7 @@ The lock compares exactly what you type. No space between the parts, and no capi
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the IT New Starter Checklist== on the checkpoint noticeboard and note the revision year.
 2. \==action: Open the Password Dictionary List== and note the first word.
@@ -336,7 +336,7 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk east from the trading floor into the Blockchain Analysis lab==.
 2. \==action: Take the ENTROPY Transaction Network Analysis== and read it.
@@ -352,7 +352,7 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 > Hint: The room holds the terminal onto the exchange's backend and a drop-site where your results are submitted. Three documents you will need later are paid out by that work, one for each of the second, third and fourth flags.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the server room door== with the passphrase.
 2. \==action: Walk in and approach the HashChain Backend Server Terminal==.
@@ -376,7 +376,7 @@ Open the Door Controller Export from your inventory and look for the line that n
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Door Controller Export== from your inventory.
 2. \==action: Find the data centre line== and read the four digits.
@@ -415,7 +415,7 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Settlement Tracer== and write down the fee and the minimum hold from POOL RULES.
 2. \==action: For each of the three deposits, work out the amount less the fee== and the earliest time it could land.
@@ -445,7 +445,7 @@ The clock starts here. Once you have found the fund and hold the release authori
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Take The Architect's Fund Allocation== from the Custody Console.
 2. \==action: Return to Dr Volkova on the trading floor== and choose **[Satoshi's wing. You've a badge for it.]**.
@@ -471,7 +471,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Enter the executive wing== and let Kemal challenge you.
 2. \==action: Choose the line that fits your situation== (Dr Volkova's word if you turned her, or the casualty figures).

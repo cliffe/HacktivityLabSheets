@@ -51,7 +51,7 @@ The game teaches by doing. This sheet is a walkthrough: it says what to do, wher
 
 1. Read **Getting Started** and do the short CyberChef warm-up. It takes a few minutes.
 2. Play. Use **The Route at a Glance** to see where you are heading, and skim **Concepts** when you reach a new idea.
-3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe or set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
 
 The server work in the engineering workshop has its own companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m04-critical-failure-vm-technical-steps/), so you can play the rest without it. Open it only when you want the hints for that part.
 
@@ -197,7 +197,7 @@ The Emergency Shutdown button arms only when grid control agrees it is safe to s
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What kind of lock is this: a card reader, a key lock, a print reader, or something that wants a decision? What did the object's own description say? And have I actually looked everywhere the last room offered?
 
@@ -219,7 +219,7 @@ To learn more in game, open your phone and choose **[How do I get past the gate?
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to the Security Guard== and present your credentials.
 2. \==action: Walk south into the operations office== and find Robert Vance.
@@ -255,7 +255,7 @@ There is a **Security Equipment Locker** in the security office, south of the op
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Robert Vance, ask him a question== (the maintenance work, or the staff records) so the cloner line appears, then \==choose the cloner line== where you lean in over the site map.
 2. \==action: Let the cloner finish and save the card==.
@@ -281,7 +281,7 @@ Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the SCADA HMI: Main Display in the control room==.
 2. \==action: Go east into Battery Hall 1 and click the Analogue Thermometer: Rack Bank C Wall==.
@@ -329,7 +329,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk into Battery Hall 2 and let Relay's challenge play out==.
 2. \==action: Choose the line that has you step in close for the cloner==, or fight.
@@ -359,7 +359,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Lock Pick Kit and pick the OptiGrid Tool Case==.
 2. \==action: Take the Fingerprint Kit, the job card and the Bypass Module Config Sheet==.
@@ -374,7 +374,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 > Hint: This is the one place in the plant that can show you how the cell took control. The terminal on the bench is your way onto their network, and the Drop-Site Terminal beside it is where you hand in what you find.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Enter the engineering workshop with the Level 2 card==.
 2. \==action: Approach the BMS Jump Server Terminal==.
@@ -404,7 +404,7 @@ This is quiet work that can be done before the server work, while nothing is cou
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Use the Fingerprint Kit on the Duty Round Panel== in Battery Hall 1 and choose **Dust for prints**.
 2. \==action: Dust, lift and compare in the minigame==.
@@ -453,7 +453,7 @@ None of these is scored as right or wrong. They change what the debrief says abo
 > Hint: The control opens in its own window. The button is behind a hinged guard: flip the guard to arm it. If it refuses you, it says which condition is missing. The button is on the wall, so stand right up against it.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.

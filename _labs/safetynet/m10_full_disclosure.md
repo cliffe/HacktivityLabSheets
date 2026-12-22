@@ -185,7 +185,7 @@ The end for him depends on how well you argued. If you landed enough points in t
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in play order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in play order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want? And have I checked what my phone says now, since HaX reads your progress and her answer changes through the night?
 
@@ -207,7 +207,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Close the briefing and take the aside==.
 2. \==action: Talk to Netherton== and make the tether choice.
@@ -229,7 +229,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 ![The blast tunnel, with the guard post, the guard's green sight cone and your agent standing outside it]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/02-blast-tunnel-guard-post.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go down the blast tunnel==; the inner door opens on a clean approach.
 2. \==action: Take the call on the duty handset in the security office==; HaX opens the stair down afterward.
@@ -258,7 +258,7 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Clone Imran's card in the workshop, or pick the Fitter's Locker in the security office for the spare==.
 2. \==action: Open the power room and tell Wendell to cut the gallery shutter==, or cut it by hand.
@@ -280,7 +280,7 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 ![The server hall, with your agent at the release console and a doctor and two patrolling guards in the room]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/06-server-hall-release-console.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Pick up the **Schedule Copy Sign-in Card** from under the release console==. Read it; its login opens the staging copy. How to use it is in the companion. The **Operator's Duty Sheet** by the racks is the second find, for the hatch.
 2. \==action: Submit the flag at the release console==.
@@ -327,7 +327,7 @@ You can name the sleeper on the phone to HaX or face to face. Name them from the
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the door log at the security office monitoring desk==.
 2. \==action: Check the named badge's owner against their alibi== with the team or your handler.
@@ -401,7 +401,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the **Core Access Code** envelope on the lower desk beside the field console== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
 2. \==action: Read the **Core Host: File Index** screen== if you want the argument that uses it.
@@ -442,7 +442,7 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 ![The closing scene at the forward post a few minutes before six, with the Director and a short list of people to speak to]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/10-forward-post-before-six.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to do==.
 2. \==action: Let the closing scene play==, then close it.
