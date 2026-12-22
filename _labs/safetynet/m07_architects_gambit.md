@@ -370,7 +370,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 
 > Note: The server work has its own sheet, so you can play the rest of the building spoiler-free and tackle the attack host yourself. Open [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/) when you want the hints for the Field Console (Kali) and the four flags you submit at the SAFETYNET Relay Terminal.
 
-> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you submit the operator login flag at the relay. Mercer's console, the casualty projection and the feeder panel are in that room.
+> Tip: Open the control room door before you go far into the server work. A visible fifteen-minute clock starts when you submit the operator login flag at the relay, and Park's cut goes through at the same moment unless you have already stopped him. Mercer's console, the casualty projection and the feeder panel are in that room.
 
 ### Comparing the Briefs {#hints-compare}
 
@@ -496,7 +496,7 @@ If you have not met either of them, open your phone and choose **[I'm stuck on s
 <details markdown="1">
 <summary>Nudge</summary>
 
-The clock is real. After the Architect tells him to start (about thirty minutes after you commit the team), Park has a few minutes of play before he finishes. The clock runs all the time, but the cut never lands while a chat, your phone or a station is open. If he finishes, the transfer switch in the generator hall is open and the lamp beside it turns red, he shoulders his bag and he is past reaching with a page. You can still shout at him or let him go, and the game carries on, but the debrief records that the cut went through. The page only works before that. You notice the cut wherever you are: the lights in every room dip once, Elena (if she is in the server hall with you) or HaX tells you the backup has gone, and the Grid Situation Board shows the site backup offline for the rest of the night.
+The clock is real. After the Architect tells him to start (about thirty minutes after you commit the team), Park has a few minutes of play before he finishes. The clock runs all the time, but it never lands the cut while a chat, your phone or a station is open. Submitting the operator login flag at the relay does not wait: the cut goes through there and then, even if the Architect has not yet told him to start. Knocking him out or talking him round first prevents it. If he finishes, the transfer switch in the generator hall is open and the lamp beside it turns red, he shoulders his bag and he is past reaching with a page. You can still shout at him or let him go, and the game carries on, but the debrief records that the cut went through. The page only works before that. You notice the cut wherever you are: the lights in every room dip once, Elena (if she is in the server hall with you) or HaX tells you the backup has gone, and the Grid Situation Board shows the site backup offline for the rest of the night.
 
 Park was told the job was a building, empty, with nobody in it. Someone in this building signed a document about what the building holds when the plan runs. He has not seen it.
 
@@ -533,11 +533,11 @@ Read the signed casualty projection on the console in the control room, then go 
 <details markdown="1">
 <summary>Nudge: Mercer's sabotage</summary>
 
-A few seconds after the operator login goes through the relay, the cascade clock starts and Mercer acts. A "Breakers opening" clock appears on your screen, the board in the SCADA room turns red and a new optional aim appears: reclose the feeders. While it runs he will not talk to you ("Not now. The feeders are opening, and I am not going to stop them for you.").
+A few seconds after the operator login goes through the relay, the cascade clock starts and Mercer acts. A "Breakers opening" clock appears on your screen, the board in the SCADA room turns red and a new aim appears: reclose the feeders. While it runs he will not talk to you ("Not now. The feeders are opening, and I am not going to stop them for you.").
 
 The **Feeder Reclose Panel** is a grey control pedestal by the right-hand wall of the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock keeps running while you have a chat, your phone or a station open, but you cannot lose the feeders while one is open, and you get about 15 seconds after closing it. It stands still while a call from the Architect that you cannot close is playing.
 
-If the feeder clock is nearly out, HaX texts that root comes first and the feeders are a bonus if you have the seconds. If you miss it, the blocks Mercer dropped stay down: twelve substations south of the city go dark until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works. After you close them, or after the clock runs out, Mercer will talk again.
+How much the feeders matter depends on Park. If his cut did not go through, the plant still has its backup: when the feeder clock is nearly out HaX texts that root comes first and the feeders are a bonus if you have the seconds, and missing it only dips the lights. If his cut did go through, missing it also puts the server hall and generator hall in the dark, and the Relay Terminal has no power, so you cannot submit any more flags yet. Go to the Feeder Reclose Panel, one room north of the server hall, and close the feeders: the lights and the relay come back, then submit what is left. **[Where do I stand?]** points you there too. Either way, if you miss the clock, twelve substations south of the city go dark until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works. After you close them, or after the clock runs out, Mercer will talk again.
 
 **Learn it:** ==action: Say in one sentence== what a defender gains from a physical reset button that software cannot press.
 
@@ -618,7 +618,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
-| The lights dip in every room at once | Either Park's cut has gone through (the site backup is offline) or the clock ran out and Seattle has gone dark; HaX or the Grid Situation Board tells you which, and the game carries on |
+| The lights dip in every room at once | Park's cut has gone through (the site backup is offline), Mercer's feeder clock ran out, or the cascade clock ran out and Seattle has gone dark; HaX or the Grid Situation Board tells you which, and the game carries on |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
 | The Feeder Reclose Panel says nothing to reset | Nothing is open yet, or you already closed them |
 | **[Bring me in.]** is missing from HaX's menu | The abort is not in yet, or Mercer's feeders are still open; put the abort through, reclose the feeders if they are open, then ask again |

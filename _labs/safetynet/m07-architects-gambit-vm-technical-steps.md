@@ -241,7 +241,7 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 
 </details>
 
-> Warning: Submitting this flag starts the clock in the game and the team cannot be moved after that. Do your other work first. If the login is refused, check the account name and the password against your notes. Copy them rather than retyping them from memory.
+> Warning: Submitting this flag starts the clock in the game and the team cannot be moved after that. The site's backup power is also cut at that moment, unless the man in the cable vault has already been stopped. Do your other work first. If the login is refused, check the account name and the password against your notes. Copy them rather than retyping them from memory.
 
 ### Stage 4: The Root Flag {#hints-vm-root}
 
@@ -281,6 +281,7 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 
 1. \==action: Go back to the SAFETYNET Relay Terminal==.
 2. \==action: Submit each flag you have, one at a time==, copying each one from where you found it.
+3. If the terminal says the relay has no power, \==action: close the feeders at the Feeder Reclose Panel== in the SCADA control room, north of the server hall, then come back and submit.
 
 </details>
 
