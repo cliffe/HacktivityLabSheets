@@ -211,7 +211,7 @@ Each member's errand is listed on the Quests page with two steps. Prof. Quayle w
 <summary>Recipe</summary>
 
 1. \==action: Take the errand by talking to the member==. Some only open once enough members trust you, so do the easy talk first.
-2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it, sometimes from a move you made for another reason: opening the lectern cupboard (with a key or the lockpick) ticks "Open the lectern laptop".
+2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it, sometimes from a move you made for another reason: opening the lectern cupboard with the lockpick ticks "Open the lectern laptop".
 3. \==action: Check the casebook after each step== to see which slot filled. A row that has shut shows a dash on each step you had not done, so you know that route is gone.
 4. \==action: Decide whether to hand the item over== only after you have looked at that member's card. The item is a reward for an honest member, and a help to a cultist.
 
@@ -351,7 +351,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Nudge: the logs and machines</summary>
 
-The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did (the panel is inside a locked cabinet, which gives to the lockpick; the forum PC in the office has the same relay log), and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the hatch card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
+The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did (the panel is inside a locked cabinet, which gives to the lockpick; the forum PC in the office has the same relay log), and Prof. Quayle's mail client is in the lectern cupboard in the library, which gives to the lockpick. The errands from Gwen (the hatch card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
 
 </details>
 
@@ -365,7 +365,7 @@ Two members have a way to the Mail slot that needs no machine at all, and member
 <details markdown="1">
 <summary>Nudge: a password reset by phone</summary>
 
-Prof. Quayle's lectern laptop wants a password reset, and the reset runs through Siobhan's helpdesk, on the lodge desk phone line. This is **vishing**: you phone as someone with a reason to ask, and the helpdesk verifies you by questions. The call stops at a form that asks for what the helpdesk wants to hear. You get three tries. After the second wrong answer the call warns you that the next one counts. A third wrong answer burns the account and the errand: the Quests row shuts with a line that begins "Siobhan flagged the account...". Gather what you can about Quayle before you ring.
+Prof. Quayle's errand asks for her password to be reset, and the reset runs through Siobhan's helpdesk, on the lodge desk phone line. You don't need the reset to read the mail client in her lectern cupboard. This is **vishing**: you phone as someone with a reason to ask, and the helpdesk verifies you by questions. The call stops at a form that asks for what the helpdesk wants to hear. You get three tries. After the second wrong answer the call warns you that the next one counts. A third wrong answer burns the account and the errand: the Quests row shuts with a line that begins "Siobhan flagged the account...". Gather what you can about Quayle before you ring.
 
 </details>
 
@@ -381,7 +381,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 
 1. \==action: Read the mail link log on the front-desk PC==, on Gwen's counter in the foyer. It is left signed in, so there is nothing to crack. If a flag is asked for, make sure the entry you flag is the odd one.
 2. \==action: Pick the mail relay cabinet by the guest PC in the foyer and read the panel inside==, or read the same log on the forum PC in the office.
-3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning before the last).
+3. \==action: Pick the lectern cupboard in the library and read Prof. Quayle's mail client==. The helpdesk reset belongs to her errand, not to this step.
 4. \==action: Use the second routes==: pick Menon's flight case in the hall for the printed message, or Wrona's duffel for the thermos, with the owner away.
 5. \==action: Work Hargreaves's phone== by finding the date she means, and open it with the PIN pad.
 6. \==action: Confirm the slot on the board== before you count it.
