@@ -492,12 +492,16 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 
 **Where:** the salvage cage, after the owner flag. **Goal:** hear the identity scene, take the Architect's call, and decide about the vendor notice. What you choose is your decision; no ending is a failure.
 
-> Hint: When the owner flag goes in, the night turns. Your handler has something to tell you. Hear her out before you answer. The scene is richer if you are holding Nightshade's file.
+> Hint: When the owner flag goes in, the night turns. Your handler has something to tell you. Hear her out before you answer. Have Nightshade's file in your hand when you submit it.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. The control flag brings a text from HaX about the hour read, and then a call from the Architect's man that you hear, not just read.
+The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. A new task, "Take the call with HaX and Netherton", appears first, and your phone rings a moment later. The call waits for Nightshade's file: if you pick the file up only after the owner flag, it rings once you have matched the hand.
+
+After the call HaX texts that the field guide for the last step on Tomb Beta is ready. Ask her for it ("[I need a field guide.]", then "[Tomb Beta, the last step.]") when you want help with the control flag; the server work itself is in the companion sheet. The option goes away once the control flag is in.
+
+The control flag brings a text from HaX about the hour read, and then a call from the Architect's man that you hear, not just read.
 
 You can also decide the vendor notice. Sending it starts a fix for the four hundred sites that run the flaw, and SAFETYNET stops seeing what Critical Mass does through it; holding it keeps the flaw open and the watch running. HaX's phone carries the choice as "[His notice.]", with "[Hold it for now.]" as the other answer. That row appears once the identity scene is done.
 
@@ -506,7 +510,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Submit the owner flag and hear the identity scene==, then answer your handler.
+1. \==action: Submit the owner flag with Nightshade's file in your hand and take the call==, then answer your handler.
 2. \==action: Submit the control flag==, read HaX's text about the hour read, and stay on for the call.
 3. \==action: Decide the vendor notice on HaX's phone==.
 
@@ -522,6 +526,8 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 <summary>Nudge</summary>
 
 The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
+
+You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet he tells you to leave his uplink alone; he does not stop you or cost you time, and when you pull it he rings his handler.
 
 If you miss it you still finish the mission, but with less of the list.
 
@@ -572,6 +578,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 | The drop terminal refuses the Tomb Beta flags | Those two go to the drop link in the salvage cage, not the reading-room terminal |
 | The restricted stacks stay shut | The catalogue flag is not in yet; set up the field laptop and submit it at the drop terminal |
 | The recruiter has not rung | You have not read the ledger and stepped out of the cage yet; leave the cage and walk to another room |
+| No call from HaX after the owner flag | Nightshade's file is not in your hand; if you picked it up after the flag, match the hand first |
 | **[Bring me in.]** is missing from HaX's phone | The two-minute wipe count is running; pull Tomb Beta's uplink in the server closet first |
 | The Wipe Console or the Alpha deck controller seems to do nothing | They are optional side objects (Jesse Tran's wipe in the server closet, the Alpha Tape Deck Controller in the director's office), not part of the race |
 
@@ -596,7 +603,7 @@ If you pulled the Alpha recordings from the recruiter's deck, the tape store's r
 <details markdown="1">
 <summary>The shredder and the tape wipe</summary>
 
-Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage, and the shredder is audible in the cage when it does. Talking her down needs Nightshade's file in your hand, so by then the box has gone: it stops the rest of her night's shredding, not that box. Knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters give you something to say to him, and without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
+Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage, and the shredder is audible in the cage when it does. Talking her down needs Nightshade's file in your hand, so by then the box has gone: it stops the rest of her night's shredding, not that box. Knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters give you something to say to him, and without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. If you leave him to it, the **IT Closet Card Reader** beside the closet door in the open stacks shows that his card went in and has not come out. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
 
 </details>
 
