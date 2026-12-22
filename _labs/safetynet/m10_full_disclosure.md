@@ -285,14 +285,23 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 1. \==action: Pick up the **Schedule Copy Sign-in Card** from under the release console==. Read it; its login opens the staging copy. How to use it is in the companion. The **Operator's Duty Sheet** by the racks is the second find, for the hatch.
 2. \==action: Submit the flag at the release console==.
 3. \==action: Submit the flag at the sealed hatch==.
-4. \==action: Optionally use the **Release Console: Share Controls**== to close the backdoor or kill a head-start share. It is a separate object from the **Field Console (Kali)**, the hall's VM console.
+4. \==action: Optionally use the **Release Console: Share Controls**== to close the backdoor or kill a head-start share. It is a separate object from the **Field Console (Kali)**, the hall's VM console. Some of these choices have consequences; open the spoiler below if you want to know before you pick.
 5. \==action: If Ghost rings after the hatch flag, decide whether to take their help with the Gallery Stair==.
 
 </details>
 
 > Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in the companion. The staging schedule you read here names the cities and the head-start buyers.
 
-> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Without the team, each guard gives one warning before it comes to blows; you can back off once, and the guard returns to patrol. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and the next sighting after that is the fight, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Without the team, each guard warns you twice before it comes to blows: a first challenge, then a final warning, and the next time they catch you it is the fight. Each time you can back off, and the guard returns to patrol. Closing the chat on a warning with X still counts as being warned. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and any sighting after it brings the next step, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+
+<details markdown="1">
+<summary>Spoiler: what killing Zero Day's share at the console costs</summary>
+
+Picking "Kill Zero Day's." stops that share, and ENTROPY traces the console session. Once you close HaX's chat, the hall guards are recalled: a guard you waved off with the team goes back on patrol and challenges you again. Warnings you have already had still count, so a guard who has warned you twice goes straight to the fight. If the team is in the hall you can wave them up again. The **Release Schedule: Staging Copy** terminal shows the trace, and the Architect mentions it when you reach the core.
+
+Killing the resale, or letting Zero Day's share run while you trace who gets it, does not bring the guards back.
+
+</details>
 
 > Note: On the Mission 2 route where you refused Ghost's deal, Ghost rings again after the hatch flag. They are not in the bunker: they can open the lock on the Gallery Stair, and opening it is the first trace of them anyone has. "Open it. I'll take your help." opens the stair. If you do not already hold their code or Fonoti's name from the first call, they also name the guard who carries the card. "No. HaX can open it without you." leaves the stair to HaX. If the ring is missed, press Call on Ghost's thread.
 
