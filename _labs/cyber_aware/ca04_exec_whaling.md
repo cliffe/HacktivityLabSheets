@@ -65,13 +65,13 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 ## The Route at a Glance {#route}
 
-Spot-it readers start at step 5, after a short brief, and finish at step 6 with no office visit. Steps 1 to 4 are the full episode only.
+Spot-it readers start at step 5, after a short brief, and finish at step 6 with no visit to a colleague. Steps 1 to 4 are the full episode only.
 
 1. **The kiosk.** Read the opening brief.
-2. **Research.** The firm's website (people and events pages) and a social media page. Note what an attacker would use.
+2. **Research.** The firm's website (people and events pages) and a social media page. Pin what an attacker would use.
 3. **Write one email.** Build it from what you noted: a sender, a greeting, a reason for writing and a request.
 4. **The flip.** See your own email from the PA's side of the desk.
-5. **Work the PA's inbox.** Five messages, emails and voicemails. Choose Trust, Report, Delete or Verify, then tick what you noticed.
+5. **Work the PA's inbox.** Five messages, emails and voicemails. Choose Trust, Report, Delete or Verify, then tick what you noticed (not after Trust).
 6. **Debrief.** Each answer explained, plus the habit to keep. Depending on how the inbox went, the kiosk may send you to talk to a colleague first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -111,30 +111,30 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting, though not every fact you find is current, so prefer details that fit together. A fact only counts once you have noted it, so use the note option as you read.
+The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting, though not every fact you find is current, so prefer details that fit together. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake message feel real. A name, a travel detail, a time and a job title each help the writer in a different way.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: something not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. To write an email you need both a person to pretend to be and a person to write to, so go back and note both.
+Nothing warns you when you close the research pages. If **Send** stays greyed out, go back and pin what is missing.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the firm's site, open the people page and note the managing partner and her PA==.
-2. \==action: Note the PA's email address as well, so you know where to send==.
-3. \==action: Open the events page and note the diary entry about the partner's trip==.
+1. \==action: On the firm's site, open the people page and pin the managing partner and her PA==.
+2. \==action: Pin the PA's email address as well, so you know where to send==.
+3. \==action: Open the events page and pin the diary entry about the partner's trip==.
 4. \==action: Open the social media page and read the posts that show where she is or what she is doing==.
 
 </details>
 
-> Warning: Do not leave the noting out. Without the managing partner, her PA and the diary entry on the events page, the email builder has nothing believable to offer you.
+> Warning: Do not leave the pinning out. Without the managing partner, her PA and the diary entry on the events page, the email builder has nothing believable to offer you.
 
 ### Stage 3: Write one email {#hints-write}
 
@@ -145,7 +145,7 @@ If you close the research browser while something useful is still on screen and 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender (a name and an address), a greeting, one of three reasons for writing and one of two requests. Some reasons have a blank to fill with a detail you noted about the trip. A red-flag meter lists the red flags your email would raise as you build it.
+The builder gives you a sender (a name and an address), a fixed greeting, one of three reasons for writing and one of two requests. Some reasons have a blank to fill with a detail you noted about the trip. A red-flag meter lists the red flags your email would raise as you build it.
 
 **Learn it:** compare the reasons for writing. Some ask for something to be done and some ask for very little. Notice too that a calm request can still be a fraud: the urgency lesson works both ways.
 
@@ -155,11 +155,10 @@ The builder gives you a sender (a name and an address), a greeting, one of three
 <summary>Steps</summary>
 
 1. \==action: Set the sender to the managing partner, using the name and address you noted==.
-2. \==action: Pick the greeting==.
-3. \==action: Pick a reason for writing that ties to her trip and gives the PA something to do==.
-4. \==action: Fill in any blank in it using a detail you noted==.
-5. \==action: Pick a request==.
-6. \==action: Send it==. You can send only one.
+2. \==action: Pick a reason for writing that ties to her trip and gives the PA something to do==.
+3. \==action: Fill in any blank in it using a detail you noted==.
+4. \==action: Pick a request==.
+5. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -188,7 +187,7 @@ Each highlighted part is one of your choices from the last stage. Notice which o
 
 ### Stage 5: Work the PA's inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of five messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away. Feedback comes straight after each answer. Some messages are voicemails: play them, and listen to them as you would at your desk.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of five messages, one of **Trust**, **Report**, **Delete** or **Verify**, then a tick against each thing that gave it away (not after Trust). Feedback comes straight after each answer. Some messages are voicemails: play them, and listen to them as you would at your desk.
 
 > Hint: Before you read or play the message, ask who it says it is from and what it wants you to do. Then ask whether anything about the sender, the request or the way it is asked is different from usual.
 
@@ -232,34 +231,34 @@ For each message:
 3. \==action: If it does, do not reply and do not use any number in it. Choose **Verify** and imagine ringing her on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Tick what you noticed (not after **Trust**), then read the explanation==.
 
 </details>
 
 > Warning: Look at what a message asks for, not only at the voice or the name it carries.
 
-### Stage 6: Debrief, and a possible step into the office {#hints-debrief}
+### Stage 6: Debrief, and a possible visit to a colleague {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, sometimes the office floor too. **What it wants:** reading, and a conversation if the kiosk sends you to a colleague.
+**Where:** the kiosk, and in the full episode, sometimes a colleague in the training room too. **What it wants:** reading, and a conversation if the kiosk sends you to a colleague.
 
 > Hint: Read the debrief for the answers you missed, not the ones you got right. Each one shows what gave the message away.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Depending on how the inbox went, the kiosk may send you into the office before the debrief. If it does, follow it and talk to the colleague it names. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
+Depending on how the inbox went, the kiosk may send you across the training room before the debrief. If it does, follow it and talk to the colleague it names. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
 
-In the spot-it version there is no step into the office. Thandiwe Moyo may say something once you finish.
+In the spot-it version you are not sent to a colleague. Thandiwe Moyo may say something once you finish.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk sends you into the office, follow the prompt and talk to the colleague it names==.
+1. \==action: If the kiosk sends you across the training room, follow the prompt and talk to the colleague it names==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the voice copying works, if the debrief offers one==.
+4. \==action: Read the panel headed **A voice is not proof**==.
 5. \==action: Read the habit to keep==.
 
 </details>
@@ -268,7 +267,6 @@ In the spot-it version there is no step into the office. Thandiwe Moyo may say s
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser (full episode) | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show (full episode) | Your email did not go out. The inbox half carries on regardless. |
 | A red-flag meter in the email builder (full episode) | It lists the red flags your email would raise. It is guidance only. |
 | A note that reporting a real message takes a colleague's time (both versions) | Reporting is fine when you are unsure. Where you can, check on a number you already hold first. |
