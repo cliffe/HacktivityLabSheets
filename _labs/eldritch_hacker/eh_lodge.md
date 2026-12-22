@@ -1,9 +1,9 @@
 ---
-title: "The Eldritch Hacker lodge: Walkthrough"
+title: "Eldritch Hacker: The Lodge: Walkthrough"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "A practical walkthrough for the harbour-town lodge mission: how to work the room, run members' errands, read the casebook, keep people on side, prove who serves the circle from two marks on one card, and finish what waits below."
-overview: "A focused walkthrough with a getting-started guide, a kit rundown, a route overview and stage-by-stage hints. It covers the social moves that open people up, the one signature trick each person has, members' errands and the Quests page, the casebook's four slots (Where, Online, Bag and Mail) and its two-marks key, what to do when a lead goes cold or the circle tidies up after a wrong call, and the fight at the end. No concepts section and no exercises; the ideas each step rests on appear as short boxes where they are needed."
+description: "A practical walkthrough for the harbour-town lodge mission: how to work the room, run members' errands, read the casebook, keep people on side, prove who serves the circle from two signs on one card, and finish what waits below."
+overview: "A focused walkthrough with a getting-started guide, a kit rundown, a route overview and stage-by-stage hints. It covers the social moves that open people up, the one signature trick each person has, members' errands and the Quests page, the casebook's four slots (Where, Online, Bag and Mail) and its two-signs key, what to do when a lead goes cold or the circle tidies up after a wrong call, and the fight at the end. No concepts section and no exercises; the ideas each step rests on appear as short boxes where they are needed."
 tags: ["social-engineering", "elicitation", "pretexting", "osint", "phishing", "deduction", "physical-security", "awareness", "break-escape"]
 categories: ["eldritch_hacker"]
 type: ["game-based-learning", "lab-sheet"]
@@ -24,7 +24,7 @@ cybok:
     keywords: ["weak PINs", "shared logins", "unauthorised account access", "MFA"]
 ---
 
-# The lodge: a practical walkthrough
+# Eldritch Hacker: The Lodge, a practical walkthrough
 
 You are a SAFETYNET field agent at Members' Night, an open evening at a quiet harbour-town society. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite.
 
@@ -35,43 +35,43 @@ This is the walkthrough. It tells you what to do, where, and how, with only the 
 By the end you should be able to:
 
 - Open people up with small talk, favours and the right question at the right time, and recognise when you have pushed too hard.
-- Turn what you observe, read and are asked to fetch into marks on a casebook, and tell proof apart from hearsay.
-- Make a confident accusation on two marks, understanding that a wrong call, or an errand done for a cultist, has a cost you will feel at the finale.
+- Turn what you observe, read and are asked to fetch into signs on a casebook, and tell proof apart from hearsay.
+- Make a confident accusation on two signs, understanding that a wrong call, or an errand done for a cultist, has a cost you will feel at the finale.
 
 ## Getting Started
 
 You play a prospective member being shown around. You can walk anywhere that is open, talk to anyone, pick things up, examine objects and read records. Everything you confirm goes on your **casebook**. When you are sure, you knock the member down, then you go below.
 
-1. \==action: Launch **The Eldritch Hacker lodge** from your course or event and press **Start**==.
-2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five suspects, how to name someone, the three warnings on your tide gauge, and the tide.
-3. \==action: Take the quay steps up to the chapel door==. It shuts behind you and does not open outward, so you are in for the night.
-4. \==action: Open your casebook first==. It holds the counting rule (the circle's signs), a card for each of the five members, and a Quests page.
+1. \==action: Launch **Eldritch Hacker: The Lodge** from your course or event and press **Start**==.
+2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five members, the two-signs rule, errands, how to name someone, the warnings on your tide gauge and the last bell. Then he offers a lesson: **[Talk me through the first few clues.]** or **[I'll work it out myself.]**. In the lesson he texts you when a clue lands, and in his thread asks whether it shows the sign, for up to three clues. If you turn it down, you can ask later in his thread with **[Go on, then. Show me how the clues work.]**.
+3. \==action: Take the quay steps up to the chapel door==. The door bolts behind you, so you are in for the night. Finish anything outside first.
+4. \==action: Open your casebook first==. It holds **The circle's signs** (the counting rule), **What the icons mean** (which kinds of find are signs), a card for each of the five members, and a Quests page.
 5. \==action: Walk the foyer and say hello to the staff before anything else==. They set the scene and warm you up for the members.
 
 ![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
 
-> Tip: Allow about an hour for a first run. The handler warns you that you have about an hour before the last bell, which opens the way below whether or not you have finished the case. Nothing is taken from you when it rings, but you go down with whatever you have proved so far. A good stopping point for a class is the moment you have two inked marks on each person you mean to name, and before you knock anyone down (see the route below).
+> Tip: Allow about an hour for a first run. The handler warns you that you have about an hour before the last bell, which opens the way below whether or not you have finished the case. Nothing is taken from you when it rings, but you go down with whatever you have proved so far. A good stopping point for a class is the moment you have two inked signs on each person you mean to name, and before you knock anyone down (see the route below).
 
 ### How to Play
 
 > Tip: Three questions to ask before every move. Who would know or hold this? What is the smallest favour or question that gets it? What can I read or look at instead of asking?
 
-- **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up.
+- **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up. In a face-to-face conversation, **Skip** (Space) moves on a line and **Skip all** (Shift+Space) runs to the next choice or the end. It stops for anything you have to act on.
 - **Computers.** A PC opens as a desktop with its apps. Closing an app takes you back to that PC's desktop, not out into the room, so you can open the next app straight away. On a login screen, **Add Postit** saves a note and leaves you on the login screen to carry on signing in.
-- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. The panel headed **The circle's signs** at the top of the board gives the counting rule: two marks put someone in the circle, three clean slots clear them. It does not say which find counts as a mark in each slot; the **Mark wanted** line in each slot section below does.
-- **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two marks.
+- **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. A **sign** is a kind of find that counts towards the circle. The panel headed **The circle's signs** at the top of the board gives the rule: two signs put someone in the circle, three ruled out clears them. **What the icons mean** shows a star under each kind of find that is a sign; any other find is only a fact. A find on a card shows no star while the case is open, so compare it with the key yourself. The **Sign wanted** line in each slot section below says it in words.
+- **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two signs.
 
 ![The casebook at the start: the circle's signs, the Quests panel with its Below now line, and the four slot icons]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
 
 ![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
 
-- **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. When both steps are done the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row says why.
+- **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. If both steps are done and you have not picked the item up, the row says where it is ("Both steps done. What was asked for is still in..."). When both steps are done and you hold it, the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row says why.
 - **Phone calls.** Calls and the handler's thread keep the earlier lines on screen and scroll, so you can read back what was said. A call that needs a form from you pauses at the form and carries on when you close it.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
 - **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, shown in full here (the end-of-night report masks them), so you can sign in as that member on the foyer portal PC and read how they appear online.
-- **Goodwill.** Every member has a mood towards you. Favours and small talk raise it; pushing, prying and getting caught lower it. More on this below, because it drives most of the mission.
+- **Goodwill.** The game calls it **Influence**. Every member has a mood towards you. Favours and small talk raise it; pushing, prying and getting caught lower it. More on this below, because it drives most of the mission.
 
-> Warning: Starting a fight with a member counts as accusing them. The game asks you to confirm first. Do not swing at anyone you have not got two marks on.
+> Warning: Starting a fight with a member counts as accusing them. The game asks you to confirm first. Do not swing at anyone you have not got two signs on.
 
 ### Your kit
 
@@ -91,13 +91,13 @@ A tide gauge sits on your screen once the briefing is done, marked in feet of wa
 
 - **Knock down an innocent** and the tide jumps. This is the biggest single rise.
 - **Finish an errand for a cultist** (hand over what they asked for) and they unmask, the tide rises, and a figure you helped joins the rite below.
-- **Finish an errand for an honest member** and the tide falls a little, and they leave you a small edge for later.
+- **Finish an errand for an honest member** and the tide falls a little, they leave you a small edge for later, and the way below opens (see Going below).
 - **Help the staff** and the tide falls a little.
 - **Put down a cultist** and the water draws back, and there is one fewer voice at the rite.
 
 Three warnings sit on the gauge, and each one makes what waits below worse:
 
-| Mark | What it means |
+| Warning | What it means |
 |---|---|
 | Wave | Robes on the vestry stair. |
 | Eye | Dagon is awake below. |
@@ -122,9 +122,9 @@ Each member has a mood shown as a small pip on their card and in their chat.
 What moves it:
 
 - Small talk and doing someone a good turn raise it. Each small-talk topic repays goodwill once only, and reloading the game does not reset that, so asking again gains nothing.
-- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**: trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Ravi Menon is the exception: his trick is a favour for a favour, with no price and no **Try anyway**, as long as he has not gone Cold. Weigh a trick before you try it.
-- Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
-- Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. The game gives no warning the first time, so watch the pip on their card. Being seen in a room, or examining something openly, is not a catch.
+- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**, and the button says what you risk ("refused for the night, and trust drops"). Trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Ravi Menon is the exception: his trick is a favour for a favour, with no price and no **Try anyway**, as long as he has not gone Cold. Weigh a trick before you try it.
+- Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**, with the same risk written on the button. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
+- Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. A **Seen** note says who saw you, what you were doing and what it cost, for example "saw you picking a lock. Influence -20.", and the number rises over their head. A repeat that costs nothing only says who saw you. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
 - Handing back a thing they lost can thaw someone: once per person, one step, and only if they have cooled to Wary or Cold. It does not bring anyone back from Burned.
 - A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
@@ -145,7 +145,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 ![The lost-property box in the cloakroom]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
-1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her card-mail errand), or use the lockpick.
+1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her errand, **The hatch card mail**), or use the lockpick. Gwen calls its door the cloak hatch.
 2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That thaws them one step, once per person, and only while they are Wary or Cold. A Friendly owner is unchanged.
 3. The lost-property box is different: it only takes items. Filing a lost item in it thaws Gwen alone, once, under the same conditions, and it uses the item up.
 4. A thaw shows as a short narrator note and a warmer greeting. Burned does not come back; use another route for that clue.
@@ -156,10 +156,10 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Note who is friends with whom, and take the errands they offer.
 2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route, and every person has one signature trick that opens another (optional, and it costs goodwill if it fails).
-3. **Read the counting rule.** The panel headed **The circle's signs** at the top of the board says two marks put someone in the circle, three clean slots clear them, and one mark proves nothing. Which find is a mark in each slot is in the **Mark wanted** lines of the slot sections below.
+3. **Read the counting rule.** The panel headed **The circle's signs** at the top of the board says two signs put someone in the circle, three ruled out clears them, and one sign proves nothing. **What the icons mean** stars the signs, and they are spelled out in the **Sign wanted** lines of the slot sections below.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
-5. **Accuse.** Knock down the members who show two marks. Leave the rest alone. Three clean slots clear a member.
-6. **Go below and end it.** The way down opens in three ways: finish the errand of one honest member, you **Report in** to the handler once everyone is unmasked, or the last bell rings. Then take the stair down and settle the rite at the tide gate.
+5. **Accuse.** Knock down the members who show two signs. Leave the rest alone. Three ruled out clears a member.
+6. **Go below and end it.** The way down opens in three ways: finish the errand of one honest member, unmask every cultist and then **Report in** to the handler, or wait for the last bell. Then take the stair down and settle the rite at the tide gate.
 
 ## Stuck? Hints, Stage by Stage
 
@@ -201,7 +201,7 @@ Gwen Pryce the steward and Kwame Mensah the barman see everything; Siobhan Doyle
 <details markdown="1">
 <summary>Nudge: what each errand asks</summary>
 
-Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water. Mei Lin Hargreaves wants her missing phone found. Siobhan, Gwen and Kwame each ask for something too (the forum's shared login, the cloakroom card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
+Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Siobhan, Gwen and Kwame each ask for something too (the forum's shared login, the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
 
 **Learn it:** each errand is a **pretext** handed to you. The member gives you a reason to open their machine, bag or log, and an excuse for being there.
 
@@ -269,7 +269,7 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 
 ### The Where slot: who was at the vestry door at 21:13 {#hints-where}
 
-**Where:** the vestry reader's log, the secretary's office records, and members' own photos and recordings. **Mark wanted:** the member was on the vestry reader when the bell rang. Other places on the card (the Hall door, the library) are not marks.
+**Where:** the vestry reader's log, the secretary's office records, and members' own photos and recordings. **Sign wanted:** the member was on the vestry reader when the bell rang. Other places on the card (the Hall door, the library) are not signs.
 
 > Hint: This slot holds exactly one answer per member. A place on their card that is not the vestry door is a clue too: it rules the door out.
 
@@ -289,11 +289,11 @@ The vestry reader logs which enrolled print opened the door, and when. The secre
 
 </details>
 
-> Warning: Mark the Where slot by what the evidence says, not by where you expect someone to be.
+> Warning: Fill the Where slot by what the evidence says, not by where you expect someone to be.
 
 ### The Online slot: who is on the hidden Below board {#hints-online}
 
-**Where:** the library catalogue PC for the public forum, the forum PC, and the foyer portal PC for a member's own profile. **Mark wanted:** the member is on the hidden Below board. Other entries on the card (their own name on the public board, or no forum presence at all) are clues that rule it out.
+**Where:** the library catalogue PC for the public forum, the forum PC, and the foyer portal PC for a member's own profile. **Sign wanted:** the member is on the hidden Below board. Other entries on the card (their own name on the public board, or no forum presence at all) are clues that rule it out.
 
 > Hint: You do not need to ask a member for their password. There is a free reading, and there is a way to get them to hand a login over without knowing it.
 
@@ -313,7 +313,7 @@ The catalogue PC in the library shows the public forum for free: who posts, and 
 
 1. \==action: Read the forum on the library catalogue PC==, and note who posts under what name.
 2. \==action: For a member's own account, drop their raffle card near them==, wait for the scan, then read the capture log and sign in on the foyer portal PC.
-3. \==action: Ask Siobhan about the forum's shared login==, and read the forum PC's sign-in list for the odd entry. If it asks you to flag one, check it against what you have before you do.
+3. \==action: Ask Siobhan about the forum's shared login==, and read the forum PC's sign-in list for the odd entry. If it asks you to flag one, check it against what you have before you do. Your own attempts show in that list tagged **YOU** ("This is your own sign-in attempt."), and flagging one costs nothing.
 4. Optional: \==action: try Ravi Menon's captured login on the forum PC==. It opens that PC's logs without the shared admin login. The door controller PC does not take members' accounts, so the same login is refused there.
 5. \==action: Confirm the slot on the board== before you count it.
 
@@ -321,7 +321,7 @@ The catalogue PC in the library shows the public forum for free: who posts, and 
 
 ### The Bag slot: what is in the bag {#hints-bag}
 
-**Where:** handbags, totes, briefcases, a duffel and a laptop bag around the hall, bar and library. **Mark wanted:** a Codex leaf in the bag. A hip flask or reading glasses are clues that rule it out.
+**Where:** handbags, totes, briefcases, a duffel and a laptop bag around the hall, bar and library. **Sign wanted:** a Codex leaf in the bag. A hip flask or reading glasses are clues that rule it out.
 
 > Hint: A bag is a lock with an owner. The owner has to be somewhere else for a minute.
 
@@ -337,21 +337,21 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 
 1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from the fridge behind Kwame's bar, put out near where people are sitting, draws the peckish off too.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
-3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish her card-mail errand), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
+3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish **The hatch card mail** for her), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
 4. \==action: Confirm the slot on the board== before you count it.
 
 </details>
 
 ### The Mail slot: what they did with the mail {#hints-mail}
 
-**Where:** the mail client on a laptop, the mail relay panel by the guest PC in the foyer, the mail link log on the front-desk PC (on Gwen's counter), a member's phone, and a few printed or kept things in bags and cases. **Mark wanted:** the member followed the rite-moved link. Other entries (they did not open it, or they deleted it) are clues that rule it out.
+**Where:** the mail client on a laptop, the mail relay panel by the guest PC in the foyer, the mail link log on the front-desk PC (on Gwen's counter), a member's phone, and a few printed or kept things in bags and cases. **Sign wanted:** the member followed the rite-moved link. Other entries (they did not open it, or they deleted it) are clues that rule it out.
 
 > Hint: Someone sent a message about the rite. This slot is about who acted on it. Mail leaves traces in more places than a mailbox.
 
 <details markdown="1">
 <summary>Nudge: the logs and machines</summary>
 
-The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the cloakroom card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
+The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the hatch card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
 
 </details>
 
@@ -388,7 +388,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 
 </details>
 
-> Warning: A member who did not open the link, or deleted it, is not marked on Mail. Read the entry as it stands.
+> Warning: A member who did not open the link, or deleted it, shows no sign on Mail. Read the entry as it stands.
 
 ### Hearsay: turning pencil to ink {#hints-hearsay}
 
@@ -406,7 +406,7 @@ Ask the teller what they could have seen, then go and find the receipt, log, pri
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read the pencilled line and note who it came from==.
+1. \==action: Read the pencilled line and note who it came from==. Hearsay is listed in the casebook under **What you were told**, marked **Unconfirmed** until it becomes **Confirmed** or **Wrong**.
 2. \==action: Ask the teller what they saw==, then find the document, photo, log or bag that would show the same thing.
 3. \==action: Confirm or contradict it==. The board inks a confirmed line and strikes a contradicted one by itself.
 
@@ -437,29 +437,29 @@ Four things close a route. A witness who goes Cold, or who refuses to show you s
 
 </details>
 
-### Accusing: two marks on one card {#hints-accuse}
+### Accusing: two signs on one card {#hints-accuse}
 
-**Where:** to the member's face. **What it needs:** two inked marks on the card.
+**Where:** to the member's face. **What it needs:** two inked signs on the card.
 
-> Hint: Marks on the board are notes, not calls. The call is made by knocking the member down, and the game asks you to confirm first. One mark proves nothing.
+> Hint: Marks on the board are notes, not calls. The call is made by knocking the member down, and the game asks you to confirm first. One sign proves nothing.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-A member is in the circle when two marks are inked on their card: the "Mark wanted" find from any two of the slot sections above. Any two will do, and you do not need more. If a card has one mark, you are not done: find another route, or leave that member alone. Three clean slots (a slot filled with something that is not a mark) clear a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
+A member is in the circle when two signs are inked on their card: the "Sign wanted" find from any two of the slot sections above. Any two will do, and you do not need more. If a card has one sign, you are not done: find another route, or leave that member alone. Three ruled out (three slots filled with a find that is not a sign) clears a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
 
-**The Deduced stamp:** a card has room for only so many marks across the whole board. Once every other card is full, a missing mark can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
+**The Deduced stamp:** a card has room for only so many signs across the whole board. Once every other card is full, a missing sign can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
 
 </details>
 
 <details markdown="1">
 <summary>Steps: making the calls</summary>
 
-1. \==action: Open the casebook and read every card==. Count inked marks per member; ignore pencil.
-2. \==action: For any member one mark short, work the missing route== using the stage above for that slot, or settle it by count if the board stamps a Deduced call.
+1. \==action: Open the casebook and read every card==. Count inked signs per member; ignore pencil.
+2. \==action: For any member one sign short, work the missing route== using the stage above for that slot, or settle it by count if the board stamps a Deduced call.
 3. \==action: Keep your own tally of who you think is in the circle==, who is clear, and who you have not decided. The board does not make the call for you.
 4. \==action: Accuse in person==. Walk up and start the fight. The game asks you to confirm, and warns you that their errand is off either way.
-5. \==action: Leave single-mark cards alone== rather than guessing, and check the Quests page before you commit.
+5. \==action: Leave single-sign cards alone== rather than guessing, and check the Quests page before you commit.
 
 </details>
 
@@ -476,7 +476,11 @@ A member is in the circle when two marks are inked on their card: the "Mark want
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Open the handler's thread and choose **Go below**. It is only offered once the way has opened, and that happens three ways. First, the seal route: finish the errand of one honest member and the rite can be sealed. Second, the last bell, an hour after the briefing. Third, **Report in** with every cultist unmasked (it appears once someone has been handed in or revealed): if he agrees that is all of them he says so ("That's all of them. Go and look."), if not he says "That's not all of them. Keep at it.", and if the line is down he says "The line's down. Try again." The casebook's footer says the same thing in short: when you have the circle read, tell your handler. A wrong knock-out does not open the way by itself. Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
+Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler you're ready to go below** once the way has opened. It opens three ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once someone has been handed in, revealed or beaten). He says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
+
+Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
+
+Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." Under it is **Restart**, which asks first: "Start the evening again? Everything you found tonight is lost, and the suspects change." You can also close the screen and choose **[Go below]** in his thread later. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
 </details>
 
@@ -497,6 +501,8 @@ Who you meet below depends on your calls:
 
 <details markdown="1">
 <summary>Steps: ending it</summary>
+
+Below, your objectives read **Stop the rite**: **Go down to the undercroft**, **Find the tide gate**, **Close the tide gate**.
 
 1. \==action: Survive the rite==. Block his heavy swings, break off to strike, and step out of each ring before it lands.
 2. \==action: Put Dagon down==. The tide gate reads "NOT ARMED" and will not answer while he stands.
