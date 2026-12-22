@@ -81,7 +81,7 @@ Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID C
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start on the money trail?]** (early on), **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
-- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]**, **[RFID cloning.]** and, once you have tried the signing case, **[Fingerprints.]**.
+- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]**, **[RFID cloning.]** and **[Fingerprints.]**. Once you have tried the signing case, you can also ask for the fingerprint guide directly: **[Send me the fingerprint guide.]** appears near the top of HaX's first screen of options until the guide is sent or you have the record from the case.
 
 > Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
 
@@ -563,7 +563,7 @@ A four-digit safe in the CEO's office. The clue is spread across the building. T
 <details markdown="1">
 <summary>The print on the press clipping and the signing case</summary>
 
-The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface, and her **[Fingerprints.]** field guide covers dusting and lifting.
+The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface, and **[Send me the fingerprint guide.]**, near the top of her options, gets you the field guide on dusting and lifting.
 
 </details>
 
