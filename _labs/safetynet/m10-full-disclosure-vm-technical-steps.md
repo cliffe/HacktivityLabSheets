@@ -192,6 +192,8 @@ The attack box and the three targets share one network. Your own address tells y
 
 **Learn it:** ==action: Work out the network by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -250,7 +252,7 @@ This stage is credentialed, not an exploit. The staging schedule lives in its ow
 
 **Learn it:** ==action: From the Stage 1 foothold, try to read the `staging` account's home== and watch it refuse with `Permission denied`. That is why you need the card, not the foothold.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
 
 </details>
 
