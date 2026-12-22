@@ -186,6 +186,8 @@ The reading-room Login Slip carries the catalogue service account's login: a hos
 
 **To learn more in game:** ask Agent HaX for the catalogue server field guide.
 
+**To learn more:** for the SSH login itself, read the published [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -213,7 +215,7 @@ Run `sudo -l` from the catalogue service account. It may run a pager as root aga
 
 **Learn it:** ==action: Before you run a command as root, write down what it will do and what it could change==.
 
-**To learn more in game:** ask Agent HaX for the field guide on the ledger (privilege escalation).
+**To learn more in game:** ask Agent HaX for the field guide on the ledger (privilege escalation). The published copy is at [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/).
 
 </details>
 
@@ -273,7 +275,7 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 
 **Learn it:** ==action: Compare this server's sudo rule with the catalogue server's== and note that the same class of flaw appears on both, with a different tool.
 
-**To learn more in game:** ask Agent HaX for the field guide for the last step on Tomb Beta. It is on her field-guide menu as **[Tomb Beta, the last step.]** from the moment flag 3 is in until flag 4 goes in, and she texts you that it is ready (after the identity call, if you take one).
+**To learn more in game:** ask Agent HaX for the field guide for the last step on Tomb Beta. It is on her field-guide menu as **[Tomb Beta, the last step.]** from the moment flag 3 is in until flag 4 goes in, and she texts you that it is ready (after the identity call, if you take one). The published copy is at [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/).
 
 </details>
 
