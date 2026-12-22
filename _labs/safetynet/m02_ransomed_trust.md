@@ -554,6 +554,15 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 > Hint: This door wants Gary's card, not a key and not a pick. Inside, the **Spare Network Port** is the only connection in the building that reaches the backup server, and your **SAFETYNET Field Kit** plugs into it. That sets up the Kali Console and the **SAFETYNET Drop-Site Terminal**. The room also holds the CyberChef Workstation, the Hospital Recovery Console and a rack with a lockbox in it.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The Server Room card reader does not take a key and cannot be picked, so the way in is the keycard from Gary Whitlock in the earlier stages. Once you are inside, the one thing to do before anything else is plug the **SAFETYNET Field Kit** into the **Spare Network Port**. That is what puts the Kali Console and the Drop-Site Terminal in the room. Then look at the rest of the room: the Printed Note in the rack and the lockbox beside it each have a stage of their own below.
+
+**To learn more in game:** the server work itself is in the companion sheet. This stage only gets you in and set up.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Use the Server Room Keycard on the reader==.
@@ -886,6 +895,19 @@ The credits also say what happened on Ward 3, who you named as the insider, whet
 </details>
 
 After you decide, ==action: finish anything you still want to read, then take the debrief with HaX==.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Get the Boardroom door open==. It is a four-digit keypad. If you have not already, find the note someone in the building keeps of it.
+2. \==action: Check you have finished the server work for the second and fourth flags==. The relay stays locked until both are submitted.
+3. \==action: Use the Emergency Comms Relay terminal==. If it says INCIDENT STATEMENT ON HOLD, read why: Ward 3 may still have an emergency, or the hospital may not yet have chosen how to recover, or the wards may still be reporting in after your choice. Deal with that and come back.
+4. \==action: Read what the relay lists== and choose to transmit everything or keep it internal. Confirm, or back out and think again first.
+5. \==action: Deal with the insider== if you have not named them. When you close the relay they step between you and the door, and that scene ends the mission.
+6. \==action: If a **Before the mission ends** box appears, choose Keep going or End the mission now==. Keep going lets you finish optional tasks first.
+7. \==action: Take the debrief with HaX at headquarters== and choose the questions you want answered. The credits follow.
+
+</details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
