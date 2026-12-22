@@ -527,6 +527,10 @@ The count only starts when you choose the option that says you understand, so us
 
 You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet he tells you to leave his uplink alone; he does not stop you or cost you time, and when you pull it he rings his handler.
 
+![The salvage cage during the wipe. A red timer at the top reads Tomb Beta wiping, 00:25, and the Tomb Beta server rack on the left glows red.]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/12-two-minute-wipe-salvage-cage.png)
+
+![The server closet during the wipe. The uplink lead on the floor glows red, the contractor stands beside the server cabinet, and the timer at the top reads 01:17.]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/13-glowing-uplink-lead-server-closet.png)
+
 If you miss it you still finish the mission, but with less of the list.
 
 </details>
@@ -602,6 +606,8 @@ If you pulled the Alpha recordings from the recruiter's deck, the tape store's r
 <summary>The shredder and the tape wipe</summary>
 
 Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage, and the shredder is audible in the cage when it does. Talking her down needs Nightshade's file in your hand, so by then the box has gone: it stops the rest of her night's shredding, not that box. Knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters give you something to say to him, and without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. Until you first go into the closet, the **IT Closet Card Reader** beside its door in the open stacks shows that his card went in and he is still inside. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
+
+![The IT Closet Card Reader open in the open stacks. It reads: IT CLOSET. Last card: J. TRAN, IT contractor, 22:52. Still in.]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/14-it-closet-card-reader.png)
 
 </details>
 
