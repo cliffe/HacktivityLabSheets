@@ -254,7 +254,7 @@ For each item:
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk offers this after the inbox. You can take it up or turn it down and carry on to the debrief. If you take it up, you stay in the training room, where a colleague, Fatima Begum, comes to talk to you. What you tell her plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
+The kiosk offers this after the inbox. You can usually turn it down; if the card says something has happened on the floor, the only button is **Go and see Fatima**. If you take it up, you stay in the training room, where you talk to a colleague, Fatima Begum. What you say to them plays out in front of you. The kiosk comes back for the debrief once the conversation and what follows are over.
 
 </details>
 
@@ -284,8 +284,8 @@ When you have finished the debrief, you can talk to Nilesh Solanki again. He may
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: In the full episode, open any panel that explains how the attacker's side works==.
-3. \==action: Read the habit to keep and the rule of thumb the debrief gives==.
+2. \==action: In the full episode, read the panels that explain how the attacker's side works==.
+3. \==action: Read the box headed **The habit to keep**==.
 
 </details>
 
