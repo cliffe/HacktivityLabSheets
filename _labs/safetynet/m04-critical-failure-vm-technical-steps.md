@@ -91,6 +91,8 @@ These six stages follow the server work in order: getting onto the attack box, m
 The Kali login is on the sticky note on the terminal. The jump server's address is in the traffic on the Network Monitoring Station, the monitor in the workshop, and on the crew's job card from the OptiGrid Tool Case.
 **Learn it:** ==action: Before you scan anything, confirm the target answers==. A host that does not reply to a ping may still have open ports, so treat the ping as a check and not as proof.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -114,6 +116,8 @@ The Kali login is on the sticky note on the terminal. The jump server's address 
 Scan every TCP port first, then ask the open ports what they are. One is a web service, which the next stage reads. The odd high port is a second service, and the version scan will not call it OpenSSH. If you have read the crew's job card from the OptiGrid Tool Case, it names that port, so you can check it directly; the full sweep finds it either way.
 
 **Learn it:** ==action: Compare the two scans== (the quick scan and the full one) and note which ports only the full scan found.
+
+**To learn more:** read the published [Scanning and Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/scanning-and-exploitation/) field guide.
 
 </details>
 
@@ -152,6 +156,8 @@ The web service answers with a rack-status page on which every bank reads NOMINA
 
 **Learn it:** ==action: Compare what the page shows with what its source holds==, and note one thing that appears in the source only.
 
+**To learn more:** read the published [Vulnerability Analysis and Attack Surface](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/vulnerability-analysis-and-attack-surface/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -182,6 +188,8 @@ The FTP server runs a build with a backdoor, the same one you met earlier in the
 List all of `/root`, read both documents, and take both flags. Agent HaX offers the ProFTPD field guide on your phone after you submit the first flag. Ask for it there.
 
 **Learn it:** ==action: Before you run the exploit, check the module's options==. A wrong port or a wrong callback address fails silently.
+
+**To learn more:** read the published [ProFTPD Exploitation Workflow](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/proftpd-exploitation-workflow/) field guide.
 
 </details>
 
@@ -238,6 +246,8 @@ The first file carries **flag 2**; the second, the root-only override, carries *
 The Erlang/OTP SSH daemon has a pre-authentication flaw (CVE-2025-32433). You need no username or password, and the shell you get belongs to the daemon's service account, not root. In that account's home folder, inside `optigrid_toolkit`, read the file `operator_notes`: a document that says this jump server is the way onto Albion's control stack, that the crew left the daemon reachable on its high port as a way back in, and that the real work on the banks happens through the root calibration override. Read it, then take the flag printed at the end of the file. Ask Agent HaX for the Erlang SSH guide on your phone after you submit the FTP flag.
 
 **Learn it:** ==action: Confirm the version before you exploit it==. A patched daemon accepts the connection and does nothing.
+
+**To learn more:** read the published [Erlang/OTP SSH RCE](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/erlang-otp-ssh-rce/) field guide.
 
 </details>
 
