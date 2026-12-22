@@ -53,6 +53,8 @@ Note: This lab is intentionally open-ended, and you will have to figure some thi
 
 ## Preparation {#preparation}
 
+> Note: **Doing this lab in Break Escape?** Talk to the coordinator first. They ask whether you want CTF or guided mode, so you choose at the start. Ask for the command reference card: it lists the commands for this lab and goes in your notepad. Start the VMs at the terminals in the VM Lab Room, through the north door, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the coordinator for a hint.
+
 ==action: For all of the labs in this module, start by logging into Hacktivity.==
 
 ==VM: Interact with the Kali VM==. (Click the launch icon after the VMs have started):

@@ -30,6 +30,8 @@ cybok:
 
 The purpose of this lab is to familiarise students with common encoding schemes, hash algorithms, basic OpenSSL and Gnu Privacy Guard (GPG).
 
+> Note: **Doing this lab in Break Escape?** Talk to the instructor first. Ask for the command reference card: it lists the commands for this lab and goes in your notepad. Start the VM at the terminal in the VM Lab Room, through the north door, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
+
 ## Introduction to Encoding and Encryption
 
 There are lots of different ways of representing information. **Encoding methods** are designed to be reversible and involve transforming data into different formats. In contrast, **encryption** involves transforming data into a format that is only readable with a key or password.
@@ -374,7 +376,7 @@ The above command will use Data Encryption Standard (DES) cipher with CBC mode t
 \==action: To decrypt:==
 
 ```bash
-openssl enc -des-cbc -d -in coconut.enc -out getMyFileBack.txt
+openssl enc -des-cbc -d -pbkdf2 -in coconut.enc -out getMyFileBack.txt
 ```
 
 > Note: `-d` here for decryption
