@@ -137,7 +137,7 @@ It prints your own user name, because `system()` runs the command as you. If the
 
 Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last. The Recipe names the tools and the steps, never a flag value.
 
-> Tip: Every command in this section runs in the attack box's terminal, which the Field Console (Kali) opens. Nothing here needs you to leave the server hall, except the Relay Terminal, where the flags go.
+> Tip: Every command in this section runs in the attack box's terminal, which the Field Console (Kali) opens. Nothing here needs you to leave the server hall: the Relay Terminal, where the flags go, is in the same room.
 
 ### Getting Onto the Attack Box {#hints-vm-attack-box}
 
