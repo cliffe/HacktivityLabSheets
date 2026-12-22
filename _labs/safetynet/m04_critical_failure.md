@@ -162,6 +162,8 @@ Forensic lifting has three steps. You dust the surface with powder so the oily r
 | Lift | Press tape over the pattern and peel it onto a card | The tape carries the ridge pattern |
 | Compare | Check the lift against a set of known prints | Shows whose it is |
 
+To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The fingerprint guide.]**, once you have the Fingerprint Kit.
+
 ### Trusting Your Instruments {#instruments}
 
 A control room shows what its sensors report. SCADA is the name for the supervisory screens and logs that watch an industrial plant, and the battery management system feeds them temperatures and charge levels. If an attacker controls that feed, every screen shows the same false number, and the operators believe it because every screen agrees.
