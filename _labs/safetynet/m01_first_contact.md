@@ -121,7 +121,7 @@ The game also shows how one person keys a date: Derek writes dates month first, 
 
 The same habit shows up on the server later, which has its own companion sheet.
 
-> Question: Kevin's workstation password is written on a sticky note as "a secure password but is quite easy 2 remember". Look at the first letters of that sentence. What kind of password is this, and why is writing the reminder next to the machine the real mistake?
+> Question: Kevin's workstation password is written on a sticky note as "this is a secure password but is quite easy 2 remember". Look at the first letters of that sentence. What kind of password is this, and why is writing the reminder next to the machine the real mistake?
 
 ### Encoding Is Not Security: Base64 {#base64}
 
@@ -202,7 +202,7 @@ If you want the lie of the building first, the reception desk has a Building Dir
 
 The Maintenance Checklist in the main office recycling bin points you at a voicemail. The reception desk phone has an unheard message from Kevin giving the new PIN out loud. Listen to it.
 
-There is also a backup copy of the code written down in the storage closet, off the east hallway, if you would rather read it.
+Kevin's out-of-office note, in his office off the west hallway, also has the code written down, if you would rather read it.
 
 </details>
 
@@ -340,12 +340,12 @@ Encoded Note (1) ends in `=` and uses only letters and digits: that is Base64. E
 
 **Where:** Derek's filing cabinet and personal safe (in his office), and his safe in the storage closet. **Locks want:** four digits each.
 
-> Hint: You have already met all these codes. The decoded notes, the anniversary date, and a personal note on his computer each give you one.
+> Hint: You have already met all these codes, or the way to them: the decoded notes, the anniversary date, and a personal note on his computer.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The filing cabinet uses the anniversary date again. The storage closet safe uses the code from the decoded Base64 note. The personal safe under the desk uses his birthday, which a note in a desktop folder spells out, keyed the same way (month first, then day). Collect the operational documents inside: the casualty projections, the manifesto and the campaign materials are the key physical evidence, and the end credits record whether you secured them.
+The filing cabinet uses the anniversary date again. The storage closet safe uses the code from the decoded Base64 note. The personal safe against the back wall uses his birthday: a note in a desktop folder tells you so, and the date is marked on the Break Room Calendar. Key it the same way (month first, then day). Collect the operational documents inside: the casualty projections, the manifesto and the campaign materials are the key physical evidence, and the end credits record whether you secured them.
 
 </details>
 
@@ -354,7 +354,7 @@ The filing cabinet uses the anniversary date again. The storage closet safe uses
 
 1. \==action: Open the filing cabinet with the anniversary date== and take the three documents. Securing them is optional for finishing the mission, but the debrief and credits count what you took.
 2. \==action: Open the storage closet safe with the decoded Base64 code== to get the server address, username and the password list.
-3. \==action: Read the personal note on the computer, then open the personal safe with his birthday== for The Architect's letter.
+3. \==action: Read the personal note on the computer, find Derek's birthday on the Break Room Calendar, then open the personal safe with it== for The Architect's letter.
 
 </details>
 
@@ -418,7 +418,7 @@ The mission only closes once every server flag is in: the archive key, the two f
 <details markdown="1">
 <summary>Nudge: the confrontation</summary>
 
-Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. If you have already been into the server room, Agent HaX texts you after that first brush-off to say which file he is waiting for. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works only as far as the evidence you lay out: Derek reacts to what you actually hold, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
+Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. If you have already been into the server room, Agent HaX texts you after that first brush-off to say which file he is waiting for. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works whatever you hold; what Derek says as he gives in depends on your evidence, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
 
 A fight has a clock on it. If you choose to fight him, or hit him first once you have read the archive, Derek starts typing in his launch code and a **SENDING** bar fills over 60 seconds. Each hit on him stops it for 4 seconds. ==action: Knock him out before the bar fills== and the code never goes in. Have the launch code from the server work ready before you start.
 
@@ -442,7 +442,7 @@ If it runs out, the messages go out. That is a failure for SAFETYNET, not a game
 
 Two decisions run through the mission and show up in the ending:
 
-- **Kevin.** Derek's contingency plan frames Kevin for the breach. Once you have read it, talk to Kevin again: in his conversation you can warn him, leave the evidence for investigators to clear him, or report what the planted files say. Doing nothing is also a choice, and it is settled at the debrief. The forensic details on the planted files (a flagged header mismatch, two sessions at once, a marketing manager filing IT reports) show the frame is Derek's work. Agent HaX will tell you the logs were filed by Derek if you go to accuse Kevin. If you want her view before you decide, choose **Derek's framing Kevin. What do I do?** in her thread; it is there once you have read the contingency plan, until you settle Kevin's case or confront Derek.
+- **Kevin.** Derek's contingency plan frames Kevin for the breach. Once you have read it, talk to Kevin again: in his conversation you can warn him, leave the evidence for investigators to clear him, or report what the planted files say. Doing nothing is also a choice, and it is settled at the debrief. The forensic details on the planted files (a flagged header mismatch, two sessions at once, a marketing manager filing IT reports) show the frame is Derek's work. Agent HaX will tell you the logs were filed by Derek if you go to accuse Kevin. If you want her view before you decide, choose **Derek's framing Kevin. What do I do?** in her thread; it is there once you have read the contingency plan, until you have asked it or settled Kevin's case.
 - **Civilians.** Sarah, Kevin, Maya and the two staff in the main office, Fatima Begum and Graham Whitfield, are not ENTROPY. You can knock Sarah and Kevin out to take their items (and Maya too, though she carries nothing), but the end credits record it, and Maya is the informant whose intelligence you lose if she goes down. Fatima and Graham carry nothing you need, so knocking them out gains you nothing. Agent HaX tells you to stand down, the staff stop using the water cooler, and the end credits list them as bystanders you knocked out.
 
 None of these are scored as right or wrong by the game; they change who is safe at the end.
@@ -479,13 +479,6 @@ A whiteboard in the main office hints at the code ("think election year"). Openi
 <summary>Patricia's briefcase: the notes inside</summary>
 
 Besides Derek's office key and the CyberChef workstation, the briefcase holds Patricia's investigation notes, her own note on the encoding methods, and her reconstruction of how ENTROPY infiltrated the company over eighteen months. It is the clearest single account of the back story.
-
-</details>
-
-<details markdown="1">
-<summary>The storage closet backup log</summary>
-
-Besides Derek's safe, the storage closet holds a backup copy of the maintenance codes, including the IT room code. Useful if you missed the voicemail.
 
 </details>
 
