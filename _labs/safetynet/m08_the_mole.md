@@ -379,7 +379,7 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 
 </details>
 
-> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, the next time you walk into a room the USB stick has been wiped and the holdall emptied. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
+> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, the next time you walk into any room other than the Crypto Lab or the Break Room the USB stick has been wiped and the holdall emptied. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
 
 <details markdown="1">
 <summary>Spoiler: what happens once you hold the door and the clock</summary>
@@ -427,7 +427,7 @@ When you have all three, **[About the door audit, sir.]** becomes **[I can name 
 
 A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more, and it takes a second trip to the Director, because the conversation closes after each wrong name. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
 
-The right name does not close it yet. He asks when the plan was opened, and if you have not found a clock he tells you which source has it. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that Dr Okafor's evaluation of the leak is sealed in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
+The right name does not close it yet. He asks when the plan was opened, and if you have not found a clock he tells you which source has it. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that a sealed evaluation of the leak is in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
 
 If you walk out before the minute question, **[About when the plan was opened, sir.]** brings it back.
 
@@ -506,7 +506,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and he may comment on it in the Crypto Lab. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you change room, unless you have already found his locker items or knocked him out. Do the server work and read the logs promptly.
+> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you walk into any room other than the Crypto Lab or the Break Room, unless you have already named the leak, found what was in their locker or knocked them out. Do the server work and read the logs promptly.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -554,7 +554,7 @@ The **Personnel Print Job -- Director's Investigation Request** in the Operation
 
 If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and three sealed files, one per suspect: **Sealed Psych Evaluation -- Agent 0x47** (Nightshade, Dr Okafor's), **Sealed Vetting Query -- Agent 0x23** (Vector) and **Sealed Standards Referral -- Agent 0x88** (Phantom). The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
 
-If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. The sealed evaluation of Nightshade in the safe is Dr Okafor's; the Director points you to it before you face him, and stops mentioning it once you have it.
+If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. Once you have named the leak, the Director tells you which sealed file to read before you face them, and stops mentioning it once you have it.
 
 **Learn it:** ==action: Read the margin note on the printout aloud== and ask who it blames. Then ask why a policy that tells people to choose their own code ends in this.
 
@@ -613,11 +613,11 @@ Several decisions run through the mission and show up in the ending:
 
 ### The Debrief {#hints-debrief}
 
-**Where:** the main lobby, after the confrontation. **Goal:** report to the Director.
+**Where:** wherever you are once the confrontation is over. **Goal:** report to the Director.
 
 ![The debrief with Agent HaX]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
 
-> Hint: Once you have decided, the Director is waiting. The debrief opens straight away.
+> Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
 
 <details markdown="1">
 <summary>Steps</summary>
