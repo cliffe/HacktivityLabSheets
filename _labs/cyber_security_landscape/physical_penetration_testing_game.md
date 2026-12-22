@@ -136,7 +136,9 @@ The three people on the open-plan floor, Chris, Melanie and Sofia, get hungry as
 
 By the north wall of the open-plan office the snack machine has a **wall socket**. Switch it off and the machine stops being a food source, so the next hungry person walks all the way to the staff kitchen fridge instead. That round trip, out of the room and back through a door, keeps a desk empty far longer than a few steps to the machine would. If nobody has opened the kitchen yet, the first hungry person opens it themselves. Each one says a line as they go, so you hear the gap you made.
 
-![The open-plan office's north wall: the blue snack machine on the right, its wall socket the small blue plate just to its left above the pigeonholes]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/09-office-life-snack-machine-socket.png)
+![The blue snack machine and, just to its left, its wall socket, the small blue plate]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/09-office-life-snack-machine-socket.png)
+
+The picture shows what to look for, from an earlier office layout. The machine and its socket now stand further west along the north wall, between the ledger shelves and the **Accounts** sign.
 
 The timing, honestly: the clock starts when you first reach the open-plan office, not when the game starts, and it starts again from the beginning if you reload the page. Chris gets hungry first, roughly ten minutes in; Melanie around twelve or thirteen; Sofia around fifteen. Someone in the middle of a task finishes it before leaving, so the walk can lag the hunger by a minute. After eating, a person is good for about twenty minutes before the next trip.
 
