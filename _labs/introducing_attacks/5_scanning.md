@@ -38,6 +38,8 @@ However, we aim to provide a well planned and fluent experience. If you notice a
 
 ## Preparation {#preparation}
 
+> Note: **Doing this lab in Break Escape?** Talk to the instructor first. After that, your notepad has a card with the commands for this lab. Start the VMs at the terminals in the VM Lab Room, through the north door, and enter flags at the Flag Submission Terminal there. If you get stuck, ask the instructor for a hint.
+
 \==action: For all of the labs in this module, start by logging into Hacktivity.==
 
 [**Click here for a guide to using Hacktivity.**](https://docs.google.com/document/d/17d5nUx2OtnvkgBcCQcNZhZ8TJBO94GMKF4CHBy1VPjg/edit?usp=sharing) This includes some important information about how to use the lab environment and how to troubleshoot during lab exercises. If you haven't already, have a read through.
