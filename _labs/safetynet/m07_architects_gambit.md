@@ -290,6 +290,18 @@ None of these is marked as wrong. They change what you hear and what the debrief
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Talk to Ray Hollis at the checkpoint==. A bluff about the contractor list fails, and pressing him on the money only rattles him.
+2. \==action: Read the Audited Visitor Log on the checkpoint desk==. It asks a question about him without answering it.
+3. \==action: Back off== ("Back off. I'm leaving.") and go through to the operations floor.
+4. \==action: Read the Shift Handover Sheet== on the operations floor. A line in it about a badge print history could only have come from his login. Pick it up.
+5. \==action: Go back and put the sheet to Hollis==. He gives you his server-zone badge and walks out, and tells you how the vault keypad was set.
+6. \==action: Or take another route== if you prefer: press him on the money while the cloner reads his belt, fight him, or print a badge at the Contractor Badge Station (see the next stage). Each changes what he tells you.
+
+</details>
+
 > Warning: Do not start a fight by accident. The choice that begins one is labelled "(Fight him.)" and the line before it says a fight is one step away.
 
 ### Getting a Server-Zone Badge {#hints-badge}
@@ -343,6 +355,18 @@ The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a t
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Walk onto the operations floor== and answer your phone when the Architect rings, or let it ring out.
+2. \==action: Read the Shift Handover Sheet, the wall map and the Grid Situation Board==. Look at the board again after each call.
+3. \==action: Read the Abandoned Operator Workstation==. A sticky under the keyboard is one place the control room login is written.
+4. \==action: Take the Plant Maintenance Key== from the tray on the supervisor's desk. It opens the generator hall and saves you a pick.
+5. \==action: Talk to Adaeze Okafor and Gwen Pritchard== if you like. They are optional and leave the floor once you enter the generator hall or the SCADA control room.
+6. \==action: Go on to the server hall== with your server-zone badge.
+
+</details>
+
 ### The Server Hall {#hints-server-hall}
 
 **Where:** the server hall, east of the operations floor. **Goal:** get inside and meet Elena Rodriguez.
@@ -392,6 +416,17 @@ When the Architect rings, he gives you two ways to answer: **[Tell HaX: move the
 The window stays open for about 40 minutes from your commit, and it shuts early the moment you submit the operator login flag at the relay, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
 
 **Learn it:** ==action: Make your own two-column list== of the fields in the summary and the fields in the second document. Circle every field that differs, then pick the two that would change a decision.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Get a second source==, either from Elena if she opens up, or from the document the relay terminal hands you once you have put intelligence through it.
+2. \==action: Open your phone and choose **[Their schedule doesn't match our brief.]**==. HaX asks which operation and which field.
+3. \==action: Compare the two documents one operation at a time==, row by row. Look at how long it stays dormant and at what the supply list really contains. A wrong guess costs nothing.
+4. \==action: Answer when the Architect rings==. Choose **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you miss the call, the move is still on HaX's hub while the window is open.
+5. \==action: Decide==. The window stays open for about 40 minutes from your commit and closes early once you submit the operator login flag at the relay. Neither answer is marked as wrong.
 
 </details>
 
@@ -557,6 +592,18 @@ The abort goes in when you put the root flag through the relay. The **Cascade Co
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Go into the SCADA control room== and, before you take the operator login, talk to Dr James Mercer. Ask what you want. Some options only appear once you hold the Signed Casualty Projection, Elena's account or the second document.
+2. \==action: Submit the operator login flag at the Relay Terminal==. The cascade clock starts and Mercer begins opening the breakers.
+3. \==action: Go to the Feeder Reclose Panel== by the right-hand wall of the SCADA room, lift the guard, press the button and confirm. The board goes green a block at a time.
+4. \==action: Submit the root flag at the relay==. That is what puts the abort in. If the feeders were cut, reclose them first or the relay has no power.
+5. \==action: Open the Cascade Control System== once the abort lands, and read the confirmation. Answer the Architect's sign-off call when it rings.
+6. \==action: Settle Mercer== if you want to: arrest, record, fight, let him walk, or choose **[Not yet. (Leave him for now.)]**. Do it within a minute of leaving or he is gone.
+
+</details>
+
 > Warning: If the clock runs out first, the first step of the sequence still executes. Nothing fails the mission, but the abort confirmation and the debrief read differently.
 
 ### Calling It In and the Debrief {#hints-finale}
@@ -591,6 +638,18 @@ Several decisions run through the night and show up in the ending:
 - **How much you read.** The splice, the Tomb Gamma printout and the intercepted email are optional, and the debrief notices what you left behind.
 
 None of these is scored as right or wrong by the game. They change who is safe at the end and what SAFETYNET walks away with.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Check the plant is clear==: the abort is in and the feeders are reclosed or lost. Ask **[Where do I stand?]** on your phone if you are unsure.
+2. \==action: Finish anything you still want to read== in the plant and the vault: the Tomb Gamma printout, the intercepted email and Dr Mercer's page.
+3. \==action: Open your phone and choose **[Bring me in.]**==. If a flag is still outstanding at the relay, HaX tells you to finish it first.
+4. \==action: Put Director Netherton through==, or choose **[Not yet. I'm still looking.]** to carry on and ask again later.
+5. \==action: If the game asks about open optional tasks, choose to end the mission or keep going==. If you never ask, the debrief starts by itself about nine minutes after the plant is clear.
+6. The debrief reads back your choices, then the credits roll.
 
 </details>
 
