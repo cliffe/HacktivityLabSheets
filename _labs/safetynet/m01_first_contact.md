@@ -443,7 +443,7 @@ None of these are scored as right or wrong by the game; they change who is safe 
 
 </details>
 
-After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call; if you launch, she sends a text. Either way, when you have reported Operation Shatter (see the archive stage), ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**==. That rings her again: choose **On my way** to end the mission and she hands you over to the debrief in person, or **Not yet. I want to finish up first.** to keep playing; the same choice stays in her thread. If you still have optional objectives open, the game asks whether to end the mission now or keep going.
+After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call (if you have already reported, it offers **Debrief now**); if you launch, she sends a text. You need to have reported Operation Shatter before the debrief (see the archive stage). If you report after using the device, she offers it straight away: choose **I'm ready now.** Otherwise ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**== (after a launch the option reads **It went through. I'm ready to report.**). That rings her again: choose **Go ahead.** to end the mission and start the debrief, or **Not yet. I want to finish up first.** to keep playing; the option stays in her thread. If you still have optional objectives open, the game asks whether to end the mission now or keep going.
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
@@ -493,7 +493,7 @@ Kevin's own workstation is in his office off the west hallway, with a sticky not
 <details markdown="1">
 <summary>Kevin's paper log in the IT room</summary>
 
-Kevin keeps a paper **IT Incident Log** in the IT room, near the IT Monitoring Station. ==action: Take it==: it is his own record of the server room problems he has flagged, and it counts towards the full set of evidence at the debrief. Read it from your inventory whenever you like. A paper copy you carry stays the same whatever happens to the logs on the office screens, so treat it as the record of what Kevin saw.
+Kevin keeps a paper **IT Incident Log** in the IT room, near the IT Monitoring Station. ==action: Take it==: it is his own record of the server room problems he has flagged, and it counts towards the full set of evidence at the debrief. Read it from your inventory whenever you like.
 
 </details>
 
