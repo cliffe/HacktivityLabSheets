@@ -51,7 +51,7 @@ You are on a training day at Quayholt Insurance. Niamh Doherty is in the trainin
 | You see | Version | What to read |
 |---|---|---|
 | A brief about researching Quayholt, building a page and sending one email | Full episode | Every stage below |
-| A brief about five pages waiting on the kiosk, each from a link in an inbox | Spot-it version | Stage 1 (the short brief), then Stage 6 and Stage 7. There is no research, no build, no email and no scene. |
+| A brief about five pages waiting on the kiosk, each from a link in an inbox | Spot-it version | Stage 1 (the short brief), then Stage 6 and Stage 7. There is no research, no build, no email and no visit to Darren. |
 
 ### How to Play {#how-to-play}
 
@@ -64,12 +64,12 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the brief.
-2. **Research.** What Quayholt has made public about how staff sign in and who helps them. Note what an attacker would use.
+2. **Research.** What Quayholt has made public about how staff sign in and who helps them. Pin what an attacker would use.
 3. **Build a page.** Make a sign-in page that looks like the company's own, on an address of your choosing.
 4. **Write one email.** Send one message that carries the link to your page.
 5. **The flip.** See your email and page from the inbox side.
 6. **Check five pages.** Look at the pages behind five links, then decide what to do with each.
-7. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may offer a short scene in the training room first.
+7. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may offer or ask for a visit to Darren first.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -107,16 +107,16 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-Several kinds of fact are worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and what the staff say about their work. A fact only counts once you have noted it, so use the note option as you read.
+Several kinds of fact are worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and what the staff say about their work. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake sign-in page feel real. A name, an address and a reason to sign in each help the builder in a different way.
 
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: something not noted</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. The build and the email both draw on what you noted, so go back and note it before you move on.
+Nothing warns you when you close the research pages. If **Send** stays greyed out, go back and pin what is missing.
 
 </details>
 
@@ -124,10 +124,10 @@ If you close the research browser while something useful is still on screen and 
 <summary>Steps</summary>
 
 1. \==action: Open each research page the browser offers==.
-2. \==action: Note how staff sign in, including the portal's name==.
-3. \==action: Note how staff reach IT help==.
-4. \==action: Note the announced change to signing in==.
-5. \==action: Note what staff say about their work==.
+2. \==action: Pin how staff sign in, including the portal's name==.
+3. \==action: Pin how staff reach IT help==.
+4. \==action: Pin the announced change to signing in==.
+5. \==action: Pin what staff say about their work==.
 
 </details>
 
@@ -154,7 +154,7 @@ The builder asks you to choose an address for the page. Some choices are very cl
 1. \==action: Open the page builder==.
 2. \==action: Choose the company look for the page, using what you noted==.
 3. \==action: Choose an address for the page, close to the real one you noted==.
-4. \==action: Confirm the build==.
+4. \==action: Press **Score**, then **Attach to email**==.
 
 </details>
 
@@ -167,7 +167,7 @@ The builder asks you to choose an address for the page. Some choices are very cl
 <details markdown="1">
 <summary>Nudge</summary>
 
-The builder gives you a sender, a greeting, a subject, a reason for writing and what the email asks the reader to do, and the link to your page goes in with them. Each part is a choice. Use someone the reader already deals with, and tie the email to something already going on.
+You choose the sender, the reason for writing and what the email asks. The greeting and subject are filled in, and the link to your page goes in with them. Use someone the reader already deals with, and tie the email to something already going on.
 
 **Learn it:** compare the reasons for writing. Ask yourself which one gives a member of staff a reason to sign in right now, and which one would make them stop and check first. An email does not have to hurry anyone. A calm, routine one can carry a link as well.
 
@@ -177,12 +177,10 @@ The builder gives you a sender, a greeting, a subject, a reason for writing and 
 <summary>Steps</summary>
 
 1. \==action: Pick a sender, using the people and the change you noted in the research==.
-2. \==action: Pick the greeting==.
-3. \==action: Pick the subject==.
-4. \==action: Pick a reason for writing that ties to the change in how staff sign in==.
-5. \==action: Pick what the email asks the reader to do==.
-6. \==action: Attach the link to the page you built==.
-7. \==action: Send it==. You can send only one.
+2. \==action: Pick a reason for writing that ties to the change in how staff sign in==.
+3. \==action: Pick what the email asks the reader to do==.
+4. \==action: Attach the link to the page you built==.
+5. \==action: Send it==. You can send only one.
 
 </details>
 
@@ -257,14 +255,14 @@ For each page:
 
 ### Stage 7: Debrief, and a possible scene {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, a short scene in the office that the kiosk offers you. **What it wants:** reading. In the spot-it version there is no scene.
+**Where:** the kiosk, and in the full episode, a visit to Darren in the training room that the kiosk may offer or ask for. **What it wants:** reading. In the spot-it version there is no visit.
 
 > Hint: Read the debrief at your own pace. It is there to be read.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, once the page check ends, the kiosk offers a short scene in the training room. You can go to it or carry on to the debrief. If you go, the kiosk reopens itself a short while after the scene ends; if it has not, walk back to it and press **E**. Niamh has a few words about how the day went if you talk to her afterwards.
+In the full episode, once the page check ends, the kiosk may offer or ask for a visit to Darren. If there is a **Straight to the debrief** button you may skip it; if not, go. If you go, the kiosk reopens itself a short while after the visit ends; if it has not, walk back to it and press **E**. Niamh has a few words about how the day went if you talk to her afterwards.
 
 In the spot-it version the debrief follows the page check. Niamh will talk about how it went if you speak to her afterwards.
 
@@ -273,10 +271,10 @@ In the spot-it version the debrief follows the page check. Niamh will talk about
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers a scene, take it or carry on, as you like==.
-2. \==action: If you took the scene, wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
+1. \==action: If the kiosk offers or asks for a visit to Darren, go. If there is a **Straight to the debrief** button you may skip it==.
+2. \==action: If you went to Darren, wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panel that explains how the attack works, if there is one==.
 5. \==action: Read the habit to keep==.
 
 </details>
@@ -285,11 +283,10 @@ In the spot-it version the debrief follows the page check. Niamh will talk about
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
 | A message in the flip that there is nothing of yours to show | Your email did not go out. The page check carries on regardless. |
 | The feedback names what gave a page away, or why it was fine | Read it either way. Reporting when unsure is always fine. |
 | The debrief shows a page you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a scene after the page check | Take it or carry on. The kiosk comes back for the debrief. |
+| The kiosk offers or asks for a visit to Darren after the page check | If there is a **Straight to the debrief** button you may skip it; if not, go. The kiosk comes back for the debrief. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}
