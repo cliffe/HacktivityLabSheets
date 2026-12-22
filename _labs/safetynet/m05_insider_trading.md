@@ -83,7 +83,7 @@ The map is a single office block. From the reception lobby, Patricia's office is
 
 > Tip: Conversations carry the game. When a lock needs a person's help, such as a password or a spare card, the option to ask usually appears only after you have seen the lock or have something to say. If a menu looks thin, go and look at the problem first, then come back.
 
-> Tip: Fighting is only for the finale, and only if you choose it. Press **F** (or right-click) to punch, and keep pressing for a jab, a jab and then a harder cross. Hold **Q** to block. Clicking and **E** still work on documents and terminals the rest of the time.
+> Tip: Fighting is only for the finale, and only if you choose it. Press **F** (or right-click, or the Punch button on a touch screen) to punch, and keep pressing for a jab, a jab and then a harder cross. Hold **Q** (or the Block button) to block. Clicking and **E** still work on documents and terminals the rest of the time.
 
 > Warning: Not every character is a suspect. Knocking people out, or accusing someone the evidence does not support, is recorded and shows up in the debrief and the credits.
 
