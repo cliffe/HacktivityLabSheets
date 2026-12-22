@@ -65,7 +65,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 ![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
 
-- **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. If both steps are done and you have not picked the item up, the row says where it is ("Both steps done. What was asked for is still in..."). When both steps are done and you hold it, the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row says why.
+- **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. If both steps are done and you have not picked the item up, the row says where it is ("Both steps done. What was asked for is still in..."). When both steps are done and you hold it, the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row reads "Closed." When the story shut it, the row says why.
 - **Phone calls.** Calls and the handler's thread keep the earlier lines on screen and scroll, so you can read back what was said. A call that needs a form from you pauses at the form and carries on when you close it.
 - **The raffle cards.** The handler gives you raffle cards made out to each member. Drop a member's card well inside the room where they are sitting, near them, never in a doorway. They carry it to the drum by the front desk and scan it, and your capture log records their members'-portal login.
 - **The capture log.** This is your tablet. Check it after a raffle card is scanned, or after you collect a keylogger. It lists the passwords and PINs the night has recorded, shown in full here (the end-of-night report masks them), so you can sign in as that member on the foyer portal PC and read how they appear online.
@@ -201,7 +201,7 @@ Gwen Pryce the steward and Kwame Mensah the barman see everything; Siobhan Doyle
 <details markdown="1">
 <summary>Nudge: what each errand asks</summary>
 
-Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Siobhan, Gwen and Kwame each ask for something too (the forum's shared login, the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
+Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Gwen and Kwame each ask for something too (the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
 
 **Learn it:** each errand is a **pretext** handed to you. The member gives you a reason to open their machine, bag or log, and an excuse for being there.
 
@@ -351,7 +351,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Nudge: the logs and machines</summary>
 
-The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did, and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the hatch card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
+The front-desk PC and the mail relay panel by the guest PC in the foyer keep logs of what the mail did (the panel is inside a locked cabinet, which gives to the lockpick; the forum PC in the office has the same relay log), and Prof. Quayle's lectern laptop has a mail client of its own. The errands from Gwen (the hatch card mail) and from Delphine Oduya (the fake notices) lead you to the first two. Be careful on a log that asks you to flag an entry: a wrong flag can burn it, and that route closes. The screen warns you first: "One try: a wrong flag locks this log." The slot has other routes, so one burn does not leave it stuck.
 
 </details>
 
@@ -372,7 +372,7 @@ Prof. Quayle's lectern laptop wants a password reset, and the reset runs through
 <details markdown="1">
 <summary>Nudge: a phone with a PIN</summary>
 
-Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your first meeting she says she always uses a date that matters to her for the PIN, and that she cannot remember which one. Find out which dates matter to her: people post them where they think nobody important is reading, and the handler said Tidings on the library catalogue PC is a place to start. The print kit can also narrow a code by showing which keys get pressed.
+Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your first meeting she says she always uses a date that matters to her for the PIN, and that she cannot remember which one. Find out which dates matter to her: people post them where they think nobody important is reading, and the handler said Tidings on the library catalogue PC is a place to start. The print kit can also narrow a code by showing which keys get pressed. Three wrong tries lock the PIN pad, so settle on a date before you type it.
 
 </details>
 
@@ -380,7 +380,7 @@ Mei Lin Hargreaves's phone sits on charge on her desk in the library. At your fi
 <summary>Recipe</summary>
 
 1. \==action: Read the mail link log on the front-desk PC==, on Gwen's counter in the foyer. It is left signed in, so there is nothing to crack. If a flag is asked for, make sure the entry you flag is the odd one.
-2. \==action: Read the mail relay panel by the guest PC== in the foyer.
+2. \==action: Pick the mail relay cabinet by the guest PC in the foyer and read the panel inside==, or read the same log on the forum PC in the office.
 3. \==action: Open Prof. Quayle's mail client on her lectern laptop== in the library, which wants a reset or a login first. The reset is a call to Siobhan's helpdesk line (three tries, with a warning before the last).
 4. \==action: Use the second routes==: pick Menon's flight case in the hall for the printed message, or Wrona's duffel for the thermos, with the owner away.
 5. \==action: Work Hargreaves's phone== by finding the date she means, and open it with the PIN pad.
