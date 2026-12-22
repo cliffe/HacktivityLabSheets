@@ -307,6 +307,13 @@ The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen
 > Hint: This room is more than a place to pass through. It holds two terminals, and a door on the north wall that leads on to the key vault.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The door asks for a password, and you get that from the stage before this one. Inside you will find two terminals, and a door on the north wall that leads on to the key vault. One terminal is where you work on the research server, and the other is where you submit what you find. The north door is not part of this stage, so leave it until the insider is named. The server work itself is in the companion sheet.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Enter the password at the server-room door==.
@@ -564,6 +571,17 @@ The first call rings while you are lifting the print from the mug. She knows wha
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Lift the print from the mug== (the earlier stage). The first call rings while you do.
+2. \==action: Answer your phone== and decide: ask who she is, tell her to go ahead, or hang up. If you miss it, it rings again.
+3. \==action: Settle the insider's fate== (the next stage). The second call comes a few seconds after.
+4. \==action: Answer and hear her offer==. Take it, turn it down or ignore it. If you turned the insider or the envelope is already posted, she tells you to go home instead.
+5. \==action: Carry on to the debrief==. The credits record what you did.
+
+</details>
+
 ### The Confrontation {#hints-confrontation}
 
 **Where:** the key vault, where David Torres waits just outside, out of sight. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
@@ -606,6 +624,19 @@ None of these is scored as right or wrong by the game; they change who is safe a
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Have the insider named and the key vault open== (the earlier stages).
+2. \==action: Walk into the key vault==. The conversation with David Torres starts by itself.
+3. \==action: Open by telling him it is over== or that you have seen what he has staged.
+4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. The menu only shows choices your evidence supports.
+5. \==action: If you fight, press F (or right-click) to punch, hold Q to block, and face him==. If it goes badly, leave the room and ask HaX to send Security from the phone's hub.
+6. \==action: Stop the upload at the terminal==, for example by pulling the drive.
+7. \==action: Read anything left in the vault and call HaX==, in the next stage.
+
+</details>
+
 ### Sweeping the Vault and Calling HaX {#hints-finish}
 
 **Where:** the key vault, then your phone. **Goal:** finish reading, then call HaX.
@@ -613,6 +644,13 @@ None of these is scored as right or wrong by the game; they change who is safe a
 ![The HQ debrief after you call HaX in]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/32-debrief-hq-opening.png)
 
 > Hint: Whatever you have not read in the vault is still there. When you are ready to leave, HaX is the way out.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+The call to HaX only becomes available once the insider's fate is set, and the debrief waits for the server work to be finished as well. If **[I'm done here. Call me.]** is not in her thread, one of those is still open: check you have all four flags in and have decided what happens to the insider. Before you ring, read what is left in the vault: the schedule, the manifest and the envelope. HaX names anything you have not read when she rings.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
