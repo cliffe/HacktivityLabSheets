@@ -315,7 +315,7 @@ If she gets back while you are reading, she says "That's my laptop. Can I help y
 <details markdown="1">
 <summary>Nudge</summary>
 
-Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to the board puts you next to her and starts the read. Keep her talking about the lab while it works. Play the curious recruit. If you push her with pointed or accusing questions she gets suspicious and steps away, and the read drops; if that happens, choose **[Drift back to the whiteboard]** and start again. After the chat closes, the cloner opens: run Darkside, which takes about thirty seconds. The conversation only says the cloner has buzzed, so the next step comes from HaX's **[How do I clone these keycards?]** hint, not from Sterling. Closing the cloner cancels it. Each of Sterling's lab questions is offered once, so if one is gone, pick another.
+Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to the board puts you next to her and starts the read. Keep her talking about the lab while it works. Play the curious recruit. If you push her with pointed or accusing questions she gets suspicious and steps away, and the read drops; if that happens, choose **[Drift back to the whiteboard]** and start again. After the chat closes, the cloner opens: run Darkside, which takes about thirty seconds. The conversation only says the cloner has buzzed, so don't wait for Sterling to tell you what to do next: the cloner screen is where you work. Closing the cloner cancels it. Each of Sterling's lab questions is offered once, so if one is gone, pick another.
 
 **Learn it:** ==action: Before the board, keep your questions to the work, not her buyers==. Suspicion is what breaks the read.
 
@@ -526,7 +526,7 @@ The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 fi
 
 Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. His workstation also has an Inbox; if the next hospital has been sold by the time you look, it holds a mail from Sterling asking for his notes on the site after that. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
 
-The nameplate on his door reads Danny Foster, across the corridor from Sterling's office. Each choice shows in the building. Protected, he phones SAFETYNET, picks up a box file and the photo from his desk and leaves. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, he stands and leaves.
+His office is across the corridor from Sterling's, and the door has no sign. Each choice shows in the building. Protected, he phones SAFETYNET, picks up a box file and the photo from his desk and leaves. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, he stands and leaves.
 
 Once Danny is settled, or knocked out, HaX may text you one pointer: her office if you have not read her paper trail, or Sterling herself if you have. If her leaving clock is running, or she has gone, you get none. If you also ask him which sites run that build, you get the list of nine hospitals, and that matters for the sale clock below.
 
