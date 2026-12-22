@@ -359,7 +359,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each owner will hand over their locker key if you ask, but only after you have put the door audit to them. Once you have read the audit, each suspect has an option that starts from it. After that, **[Your locker in the break room. I want to see inside it.]** appears. The key opens that locker quietly.
+Each owner will hand over their locker key if you ask, once you have put the door audit to them. Once you have read the audit, each suspect has an option that starts from it. After that, **[Your locker in the break room. I want to see inside it.]** appears. The key opens that locker quietly.
 
 The pick kit also works, but the Off-Duty Agent is watching. If you try one in his sight, he stops you ("You don't pick a locker with me sat right here"), tells you he will say he saw nothing, and a toast reminds you to wait until he leaves or use a key. HaX texts that you have about four minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
 
@@ -395,12 +395,13 @@ If you follow him into the Break Room before he has finished, you find him at lo
 
 Closing the conversation without choosing counts as letting him finish. HaX steps out of the Break Room while this happens and comes back afterwards. Either way he walks back to his bench, and the confrontation, the debrief and the credits each say what your choice cost. Neither option stops you finishing the mission, and neither is scored as right or wrong.
 
-If you go somewhere else instead, he clears the locker unseen a short time after you enter the next room: the USB stick is wiped and the holdall emptied, as with any other tip-off, and in the confrontation he tells you how he knew.
+If you go somewhere else instead, he clears the locker unseen, about 15 seconds after you enter any room other than the Crypto Lab or the Break Room: the USB stick is wiped and the holdall emptied, as with any other tip-off, and in the confrontation he tells you how he knew.
 
 Other cases:
 
 - If you have already opened his locker and looked inside, or he has already tidied it, he only reads your log at the desk and then walks back to his bench.
 - If you have already named him, ATHENA suspends his access at the desk and he walks back to his bench to wait.
+- After the locker scene, if you have not taken his key or looked inside, the option to ask for it at his bench reads **[Your locker. I want the key.]**.
 - While he is away from his bench he will not confirm his row on the audit. Vector can, or you can wait until he is back.
 - The tip-off warnings above hold until he moves. After that, what happens at the locker takes their place.
 - Knocking him down or fighting him in the lobby or the Break Room ends the walk. It is recorded like any other blow struck before the evidence is in.
