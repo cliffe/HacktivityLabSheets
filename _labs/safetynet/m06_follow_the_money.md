@@ -352,6 +352,13 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 > Hint: The room holds the terminal onto the exchange's backend and a drop-site where your results are submitted. Three documents you will need later are paid out by that work, one for each of the second, third and fourth flags.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The door to the server room is not a key lock: it wants a passphrase, and the earlier stage tells you where to look for it. Once you are inside, there are two things in the room: the HashChain Backend Server Terminal, which is your way onto the exchange's backend, and the SAFETYNET Financial Intelligence Drop beside it, where you submit what you find. As you hand in flags, the Drop pays out documents you need later (the second, third and fourth flags each pay one). The server work is in the companion sheet.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Open the server room door== with the passphrase.
@@ -524,6 +531,18 @@ After the money is decided, ==action: finish anything you still want to read, th
 If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
 
 > Tip: The safe is optional. If you want a nudge, once you have found the fund, HaX's menu offers **[Where do I look for the safe?]**.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Find the fund and read the allocation==, if you have not. Freezing or watching it needs the fund found first, and freezing also needs the recovery keys from the server work.
+2. \==action: Read what you want from the CEO's office==: the manifesto, the signing case and the safe are optional.
+3. \==action: Confront Satoshi Nakamoto II in his office==. Put the authorisation line to him. Choose to freeze the fund, to watch it, or say not yet and go and get what you are missing. If you want to talk it through first, open your phone and choose **[I've found The Architect's Fund.]**.
+4. \==action: Go to Dr Volkova on the trading floor== and decide: turn her, detain her or leave her. To turn her you need proof of the fund page and of the mixer, such as Priya's write-up, the tracer matches or the settlement log, and her trust.
+5. \==action: Finish anything you still want to read==, then open your phone and choose **[I'm done here. Bring me in.]**. If the game lists optional tasks that are still open, choose whether to end the mission now.
+6. The debrief follows, then the credits.
+
+</details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
