@@ -98,9 +98,9 @@ Your kit at the start is:
 - the **Grid Regulator Credentials** for your cover
 - the **CyberChef Workstation**, a field laptop for decoding
 
-There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health and there is no healing item. To fight, face the person and press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts.
+There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health. There is one **First Aid Kit**, in the engineering workshop; take it and use it from your inventory when you are hurt. To fight, face the person and press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts. If you are standing beside someone who could fight but has not turned hostile, and your character is facing away, the first press only turns you to face them. The next press throws the punch.
 
-> Warning: Once an operative has your scent, the plant turns on you. If the cell has been alerted and Relay is still up when the attack is mapped, she hunts the halls: she challenges you on sight, and the hunt ends only when she is put down. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
+> Warning: Once an operative has your scent, the plant turns on you. If Relay is still up once the attack is mapped and the cell is alerted (in either order), she comes hunting. HaX texts you, and a few seconds later she leaves Hall 2 and patrols Battery Hall 1, challenging you on sight until she is put down. If the attack is already mapped when she raises the alarm herself, face to face with you, that does not start a hunt. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
@@ -311,7 +311,7 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 <details markdown="1">
 <summary>Nudge: the quiet route</summary>
 
-Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. If you rush the read, she hears the cloner buzz and turns hostile. A hostile Relay is slower than you, but once the cell is alerted she can come after you through the halls, so do not count on a few tiles of distance shaking her. Put her down, or keep moving until she loses you.
+Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. If you rush the read, she hears the cloner buzz and turns hostile. A hostile Relay is slower than you, and she gives up a chase when you leave the room. Put her down, or get out and regroup.
 
 </details>
 
@@ -319,6 +319,8 @@ Relay's card is old prox, like Vance's. During her standoff, keep her talking an
 <summary>Nudge: the other route</summary>
 
 If you put her down, she drops a **Workshop Keycard (Level 2)**, and HaX also relays you a working copy by phone. Combat is real, so check your health first.
+
+If she is already hunting you, she has left Hall 2 and her card has gone with her. Find her in Battery Hall 1, put her down and pick the card up. Do not wait for a copy from HaX.
 
 To learn more in game, open your phone and choose **[Relay's got the workshop card. How do I get it?]**.
 
@@ -329,7 +331,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 
 1. \==action: Walk into Battery Hall 2 and let Relay's challenge play out==.
 2. \==action: Choose the line that has you step in close for the cloner==, or fight.
-3. \==action: Walk back to Battery Hall 1 and emulate the Workshop Card Level 2 at the workshop reader==, or use the dropped card.
+3. \==action: Walk back to Battery Hall 1 and emulate the Workshop Card Level 2 at the workshop reader==. If you fought her instead, pick up the dropped card and use that.
 
 </details>
 
@@ -391,7 +393,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 <details markdown="1">
 <summary>Nudge</summary>
 
-Use the **Fingerprint Kit** on the **Duty Round Panel** in Battery Hall 1. The panel's description says the keypad is smudged with prints, and tells you to choose **Dust for prints** to lift one. The kit's minigame dusts the surface, lifts the pattern and then compares it with a small set of candidate prints. If the compare step offers you two cards, one is the real owner and one is a decoy. The compare is a forensic flourish and the reader opens on a good lift of his print either way, but identifying it properly teaches you the habit.
+Use the **Fingerprint Kit** on the **Duty Round Panel** in Battery Hall 1. The keypad is smudged with prints, so choose **Dust for prints** to lift one. The kit's minigame dusts the surface, lifts the pattern and then compares it with a small set of candidate prints. If the compare step offers you two cards, one is the real owner and one is a decoy. The compare is a forensic flourish and the reader opens on a good lift of his print either way, but identifying it properly teaches you the habit.
 
 This is quiet work that can be done before the server work, while nothing is counting down.
 
@@ -421,7 +423,7 @@ This is quiet work that can be done before the server work, while nothing is cou
 <details markdown="1">
 <summary>Nudge</summary>
 
-You have more than one way to resolve Voltage, and every one of them finishes the mission. Static is with him, which limits some of your options. Read what each choice offers before you pick one. Talk to him first if you want to understand what you are dealing with. Static's replies are tagged with their tone in brackets, such as "(Press him.)", "(Stall him.)" or "(Talk past him.)", so you can tell a push from a retreat before you choose. Stalling is free and tells you what Voltage is running, but it does not move Static. "(Talk past him.)" is only offered while the cell has not been alerted. If Relay is still after you, she arrives behind you while you talk.
+You have more than one way to resolve Voltage, and every one of them finishes the mission. Static is with him, which limits some of your options. Read what each choice offers before you pick one. Talk to him first if you want to understand what you are dealing with. Static's replies are tagged with their tone in brackets, such as "(Fight him.)", "(Stall him.)" or "(Talk past him.)", so you can tell a push from a retreat before you choose. Stalling is free and tells you what Voltage is running, but it does not move Static. "(Talk past him.)" is only offered while the cell has not been alerted. If the cell has been alerted and Relay is still up, you will hear her coming behind you, and the plant-room door shuts her out.
 
 The button will not arm until the hazard has been confirmed, the attack proven, and Voltage dealt with. Anything missing is listed on the refusal message.
 
@@ -438,7 +440,7 @@ None of these is scored as right or wrong. They change what the debrief says abo
 
 </details>
 
-> Warning: The game gives you no way to heal. If a fight is going badly, fall back before your health runs out. Once Static turns hostile he stays a threat until he is down, and HaX warns you when it happens.
+> Warning: Your only healing is the First Aid Kit from the engineering workshop. If a fight is going badly, fall back before your health runs out. Once Static turns hostile he stays a threat until he is down, and HaX warns you when it happens.
 
 ### The Shutdown and the Sweep {#hints-esd}
 
@@ -454,7 +456,7 @@ None of these is scored as right or wrong. They change what the debrief says abo
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
 3. \==action: Go east to the loading dock== and look at the **Abandoned Extraction Go-Bag**.
-4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**, then **[On my way.]**. If anything optional is still open, the game asks whether to end the mission now. HaX names what you have not read yet, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
+4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. HaX names what you have not read yet, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
 5. \==action: Check nobody is still hunting you before you call==. If Relay is still on your tail, the call-in refuses and HaX tells you to get clear first.
 
 </details>
@@ -551,7 +553,9 @@ The **BMS Interlock-Bypass Module** in Battery Hall 2 can also take a print. It 
 
 Nine people are working in Hall 2, among them Gareth Price, Dee Okafor and Sam Whitlock. There is a way to get them out, but it needs someone with the evacuation alarm, and the phone will tell you what sounding it costs before you decide. It is your call. If the cell takes one of the crew first (Dee), the head count in Hall 2 and in the debrief drops to eight.
 
-The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. In his own thread, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be waiting for you.
+The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. In his own thread, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be ready for you. If the attack is already mapped, she comes hunting.
+
+If you leave the alarm where it is, keep an eye on the **H₂ Gas Detector Panel** in Battery Hall 1 once the hydrogen warnings start. It is off the control network, like the dial. While the cell is still quiet and nobody has warned the crew, it also shows that the local horn has been cut, so the people in Hall 2 are still trusting the board.
 
 </details>
 
