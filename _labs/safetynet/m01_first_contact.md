@@ -228,7 +228,7 @@ There is also a backup copy of the code written down in the storage closet, off 
 
 Talk to Kevin and take him up on the audit. He offers a lockpick kit and his server room keycard, and a document with instructions for the lockpicks. Take the lockpick: the route to Derek's office needs it. If you only took the keycard, come back and choose **About those lockpicks...**.
 
-Once you hold something from him, **I'd like to give you a preliminary security audit update** starts a short five-question audit. Pick the finding that matches what you have actually seen in the building. How well your answers match decides how much Kevin trusts you, and he will talk about how people here choose passwords once he does.
+Once you hold something from him, end that first chat and talk to him again: **I'd like to give you a preliminary security audit update** starts a short five-question audit. Pick the finding that matches what you have actually seen in the building. How well your answers match decides how much Kevin trusts you, and he will talk about how people here choose passwords once he does.
 
 What Kevin says changes as you find more evidence, so come back to him later.
 
@@ -239,7 +239,7 @@ What Kevin says changes as you find more evidence, so come back to him later.
 
 1. \==action: Talk to Kevin Park== and agree to run the security audit.
 2. \==action: Choose **I'll take all of it**==: the lockpick kit, the keycard and the instructions.
-3. \==action: Optionally give him the preliminary audit update==, then ask him about password security to hear how staff here reuse dates and names.
+3. \==action: Optionally end the chat, talk to him again and give him the preliminary audit update==, then ask him about password security to hear how staff here reuse dates and names.
 
 </details>
 
@@ -292,7 +292,7 @@ Either route works:
 <details markdown="1">
 <summary>Nudge</summary>
 
-Kevin tells you Derek uses his birthday or anniversary in everything. One of the encoded notes on Derek's desk, once decoded (see [The Encoded Notes and CyberChef](#hints-decode)), is a password reminder that names the anniversary. An anniversary card in the break room recycling bin has the date circled, and Agent HaX's hint says Derek keys dates month first, then day. Those four digits are the password here. This is the lesson of the mission in one object: reuse one memorable secret and it opens everything.
+Kevin tells you Derek uses his birthday or anniversary in everything. One of the encoded notes on Derek's desk, once decoded (see [The Encoded Notes and CyberChef](#hints-decode)), is a password reminder that names the anniversary. An anniversary card in the break room recycling bin has the date circled, and the card itself says Derek keys dates month first, then day. Those four digits are the password here. This is the lesson of the mission in one object: reuse one memorable secret and it opens everything.
 
 </details>
 
@@ -443,7 +443,7 @@ None of these are scored as right or wrong by the game; they change who is safe 
 
 </details>
 
-After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call (if you have already reported, it offers **Debrief now**); if you launch, she sends a text. You need to have reported Operation Shatter before the debrief (see the archive stage). If you report after using the device, she offers it straight away: choose **I'm ready now.**, or **Give me a minute.** to finish up first. Otherwise ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**== (after a launch the option reads **It went through. I'm ready to report.**). That rings her again: choose **Go ahead.** to end the mission and start the debrief. If you still have optional objectives open, the game asks whether to end the mission now or keep going; if you keep going, the option stays in her thread.
+After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call (if you have already reported, it offers **Debrief now**); if you launch, she sends a text. You need to have reported Operation Shatter before the debrief (see the archive stage). If you report after using the device, she offers it straight away: choose **I'm ready now.**, or **Give me a minute.** to finish up first. Otherwise ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**== (after a launch the option reads **It went through. I'm ready to report.**). That ends the mission and starts the debrief. If you still have optional objectives open, the game asks whether to end the mission now or keep going; if you keep going, the option stays in her thread.
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
@@ -454,7 +454,7 @@ After you decide, ==action: finish the launch device==. If you abort, Agent HaX 
 | Maya only offers "Not here. I'll come to your office." | She is away from her office, on a short walk; talk to her again once she is back at her desk |
 | Derek brushes you off in the break room | You have not read the ENTROPY Network Architecture document yet; finish the server work first. Once you have been in the server room, Agent HaX texts you what is missing |
 | Agent HaX has no debrief option | You have not reported Operation Shatter yet, or have not finished the launch device |
-| The mission will not close after the debrief call | A server flag is still missing. The ending needs all four: the archive key, the two flags for the SAFETYNET Drop-Site Terminal, and the launch code. Check your objectives |
+| The mission will not close after the debrief | A server flag is still missing. The ending needs all four: the archive key, the two flags for the SAFETYNET Drop-Site Terminal, and the launch code. Check your objectives |
 | CyberChef output is gibberish | You used the wrong recipe: Base64 text through ROT13, or the reverse |
 | A decoded value is rejected by a lock | You tidied the case or added a space; re-enter it exactly as decoded |
 
