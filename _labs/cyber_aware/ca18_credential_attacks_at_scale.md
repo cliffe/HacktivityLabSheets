@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer with the alerts comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a genuine alert still takes a colleague's time to look at.
+> Tip: Reporting when you are unsure is always fine. A genuine alert still takes a colleague's time to look at, and the feedback says so.
 
 ## The Route at a Glance {#route}
 
@@ -230,7 +230,7 @@ Ask what the alert wants. A real alert tells you something has happened. A fake 
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking another way, such as going to the service directly or ringing a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. A genuine alert that asks you to do nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking another way, such as going to the service directly or ringing a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. A genuine alert that asks you to do nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 

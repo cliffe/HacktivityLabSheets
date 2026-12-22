@@ -60,7 +60,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the account stage comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a report on an everyday item still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A report on an everyday item still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -211,7 +211,7 @@ A familiar name or address does not tell you the owner started it. Ask whether i
 <details markdown="1">
 <summary>Nudge: Report, Verify, Delete or Trust?</summary>
 
-**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because a report on an everyday item still takes a colleague's time.
+**Verify** means checking by another route, such as ringing the person on a number you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. Remember that a report on an everyday item still takes a colleague's time.
 
 </details>
 

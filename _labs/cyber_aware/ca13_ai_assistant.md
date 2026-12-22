@@ -223,7 +223,7 @@ Treat any request for a code, a payment or a list of people as a request to be c
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message from a known contact that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday message from a known contact that asks for nothing unusual does not need either, because a report on a genuine message takes a colleague's time.
 
 </details>
 

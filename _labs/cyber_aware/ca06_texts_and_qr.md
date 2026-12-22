@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer on the phone comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -212,7 +212,7 @@ Treat any request for card details, a payment or a sign-in as a request to be ch
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means checking with someone through a number or channel you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking with someone through a number or channel you already hold. **Report** passes the message to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 

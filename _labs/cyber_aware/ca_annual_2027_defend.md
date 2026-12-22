@@ -52,7 +52,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at.
+> Tip: Reporting when you are unsure is always fine. A real message still takes a colleague's time to look at, and the feedback says so.
 
 ## The Route at a Glance {#route}
 
@@ -119,7 +119,7 @@ On a page, read the address in the address bar, one part at a time, before you r
 <details markdown="1">
 <summary>Nudge: not every message is a problem</summary>
 
-Some of the messages are real, and they can look a little pushy or unusual. Check the same things for every message, in the same order, and let the answers decide. A real message passes the checks. The feedback tells you when a check would have been enough, because every report takes a colleague's time.
+Some of the messages are real, and they can look a little pushy or unusual. Check the same things for every message, in the same order, and let the answers decide. A real message passes the checks. Remember that every report takes a colleague's time.
 
 </details>
 

@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the sorting stages comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine, and so is asking IT. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine, and so is asking IT. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -225,7 +225,7 @@ A message that offers a favour, a shortcut or a quicker way round something is w
 <details markdown="1">
 <summary>Nudge: Report, Verify, Trust or Delete?</summary>
 
-**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. The feedback tells you when a check would have been enough, because a report on something genuine takes a colleague's time.
+**Verify** means checking with the person or team through a route you already hold, not one the item gives you. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. Remember that a report on something genuine takes a colleague's time.
 
 </details>
 

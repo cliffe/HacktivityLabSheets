@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a genuine message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A genuine message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -216,7 +216,7 @@ Ask three things. Does reading need anything beyond opening it? Does the message
 <details markdown="1">
 <summary>Nudge: Report or Trust?</summary>
 
-**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. The feedback after each answer says when a check would have been enough.
+**Report** passes the message to the people whose job it is to look at it. It is fair when you are unsure. Remember that a report on a routine item takes a colleague's time.
 
 </details>
 
