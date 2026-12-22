@@ -180,6 +180,8 @@ The address and the server's software version are in the IT department's notes a
 
 **Learn it:** ==action: Before you connect, write down the address, the two ports and the software version on paper.== You will use all three in the next stages.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
