@@ -277,7 +277,16 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 > Hint: Each flag goes into the Relay Terminal on its own. The debrief needs all four.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Relay Terminal in the server room. Each one ticks its own objective. If the terminal says the relay has no power, the fault is in the game, not in your flag: the feeders need closing first, at the panel named in the Recipe. If one is refused, compare it with the text you copied.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Go back to the SAFETYNET Relay Terminal==.
 2. \==action: Submit each flag you have, one at a time==, copying each one from where you found it.
