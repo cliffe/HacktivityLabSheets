@@ -558,7 +558,7 @@ The **Upload Schedule** gives the window for tonight's upload and who is operati
 <details markdown="1">
 <summary>Nudge</summary>
 
-The first call rings while you are lifting the print from the mug. She knows what you have just done, and you can ask who she is, tell her to go ahead, or hang up. The second call comes shortly after the insider's fate is settled (it is delayed a little so the on-screen notices clear first). Answer and she makes you an offer; if you turned him and he posted the envelope, she tells you he has sent her something and that you will not need to talk again. You can ignore her either way. There is no right answer here. The game records what you do, and the credits reflect it.
+The first call rings while you are lifting the print from the mug. She knows what you have just done, and you can ask who she is, tell her to go ahead, or hang up. The second call comes after the insider's fate is settled, whether or not you answered the first. If you settle it in the key vault, which is where it usually happens, she rings a few seconds after you step back into the server room; anywhere else, a few seconds after the fate. The phone keeps ringing until you answer, and a missed call comes back. Once she has made her offer she does not ring again, and if you call HaX in from inside the vault, she may never get the chance. Answer and she makes you an offer; if you turned him and he posted the envelope, she tells you he has sent her something and that you will not need to talk again. You can ignore her either way. There is no right answer here. The game records what you do, and the credits reflect it.
 
 </details>
 
@@ -598,6 +598,7 @@ Several decisions run through the night and show up in the ending:
 - **The administrator.** You cloned a colleague's badge, and he notices. Whether you log it, tell him your cover or leave it changes how easily he helps later, and whether Patricia hears about it.
 - **The CEO's email.** Patricia kept a copy of the order that stopped her investigation. Whether you have read it changes a line in the debrief.
 - **The deal.** The Recruiter offers one. Taking it or refusing it changes who is warned.
+- **The early push.** The text that says the upload has started early is true: most of the data has gone before you reach him, and the debrief and the credits say so. This happens on almost every route, however quickly you play, so it is not a mark against you.
 
 None of these is scored as right or wrong by the game; they change who is safe at the end and what SAFETYNET walks away with.
 

@@ -34,7 +34,7 @@ cybok:
 
 The research server holds the evidence for the case. The **Bludit CMS Server Terminal** in the server room opens a Kali attack box on your own machine, and the research portal sits on the same network as that box. The network holds four flags. You submit each one at the **SAFETYNET Drop-Site Terminal**, also in the server room. The main walkthrough covers the game around this work. This sheet covers the work on the server.
 
-1. **Recon flag.** Find the portal, read the handover note it leaves in plain view, and submit the flag from that note. The note does not hold the admin login; it points to where that login is kept.
+1. **Recon flag.** Find the portal, find the handover note it serves but no page links to, and submit the flag from that note. The note does not hold the admin login; it points to where that login is kept.
 2. **Foothold flag.** Use the admin login to get a shell through the portal's image upload, and read the file the web service keeps.
 3. **Staging flag.** Log in to the Linux account that shares the portal admin's name and password (from the lockbox card), and read the staging manifest in its home directory.
 4. **Root flag.** Find what the account you are in may run as root, use that to get a root shell, and read the Architect's authorisation in `/root`.
@@ -133,7 +133,7 @@ The attack box's own address tells you the subnet. Print it and note the number 
 
 ### Stage 1: The Recon Flag {#hints-vm-recon}
 
-**Where:** the attack box's terminal, against the research portal. **Goal:** find the portal, find the note it leaves in plain view, and submit the flag from that note.
+**Where:** the attack box's terminal, against the research portal. **Goal:** find the portal, find the note it serves without linking to it, and submit the flag from that note.
 
 > Hint: The portal is a web server running a CMS. The handover note you need is a web file that no page links to, so a scan finds it when the pages do not. Read it to the end: it carries the recon flag and says where the admin login is kept.
 
@@ -146,7 +146,7 @@ The note says the admin login is on a card in the IT on-call lockbox in the serv
 
 **Learn it:** ==action: Before you scan, write down the paths you expect a CMS to use for its login==, then check the scan's results against your list.
 
-**To learn more in game:** ask Agent HaX on the phone for the Bludit CMS guide. It is offered once you reach the server room.
+**To learn more in game:** ask Agent HaX on the phone for the Bludit CMS guide. It is offered once you reach the server room. While the recon flag is still out, **[Where do I stand?]** tells you to map the subnet; ask it again and HaX adds a pointer towards what the portal does not link.
 
 </details>
 
@@ -200,7 +200,7 @@ Check the admin login by hand in a browser on the attack box before you use it i
 <details markdown="1">
 <summary>Nudge</summary>
 
-The username on the lockbox card is also a Linux account on the server. The password may be the same for both logins. The server also accepts remote logins, so you can reach the account from the attack box without going through the shell you have. Try it, then read the permission string on the home directory before you open anything inside it.
+The username on the lockbox card is also a Linux account on the server. The password may be the same for both logins. The server also accepts remote logins, so you can reach the account from the attack box without going through the shell you have. Agent HaX's **[Where do I stand?]** answer at this stage makes the same point about the portal login. Try it, then read the permission string on the home directory before you open anything inside it.
 
 **Learn it:** ==action: Read the permission string from `ls -l` before you try to open a file in a home directory==. The owner's letters tell you who can get in.
 
