@@ -273,7 +273,7 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 
 **Learn it:** ==action: Compare this server's sudo rule with the catalogue server's== and note that the same class of flaw appears on both, with a different tool.
 
-**To learn more in game:** ask Agent HaX for the field guide for the last step on Tomb Beta. It is on her field-guide menu as **[Tomb Beta, the last step.]** from the moment flag 3 is in until flag 4 goes in, and she texts you that it is ready (after the identity call, if you take one).
+**To learn more:** HaX has no separate in-game guide for this step. Her Tomb Beta guide opens this sheet at the foothold stage, and the last step is covered here.
 
 </details>
 
