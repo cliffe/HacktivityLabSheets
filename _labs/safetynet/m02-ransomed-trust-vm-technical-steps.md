@@ -60,11 +60,11 @@ Every answer in this mission is generated for your game. Values such as the flag
 
 ## Getting Started: The Server Work
 
-Your attack box is the Kali terminal in the server room. It is the only machine in the building that can reach the backup server's network. The backup server is the target. Its address is **172.16.0.3** and the Kali box is **172.16.0.2**.
+Your attack box is the Kali Console in the server room, which appears once you plug your SAFETYNET Field Kit into the Spare Network Port there. It is the only machine in the building that can reach the backup server's network. The backup server is the target. Its address is **172.16.0.3** and the Kali box is **172.16.0.2**.
 
 The game gives you four flags. You submit the first three at the SAFETYNET Drop-Site Terminal, which sits in the same room, and each unlocks more of the game. The fourth is a code: you type it into the **ENTROPY Lockbox** in the rack, not the drop-site.
 
-1. \==action: Open the SAFETYNET Field Console in the server room==. This is the Kali box.
+1. \==action: Plug the SAFETYNET Field Kit into the Spare Network Port in the server room==, then open the **Kali Console**. This is the Kali box, and plugging in also brings up the Drop-Site Terminal.
 2. \==action: Log in if the desktop asks you to==, using the login on the console's sticky note. This sheet does not repeat it.
 3. \==action: Open a shell== and check that you can reach the target with `ping -c 1 172.16.0.3`.
 
@@ -227,7 +227,7 @@ Connect with the anonymous account and list the folder. There is one file, a not
 <details markdown="1">
 <summary>Nudge</summary>
 
-The username is `gary`, as Gary's access notes say. The password is one of three candidates on a sticky note in the IT department, on the desk by his monitor. Try each one. OpenSSH prints `Permission denied, please try again.` for a wrong password, and then asks again.
+The username is `gary`, as Gary's access notes say. The password is one of three candidates on a sticky note in the IT department, on the desk by his monitor (**Gary's Password List**). Try each one. OpenSSH prints `Permission denied, please try again.` for a wrong password, and then asks again.
 
 Hydra can also test the three candidates for you. Make a short file with one candidate per line, and run it against the SSH port. It is more work than trying them by hand, and the field guide shows the syntax.
 
