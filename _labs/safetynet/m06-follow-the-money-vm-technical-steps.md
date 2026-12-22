@@ -323,7 +323,16 @@ John cracks every hash in the file you give it, not only the first one it finds.
 > Hint: Each flag goes into the drop-site terminal separately. Submit each one when you find it, not all at the end.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Financial Intelligence Drop in the server room. Each one ticks its own objective, and the fourth also pays out in the game. If one is refused, compare it with the text you copied: the flag is the whole line, with nothing added.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Walk back to the Financial Intelligence Drop in the server room==.
 2. \==action: Submit each flag you have, one at a time==, copying each from the file where you found it.
