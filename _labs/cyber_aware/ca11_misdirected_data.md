@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer in the inbox comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at.
+> Tip: Reporting when you are unsure is always fine, though a real message still takes a colleague's time to look at.
 
 ## The Route at a Glance {#route}
 
@@ -68,7 +68,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 3. **Wednesday morning** (full episode only). See what happened to that file, from the other side.
 4. **Send the figures again.** Send the overtime figures a second time, properly.
 5. **Cover the desk inbox.** Choose Trust, Report, Delete or Verify for each message, then tick what you noticed.
-6. **A step into the office** (full episode only). The kiosk offers to send you to a colleague before the debrief. You can take it up or carry on.
+6. **A step into the office** (full episode only). The kiosk offers to send you to a colleague before the debrief. Depending on how your inbox went, the card may also offer **Straight to the debrief**. If not, press **Go to the copier**.
 7. **Debrief.** Each answer explained, plus the habit to keep.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -84,7 +84,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk holds the whole episode: the notepad and call for the first half, the email tool for sending, and the desk inbox. If you walk away from the game, your place is kept.
+The kiosk holds the whole episode: the notepad and call for the first half, the sheet for sending the figures, and the desk inbox. If you walk away from the game, your place is kept.
 
 If nothing happens when you press E, you may not be close enough. Step closer to it.
 
@@ -117,7 +117,7 @@ The file on the notepad is not yours and was never meant for you. Read it throug
 <details markdown="1">
 <summary>Nudge: the calls</summary>
 
-You may not be able to try again and again. If the call screen shows how many tries you have left, plan what you are going to say before you make the next one. You can stop when you want to, and the episode carries on whether or not Payroll goes along with you.
+You may not be able to try again and again. If the call screen shows how many tries you have left, plan what you will jot down before you make the next one. You can stop when you want to, and the episode carries on whether or not Payroll goes along with you.
 
 </details>
 
@@ -126,8 +126,8 @@ You may not be able to try again and again. If the call screen shows how many tr
 
 1. \==action: Read the notepad and the file on it==.
 2. \==action: Read what you are trying to get Payroll to do==.
-3. \==action: Start the call to Payroll==.
-4. \==action: When Payroll asks you to confirm who you are, answer from the details in the file==.
+3. \==action: Click a name on the sheet to pick who to be, and click up to four cells to jot them on your notepad==.
+4. \==action: Press **Ring Payroll**==. The answers come from your notepad; you type nothing during the call.
 5. \==action: Carry on until the call ends, or stop it yourself==.
 
 </details>
@@ -141,7 +141,7 @@ You may not be able to try again and again. If the call screen shows how many tr
 <details markdown="1">
 <summary>Nudge</summary>
 
-The same details you used on Tuesday appear again, this time from the side of the people the file belongs to and of Payroll.
+The screen tells you what came of the file after your calls, then puts you on the Care Laundry desk at Carrholme.
 
 </details>
 
@@ -157,7 +157,7 @@ The same details you used on Tuesday appear again, this time from the side of th
 
 **Where:** the kiosk (both versions; the spot-it version starts here, after its short brief). **What it wants:** you to send Monday's overtime figures again, this time properly.
 
-> Hint: Before you press send, say out loud to yourself three things: who is this going to, what is going with it, and who else needs to see it.
+> Hint: Before you press send, say out loud to yourself two things: who is this going to, and what is going with it.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -178,9 +178,8 @@ If you close this step with X, nothing is kept and it starts again next time you
 
 1. \==action: Start the practice from the panel that opens==.
 2. \==action: Pick the recipient, checking the full address and not just the name==.
-3. \==action: Check the attachment==.
-4. \==action: If you are asked who else should be included, decide who needs to know and who does not==.
-5. \==action: Send it, and read what the game tells you==.
+3. \==action: On the sheet, click column headings to strike out what Payroll does not need==.
+4. \==action: Send it, and read what the game tells you==.
 
 </details>
 
@@ -209,7 +208,7 @@ Treat any request to change who gets paid, or to send personal information somew
 <details markdown="1">
 <summary>Nudge: Report, Verify or Trust?</summary>
 
-**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, so ask yourself whether this is something they would want to know about. An everyday message that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough.
+**Verify** means ringing someone on a number you already hold. **Report** passes the message to the people whose job it is to look at it, so ask yourself whether this is something they would want to know about. An everyday message that asks for nothing unusual does not need either.
 
 </details>
 
@@ -234,7 +233,7 @@ For each message:
 
 **Where:** the office floor (full episode only). **What it wants:** a decision when a colleague asks you something. In the spot-it version there is no step into the office, so go to Stage 7.
 
-> Hint: Before the debrief, the kiosk offers to send you to a colleague. You can take it up or turn it down and carry on. If you take it up, answer the way you would at work.
+> Hint: Before the debrief, the kiosk offers to send you to a colleague. Depending on how your inbox went, the card may also offer **Straight to the debrief**. If not, press **Go to the copier**. If you go, answer the way you would at work.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -248,7 +247,7 @@ If the kiosk has not come back after a short while, walk back to it and press **
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If you take up the kiosk's offer, follow the prompt, find Yusuf Demir and talk to him==.
+1. \==action: Press **Check the printer tray** (or **Go to the copier**), then talk to Yusuf Demir at the photocopier by the back wall==.
 2. \==action: When he asks what to do, choose the way you would handle it at work==.
 3. \==action: Finish the conversation==.
 4. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
@@ -272,7 +271,7 @@ When you have finished, Tomasz may have something to say if you talk to him agai
 <summary>Steps</summary>
 
 1. \==action: Read each item in the debrief==.
-2. \==action: Open any panel that explains how it works, if the debrief offers one==.
+2. \==action: Read the panels about what happened and why==.
 3. \==action: Read the habit to keep==.
 4. \==action: Talk to Tomasz Wiśniewski again if you want to hear his closing words==.
 
@@ -284,9 +283,9 @@ When you have finished, Tomasz may have something to say if you talk to him agai
 |---|---|
 | A call to Payroll that does not go your way, or ends because you stopped it | The episode carries on. The rest does not depend on it. |
 | A panel that closes and starts again when you reopen it | You closed the sending practice with X. Nothing was kept, so do it again. |
-| The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
+| The feedback says a report takes someone's time | Reporting was still fine. |
 | The debrief shows a message you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers to send you to Yusuf Demir after the inbox (full episode) | Take it up or carry on. If you go, answer the way you would at work. The kiosk comes back afterwards. |
+| The kiosk offers to send you to Yusuf Demir after the inbox (full episode) | Go, or choose **Straight to the debrief** if the card offers it. If you go, answer the way you would at work. The kiosk comes back afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

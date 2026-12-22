@@ -59,7 +59,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 > Tip: There is no way to fail. A wrong answer comes back with the reason it was wrong, so read the feedback rather than guessing again.
 
-> Tip: Reporting when you are unsure is always fine. The feedback tells you when a quick check would have been enough, because a real message still takes a colleague's time to look at. It is never treated as a serious mistake.
+> Tip: Reporting when you are unsure is always fine. A real message still takes a colleague's time to look at, and the feedback says so. It is never treated as a serious mistake.
 
 ## The Route at a Glance {#route}
 
@@ -121,9 +121,9 @@ Not every fact is current or useful. Some are about the company, some are about 
 </details>
 
 <details markdown="1">
-<summary>Nudge: the game reminds you that something is not noted</summary>
+<summary>Nudge: nothing warns you on the way out</summary>
 
-If you close the research browser while something useful is still on screen and not noted, a reminder stops you. To build a guess list you need the manager himself and the personal details from his posts, so go back and note them.
+Nothing warns you when you close the research pages. In the password guesser, any rule that is missing a fact says which one. Close that window before you switch the rig off, then choose **Back to research** to find it.
 
 </details>
 
@@ -131,24 +131,24 @@ If you close the research browser while something useful is still on screen and 
 <summary>Steps</summary>
 
 1. \==action: On the company site, open the team page and note the warehouse manager and his role==.
-2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one in a forum. A post that adds nothing can stay un-noted==.
+2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one about a forum. A post that adds nothing can stay un-noted==.
 3. \==action: Read the about page, and note any year or date==.
 4. \==action: Close the research browser==.
 
 </details>
 
-> Warning: Do not leave noting out. The guesser needs the manager himself, his team post, his pet post, his forum post and the year on the about page. Without them the guesser has nothing believable to offer you.
+> Warning: Do not leave noting out. The guesser needs the manager himself, his team post, his pet post, his post about a forum and the year on the about page. Without them the guesser has nothing believable to offer you.
 
 ### Stage 3: Build a guess list (full episode) {#hints-guess}
 
 **Where:** the guesser on the kiosk. **What it wants:** a list of guesses for the manager's work password, built from what you noted. **Spot-it version:** you do not do this stage.
 
-> Hint: People tend to build a password from things they like and remember. Start with what you noted about him, not with random strings.
+> Hint: People tend to build a password from things they like and remember. Watch for what you noted about him turning up in the guesses.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The guesser offers a short list of very common passwords, ways of combining the facts you noted, and a set of random words. Try the facts you noted before anything else. You are not trying to be clever. You are trying to be what a quick, patient stranger would be.
+The guesser offers a short list of very common passwords, ways of combining the facts you noted, and a set of random words. You are not trying to be clever. You are trying to be what a quick, patient stranger would be.
 
 **Learn it:** pick one password you use and ask what a stranger could learn about you in ten minutes.
 
@@ -165,9 +165,9 @@ Not every route to an account goes through guessing at that account. Look at wha
 <summary>Steps</summary>
 
 1. \==action: Open the guesser from the kiosk==.
-2. \==action: Pick guesses built from the details you noted about him==.
-3. \==action: Run the guesses==, and watch what the guesser does with each one. Then try what the forum post gives you on his work account.
-4. \==action: Read the result, then continue==.
+2. \==action: Press **Run them all**, or **Try the next guess** one at a time==.
+3. \==action: Watch what happens to each one, on each account==.
+4. \==action: Read the result, then press **Switch the rig off**==.
 
 </details>
 
@@ -224,7 +224,7 @@ For each choice, ask three things. If someone got this password, what else would
 <details markdown="1">
 <summary>Nudge: respond, verify or report?</summary>
 
-**Verify** means checking through a number or channel you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, and the feedback tells you when a check would have been enough, because every report takes a colleague's time.
+**Verify** means checking through a number or channel you already hold. **Report** passes the item to the people whose job it is to look at it. Both are fair when you are unsure. An everyday item that asks for nothing unusual does not need either, because every report takes a colleague's time.
 
 </details>
 
@@ -235,7 +235,7 @@ For each sign-in prompt or message:
 
 1. \==action: Ask whether you started it==. If you did not, do not approve it and do not use any number or link in it.
 2. \==action: Look at who it says it is from, and what it wants you to do==. A request to read out or type in a code, or to act quickly, is a reason to check.
-3. \==action: If you are not sure, choose the check or report option the item gives you==. Both are always allowed. Delete gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
+3. \==action: If you are not sure: on a phone prompt choose **Deny and report**; on a message choose **Verify** or **Report**==. Both are always allowed. Delete gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
 4. \==action: Read the explanation==.
 
 For each password choice:
@@ -257,7 +257,7 @@ For each password choice:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, the kiosk offers a short scene on the office floor before the debrief. You can take it or turn it down and carry on. If you take it, follow the prompts, then wait for the kiosk to come back for the debrief. The kiosk reopens by itself after a short wait. If it has not reopened, walk back to it and press **E**.
+In the full episode, the kiosk offers a short scene on the office floor before the debrief. Depending on how your morning went, the card may also offer **Straight to the debrief**. If it only shows **Go to Chidi's desk**, press that. If you take the scene, follow the prompts. The kiosk then reopens by itself after a short wait. If it has not reopened, walk back to it and press **E**.
 
 In the spot-it version there is no step onto the office floor.
 
@@ -266,10 +266,10 @@ In the spot-it version there is no step onto the office floor.
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk offers the short scene on the office floor, follow its prompt==. Behave the way you would at work.
+1. \==action: If the kiosk offers the short scene on the office floor, follow its prompt==. Behave the way you would at work. Depending on how your morning went, the card may also offer **Straight to the debrief**. If it only shows **Go to Chidi's desk**, press that.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open any panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panels that explain how the attack works==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -278,12 +278,11 @@ In the spot-it version there is no step onto the office floor.
 
 | What you see | What it usually means |
 |---|---|
-| A reminder about something not noted when you close the research browser | There is still something useful on screen. Note it before you leave. |
 | The guesser tries each guess in turn and you watch the result | You are seeing what an attacker's tool does, with nothing real behind it. |
-| The feedback says a check would have done | A real item still takes a colleague's time. Next time, verify first. |
+| The feedback says a report takes a colleague's time | Reporting was still fine. Next time, check what you can yourself first. |
 | The feedback explains why an option was weaker | Read it for what an attacker would have done with that choice. |
 | The debrief shows something you did not catch | The explanation under it says what gave it away. Read that. |
-| The kiosk offers a short scene on the office floor | You can take it or turn it down and carry on. If you take it, the kiosk reopens afterwards. |
+| The kiosk offers a short scene on the office floor | Depending on how your morning went, the card may also offer **Straight to the debrief**. If it only shows **Go to Chidi's desk**, press that. If you take the scene, the kiosk reopens afterwards. |
 | Something looks stuck or broken | Tell your facilitator. |
 
 ## What You Did {#what-you-did}

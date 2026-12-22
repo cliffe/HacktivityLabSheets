@@ -67,7 +67,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 2. **Write one brief** (full episode only). Build one supplier message for the assistant to read. You get one go.
 3. **The flip** (full episode only). See what the assistant did with your message.
 4. **Use the assistant.** Ask it for summaries, decide what is safe to give it, and check a draft it writes. In the spot-it version the draft check is at a desk PC in the training room.
-5. **Handle the inbox.** Supplier emails, voicemails and video calls. For each, choose a verdict, then tick what you noticed.
+5. **Handle the inbox.** Supplier emails, voicemails and video calls. For each, choose a verdict, then, unless you chose Trust (Comply on a call), tick what you noticed.
 6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk may send you into the office first, and Gwen may offer one more short practice after the inbox.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -193,7 +193,7 @@ If you try to close the assistant before dealing with the draft, a notice stops 
 
 ### Stage 5: Handle the inbox {#hints-inbox}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of four verdicts (trust it, report it, delete it or verify it), then a tick against each thing that gave it away. The buttons may be worded differently for an email, a voicemail and a video call, so look for the one that means what you want. Items arrive as emails, voicemails and video calls. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each item, one of four verdicts (trust it, report it, delete it or verify it), then, unless you chose Trust (Comply on a call), a tick against each thing that gave it away. The buttons may be worded differently for an email, a voicemail and a video call, so look for the one that means what you want. Items arrive as emails, voicemails and video calls. Feedback comes straight after each answer.
 
 > Hint: Before you read, listen or watch, ask who it says it is from and what it wants you to do. Then ask whether the way it is asked is different from usual.
 
@@ -237,7 +237,7 @@ For each item:
 3. \==action: If it does, do not reply and do not use any number or link in it. Choose **Verify** and imagine ringing the person on a number from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.
 5. \==action: If you are not sure, choose **Report**==. It is always allowed. **Delete** gets rid of a message but warns nobody, so a message you suspect is better reported or checked.
-6. \==action: Tick what you noticed, then read the explanation==.
+6. \==action: Tick what you noticed if asked, then read the explanation==.
 
 </details>
 
@@ -252,7 +252,7 @@ For each item:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, the kiosk may offer a step into the office before the debrief. You can take it or carry on without it. If you take it, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
+In the full episode, the kiosk may offer a step into the office before the debrief. You can usually carry on without it; if the card says something has gone out of the office, the only button is **Go into the office**. If you take it, a colleague asks you something and your answer plays out in front of you. Answer the way you would at work. The kiosk comes back for the debrief once the conversation is over.
 
 In the spot-it version there is no step into the office. Gwen Pritchard may say something when you talk to her at the end, and may offer one more short practice. Take it if you like, and take your time.
 
@@ -264,7 +264,7 @@ In the spot-it version there is no step into the office. Gwen Pritchard may say 
 1. \==action: If the kiosk offers a step into the office and you take it, follow the prompt and talk to the colleague==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panels that explain how the attack works==.
 5. \==action: Talk to Gwen Pritchard, and read the habit to keep==.
 
 </details>
