@@ -40,7 +40,7 @@ The reading room holds a **Field Laptop**. It opens a Kali attack box on the arc
 
 Two targets sit on that network:
 
-- **The catalogue server.** The archive's own catalogue. The public catalogue is open to anyone, but the restricted index is reachable only by signing in as the catalogue service account. The game hands you that account's login on the reading-room Login Slip, so you go in with a recovered credential, not an exploit. It holds flag 1 (the restricted catalogue index) and flag 2 (the Insider Threat Initiative's ledger, under root).
+- **The catalogue server.** The archive's catalogue host, reached over SSH. It runs no web catalogue to browse; the restricted index is reachable only by signing in as the catalogue service account. The game hands you that account's login on the reading-room Login Slip, so you go in with a recovered credential, not an exploit. It holds flag 1 (the restricted catalogue index) and flag 2 (the Insider Threat Initiative's ledger, under root).
 - **The Tomb Beta server.** One of the Architect's closed workshops, racked in the tape room and never signed back in. An old, lightweight web server still answers on it, and it has no login you can recover. You get in through an unauthenticated flaw in that web server. It holds flag 3 (a staff credential that proves who owns the machine) and flag 4 (the mirror job and the defences list, under root).
 
 You submit the flags at two stations, and each station takes only its own machine's flags:
@@ -156,7 +156,7 @@ The desktop login for the attack box is on the sticky note the launcher shows. T
 
 **Learn it:** ==action: Work out the subnet by hand== from an address and a prefix length, then check it against the sweep.
 
-**To learn more in game:** ask the phone for the Reconnaissance and Network Mapping field guide.
+**To learn more:** this mission has no in-game guide for network mapping, so read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
 
 </details>
 
@@ -244,7 +244,7 @@ The **Enrolment Binder, Tomb Beta**, in the padlocked crate stencilled BETA in t
 
 **Learn it:** ==action: Name the web server and its version, and the CVE, before you run anything==.
 
-**To learn more in game:** ask Agent HaX for the field guide for Tomb Beta's box, or the Scanning and Exploitation field guide.
+**To learn more in game:** ask Agent HaX for the field guide for Tomb Beta's box. For the general method, read the published [Scanning and Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/scanning-and-exploitation/) field guide.
 
 </details>
 
@@ -273,7 +273,7 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 
 **Learn it:** ==action: Compare this server's sudo rule with the catalogue server's== and note that the same class of flaw appears on both, with a different tool.
 
-**To learn more in game:** ask Agent HaX for the field guide for Tomb Beta's box (privilege escalation).
+**To learn more:** HaX has no separate in-game guide for this step. Her Tomb Beta guide opens this sheet at the foothold stage, and the last step is covered here.
 
 </details>
 
