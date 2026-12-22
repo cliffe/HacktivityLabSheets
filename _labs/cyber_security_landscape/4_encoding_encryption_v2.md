@@ -13,7 +13,7 @@ tags: ["cryptography", "encoding", "encryption", "base64", "aes", "rsa", "hashin
 categories: ["cyber_security_landscape"]
 type: ["game-based-learning", "lab-sheet"]
 difficulty: "beginner"
-source: "https://github.com/cliffe/BreakEscape/blob/main/scenarios/lab_tesseract_trials/labsheet.md"
+source: "https://github.com/cliffe/BreakEscape/tree/main/scenarios/lab_tesseract_trials"
 cybok:
   - ka: "AC"
     topic: "Algorithms, Schemes and Protocols"
@@ -73,7 +73,7 @@ Agent HaX's phone has two helpers you can use at any time. **[I'm stuck.]** give
 
 > Tip: Copy codes with a file's **Copy** button when it has one, or with the mouse and Ctrl+C (Cmd+C on a Mac). Never retype a long code by hand: one wrong character gives a wrong answer with no explanation.
 
-> Warning: Passwords are exact. A capital letter, a full stop, a space or an extra word makes the lock refuse them, and it does not tell you why. If you think you have decoded something correctly and it will not open, check what you actually typed.
+> Warning: Passwords are exact. A capital letter, a full stop, a space or an extra word makes the lock refuse them. It tells you if only the capitals are wrong, but otherwise it does not say why. If you think you have decoded something correctly and it will not open, check what you actually typed.
 
 > Tip: Use the pencil on a notepad page to write down anything you will need later. Some values are used several rooms after you find them.
 
@@ -341,7 +341,7 @@ The noticeboard and Megan in the common room both have advice on this one.
 3. \==action: Add **From Decimal**== (Delimiter Space).
 4. \==action: Type the four digits that come out into the keypad==.
 
-If the keypad says "System locked" after three wrong tries, close it and open it again.
+If the keypad says "Locked out" after five wrong tries, close it and open it again.
 
 </details>
 
@@ -674,7 +674,8 @@ The Candidate Assessments notes are readable as they are. What you do about what
 
 | You see                                                         | It usually means                                                                     |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| "Incorrect password. N attempts remaining."                     | The answer is not exact: a capital letter, a full stop, a whole sentence, a space    |
+| "Incorrect password. N attempts remaining."                     | The answer is not exact: a full stop, a whole sentence, a space, a wrong character   |
+| "Incorrect password. Passwords are case-sensitive."             | Only the capital and lower-case letters are wrong                                    |
 | "Data is not a valid byteArray"                                 | From Decimal was given digits with no spaces between the codes                       |
 | Four capital letters from a string of digits                    | The digits were read as hex. Read them as decimal codes instead                      |
 | Nonsense of the right length from Vigenère                      | Wrong key, a typo in the key, or extra text copied with the ciphertext               |
