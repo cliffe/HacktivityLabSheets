@@ -97,7 +97,7 @@ The archive is one floor. The loading dock is the start. The open stacks are nor
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, which read your progress and answer from where you are in the night, so asking again later gives a different answer.
-- Field guides, the in-universe lab sheets. Choose the field-guide option and pick the one you want. A guide appears on that menu only once you have reached the challenge it covers. This mission hands out guides for the archive codes and for the server work.
+- Field guides, the in-universe lab sheets. Choose the field-guide option and pick the one you want. A guide appears on that menu only once you have reached the challenge it covers. This mission hands out guides for lifting a print, the archive codes and the server work.
 
 > Tip: Hold **Q** to raise your guard and block a blow; let go to lower it. **F** throws a punch, and **E** uses things.
 
@@ -299,7 +299,7 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 
 Talk to Margaret Sorensen at the hatch and choose the option to lean on the counter, close to her card reel. The cloner reads her stacks card while she goes on stamping. It is a MIFARE Classic with custom keys, so the cloner runs a recovery attack first, about fifteen seconds, and you have to keep her there. When the keys crack, press **Save**.
 
-HaX's field guide and the Concepts section on RFID both cover read, crack and emulate.
+The Concepts section on RFID covers read, crack and emulate.
 
 **Learn it:** ==action: Watch the cloner's three steps go by== (read, crack, emulate) and note which step is slow. The slow one is the custom-keys crack.
 
@@ -698,6 +698,6 @@ You got into a records archive after hours, cloned a card across a counter, lift
 ## Further Reading {#further-reading}
 
 - The SAFETYNET field guide on archive codes, which HaX offers at the salvage cage keypad, and the companion [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m09-digital-archaeology-vm-technical-steps/) for the server work.
-- Guides for techniques this mission uses: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/) and [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/).
+- Guides for techniques this mission uses: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/), [Fingerprint Lifting](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/fingerprint-lifting/) and [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/).
 - [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/), and the CyberChef Vigenère Decode operation.
 - The Cyber Security Body of Knowledge (CyBOK) chapters on Authentication, Authorisation and Accountability, Adversarial Behaviours, Cryptography, and the Law and Regulation chapter on disclosure.
