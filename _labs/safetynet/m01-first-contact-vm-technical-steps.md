@@ -123,7 +123,7 @@ These four stages cover the server work in order: getting in, the SSH brute forc
 
 Log into the Kali box using the login on its sticky note. The attack server is at the address on the "Server Access Details" note from the storage safe, and the username you are targeting is Derek's. You also took Derek's password list from the same safe; save it into a file on Kali, one password per line, to use as your wordlist.
 
-**To learn more in game:** once you find Derek's password list, Agent HaX offers the SSH and Linux basics guide. Open your phone and choose **[I'd like that ops manual]**. It covers Hydra, SSH and moving around a Linux filesystem.
+**To learn more in game:** once you find Derek's password list, Agent HaX offers the SSH and Linux basics guide. Open your phone and choose **[Send me the Linux field guide]**. It covers Hydra, SSH and moving around a Linux filesystem.
 
 </details>
 
