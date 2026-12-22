@@ -271,6 +271,15 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 ![The reading room, with the field laptop on the desk and the drop terminal against the wall]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/03-reading-room.png)
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The drop terminal does nothing for you until the kit is set up, and the **Field Laptop** on the reading-room desk is what sets it up. The **Login Slip** stuck to the drop desk matters to the server work, so keep hold of it. When the catalogue flag goes in, the restricted stacks to the north open and HaX rings. The drop terminal screen then ends with a coded line that you need later at the salvage cage, so read it carefully, and HaX also saves it to your Notepad.
+
+**To learn more in game:** HaX offers the catalogue field guide once the laptop is set up.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Click the **Field Laptop** in the reading room== to set up the drop terminal. HaX offers the catalogue field guide.
@@ -363,6 +372,13 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 **Where:** the reading room, with HaX's case file. **Goal:** compare the hand on Nightshade's file with the notebook scan, then tell HaX what you see.
 
 > Hint: HaX scanned an old training notebook. Read it, then look again at the file you took from the cabinet.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+The notebook scan is in the reading room, and the Case File, Helena points to it. Read the margin hand on the scan, then look again at the file you took from the cabinet. You are comparing handwriting, so look at how the letters are formed, not at what the words say. Then open HaX's phone and tell her what you see. Only a match closes the task. The other two answers give you a hint and let you look again, so there is no penalty for being unsure.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
@@ -477,6 +493,13 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 > Hint: The rack in the cage is Tomb Beta's server. The drop link takes its two flags. The server work is in the companion.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The rack in the salvage cage is Tomb Beta's server, and the **Field Kit Link** is what connects your kit to it. The padlock on the crate stencilled BETA opens with the key from the director's safe, or you can pick it. The binder inside has a note in its back cover that the server work starts from. The two flags you get from that work go to the **Tomb Beta Drop Link** in the cage, not to the terminal in the reading room.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Use the **Field Kit Link** to set up your kit at the rack==.
@@ -551,6 +574,18 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Hear HaX's warning== after the call, and choose the option that says you understand. The two-minute count starts when you do.
+2. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
+3. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
+4. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.
+5. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there. If you are knocked out you wake in the loading dock and the count keeps running.
+6. \==action: Go back to HaX's phone== once the wipe is settled. **[Bring me in.]** is hidden while the count runs.
+
+</details>
+
 > Warning: The identity scene and the call play through once they start. Read anything else you want first.
 
 ### The Debrief {#hints-debrief}
@@ -558,6 +593,13 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 **Where:** the Helena hangar, after the race. **Goal:** report to Netherton.
 
 > Hint: Once the wipe is settled, HaX can bring you in. The debrief opens from her phone, and the game warns you before it ends the mission.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+**[Bring me in.]** does not show on HaX's phone while the wipe count is running, so settle the race first. Once it is gone, finish any reading or optional tasks you want, because the debrief does not let you return. The game warns you before it ends the mission. At the debrief Netherton waits in the hangar, and if you are not ready you can ask for a minute and nothing changes.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
