@@ -291,9 +291,32 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 
 ### Submitting the Four Flags {#hints-vm-submit}
 
-> Tip: Submit each flag as soon as you find it. The reading-room drop terminal takes the catalogue server's two flags; the salvage-cage drop link takes the Tomb Beta server's two.
+**Where:** the SAFETYNET Drop Terminal in the reading room, and the Tomb Beta Drop Link in the salvage cage. **Goal:** submit each flag once, at the station that matches its server.
 
-Copy each flag exactly as it appears in the output.
+> Hint: There are two stations, one for each server. The catalogue server's flags go in at one, and Tomb Beta's at the other.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Flags 1 and 2 come from the catalogue server and go in at the **SAFETYNET Drop Terminal** in the reading room. Flags 3 and 4 come from the Tomb Beta server and go in at the **Tomb Beta Drop Link** in the salvage cage. A flag put in at the wrong station is not accepted, and the reading-room terminal points you to the cage if you try. Each flag you submit ticks its own objective.
+
+**Learn it:** ==action: Before you walk to a station, say which server the flag came from==, and so which station takes it.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Walk to the SAFETYNET Drop Terminal in the reading room==, and submit the catalogue index flag and then the ledger flag, one at a time, each copied from where you found it.
+2. \==action: Go to the salvage cage and open the Tomb Beta Drop Link==, once you have used the Field Kit Link there.
+3. \==action: Submit the owner flag, then the control flag==, one at a time.
+4. \==action: Check the objectives panel== for all four before you go on.
+
+</details>
+
+> Warning: Copy each flag exactly as it appears in the output, with no spaces at either end.
+
+> Tip: Submit each flag as soon as you find it. The reading-room terminal takes the catalogue server's two; the salvage-cage link takes the Tomb Beta server's two.
 
 ## Try It on the Command Line (Optional) {#command-line}
 
