@@ -720,7 +720,7 @@ The badge number you compare against comes from Ghost's operational log. The fou
 <summary>Recipe</summary>
 
 1. \==action: Read the Night Handover Board==, then take Val's Pocket Notebook from Val.
-2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and an Estates note on it says one name is still missing from it.
+2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and a note in biro at the bottom says someone is still missing from it, although Estates have been asked.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
 4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one, unless you have already read the post log). Then check the rota: the person on the post is not on it.
 5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number and the Night Security Post Log; the rota or the drill form from Val's wall safe is not enough. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
@@ -781,7 +781,7 @@ On the offline-keys-only route, if she arrested on Ward 3 and you read the conso
 <details markdown="1">
 <summary>Nudge</summary>
 
-Once you have made progress on the backup server, HaX points you at the device in the IT Department if you have not already taken it. Pick it up and Ghost starts talking to you on its text screen. If you take it late, Ghost greets you with "You found it at last. I've been sending you messages for a while."
+Pick up the device in the IT Department and Ghost starts talking to you on its text screen. If you take it late, Ghost greets you with "You found it at last. I've been sending you messages for a while."
 
 Ghost reaches you in several places. After the second flag a text arrives about nine seconds later, and after the third about sixteen seconds later, each of which you can open from your phone or the device. At the Hospital Recovery Console, the first time you touch it once you hold a verified restore manifest, a narrator line says "The recovery console rings. Ghost is calling.", then the terms play as a video call. Ghost's second pitch is the decision and its cost: send the board papers and Gary's warnings from the comms relay, and the keys leave Ghost a way back in. You can answer on the spot or say you need time. If you said you needed time, the next touch of the console asks again. After you choose how to recover, Ghost texts once more. On the paid route Ghost signs off with "That's all from me." On the other routes the sign-off is "Go and see to your ward." The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Emergency Comms Relay. Accepting the offer does not spare Ward 3 until those keys are used.
 
