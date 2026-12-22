@@ -110,7 +110,7 @@ If Derek's account is allowed to act as the `shatter` account, you can read `sha
 
 ## Stuck? Hints: The Server Work
 
-These four stages cover the server work in order: getting in, the SSH brute force, finding the flags, and privilege escalation. Read each hint and try, then open a Nudge, and the Recipe last.
+These five stages cover the server work in order: getting in, scanning the target, the SSH brute force, finding the flags, and privilege escalation. Read each hint and try, then open a Nudge, and the Recipe last.
 
 ### The VM: Getting In {#hints-vm-connect}
 
@@ -135,6 +135,34 @@ Log into the Kali box using the login on its sticky note. The attack server is a
 3. \==action: Note the target address and username== from the Server Access Details note.
 
 </details>
+
+### The VM: Scanning the Target {#hints-vm-recon}
+
+**Where:** the Kali shell. **Goal:** confirm which service on the attack server you can log in to, before you aim anything at it.
+
+> Hint: Do not start guessing passwords at a machine you have not looked at. Ask the target which doors are open, and what is behind each one.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Kali has a port scanner installed. Point it at the target address from the Server Access Details note and ask it to report the service on each open port. You are looking for a remote login service. Seeing one answer is what tells you that a username and password list is worth trying next, and which tool to use for it.
+
+**Learn it:** ==action: Before you scan, say what you expect to find==, then compare it with what the scan reports.
+
+**To learn more:** this mission has no in-game guide for scanning, so read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Scan the target with service detection: `nmap -sV <target>`==, using the address from the Server Access Details note.
+2. \==action: Read the output for an open port running SSH==, and note the version it reports.
+3. \==action: Confirm the login service answers with `nc -zv <target> 22`==. A reply that says `succeeded` means you can go on to the password attack.
+
+</details>
+
+> Warning: A scan only tells you what is listening. It does not give you a password, so you still need the wordlist for the next stage.
 
 ### The VM: SSH Brute Force {#hints-vm-ssh}
 
