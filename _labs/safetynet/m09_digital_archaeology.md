@@ -149,7 +149,7 @@ The safe is the clearest lesson. The policy says choose your own code, so the di
 
 A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
 
-Some cards are simple (an EM4100 badge answers with a fixed number and copies in one read). Others are harder: a MIFARE Classic with custom keys makes the cloner run a recovery attack before it can read it, which takes about half a minute. The cloner is passive until you start it, so the trick is to stand close to the owner and keep them there, in conversation, until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
+Some cards are simple (an EM4100 badge answers with a fixed number and copies in one read). Others are harder: a MIFARE Classic with custom keys makes the cloner run a recovery attack before it can read it, which takes about fifteen seconds here. The cloner is passive until you start it, so the trick is to stand close to the owner and keep them there, in conversation, until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
 
 When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
 
@@ -297,7 +297,7 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 <details markdown="1">
 <summary>Nudge: the card</summary>
 
-Talk to Margaret Sorensen at the hatch and choose the option to lean on the counter, close to her card reel. The cloner reads her stacks card while she goes on stamping. It is a MIFARE Classic with custom keys, so the cloner runs a recovery attack first, about half a minute, and you have to keep her there. When the keys crack, press **Save**.
+Talk to Margaret Sorensen at the hatch and choose the option to lean on the counter, close to her card reel. The cloner reads her stacks card while she goes on stamping. It is a MIFARE Classic with custom keys, so the cloner runs a recovery attack first, about fifteen seconds, and you have to keep her there. When the keys crack, press **Save**.
 
 HaX's field guide and the Concepts section on RFID both cover read, crack and emulate.
 
