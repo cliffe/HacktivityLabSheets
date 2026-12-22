@@ -67,9 +67,9 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 1. **The kiosk.** In the training room. Read the brief. (The spot-it version starts here with a short brief of its own.)
 2. **The first hour.** Full episode only. You are signed in to a claims handler's account for one hour, making one move at a time.
 3. **A step into the room.** Full episode only. The kiosk offers a step into the room, to talk to Anjali before it carries on. You can take it or carry on without it.
-4. **The other side.** Full episode only. You are the colleague, at the minute she noticed. You choose what you would do, and see what is left in her account afterwards.
-5. **Sort the signs in an account.** Six items in a colleague's account. Choose Trust, Verify, Delete or Report, then tick what you noticed. Both versions.
-6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk asks you to step away from the screen first, and you can take it or carry on without it.
+4. **The other side.** Full episode only. You read about Ayaan, the second colleague.
+5. **Sort the signs in an account.** Six items in a colleague's account. Choose Trust, Verify, Delete or Report. Unless you chose Trust, tick what you noticed. Both versions.
+6. **Debrief.** Each answer explained, plus the habit to keep. In the full episode the kiosk asks you to step away from the screen first. Usually you can skip it. After some results there is no skip button.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -119,7 +119,7 @@ The scene offers a handful of moves, such as reading her mail, setting up a rule
 
 You make one move, read what came back, then make the next. If you cannot see how to start a move, look for the list of things you can do and pick from it. If you cannot see how to leave the scene, look for a control that closes it.
 
-Around the end of the hour, the scene also puts you in the colleague's seat at the minute she noticed something was wrong, and asks what you would do about it. There is no trick answer, so choose the way you would at work. If the game offers to let you try a different choice afterwards, it is fine to take it. Comparing them is useful.
+Around the end of the hour, the scene offers **Take Hana's seat**. That puts you in the colleague's place at the minute she noticed something was wrong, and asks what you would do about it. There is no trick answer, so choose the way you would at work. If the game offers to let you try a different choice afterwards, it is fine to take it. Comparing them is useful.
 
 </details>
 
@@ -136,7 +136,7 @@ The owner is not frozen. Her status changes as the hour goes on, and some moves 
 1. \==action: Read what the scene shows you about the account==, then choose a move.
 2. \==action: Read what the move did and what it took from the hour==, then choose the next one.
 3. \==action: Carry on until the hour ends==, whether it runs out or is cut short.
-4. \==action: When the scene asks what you would do as the colleague, read her situation and choose the one you would really do==.
+4. \==action: Choose **Take Hana's seat**, read her situation and choose what you would really do==.
 5. \==action: Read the summary of what happened==, then continue.
 
 </details>
@@ -167,31 +167,28 @@ Nobody is told off in this conversation, whatever you say. Answer the way you wo
 
 ### Stage 4: The other side {#hints-flip}
 
-**Version:** full episode only. **Where:** the kiosk. **What it shows:** the same hour from the colleague's side, at the minute she noticed something was wrong, and, if the hour got that far, what is left in her account. **What it wants:** reading, and a choice from you if the scene asks for one.
+**Version:** full episode only. **Where:** the kiosk. **What it shows:** a second colleague, Ayaan, who got the same email. If your hour ran its full length, you also see items from his account. **What it wants:** reading, then continue.
 
-> Hint: Read what the colleague has in front of her at that minute, and anything the scene shows of her account afterwards.
+> Hint: Read what the scene tells you about Ayaan, and anything it shows of his account.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-If the scene asks you what you would do, there is no trick answer. Choose the way you would at work, not the way you think the game wants. If you have already made that choice, there may be nothing more to choose here.
-
-If the game offers to let you try a different choice, it is fine to take it. Comparing them is useful.
+There is nothing to choose here. If your hour was cut short, you may not see any items from his account.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read the colleague's situation==.
-2. \==action: If the scene asks what to do, choose the one you would really do==.
-3. \==action: Read what the scene shows of her account, if it shows one==, then continue.
+1. \==action: Read about Ayaan==.
+2. \==action: Read the items from his account, if the scene shows any==, then continue.
 
 </details>
 
 ### Stage 5: Sort the signs in an account {#hints-signs}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of six items in a colleague's account, one of **Trust**, **Verify**, **Delete** or **Report**, then a tick against each thing that gave it away. Feedback comes straight after each answer. In the full episode the colleague is Ayaan. In the spot-it version it is Hana.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of six items in a colleague's account, one of **Trust**, **Verify**, **Delete** or **Report**, then, unless you chose Trust, a tick against each thing that gave it away. A phone prompt has its own buttons: **Approve**, **Deny** and **Deny and report**. Feedback comes straight after each answer. In the full episode the colleague is Ayaan. In the spot-it version it is Hana.
 
 > Hint: Someone else is, or may be, inside this account. For each item ask whether its owner could have done it or asked for it, and whether it is the kind of thing that normally happens at that time.
 
@@ -225,11 +222,11 @@ For each item:
 
 1. \==action: Read who or what it is from, and when it arrived==.
 2. \==action: Ask whether the owner of the account could have done it or asked for it==.
-3. \==action: If the answer is no, do not reply, do not approve anything and do not open anything in it. Choose **Report**==.
+3. \==action: If the answer is no, do not reply, do not approve anything and do not open anything in it. Choose **Report** (on a phone prompt, **Deny and report**)==.
 4. \==action: If it is the ordinary kind of item that fits a normal day and asks for nothing unusual, choose **Trust**==. If it is ordinary but you want to be sure, choose **Verify** and imagine checking by another route.
-5. \==action: If you are not sure, choose **Report**==. It is always allowed.
+5. \==action: If you are not sure, choose **Report** (on a phone prompt, **Deny and report**)==. It is always allowed.
 6. \==action: Think before you choose **Delete**==. It gets rid of an item but warns nobody, so an item you suspect is better reported or checked.
-7. \==action: Tick what you noticed, then read the explanation==.
+7. \==action: Unless you chose **Trust**, tick what you noticed, then read the explanation==.
 
 </details>
 
@@ -237,14 +234,14 @@ For each item:
 
 ### Stage 6: Debrief, and a step away from the screen {#hints-debrief}
 
-**Where:** the kiosk, and in the full episode, the training room too. **What it wants:** reading, and in the full episode a short look at something in the training room if you take it. The kiosk offers it on every run, and you can take it or carry on without it.
+**Where:** the kiosk, and in the full episode, the training room too. **What it wants:** reading, and in the full episode a talk with a colleague in the training room. Usually you can skip it. After some results there is no skip button.
 
 > Hint: Read the debrief, starting with the items you did not get right.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode the kiosk asks you to step away from the screen before the debrief. The card sends you to look at something in the training room, so follow it and watch what happens there. The kiosk reopens by itself after a short wait.
+In the full episode the kiosk asks you to step away from the screen before the debrief. The card asks you to go and talk to a colleague who is locked out of his account. The kiosk reopens by itself after a short wait.
 
 In the spot-it version there is no step away from the kiosk.
 
@@ -253,10 +250,10 @@ In the spot-it version there is no step away from the kiosk.
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: If the kiosk asks you to step away and you want to, follow the card and watch what happens in the training room==.
+1. \==action: If the kiosk asks you to step away, follow the card and talk to the colleague. If there is a skip button and you would rather not, use it==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open any panel that explains how the attack works, if the debrief offers one==.
+4. \==action: Read the panels that explain how the attack works==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
@@ -266,7 +263,7 @@ In the spot-it version there is no step away from the kiosk.
 | What you see | What it usually means |
 |---|---|
 | The first-hour scene ends before you expected | The owner or the desk caught on. That is part of the scene. Read the summary. |
-| The kiosk asks you to step away before the debrief | The kiosk is sending you to look at something in the training room. Follow the card and watch what happens. The kiosk comes back by itself after a short wait. |
+| The kiosk asks you to step away before the debrief | The kiosk is sending you to talk to a colleague. Follow the card. The kiosk comes back by itself after a short wait. |
 | The feedback says a check would have done | A report on an everyday item still takes a colleague's time. Next time, verify first. |
 | The debrief shows an item you did not catch | The explanation under it says what gave it away. Read that. |
 | Something looks stuck or broken | Tell your facilitator. |
