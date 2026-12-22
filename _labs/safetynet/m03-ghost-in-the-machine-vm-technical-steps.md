@@ -178,7 +178,7 @@ Read the page source, not the rendered page. The list sits in an HTML comment. I
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Fetch the page source: `curl -s http://<host>/`==, and copy the whole HTML comment that holds the list.
+1. \==action: Fetch the page source: `curl -s http://<host>/`==, and copy the whole HTML comment that holds the list, plus the comment straight after it (the flag is in its own comment, shifted the same way).
 2. \==action: In CyberChef, paste it into **Input**, add **ROT13** and set its **Amount** to 26 minus the shift from Sterling's unsent email== (the main walkthrough's office stage covers reading that email). The board was moved forward by that number, and CyberChef's ROT13 only moves letters forward, so going forward 26 minus the number undoes it. If you have no number, use **ROT13 Brute Force** and pick the line that reads as English.
 3. \==action: Read the whole decoded text to the end==. The flag comes after the price list. Copy it and submit it at the drop-site terminal.
 
