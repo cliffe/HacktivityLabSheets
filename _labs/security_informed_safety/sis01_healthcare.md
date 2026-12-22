@@ -882,7 +882,7 @@ The credits also show "Strong calls: n of 7" for the debrief questions (out of 6
 | SEVER is greyed out | Open at least one orange risk path on the map first |
 | "Proceeding without full authorisation violates CLAIM-HC-007" | One or both signed forms are missing |
 | The NAS is unavailable on the backup console | Ask Ravi to scan the NAS, and wait for him to say it is done |
-| "WARNING: Network not isolated. Reinfection risk remains elevated." | The restore started before the isolation |
+| "WARNING: the network is not isolated." on the restore result, then **Restore failed** | The restore started before the isolation. The attacker was still inside and encrypted the restored copy, so the outage runs longer |
 | The drug library restore button is disabled | Confirm the value from both sources with [READ MAR CHART] and [READ DATASHEET] |
 | "Manufacturer documentation not yet read" | Read the InfusionGuard binder on the conference table |
 | Helen: "Not until the network's isolated." | Helen's position on the ICO. See the ICO stage |
