@@ -445,6 +445,17 @@ None of these are scored as right or wrong by the game; they change who is safe 
 
 After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call (if you have already reported, it offers **Debrief now**); if you launch, she sends a text. You need to have reported Operation Shatter before the debrief (see the archive stage). If you report after using the device, she offers it straight away: choose **I'm ready now.**, or **Give me a minute.** to finish up first. Otherwise ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**== (after a launch the option reads **It went through. I'm ready to report.**). That starts the debrief, and the mission ends when the debrief is over. If you still have optional objectives open, the game first asks whether to end the mission now or keep going; if you keep going, the option stays in her thread.
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Read the ENTROPY Network Architecture document== from the opened archive, if you have not already. Derek will not engage until you have.
+2. \==action: Go to the break room and talk to Derek Lawson==. Choose how to resolve it: fight, arrest, try to recruit him, expose him publicly or demand his surrender. Each hands you the ENTROPY Launch Device (if you knock him out, pick it up from the floor).
+3. \==action: Open the launch device== and enter the launch authorisation code you took from the shatter account in the server work. Choose to abort.
+4. \==action: Answer Agent HaX's call or text== once the abort is confirmed. If you have not yet reported Operation Shatter, do that in her thread first.
+5. \==action: Choose to head in for the debrief== when you have finished in the office. The credits follow it.
+
+</details>
+
 ### What the Tools and Locks Are Telling You {#error-messages}
 
 | You see | It usually means |
