@@ -95,7 +95,7 @@ Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit** and the **SA
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start?]**, **[Any tips for getting into the server room?]**, **[How do I get Gary to cooperate?]**, **[My booking's been pulled. What are my options?]** and **[I need the offline backup keys]**. There is always **[Remind me where we are.]** for a read of where you are.
-- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. The lockpicking guide is on offer from the start, the CyberChef guide after you have read a certain handwritten note, and the PIN oracle note once you find the device it explains. The exact options are listed in the stages below.
+- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. The lockpicking guide is on offer from the start, the CyberChef guide after you have read a certain coded note, and the PIN oracle note once you find the device it explains. The exact options are listed in the stages below.
 
 > Tip: Lock types in this hospital are few. A **key lock** opens with a key or a pick. A **PIN pad** wants four digits. A **password** box is case-sensitive, with no extra spaces. The **server room reader** wants a card that already exists, and nothing else will do.
 
@@ -250,7 +250,7 @@ So `Side door` becomes `5369646520646f6f72`. Only digits and the letters `a` to 
 | Mixed-case letters, digits, `+` or `/`, maybe trailing `=` | Base64 | From Base64 |
 | Only `0` to `9` and `a` to `f`, in pairs | Hex | From Hex |
 
-To learn more in game, open your phone and choose **[Send me a field guide.]** then **[The CyberChef guide.]**. It appears once you have read a certain handwritten note.
+To learn more in game, open your phone and choose **[Send me a field guide.]** then **[The CyberChef guide.]**. It appears once you have read a certain coded note.
 
 > Question: You find a note that reads `U3BhcmUga2V5`. Without decoding it, give two reasons you can be sure it is Base64 and not a shift cipher.
 
@@ -402,7 +402,7 @@ After the first patient in Bay B has died (paid, free keys or both key sets), th
 
 **Where:** the IT Department, east of the Night Handover room. **Lock:** a key lock on the door (easy). **Goal:** get the **Server Room Keycard** from Gary.
 
-![Picking the IT Department door with the override key]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
+![Choosing the override key for the IT Department door]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
 
 > Hint: The server room reader only takes a card that already exists, and Gary Whitlock holds the only one. What does a man who has been ignored for six months want from the next person through his door?
 
@@ -483,8 +483,6 @@ Read **Gary's Password List**. It lists a short run of passwords he describes as
 
 **Where:** the Main Corridor, then the **Security Office** at its west end, then the Server Room beyond. **Lock:** a key lock on the Security Office door (easy), with Val Okonkwo standing in front of it. **Goal:** get through the Security Office.
 
-![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
-
 > Hint: Whoever stands at that door decides if it opens tonight. A person can open it, a key can, a pick can. What does Val need to believe before she acts?
 
 <details markdown="1">
@@ -520,6 +518,8 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 1. \==action: Go to the Main Corridor and talk to Val Okonkwo==.
 2. \==action: Show her a lanyard (with a story that fits it), ask Bernie to vouch, or pick the route you prefer==.
 3. \==action: Walk through the Security Office to the west door==, the Server Room.
+
+![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
 
 </details>
 
@@ -570,8 +570,6 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 
 **Where:** inside the rack door in the Server Room, with the CyberChef Workstation next to it. **Clue:** **Printed Note, Taped Inside the Rack**.
 
-![The handwritten note decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
-
 > Hint: The letters are wrong, but the word lengths and the spaces look right. Whoever wrote it was hiding it from a passing glance, not from you. Think about what simple cipher keeps word lengths.
 
 <details markdown="1">
@@ -590,6 +588,8 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 2. \==action: Paste the note into **Input**==.
 3. \==action: Add **ROT13**== (search for it) and read the output. Thirteen is the usual shift.
 
+![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
+
 **Learn it:** ==action: Decode the first word of the note by hand==, shifting each letter back 13 places, then check it in CyberChef.
 
 </details>
@@ -607,7 +607,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 
 The drop-site terminal takes only the first three flags. If you try the fourth there, it tells you the code is from Ghost's log and belongs to the lockbox in the rack. Enter it at the lockbox itself. Nothing in the hospital changes how it opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
 
-Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. The text about the key drive is different before and after you have chosen a recovery route: before, HaX points you at pairing it with the offline keys, after, there is no point and it only tells you what the log named. Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
+Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. If you have not yet chosen a recovery route, taking the key drive gets a text about pairing it with the offline keys. HaX also texts you a badge number from Ghost's log: at once if the Ward 3 strike is not coming, and otherwise a little while after the ward emergency is over (not if you have already named the insider). Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
 
 **Learn it:** ==action: Read the Affiliate Handling Note slowly== and say what it tells you about how the attackers expected to deal with an outside responder, and which earlier moment in the night it explains.
 
@@ -671,7 +671,7 @@ Four places name the kind of code it is: the **Estates Audit Snag List** in the 
 
 The same code opens **Dr. Kim's Safe**, which is optional.
 
-**To learn more in game:** once the flag from the backup server's public files is in at the drop-site, HaX has **[I need the offline backup keys]**.
+**To learn more in game:** once the flag from the backup server's public files is in at the drop-site, HaX has **[I need the offline backup keys]**. The option goes once you have asked for the last step, **[Just tell me where.]**.
 
 </details>
 
@@ -708,9 +708,9 @@ If you cannot find the code, there is a second route. Behind the rack in the Ser
 
 Once your booking has been pulled, go back to Bernie and ask whether anyone has come through tonight who does not belong. Her **Reception Desk Visitor Log** also has a security entry nobody signed. Read the **Night Handover Board** in the Night Handover room: look at Friday's fire drill and who authorised it. Ask Val about drills, and take her notebook (**Val's Pocket Notebook**).
 
-Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same.
+Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same. If you try the keypad before you have the code, HaX sends a text, and the phone then offers **[Who'd have the boardroom code?]**.
 
-The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number when it opens, so you cannot finish this stage until the server work gets that far.
+The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe), so you cannot finish this stage until the server work gets that far.
 
 **Learn it:** ==action: Make a list of every name and number== you have found, and cross off anyone a document rules out. Then ask which document would be hardest for the person to have faked.
 
@@ -722,8 +722,8 @@ The badge number you compare against comes from Ghost's operational log. The fou
 1. \==action: Read the Night Handover Board==, then take Val's Pocket Notebook from Val.
 2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and an Estates note on it says one name is still missing from it.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
-4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you when the ENTROPY Lockbox opens. Then check the rota: the person on the post is not on it.
-5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number, and the post log, the night rota, or the drill form from Val's wall safe. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
+4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one). Then check the rota: the person on the post is not on it.
+5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number and the Night Security Post Log; the rota or the drill form from Val's wall safe is not enough. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
 
 </details>
 
@@ -795,7 +795,7 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 1. \==action: Pick up the Planted Network Device in the IT Department== and read what Ghost sends.
 2. \==action: Open the Hospital Recovery Console== once you hold the restore manifest. The narrator says the console is ringing, then Ghost's video call starts.
 3. \==action: Listen to the terms all the way through==. If you close early it replays next time.
-4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the screen answers "Connection held open." Refusing ends with Ghost saying you will pay them or do it slowly, then telling you the recovery console is still there, and the screen going black.
+4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the screen answers "Connection held open." Refusing ends with "Then you'll pay me, or you'll do it slowly. Either way the ward waits.", and the screen cuts to black.
 
 </details>
 
@@ -854,7 +854,7 @@ You can transmit everything or keep it internal. The relay lists the base bundle
 
 If optional tasks are still open when you close the relay after naming the insider, or when the debrief reaches its end, a box titled **Before the mission ends** lists them and asks "End the mission now, or keep going?", with the buttons **Keep going** and **End the mission now**. On a walk-out, the relay close waits for that scene first. At the terminal, Keep going leaves you on the same confirm screen, so you can go and finish something and come back. At the end of the debrief, Keep going leaves the credits waiting: the objectives panel shows an **End the mission** button, and the credits start by themselves once nothing optional is open. Nothing is lost by choosing Keep going, and you can reload and still end it later.
 
-One optional task appears late: **Tell Val what you found**. Once Val's booking trouble is behind you and you have either owned the backup server or named the insider, she has a new option ("I said I'd tell you what I found."). It is worth a moment of goodwill and clears the box.
+One optional task appears late: **Tell Val what you found**. Once Val's booking trouble is behind you and you have either owned the backup server or named the insider, she has a new option ("I said I'd tell you what I found."). It is worth a moment of goodwill, but the **Before the mission ends** box does not list it. If you answered **[Deal.]** when Val asked you to report back, you may hear "You said you'd tell me. Go on." as you pass along the Main Corridor.
 
 </details>
 
@@ -867,7 +867,7 @@ Several decisions run through the night, and each shows up in the ending:
 - **Dr. Kim and the board vote.** What you tell her to do about the ransom is remembered and read back against what you do at the console.
 - **Ward 3.** Whether you find the pump in time, by which route, and who you tie up on the way. The credits record it as found and isolated, cut at the source, patient arrested, or cut before they used it.
 - **The recovery console.** Time, money, patient risk and who keeps a way in all pull in different directions, and the console shows each cost before you confirm. Ghost's offer, if you take it, comes with a promise you can keep or break at the terminal.
-- **The insider.** You can arrest them quietly, name them publicly, hand them to SAFETYNET or fight them. If you never name them, they confront you at the terminal and walk out. You can also accuse the wrong person.
+- **The insider.** You can arrest them quietly, name them publicly (only offered before the relay decision has gone), hand them to SAFETYNET or fight them. If you never name them, they confront you at the terminal and walk out. You can also accuse the wrong person.
 - **Civilians and staff.** You can knock out Bernie, Dr. Kim, Gary, Val, the nurses, the night porter, the night domestic or a patient. The debrief and credits record each. HaX tells you at once if you hit one of the night staff. They stay hostile in that room until knocked out, and neither takes a break again.
 - **Exposure.** Whether the hospital's failures reach the public, and whether Gary's warnings do.
 
@@ -895,7 +895,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | The Security Office door does not open | Val has not opened it. Pass her, or pick it while she is walking away from it |
 | The server room reader refuses | You do not hold the Server Room Keycard. No key or pick works on that door |
 | Gary's Workstation rejects the password | An entry is mistyped or in the wrong case. Copy it exactly as it is written on the note |
-| The Emergency Store Safe rejects a code | The clue you used is about something else. Check the audit list and the plaque |
+| The PIN-Locked Safe in Emergency Store rejects a code | The clue you used is about something else. Check the audit list and the plaque |
 | The PIN Cracker shows amber but no green | The right digit is in the wrong slot. Move it |
 | CyberChef output is still gibberish after ROT13 | The text is not ROT13, or you ran it twice. Check the shape against the table |
 | Val says "Stay where you are" | Your cover has been pulled. Show her a pass, have Bernie vouch, or find another way |

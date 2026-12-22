@@ -524,7 +524,7 @@ The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 fi
 <details markdown="1">
 <summary>Nudge: Danny Foster</summary>
 
-Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
+Danny's office holds his hospital assessment, the email he sent with it, and his own unsent notes. He was told it was a security-awareness client, worked it out after the attack, and took a raise to stay quiet. His workstation also has an Inbox; if the next hospital has been sold by the time you look, it holds a mail from Sterling asking for his notes on the site after that. When you talk to him you can offer to protect him and bring him in to testify, name him and let him answer for his part, or leave the choice to him. The game records what you decide; none of the options is scored as right or wrong.
 
 The nameplate on his door reads Danny Foster, across the corridor from Sterling's office. Each choice shows in the building. Protected, he phones SAFETYNET, picks up a box file and the photo from his desk and leaves. Exposed, Terry is put on his door (he says Danny rang down and wanted someone there). Left to decide, he stands and leaves.
 

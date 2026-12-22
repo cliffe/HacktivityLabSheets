@@ -285,14 +285,25 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 1. \==action: Pick up the **Schedule Copy Sign-in Card** from under the release console==. Read it; its login opens the staging copy. How to use it is in the companion. The **Operator's Duty Sheet** by the racks is the second find, for the hatch.
 2. \==action: Submit the flag at the release console==.
 3. \==action: Submit the flag at the sealed hatch==.
-4. \==action: Optionally use the **Release Console: Share Controls**== to close the backdoor or kill a head-start share. It is a separate object from the **Field Console (Kali)**, the hall's VM console.
+4. \==action: Optionally use the **Release Console: Share Controls**== to close the backdoor or kill a head-start share. It is a separate object from the **Field Console (Kali)**, the hall's VM console. Some of these choices have consequences; open the spoiler below if you want to know before you pick.
 5. \==action: If Ghost rings after the hatch flag, decide whether to take their help with the Gallery Stair==.
 
 </details>
 
 > Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in the companion. The staging schedule you read here names the cities and the head-start buyers.
 
-> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Without the team, each guard gives one warning before it comes to blows; you can back off once, and the guard returns to patrol. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and the next sighting after that is the fight, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+> Note: Two guards watch the console rows here, and one challenges you on sight ("Off the console row"). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Something you do at the release console can undo this later (see the spoiler below). Without the team, each guard warns you twice before it comes to blows: a first challenge, then a final warning, and the next time they catch you it is the fight. Each time you can back off, and the guard returns to patrol. Closing the chat on a warning with X still counts as being warned. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and any sighting after it brings the next step, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+
+<details markdown="1">
+<summary>Spoiler: what killing Zero Day's share at the console costs</summary>
+
+Picking "Kill Zero Day's." stops that share, and ENTROPY traces the console session. Once you close HaX's chat, the hall guards are recalled: a guard you waved off with the team goes back on patrol and challenges you again. Warnings you have already had still count, so a guard who has warned you twice goes straight to the fight. Waving the team up no longer works: each guard refuses once, then the choice is gone, and you back off or fight. The **Release Schedule: Staging Copy** terminal shows the trace, and the Architect mentions it when you reach the core. If the night ends in the six o'clock scene, Netherton tells you there that Zero Day will come looking for you.
+
+If both hall guards are down once the kill has landed, the guard at the gallery's monitor post is waiting for you when you are next in the gallery, and that meeting is a fight (unless you have already fought him). If you have blinded the gallery camera first, he leaves for the hall and it does not happen.
+
+Killing the resale, or letting Zero Day's share run while you trace who gets it, does not bring the guards back.
+
+</details>
 
 > Note: On the Mission 2 route where you refused Ghost's deal, Ghost rings again after the hatch flag. They are not in the bunker: they can open the lock on the Gallery Stair, and opening it is the first trace of them anyone has. "Open it. I'll take your help." opens the stair. If you do not already hold their code or Fonoti's name from the first call, they also name the guard who carries the card. "No. HaX can open it without you." leaves the stair to HaX. If the ring is missed, press Call on Ghost's thread.
 
@@ -385,15 +396,15 @@ The stair into the gallery is signposted: if it stays shut, your objective and t
 <details markdown="1">
 <summary>Nudge</summary>
 
-The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core host terminal, the desk nearest the door you came in by (the field console beside it is the wrong one; he says so if you go there first, and that the Seattle count has not started). The server work is in the companion. Once the last flag is in and HaX has spoken, the Seattle count starts in the corner of the screen. His conversation reopens: he says he will wait, and the first ending warning sits on "Go on, then." and "Step away from the console first." Then the case, then three exchanges. One of those arguments needs the **Core Host: File Index** on the desk. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
+The Architect is waiting at the core. Talk to him once to hear what went out at four, then finish on his host at the core host terminal, the desk nearest the door you came in by (the field console beside it is the wrong one; he says so if you go there first, and that the Seattle count has not started). The server work is in the companion. Once the last flag is in and HaX has spoken, the Seattle count starts in the corner of the screen. His conversation reopens: he says he will wait, and the first ending warning sits on "Go on, then." and "Step away from the console first." Then the case, then three exchanges. One of those arguments needs the **Core Host: File Index** screen in the core. Points you land in the exchanges open more of the ending, so make your best argument. The count pauses while you talk.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read the **Core Access Code** envelope on the desk beside the host terminal== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
-2. \==action: Read the **Core Host: File Index** on the same desk== if you want the argument that uses it.
+1. \==action: Read the **Core Access Code** envelope on the lower desk beside the field console== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
+2. \==action: Read the **Core Host: File Index** screen== if you want the argument that uses it.
 3. \==action: Hear the Architect's case==, then work through the three exchanges.
 
 </details>
@@ -409,7 +420,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 <details markdown="1">
 <summary>Nudge</summary>
 
-At the console you stop the release or take the key. Before "Stop it.", HaX names anything still open: the backdoor in the hall, or WREN still unnamed. If the sleeper is still free, she comes through the service door for the key at that moment, and you either fight her yourself or call Quintero, who takes her at the cost of a hurt shoulder. Each choice says which it is before you pick. Closing that choice with X leaves her at the key; HaX texts you to talk to Tesseract again. Netherton then puts the database choice to you: secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
+At the console you stop the release or take the key. Before "Stop it.", HaX names anything still open: the backdoor in the hall, or WREN still unnamed. If the sleeper is still free, a red lamp lights over the service door and she comes through it for the key at that moment, and you either fight her yourself or call Quintero, who takes her at the cost of a hurt shoulder. Each choice says which it is before you pick. Closing that choice with X leaves her at the key; HaX texts you to talk to Tesseract again. Netherton then puts the database choice to you: secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
 
 </details>
 

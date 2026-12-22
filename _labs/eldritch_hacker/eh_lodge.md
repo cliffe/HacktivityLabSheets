@@ -302,6 +302,8 @@ The vestry reader logs which enrolled print opened the door, and when. The secre
 
 The catalogue PC in the library shows the public forum for free: who posts, and under what name. For a member's own account, drop that member's raffle card well inside the room where they sit, near them, not in a doorway. They take it to the drum and scan it, your capture log records the login, and then you sign in as them on the foyer portal PC. The forum's shared admin login is the other soft spot: ask who set it up, and who uses it.
 
+**Optional:** people reuse passwords. If you have already captured a member's portal login, think about where else that person signs in. Siobhan will tell you what the members' habits are, if you ask her.
+
 **Learn it:** the raffle is **bait**. A free draw and a code to scan is a lure that harvests a login. Your cover as a prospective member is the pretext; the raffle is the hook.
 
 </details>
@@ -312,7 +314,8 @@ The catalogue PC in the library shows the public forum for free: who posts, and 
 1. \==action: Read the forum on the library catalogue PC==, and note who posts under what name.
 2. \==action: For a member's own account, drop their raffle card near them==, wait for the scan, then read the capture log and sign in on the foyer portal PC.
 3. \==action: Ask Siobhan about the forum's shared login==, and read the forum PC's sign-in list for the odd entry. If it asks you to flag one, check it against what you have before you do.
-4. \==action: Confirm the slot on the board== before you count it.
+4. Optional: \==action: try Ravi Menon's captured login on the forum PC==. It opens that PC's logs without the shared admin login. The door controller PC does not take members' accounts, so the same login is refused there.
+5. \==action: Confirm the slot on the board== before you count it.
 
 </details>
 
@@ -527,7 +530,7 @@ Who you meet below depends on your calls:
 - **Elicitation and rapport.** You got people to volunteer what they knew by being easy to talk to and doing favours first, rather than interrogating.
 - **Pretexting.** Your cover as a prospective member, and each errand you took on, was a pretext: a story that let you move around, open things and ask questions without being challenged.
 - **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The guest mailbox on the foyer PC carries lures of the same kind, and the rite-moved message is one more.
-- **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. The free reading of the public forum on the catalogue PC is the OSINT half.
+- **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. Where the same password also opened the forum PC, that was password reuse: one captured login becomes two. A different password for each service stops it. The free reading of the public forum on the catalogue PC is the OSINT half.
 - **Vishing, keyloggers and physical bypass.** You talked a helpdesk into a password reset over the phone, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
 - **Signature tricks.** Each person had one weak spot: a badge you could clone (badge cloning), a favour that earned a favour (quid pro quo), praise (flattery), a buyer, researcher or harbour-office story (pretexting), a borrowed name (impersonation), and a wrong claim the barman could not leave uncorrected (a deliberate false statement, a kind of elicitation). A trick was free with someone who trusted you; forcing one cost goodwill, and a failed try sometimes sent a warning to someone else.
 - **Weighing evidence.** You told proof from hearsay, confirmed or discarded what you were told, read the board's four slots, and learned that a wrong or thin call carries a real penalty at the finale.

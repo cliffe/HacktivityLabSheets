@@ -60,11 +60,11 @@ Every answer in this mission is generated for your game. Values such as the flag
 
 ## Getting Started: The Server Work
 
-Your attack box is the Kali terminal in the server room. It is the only machine in the building that can reach the backup server's network. The backup server is the target. Its address is **172.16.0.3** and the Kali box is **172.16.0.2**.
+Your attack box is the Kali Console in the server room, which appears once you plug your SAFETYNET Field Kit into the Spare Network Port there. It is the only machine in the building that can reach the backup server's network. The backup server is the target. Its address is **172.16.0.3** and the Kali box is **172.16.0.2**.
 
 The game gives you four flags. You submit the first three at the SAFETYNET Drop-Site Terminal, which sits in the same room, and each unlocks more of the game. The fourth is a code: you type it into the **ENTROPY Lockbox** in the rack, not the drop-site.
 
-1. \==action: Open the SAFETYNET Field Console in the server room==. This is the Kali box.
+1. \==action: Plug the SAFETYNET Field Kit into the Spare Network Port in the server room==, then open the **Kali Console**. This is the Kali box, and plugging in also brings up the Drop-Site Terminal.
 2. \==action: Log in if the desktop asks you to==, using the login on the console's sticky note. This sheet does not repeat it.
 3. \==action: Open a shell== and check that you can reach the target with `ping -c 1 172.16.0.3`.
 
@@ -227,7 +227,7 @@ Connect with the anonymous account and list the folder. There is one file, a not
 <details markdown="1">
 <summary>Nudge</summary>
 
-The username is `gary`, as Gary's access notes say. The password is one of three candidates on a sticky note in the IT department, on the desk by his monitor. Try each one. OpenSSH prints `Permission denied, please try again.` for a wrong password, and then asks again.
+The username is `gary`, as Gary's access notes say. The password is one of three candidates on a sticky note in the IT department, on the desk by his monitor (**Gary's Password List**). Try each one. OpenSSH prints `Permission denied, please try again.` for a wrong password, and then asks again.
 
 Hydra can also test the three candidates for you. Make a short file with one candidate per line, and run it against the SSH port. It is more work than trying them by hand, and the field guide shows the syntax.
 
@@ -294,7 +294,7 @@ Once you have root, look in Ghost's hidden folder on the server, `/root/.ghost_o
 
 Ghost's folder, `/root/.ghost_ops/`, holds a file that reads as scrambled characters, not as English. That is his operational log, encoded. You need root to read it, which the ProFTPD backdoor in Stage 4 gave you. Read it over your root shell, then paste only that block into CyberChef and decode it. The flag is inside the decoded text, on the line that follows `LOCKBOX CODE:`.
 
-**Learn it:** ==action: Before you use CyberChef, look at the characters in the file.== Are they all letters? Is there a regular pattern? Note your guess, then try the recipe.
+**Learn it:** ==action: Before you use CyberChef, look at the characters in the file.== Are they all letters? Is there a regular pattern? Note your guess, then try the recipe. The log changes with each build. Only `0` and `1` in groups of eight means binary; numbers separated by spaces are decimal character codes; only `0` to `9` and `a` to `f` suggests hex; mixed case and digits, sometimes ending in `=`, suggests Base64; words of the right shape made of the wrong letters are a ROT13 or Caesar shift.
 
 **To learn more in game:** ask Agent HaX for the CyberChef guide. It covers the tool, the common recipes and how to test one. The published copy is at [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/).
 
@@ -305,7 +305,7 @@ Ghost's folder, `/root/.ghost_ops/`, holds a file that reads as scrambled charac
 
 1. \==action: Read the encoded operational log== in Ghost's folder with `cat /root/.ghost_ops/operational_log` over the root shell, and copy the encoded block.
 2. \==action: Open CyberChef== and paste the encoded block into **Input**.
-3. \==action: Try the **Magic** operation==, or add the decoding operation that matches the pattern you noted.
+3. \==action: Try the **Magic** operation==, or add the decoding operation that matches the pattern you noted (**From Binary**, **From Decimal**, **From Hex**, **From Base64** or **ROT13**). For a Caesar shift other than 13, add **ROT13** and change **Amount**, trying 1 to 25 until the text reads as English.
 4. \==action: Copy the flag from the decoded text==, which follows `LOCKBOX CODE:`, and type it into the **ENTROPY Lockbox** in the server room rack. The drop-site will not take it.
 
 </details>
