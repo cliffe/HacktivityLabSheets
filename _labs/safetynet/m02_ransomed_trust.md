@@ -402,7 +402,7 @@ After the first patient in Bay B has died (paid, free keys or both key sets), th
 
 **Where:** the IT Department, east of the Night Handover room. **Lock:** a key lock on the door (easy). **Goal:** get the **Server Room Keycard** from Gary.
 
-![Picking the IT Department door with the override key]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
+![Choosing the override key for the IT Department door]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
 
 > Hint: The server room reader only takes a card that already exists, and Gary Whitlock holds the only one. What does a man who has been ignored for six months want from the next person through his door?
 
