@@ -272,7 +272,7 @@ Whichever operation you pick, the game records it and the debrief reads it back.
 
 Hollis challenges you on sight. A bluff about being on a contractor list fails. Pressing him on the money rattles him but does not move him. The thing that does move him is paperwork that names him: the **Shift Handover Sheet** on the operations floor holds a line about a badge print history that could only have come from his login. The **Audited Visitor Log** on the checkpoint desk asks the same question without answering it.
 
-If you back off ("Back off. I'm leaving.") he lets you go for now and is jumpier when you return. You can still read the sheet and come back. If he is cornered and you tell him you are stepping back, that counts as dealing with him for the objective, but he stays at his desk and nothing is resolved between you.
+If you back off ("Back off. I'm leaving.") he lets you go for now and is jumpier when you return. You can still read the sheet and come back. If the Architect has called you before you return, he has rung Hollis's desk too: Hollis tells you a voice on the phone said you are SAFETYNET, and the contractor-list bluff is gone for good. The paperwork still works on him. If he is cornered and you tell him you are stepping back, that counts as dealing with him for the objective, but he stays at his desk and nothing is resolved between you.
 
 **Learn it:** ==action: Read the visitor log first, then the handover sheet==. Note what each one lets you say to him that you could not say before.
 
@@ -339,7 +339,7 @@ Two operators, Adaeze Okafor and Gwen Pritchard, are still at their desks. They 
 
 The Architect takes an interest in this floor. The first time you walk in, your phone rings and he speaks to you, and you cannot hang up on him. About ten minutes after you commit the team, every screen on the floor goes red and the operators say it is not theirs. About thirty minutes after the commit, he tells Park to start. HaX texts you each time. None of it needs an answer from you, but it tells you the clock is moving.
 
-The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a tag that says PLANT / GEN HALL. It opens the generator hall. You also have a lock pick kit, so this is a convenience, not a requirement. The **Grid Situation Board** is read-only. The **Abandoned Operator Workstation** is read-only as a control, but read it: a sticky under the keyboard is one place the control room login is written.
+The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a tag that says PLANT / GEN HALL. It opens the generator hall. You also have a lock pick kit, so this is a convenience, not a requirement. The **Grid Situation Board** is read-only, but it changes through the night: once the Architect has made contact it carries his own note listing the four operations and which one SAFETYNET's team answered, and later its backup generation line can change. Look at it again after each call. The **Abandoned Operator Workstation** is read-only as a control, but read it: a sticky under the keyboard is one place the control room login is written.
 
 </details>
 
@@ -496,7 +496,7 @@ If you have not met either of them, open your phone and choose **[I'm stuck on s
 <details markdown="1">
 <summary>Nudge</summary>
 
-The clock is real. After the Architect tells him to start (about thirty minutes after you commit the team), Park has a few minutes of play before he finishes. The time only counts while you are out in the building, not while a chat, your phone or a station is open. If he finishes, the transfer switch in the generator hall is open and the lamp beside it turns red, he shoulders his bag and he is past reaching with a page. You can still shout at him or let him go, and the game carries on, but the debrief records that the cut went through. The page only works before that.
+The clock is real. After the Architect tells him to start (about thirty minutes after you commit the team), Park has a few minutes of play before he finishes. The time only counts while you are out in the building, not while a chat, your phone or a station is open. If he finishes, the transfer switch in the generator hall is open and the lamp beside it turns red, he shoulders his bag and he is past reaching with a page. You can still shout at him or let him go, and the game carries on, but the debrief records that the cut went through. The page only works before that. You notice the cut wherever you are: the lights in every room dip once, Elena (if she is in the server hall with you) or HaX tells you the backup has gone, and the Grid Situation Board shows the site backup offline for the rest of the night.
 
 Park was told the job was a building, empty, with nobody in it. Someone in this building signed a document about what the building holds when the plan runs. He has not seen it.
 
@@ -535,7 +535,7 @@ Read the signed casualty projection on the console in the control room, then go 
 
 A few seconds after the operator login goes through the relay, the cascade clock starts and Mercer acts. A "Breakers opening" clock appears on your screen, the board in the SCADA room turns red and a new optional aim appears: reclose the feeders. While it runs he will not talk to you ("Not now. The feeders are opening, and I am not going to stop them for you.").
 
-The **Feeder Reclose Panel** is on the wall by the mimic board in the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock stops counting while you have a chat, your phone or a station open, and while a call from the Architect that you cannot close is on screen, so you cannot lose it by reading.
+The **Feeder Reclose Panel** is a grey control pedestal by the right-hand wall of the same room. Before the sabotage it does nothing. Once it is running, lift the guard, press the button and confirm. The board goes green, one block at a time. The clock stops counting while you have a chat, your phone or a station open, and while a call from the Architect that you cannot close is on screen, so you cannot lose it by reading.
 
 If the feeder clock is nearly out, HaX texts that root comes first and the feeders are a bonus if you have the seconds. If you miss it, the blocks Mercer dropped stay down: twelve substations south of the city go dark until crews reclose them by hand. The game carries on. Reclosing late still helps, and the debrief reads it back. Knocking Mercer out does not stop the clock, and the panel still works. After you close them, or after the clock runs out, Mercer will talk again.
 
@@ -546,7 +546,7 @@ If the feeder clock is nearly out, HaX texts that root comes first and the feede
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. After that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
+Mercer has several things he wants to say, and you choose what you ask. The best time to talk is before you take the operator login, while he is still at the console. Some options only appear once you hold the right evidence: the Signed Casualty Projection on the console, Elena's account (if she helped), or the second document about the four operations. At the end you choose how to leave him: arrest, record, fight, or let him walk. You can also choose **[Not yet. (Leave him for now.)]**. If you then leave the control room, he stays for a short while; come back inside that window and the choice is still there. About a minute after you leave, he says he is not waiting to be arrested: that is your warning. Shortly after that he is gone, and HaX texts that the police are on the gate. The game records which ending you chose, and none is marked as wrong. The "Face the man at the master console" objective is optional, and it ticks off when you finish that choice, not when the conversation opens. If he comes at you, the same F and hold-Q controls apply as with Park.
 
 </details>
 
@@ -618,6 +618,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
+| The lights dip in every room at once | Park's cut has gone through and the site backup is offline; the game carries on |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
 | The Feeder Reclose Panel says nothing to reset | Nothing is open yet, or you already closed them |
 | **[Bring me in.]** is missing from HaX's menu | The abort is not in yet, or Mercer's feeders are still open; put the abort through, reclose the feeders if they are open, then ask again |
