@@ -611,6 +611,18 @@ Several decisions run through the mission and show up in the ending:
 
 > Warning: The confrontation has no close button. If you want to read anything else first, do it before you walk in, or step out at the final choice with **[Not yet.]**.
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Name the leak on the evidence== (the earlier stage), and get the server evidence through the Evidence Relay Terminal. Wait for HaX to say the chain is complete. Ask **[Why isn't he in the interrogation room yet?]** if the room is empty.
+2. \==action: Read what you want first==: the sealed files in the Director's safe, the lockers, the Global Threat Database Catalogue and the print from the USB stick. The scene cannot be closed once it starts.
+3. \==action: Walk into the Interrogation Suite== and give the scene a few seconds to start by itself.
+4. \==action: Ask your questions in any order==, including where The Architect is.
+5. \==action: Choose what happens to the leak== at the end: detain them and hand them over with the case file, or keep them in place as a controlled asset. **[Not yet.]** lets you step out and come back.
+6. The debrief follows in the next stage.
+
+</details>
+
 ### The Debrief {#hints-debrief}
 
 **Where:** wherever you are once the confrontation is over. **Goal:** report to the Director.
@@ -618,6 +630,13 @@ Several decisions run through the mission and show up in the ending:
 ![The debrief with Director Netherton]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
 
 > Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Once the confrontation has ended, you do not need to go anywhere. The Director is waiting and the debrief starts by itself. If the Leak Inquiry case board opens first, close it. He asks you about the warning he sealed a year ago, and you can say he is not the one at fault or press him to own the gap. Neither is scored as right or wrong.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
