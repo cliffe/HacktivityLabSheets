@@ -480,7 +480,7 @@ Your objectives show **Unmask every cultist, or do an errand for an honest membe
 
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
-Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." Under it is **Restart**, which asks first: "Start the evening again? Everything you found tonight is lost, and the suspects change." You can also close the screen and choose **[Go below]** in his thread later. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
+Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." Under it is **Restart**, which asks first: "Start the evening again? Everything you found tonight is lost, and the suspects change." If an errand or the last bell opened the way, you can also close the screen and choose **[Go below]** in his thread later. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
 </details>
 
