@@ -78,7 +78,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 
 **Where:** the training room, at the kiosk (full episode). **What it wants:** you to open it and read the brief.
 
-> Hint: The kiosk is the screen against the wall. Walk up to it and press E, or click it.
+> Hint: The kiosk is the screen in the training room. Walk up to it and press E, or click it.
 
 <details markdown="1">
 <summary>Nudge</summary>
