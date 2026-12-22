@@ -269,7 +269,7 @@ The **Enrolment Binder, Tomb Beta**, in the padlocked crate stencilled BETA in t
 <details markdown="1">
 <summary>Nudge</summary>
 
-Run `sudo -l` from the web service account. If it may run a pager as root against a file in root's home, escape it to a root shell the same way as on the catalogue server. Root's home holds the scheduled job that mirrors to Tomb Gamma, the publication hour, the cells' head start and the defences list. Read it.
+Run `sudo -l` from the web service account. If it may run a pager as root against a file in root's home, escape it to a root shell the same way as on the catalogue server. A shell from a web exploit often has no proper terminal, and a pager needs one to stop at its prompt, so sort that out first. Root's home holds the scheduled job that mirrors to Tomb Gamma, the publication hour, the cells' head start and the defences list. Read it.
 
 **Learn it:** ==action: Compare this server's sudo rule with the catalogue server's== and note that the same class of flaw appears on both, with a different tool.
 
@@ -280,7 +280,7 @@ Run `sudo -l` from the web service account. If it may run a pager as root agains
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Run `sudo -l` as the web service account==. Note the pager it may run as root and the file it is allowed to open.
+1. \==action: Give your web shell a proper terminal==, for example `python3 -c 'import pty; pty.spawn("/bin/bash")'`, or `script -qc /bin/bash /dev/null` if there is no Python. Then run `sudo -l` as the web service account. Note the pager it may run as root and the file it is allowed to open.
 2. \==action: Run that exact allowed command==, for example `sudo /bin/less /root/<the file it names>`, then escape to a root shell with `!/bin/sh` at its prompt, as in Stage 2.
 3. \==action: Confirm you are root with `id`==.
 4. \==action: Read the mirror job and defences file in root's home, and submit the flag at the Tomb Beta Drop Link==.
