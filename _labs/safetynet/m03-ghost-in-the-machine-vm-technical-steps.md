@@ -91,6 +91,8 @@ The training network is on the same subnet as the attack box, so the attack box'
 
 **Learn it:** ==action: Work out the subnet by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last number vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -114,7 +116,7 @@ Scan the subnet for hosts first. Then scan the hosts you find for services and v
 
 **Learn it:** ==action: Connect to a service by hand with `nc`== and read its first line before you let a tool read it for you.
 
-**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The recon and network mapping guide.]**.
+**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The recon and network mapping guide.]**. The published copy is at [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/).
 
 </details>
 
@@ -144,7 +146,7 @@ This ProFTPD build carries a hidden backdoor in its source release. It is a 2010
 
 **Learn it:** ==action: Before you run anything, write down the version from the banner and a one-line history of that release==. Then check the module's description against what you wrote.
 
-**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The ProFTPD exploitation guide.]**. It appears once you have the scan flag.
+**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The ProFTPD exploitation guide.]**. It appears once you have the scan flag. The published copy is at [ProFTPD Exploitation Workflow](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/proftpd-exploitation-workflow/).
 
 </details>
 
@@ -173,6 +175,8 @@ Read the page source, not the rendered page. The list sits in an HTML comment. I
 
 **Learn it:** ==action: Practise on a made-up sentence first==. A shift of 13 (ROT13) turns `Hello` into `Uryyb`, and moving each letter back 13 places gives `Hello` again. The web list is on a different shift, so you move each letter back by that many places instead. With a tool that only moves letters forward, move them on 26 minus that number. Then do the same with the real comment.
 
+**To learn more:** read the published [Encoding and Decoding with CyberChef](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/encoding-and-decoding-with-cyberchef/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -199,7 +203,7 @@ distcc runs compile jobs for any machine that can reach it, and this version doe
 
 **Learn it:** ==action: Confirm the service and its version from the banner before you exploit it==. A banner that matches the weakness is your evidence that the module is the right one.
 
-**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The distcc exploitation guide.]**. It appears once you have the scan flag.
+**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The distcc exploitation guide.]**. It appears once you have the scan flag. The published copy is at [distcc Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/distcc-exploitation/).
 
 </details>
 
