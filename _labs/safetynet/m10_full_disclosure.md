@@ -87,7 +87,7 @@ The raid moves room by room: the forward post at the gate, down the blast tunnel
 
 Agent HaX's phone reads your progress. Her hub shows at most five choices, and she volunteers what the clues point at once you have them. The gallery jams her signal, so gather what you can before you go up.
 
-> Tip: Press **Q** to switch between your fists and your open hand. You need the open hand to use things. Striking a member of your own team has a cost that shows in the credits.
+> Tip: Clicking always walks or interacts. To fight, right-click or press **F** (or the Punch button) to punch, and hold **Q** (or the Block button) to block. Striking a member of your own team has a cost that shows in the credits.
 
 > Tip: The locks want exact values. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
 
