@@ -87,13 +87,14 @@ Other ways in turn up as you explore: PINs people build from dates (some members
 
 ## Stakes
 
-A tide gauge sits on your screen once the briefing is done, marked in feet of water. It drifts up a little on its own, but what moves it is your calls. The casebook's Quests page also carries a **Below now** line that names how hard the finale is at the moment (Low water, Waking, Risen or Stands) and what made it harder.
+A tide gauge sits on your screen once the briefing is done, marked in feet of water. The tide follows the rite: as the circle's rite goes on, the water rises and Dagon gets stronger. Beating a cultist breaks part of the rite, so the water drops. Whatever the gauge says when you go below is what you fight. You can ask your handler about it at any time with **[How does the tide work?]**. The tide drifts up a little on its own, but what moves it is your calls. The casebook's Quests page also carries a **Below now** line that names how hard the finale is at the moment (Low water, Waking, Risen or Stands) and what made it harder.
 
 - **Knock down an innocent** and the tide jumps. This is the biggest single rise.
 - **Finish an errand for a cultist** (hand over what they asked for) and they unmask, the tide rises, and a figure you helped joins the rite below.
 - **Finish an errand for an honest member** and the tide falls a little, they leave you a small edge for later, and the way below opens (see Going below).
 - **Help the staff** and the tide falls a little.
-- **Put down a cultist** and the water draws back, and there is one fewer voice at the rite.
+- **Put down a cultist** and the water draws back, and there is one fewer voice at the rite. This lowers it more than anything else you can do.
+- **Accuse someone and lose the fight** and the tide rises a little.
 
 Three warnings sit on the gauge, and each one makes what waits below worse:
 
@@ -130,6 +131,13 @@ What moves it:
 - A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. An errand finished for a cultist feeds the rite, so check the board before you hand anything over.
+
+<details markdown="1">
+<summary>Spoiler: trouble before the finale</summary>
+
+Two rooms can hold a fight long before you go below: the terrace, once you have met Eddie Tarrant in the bar and he has gone out for some air, and the cloakroom, the first time you go in. Each is a single deep one. It is slow, it gives you a moment before it swings, and the door you came in by is behind you. Block the wind-up, then hit back. If it knocks you out you wake in the foyer, and it keeps the damage you did. Neither fight moves the tide or upsets a member, and neither tells you who is in the circle.
+
+</details>
 
 > Hint: A cold member still talks about the small things. Give them back something that was theirs.
 
@@ -201,7 +209,7 @@ Gwen Pryce the steward and Kwame Mensah the barman see everything; Siobhan Doyle
 <details markdown="1">
 <summary>Nudge: what each errand asks</summary>
 
-Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Gwen and Kwame each ask for something too (the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
+Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water; he left its case out on the terrace, by the bench. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Gwen and Kwame each ask for something too (the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
 
 **Learn it:** each errand is a **pretext** handed to you. The member gives you a reason to open their machine, bag or log, and an excuse for being there.
 
@@ -481,6 +489,8 @@ Your objectives show **Unmask every cultist, or do an errand for an honest membe
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
 Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." Under it is **Restart**, which asks first: "Start the evening again? Everything you found tonight is lost, and the suspects change." If an errand or the last bell opened the way, you can also close the screen and choose **[Go below]** in his thread later. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
+
+There is one way to lose the night outright. If the only errands you finished were for the circle, you finished one for every cultist, and you knocked down no innocent, going below shows the rite already finished. There is no fight, and the night ends as lost. **Restart** on the rite screen is the way back before you go down.
 
 </details>
 
