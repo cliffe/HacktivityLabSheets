@@ -133,6 +133,8 @@ The attack box and the repository server share a subnet. The attack box's own ad
 
 **Learn it:** ==action: Work out the subnet by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last number vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -156,6 +158,8 @@ The attack box and the repository server share a subnet. The attack box's own ad
 Point the attack box's browser at the repository server and open the repository it serves. The committed files read as a real project: a readme, a small sync script, an example settings file. The readme carries the flag, names the service account **svc-planning**, and says a credential was committed to the settings file for testing and later removed, that the history was never cleared, and that the credential was never actually rotated. Hold on to all of it: the account name is for Stage 3, and "committed then removed, check the history" is the whole of Stage 2.
 
 **Learn it:** ==action: Write down the software name and version the web service reports==. You do not need it here, but you will want it at Stage 2.
+
+**To learn more:** read the published [Vulnerability Analysis and Attack Surface](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/vulnerability-analysis-and-attack-surface/) field guide.
 
 </details>
 
@@ -187,7 +191,7 @@ The in-game **Secrets in Git History** field guide explains why a careless devel
 
 **Learn it:** ==action: Run `git log --oneline` and read the messages top to bottom==, so you can tell the commit that added the file from the one that removed it, and pick the one to open.
 
-**To learn more in game:** ask the phone for the Secrets in Git History field guide.
+**To learn more in game:** ask the phone for the Secrets in Git History field guide. The published copy is at [Secrets in Git History](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/secrets-in-git-history/).
 
 </details>
 
@@ -221,6 +225,8 @@ HaX says the same on the phone once the credentials flag is in: if anything is s
 
 **Learn it:** ==action: List the home directory with `ls -la` before you open any file in it==. Names that start with a dot are hidden from a plain `ls`.
 
+**To learn more:** read the published [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -252,7 +258,7 @@ The web service is a known version with an argument-injection flaw that needs no
 
 **Learn it:** ==action: Write down the version and the CVE number before you run anything==, then check any proof of concept against the CVE description.
 
-**To learn more in game:** ask the phone for the Scanning and Exploitation field guide.
+**To learn more in game:** ask the phone for the Scanning and Exploitation field guide. The published copy is at [Scanning and Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/scanning-and-exploitation/).
 
 </details>
 
@@ -263,7 +269,7 @@ From the www-data shell, run `sudo -l`. It lists one tool the account may run as
 
 **Learn it:** ==action: Before you run a command as root, write down what it will do and what it could change==.
 
-**To learn more in game:** ask the phone for the Privilege Escalation field guide.
+**To learn more in game:** ask the phone for the Privilege Escalation field guide. The published copy is at [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/).
 
 </details>
 
