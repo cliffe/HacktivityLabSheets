@@ -195,7 +195,7 @@ Evidence is a set of facts, and each one proves something narrow. A badge log pr
 
 Good reasoning combines them. The questions to ask of each piece are: what does this actually show, who else could it fit, and what would have to be true for the opposite explanation to work? A badge log that pairs one person's entrance with a second badge a few minutes later is strong, because it takes a coincidence three times over. A badge with an alibi is weak against that person.
 
-A lead is not a case. Someone who is short of money and works nights fits the story, but so does half the building. Treat a lead as a reason to go and test one specific claim: do that person's own swipes ever line up with the times that matter? If they do not, the lead has told you something useful by failing.
+A lead is not a case. Someone who is short of money and works evenings fits the story, but so does half the building. Treat a lead as a reason to go and test one specific claim: do that person's own swipes ever line up with the times that matter? If they do not, the lead has told you something useful by failing.
 
 > Question: The log shows a spare badge in the server hallway at night. Name two innocent explanations, and one thing in the building that would let you test each.
 
