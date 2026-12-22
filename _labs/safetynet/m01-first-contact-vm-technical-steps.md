@@ -123,7 +123,7 @@ These five stages cover the server work in order: getting in, scanning the targe
 
 Log into the Kali box using the login on its sticky note. The attack server is at the address on the "Server Access Details" note from the storage safe, and the username you are targeting is Derek's. You also took Derek's password list from the same safe; save it into a file on Kali, one password per line, to use as your wordlist.
 
-**To learn more in game:** once you find Derek's password list, Agent HaX offers the SSH and Linux basics guide. Open your phone and choose **[Send me the Linux field guide]**. It covers Hydra, SSH and moving around a Linux filesystem.
+**To learn more in game:** once you find Derek's password list, Agent HaX offers the SSH and Linux basics guide. Open your phone and choose **[Send me the Linux field guide]**. It covers Hydra, SSH and moving around a Linux filesystem. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
 
 </details>
 
@@ -177,6 +177,8 @@ Use Hydra against the SSH service on the target, with Derek's username and your 
 
 **Learn it:** ==action: Before running the attack, open the wordlist and read it==. Every line is a habit Derek reuses. That is why a short list works.
 
+**To learn more:** read the published [SSH Access and Bruteforce](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-bruteforce/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -211,7 +213,7 @@ ssh derek@172.16.0.2
 
 In Derek's home directory, `ls -la` shows the files. One is the archive decryption key. Another sits inside a subdirectory named for the operation; move into it and read the file there. Reading a file one level down is the directory traversal flag. Submit the decryption key at the ENTROPY archive in the server room, and the deployment notes flag at the drop-site terminal.
 
-**To learn more in game:** open your phone and choose **[Linux navigation tips]** for `ls`, `cd` and `cat`.
+**To learn more in game:** open your phone and choose **[Linux navigation tips]** for `ls`, `cd` and `cat`. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
 
 </details>
 
@@ -235,7 +237,7 @@ In Derek's home directory, `ls -la` shows the files. One is the archive decrypti
 
 Run `sudo -l` to see what Derek's account may do. `sudo` asks for a password: it wants Derek's own password, the one Hydra found, not the `shatter` account's. Derek's account can act as the `shatter` account. Use that to read the files in `shatter`'s home directory: one is the encoded deployment configuration (Base64, submit it at the drop-site), and one is the launch authorization code (you enter that into Derek's launch device at the end).
 
-**To learn more in game:** after your first server flag, Agent HaX offers the privilege escalation guide. Open your phone and choose **[I need the privilege escalation guide]**, or **[Privilege escalation guidance]** for a quick steer.
+**To learn more in game:** after your first server flag, Agent HaX offers the privilege escalation guide. Open your phone and choose **[I need the privilege escalation guide]**, or **[Privilege escalation guidance]** for a quick steer. The published copy is at [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/).
 
 </details>
 
