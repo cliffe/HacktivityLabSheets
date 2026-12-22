@@ -163,14 +163,14 @@ What you see depends on what you did in the last stage. Two people can read diff
 <details markdown="1">
 <summary>Nudge: the choices</summary>
 
-Each moment gives you two or three options. Most of the time more than one option gets the job done. They do not all leave the same trail. Read the short note under each option after you choose, and read the reason rather than checking if you were right.
+Each moment gives you two or three options. Most of the time more than one option gets the job done. They do not all leave the same trail. Nothing is marked as you choose. After you press **Run the lunchtimes**, read what each choice led to.
 
 </details>
 
 <details markdown="1">
 <summary>Nudge: the two visits</summary>
 
-Once you have been through the week, two short visits look at your choices as a set. You may be asked a few short questions about what you saw.
+Once you have been through the week, two short visits look at your choices as a set. Below the visits is a list, **Three things to find out**. You can change your answers and run again to try them.
 
 If you close the week with X before the end, it restarts. Your choices are only kept once you press the button that finishes it, so finish it in one sitting.
 
@@ -180,14 +180,13 @@ If you close the week with X before the end, it restarts. Your choices are only 
 <summary>Steps</summary>
 
 1. \==action: Read each moment and its options==.
-2. \==action: Choose the option you could explain to the service desk, then read the result==.
-3. \==action: When the five are done, read what the two visits show==.
-4. \==action: Answer any short questions the visits ask==.
-5. \==action: Press the button that finishes the week==.
+2. \==action: Choose the option you could explain to the service desk==.
+3. \==action: When all five are set, press **Run the lunchtimes** and read what the two visits show==.
+4. \==action: Press **Carry on**==.
 
 </details>
 
-> Warning: Read the note after each choice before moving on. The visits only make sense if you remember what you picked.
+> Warning: Read the results under **Your week, day by day** before you press **Carry on**. The visits only make sense if you remember what you picked.
 
 ### Stage 5: The rule cards {#hints-cards}
 
@@ -208,7 +207,7 @@ If a card goes into the wrong bin, the game tells you why and moves on. Read the
 <summary>Steps</summary>
 
 1. \==action: Read the card==.
-2. \==action: Put it in a bin (drag it, or pick the bin)==.
+2. \==action: Put it in a bin (click the bin, or press its number)==.
 3. \==action: Read the reason that comes back before the next card==.
 4. \==action: When the last card is done, read the summary==.
 
@@ -259,10 +258,7 @@ For each message:
 <details markdown="1">
 <summary>Nudge</summary>
 
-When the debrief finishes, the kiosk closes. Talk to Nilesh Solanki afterwards. He has time for one question and offers a short list of things to ask. Pick the one you are most curious about. He answers one only, and after that he repeats a short goodbye.
-
-If the kiosk does not reopen after you close it, walk back to it and press E.
-
+When the debrief finishes, the kiosk closes. An **Episode complete** box appears. Choose **Keep looking around**, then talk to Nilesh Solanki. He has time for one question and offers a short list of things to ask. Pick the one you are most curious about. He answers one only, and after that he repeats a short goodbye.
 </details>
 
 <details markdown="1">
@@ -270,7 +266,7 @@ If the kiosk does not reopen after you close it, walk back to it and press E.
 
 1. \==action: Read each item in the debrief==.
 2. \==action: Read to the end of the debrief==.
-3. \==action: Close the kiosk and walk to Nilesh Solanki==.
+3. \==action: Choose **Keep looking around**, then walk to Nilesh Solanki==.
 4. \==action: Choose a question to ask, and listen to the answer==.
 
 </details>
@@ -280,7 +276,7 @@ If the kiosk does not reopen after you close it, walk back to it and press E.
 | What you see | What it usually means |
 |---|---|
 | A short launch panel before a scene starts | The next scene is a separate exercise. Press the button when you are ready. |
-| A note or reason after each choice in the week | That is the explanation. Read it before you continue. |
+| **Your week, day by day**, after you run the lunchtimes | That is the explanation. Read it before you carry on. |
 | The week restarts after you closed it | Closing with X keeps nothing from that run. Play it through to the end. |
 | The cards come back in a different mix on a second run | They are drawn from a larger pile. Nothing is wrong. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, a quick check with the service desk may be enough. |

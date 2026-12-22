@@ -68,7 +68,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 2. **This week's calls** (full only). A handful of everyday situations, each with two ways to respond. The kiosk then offers a visit to the leaver's desk, which you can take or turn down.
 3. **Where each call led** (full only). A short run-through of what your choices set in motion.
 4. **The sender's seat** (full only). You become the person outside the company who sent an offer to staff. The kiosk then offers a visit to the office, which you can take or turn down.
-5. **Raise a concern, then sort the messages.** A short form for raising a concern, then a short set of messages. Choose Trust, Report, Delete or Verify for each message. Both versions.
+5. **Raise a concern, then sort the messages.** A short form for raising a concern, then a short set of messages. Choose Trust, Report, Delete or Verify (a phone call offers Comply, Escalate, Refuse or Ring back; a sign-in prompt offers Approve, Deny, or Deny and report) for each message. Both versions.
 6. **A step into the office, then the debrief.** Both versions.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -182,7 +182,7 @@ If the kiosk has not reopened a short while after you finish, walk back to it an
 1. \==action: Pick the asks you want to make==.
 2. \==action: Send==. You have a small number of sends, so read what each reply says before you go on.
 3. \==action: Read the board and the summary of who replied and who did something else==.
-4. \==action: If the kiosk offers a visit to the office and you take it, go to the open-plan office and talk to the colleague who comes to you==. Answer as you would at work.
+4. \==action: If the kiosk offers a visit to the office and you take it, go to the open-plan office and answer **Craig** at the water cooler when he asks what you think==.
 5. \==action: Find the printed page the kiosk mentioned and put it where paper like that belongs==. Read what it is first.
 6. \==action: Walk back to the kiosk if it has not reopened on its own==.
 
@@ -190,7 +190,7 @@ If the kiosk has not reopened a short while after you finish, walk back to it an
 
 ### Stage 5: Raise a concern, then sort the messages {#hints-defend}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** first a short form for raising a concern. Then, for each message in a short set, one of **Trust**, **Report**, **Delete** or **Verify**, with a tick against each thing that gave it away where the game offers them. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** first a short form for raising a concern. Then, for each message in a short set, one of **Trust**, **Report**, **Delete** or **Verify** (a phone call offers Comply, Escalate, Refuse or Ring back; a sign-in prompt offers Approve, Deny, or Deny and report), with a tick against each thing that gave it away where the game offers them. Feedback comes straight after each answer.
 
 > Hint: For the form, think about the person who will read it. For the messages, read who each one says it is from and how it reached you, then ask what it wants you to do and whether it asks you to use a route other than the usual one.
 
@@ -199,7 +199,7 @@ If the kiosk has not reopened a short while after you finish, walk back to it an
 
 The concern form comes before the messages. Think about the person at the other end who will read it. Some of the chips on the form are things anyone could point to: what happened, when, where and who was involved. Others are views about a person. Ask yourself which kind you are picking, and whether the person reading could check it.
 
-The form needs at least the fact that says what was offered or asked before it will let you send. If the form lets you add another group of facts about a colleague, the same rule applies: pick what you saw or were told.
+The form needs at least the fact that says what was offered or asked before it will let you send. A worry about a colleague's wellbeing goes to your manager or HR, so leave it out of this report. Leave out second-hand talk too.
 
 </details>
 
@@ -254,7 +254,7 @@ Then, for each message:
 <details markdown="1">
 <summary>Nudge</summary>
 
-After the concern form and the message set, the kiosk offers to send you to speak to a colleague before the debrief. You can take the offer or turn it down and carry on. If you take it, a colleague asks you for help with something and your answer plays out in front of you. Answer the way you would at work. In the full episode the wording of the offer can differ, so do not read anything into it.
+After the concern form and the message set, the kiosk offers to send you to speak to a colleague before the debrief. You can usually turn it down; if the card is headed **Niamh wants a word**, the only button is **Go to Niamh's desk**. If you take it, a colleague asks you for help with something and your answer plays out in front of you. Answer the way you would at work.
 
 The kiosk comes back for the debrief once the conversation is over. If it has not reopened a short while after you finish, walk back to it and press **E**. Anjali Rao may also have something to say when you have finished.
 
@@ -266,7 +266,7 @@ The kiosk comes back for the debrief once the conversation is over. If it has no
 1. \==action: If the kiosk offers a step into the office and you take it, follow the prompt and talk to the colleague==. Answer the way you would at work.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panels that explain what each situation shows, if the debrief offers them==.
+4. \==action: Read the panels that explain what each situation shows==.
 5. \==action: Read the habit to take back to work==.
 
 </details>
@@ -275,7 +275,7 @@ The kiosk comes back for the debrief once the conversation is over. If it has no
 
 | What you see | What it usually means |
 |---|---|
-| The kiosk offers a visit to the office, with a way to turn it down | The visit is offered on every run. Take it or carry on, and the kiosk keeps your place. |
+| The kiosk offers a visit to the office, with a way to turn it down | The visit is offered on every run. Take it or carry on, and the kiosk keeps your place. If the card is headed **Niamh wants a word**, the only button is **Go to Niamh's desk**. |
 | A short hint appears on screen while you are in the office | The scene is running on a clock. Act on what is in front of you. |
 | The kiosk has not reopened after an office scene | Walk back to it and press **E**. If it still does not open, tell your facilitator. |
 | The feedback says a check would have done | Next time, check through a route you already hold, or report it. |

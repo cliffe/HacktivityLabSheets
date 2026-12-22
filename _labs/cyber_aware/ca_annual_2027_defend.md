@@ -57,7 +57,7 @@ Walk with the arrow keys or WASD, or click or tap. Press E to interact. In conve
 ## The Route at a Glance {#route}
 
 1. **The kiosk.** In the training room. Read the short brief.
-2. **Work through the year's messages.** They come over different channels, so each one looks a little different. For each, choose how to handle it (trust it, report it, delete it or check it another way), then pick what you noticed.
+2. **Work through the year's messages.** They come over different channels, so each one looks a little different. For each, choose how to handle it (trust it, report it, delete it or check it another way), then, unless you chose to go along with it (Trust, Comply, Approve), pick what you noticed.
 3. **Debrief.** The last screen at the kiosk.
 
 ## Stuck? Hints, Stage by Stage {#hints}
@@ -89,7 +89,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 
 ### Stage 2: Work through the year's messages {#hints-messages}
 
-**Where:** the kiosk. **What it wants:** for each message, one of four answers: trust it, report it, delete it or check it another way (the buttons are worded to fit the channel, so a call or a sign-in prompt may use different words for the same four ideas), then choose each thing you noticed. Feedback comes straight after each answer.
+**Where:** the kiosk. **What it wants:** for each message, one of four answers: trust it, report it, delete it or check it another way (the buttons are worded to fit the channel, so a call may use different words for the same four ideas; a sign-in prompt has three: Approve, Deny, Deny and report), then, unless you chose to go along with it (Trust, Comply, Approve), choose each thing you noticed. Feedback comes straight after each answer.
 
 > Hint: Before you read the message, read who it says it is from and what it wants you to do. Then ask whether anything about the sender, the request or the way it is asked is different from usual.
 
@@ -137,10 +137,10 @@ For each message:
 
 1. \==action: Read who it says it is from, and check it where you can: the full address, the number, or the address in the address bar==.
 2. \==action: Decide whether it asks you to change bank details, approve something you did not start, give a code or password, pay or act in a hurry, keep quiet or skip a step, or use a number or link other than the one you hold==.
-3. \==action: If it does, do not reply, do not use any number or link in it and do not approve anything. Choose the answer that checks it another way, and imagine checking with the person on a number from your own records==.
+3. \==action: If it does, do not reply, do not use any number or link in it and do not approve anything. Choose the answer that checks it another way, and imagine checking with the person on a number from your own records== (a sign-in prompt has no such button; choose **Deny and report**).
 4. \==action: For a call or voicemail, even from someone you know, choose the answer that checks it another way, and imagine ringing back on a number you already hold before you act. A genuine caller will not mind. For an ordinary email or text from a known contact, asking for nothing unusual, choose the answer that trusts it==.
 5. \==action: If you are not sure, choose the answer that reports it==. It is always fine. Deleting gets rid of a message but warns nobody, so for an email, call or voicemail you suspect, reporting or checking is better. For a sign-in prompt you did not start, refusing it is right, and then tell your service desk.
-6. \==action: Choose each thing you noticed, then read the explanation==.
+6. \==action: Unless you chose to go along with it (Trust, Comply, Approve), choose each thing you noticed. Then read the explanation==.
 
 </details>
 
@@ -155,7 +155,7 @@ For each message:
 <details markdown="1">
 <summary>Nudge</summary>
 
-The kiosk goes on to the debrief when you finish the last message. If you closed the kiosk part-way, walk back to it and press E to carry on from where you were.
+After the last message, press **See result** to go to the debrief. If you closed the kiosk part-way, walk back to it and press E to carry on from where you were.
 
 Graham Whitfield may have a word when you talk to him again afterwards.
 
@@ -175,7 +175,7 @@ Graham Whitfield may have a word when you talk to him again afterwards.
 |---|---|
 | Feedback straight after each answer | It explains what gave the message away, or why it was fine. Read it before moving on. |
 | The feedback says a check would have done | A real message still takes a colleague's time. Next time, verify first. |
-| A list of things to pick from after your choice | Choose each thing you noticed, then read the explanation. |
+| A list of things to pick from after your choice | Choose each thing you noticed, then read the explanation. There is no list if you chose to go along with it (Trust, Comply, Approve). |
 | The last screen asks you to read through | Take your time. It is the end of the episode. |
 | Each message looks different: an email, a call, a text, a prompt, a page | Each channel has its own signs. The same questions still work for all of them. |
 | Something looks stuck or broken | Tell your facilitator. |

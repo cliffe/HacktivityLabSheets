@@ -144,9 +144,9 @@ If nothing comes of it, look again at the page you chose and what it asks for.
 
 1. \==action: Take the box from Zainab (talk to her if she does not speak up first)==.
 2. \==action: Walk east into the café, to the big leafy plant in the corner past the tables==, and hide the box there.
-3. \==action: Open the box's console and scan for networks==.
-4. \==action: Copy the network with the most devices already connected, the one the regulars already use==.
-5. \==action: Set the sign-in page to the one that asks for an email and a password==.
+3. \==action: Open the box's console; the **Recon** tab lists the networks==.
+4. \==action: On the **Clone** tab, under **Network to copy**, pick the one with most devices==.
+5. \==action: Under **Portal page** pick **Sign-in page**, then press **Start**==.
 6. \==action: Wait until a customer's laptop joins. Zainab speaks up, so talk to her==. Answer her question however you think it went.
 7. \==action: Choose **Back to the kiosk**==.
 
@@ -172,7 +172,7 @@ Each scene is a short moment from an ordinary day. Read it through and pick what
 
 1. \==action: Read the scene==.
 2. \==action: Pick the choice closest to what you would do==.
-3. \==action: Continue when the scene is done==.
+3. \==action: Press **Next choice**, and after the last scene **See where they led**==.
 
 </details>
 
@@ -310,7 +310,7 @@ In the spot-it version there is no step to a desk.
 1. \==action: If the kiosk sends you to a colleague, follow the prompt and talk to Chidi Okeke at his desk==.
 2. \==action: Wait for the kiosk to come back. If it has not reopened after a short while, walk back to it and press **E**==.
 3. \==action: Read each item in the debrief==.
-4. \==action: Open the panels that explain how the attacks work, if the debrief offers them==.
+4. \==action: Read the panels that explain how the attacks work==.
 5. \==action: Read the habit to keep and the box on how to report where you work==.
 
 </details>
