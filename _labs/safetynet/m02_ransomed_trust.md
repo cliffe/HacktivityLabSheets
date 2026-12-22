@@ -671,7 +671,7 @@ Four places name the kind of code it is: the **Estates Audit Snag List** in the 
 
 The same code opens **Dr. Kim's Safe**, which is optional.
 
-**To learn more in game:** once the flag from the backup server's public files is in at the drop-site, HaX has **[I need the offline backup keys]**.
+**To learn more in game:** once the flag from the backup server's public files is in at the drop-site, HaX has **[I need the offline backup keys]**. The option goes once you have asked for the last step, **[Just tell me where.]**.
 
 </details>
 
@@ -708,7 +708,7 @@ If you cannot find the code, there is a second route. Behind the rack in the Ser
 
 Once your booking has been pulled, go back to Bernie and ask whether anyone has come through tonight who does not belong. Her **Reception Desk Visitor Log** also has a security entry nobody signed. Read the **Night Handover Board** in the Night Handover room: look at Friday's fire drill and who authorised it. Ask Val about drills, and take her notebook (**Val's Pocket Notebook**).
 
-Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same.
+Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same. If you try the keypad before you have the code, HaX sends a text, and the phone then offers **[Who'd have the boardroom code?]**.
 
 The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number when it opens, so you cannot finish this stage until the server work gets that far.
 
@@ -795,7 +795,7 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 1. \==action: Pick up the Planted Network Device in the IT Department== and read what Ghost sends.
 2. \==action: Open the Hospital Recovery Console== once you hold the restore manifest. The narrator says the console is ringing, then Ghost's video call starts.
 3. \==action: Listen to the terms all the way through==. If you close early it replays next time.
-4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the screen answers "Connection held open." Refusing ends with Ghost saying you will pay them or do it slowly, then telling you the recovery console is still there, and the screen going black.
+4. \==action: Accept, refuse, or say you need time==. Accepting unlocks Ghost's keys as a fourth recovery option and the screen answers "Connection held open." Refusing ends with "Then you'll pay me, or you'll do it slowly. Either way the ward waits.", and the screen cuts to black.
 
 </details>
 
@@ -854,7 +854,7 @@ You can transmit everything or keep it internal. The relay lists the base bundle
 
 If optional tasks are still open when you close the relay after naming the insider, or when the debrief reaches its end, a box titled **Before the mission ends** lists them and asks "End the mission now, or keep going?", with the buttons **Keep going** and **End the mission now**. On a walk-out, the relay close waits for that scene first. At the terminal, Keep going leaves you on the same confirm screen, so you can go and finish something and come back. At the end of the debrief, Keep going leaves the credits waiting: the objectives panel shows an **End the mission** button, and the credits start by themselves once nothing optional is open. Nothing is lost by choosing Keep going, and you can reload and still end it later.
 
-One optional task appears late: **Tell Val what you found**. Once Val's booking trouble is behind you and you have either owned the backup server or named the insider, she has a new option ("I said I'd tell you what I found."). It is worth a moment of goodwill and clears the box.
+One optional task appears late: **Tell Val what you found**. Once Val's booking trouble is behind you and you have either owned the backup server or named the insider, she has a new option ("I said I'd tell you what I found."). It is worth a moment of goodwill, but the **Before the mission ends** box does not list it. If you answered **[Deal.]** when Val asked you to report back, you may hear "You said you'd tell me. Go on." as you pass along the Main Corridor.
 
 </details>
 
@@ -867,7 +867,7 @@ Several decisions run through the night, and each shows up in the ending:
 - **Dr. Kim and the board vote.** What you tell her to do about the ransom is remembered and read back against what you do at the console.
 - **Ward 3.** Whether you find the pump in time, by which route, and who you tie up on the way. The credits record it as found and isolated, cut at the source, patient arrested, or cut before they used it.
 - **The recovery console.** Time, money, patient risk and who keeps a way in all pull in different directions, and the console shows each cost before you confirm. Ghost's offer, if you take it, comes with a promise you can keep or break at the terminal.
-- **The insider.** You can arrest them quietly, name them publicly, hand them to SAFETYNET or fight them. If you never name them, they confront you at the terminal and walk out. You can also accuse the wrong person.
+- **The insider.** You can arrest them quietly, name them publicly (only offered before the relay decision has gone), hand them to SAFETYNET or fight them. If you never name them, they confront you at the terminal and walk out. You can also accuse the wrong person.
 - **Civilians and staff.** You can knock out Bernie, Dr. Kim, Gary, Val, the nurses, the night porter, the night domestic or a patient. The debrief and credits record each. HaX tells you at once if you hit one of the night staff. They stay hostile in that room until knocked out, and neither takes a break again.
 - **Exposure.** Whether the hospital's failures reach the public, and whether Gary's warnings do.
 
