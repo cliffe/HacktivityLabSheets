@@ -420,12 +420,18 @@ The mission only closes once every server flag is in: the archive key, the two f
 
 Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. If you have already been into the server room, Agent HaX texts you after that first brush-off to say which file he is waiting for. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works only as far as the evidence you lay out: Derek reacts to what you actually hold, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
 
+A fight has a clock on it. If you choose to fight him, or hit him first once you have read the archive, Derek starts typing in his launch code and a **SENDING** bar fills over 60 seconds. Each hit on him stops it for 4 seconds. ==action: Knock him out before the bar fills== and the code never goes in. Have the launch code from the server work ready before you start.
+
 </details>
 
 <details markdown="1">
 <summary>Nudge: stopping the attack</summary>
 
 After the confrontation the launch device ends up with you. On most paths Derek hands it over and it goes straight into your inventory; if he goes down in a fight, he drops it on the break room floor, so ==action: pick it up==. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching shows as a failed mission.
+
+If Derek filled the **SENDING** bar in a fight, a **SHATTER LAUNCH** countdown starts at five minutes. ==action: Deal with Derek, take the device and abort it with the code== before the clock reaches zero. You can also launch at once. The countdown stands still and reads **PAUSED** while you are on the Kali terminal, the drop-site terminal or the launch device, so fetching the code does not cost you time on the clock.
+
+If it runs out, the messages go out. That is a failure for SAFETYNET, not a game over: deal with Derek if he is still up, ==action: enter the code on the device anyway== for the prosecution, and report to Agent HaX. The debrief and credits still play.
 
 **To learn more:** the launch code comes from the server work. The companion sheet covers that stage if you do not have it yet.
 
