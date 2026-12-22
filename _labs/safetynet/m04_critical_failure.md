@@ -295,7 +295,7 @@ Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue 
 
 **Where:** the far end of Battery Hall 1. **Goal:** nothing required. He is an optional encounter.
 
-> Hint: Leave him alone and nothing happens. Talk to him and you have more than one way to end it.
+> Hint: Stay out of his view cone and nothing happens. If he sees you, he challenges you. Talk to him and you have more than one way to end it.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -313,7 +313,7 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 <details markdown="1">
 <summary>Nudge: the quiet route</summary>
 
-Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. If you rush the read, she hears the cloner buzz and turns hostile. A hostile Relay is slower than you, and she gives up a chase when you leave the room. Put her down, or get out and regroup.
+Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. You get the card, but she hears the cloner buzz and turns hostile even when the read goes well, so be ready to leave. A hostile Relay is slower than you, and she gives up a chase when you leave the room. Put her down, or get out and regroup.
 
 </details>
 
@@ -350,7 +350,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 <details markdown="1">
 <summary>Nudge</summary>
 
-Pick the **OptiGrid Tool Case** with your Lock Pick Kit. It is a medium lock, so it takes a bit longer than the locker did. Inside you will find a **Fingerprint Kit**, a job card, **OptiGrid Job Card #4782 (back page)**, and a **Bypass Module Config Sheet**. Read the job card. It tells you whose print the crew used on the plant-room door, and points at the panel in Battery Hall 1 where they got it.
+Pick the **OptiGrid Tool Case** with your Lock Pick Kit. It is a medium lock, so it takes a bit longer than the locker did. Inside you will find a **Fingerprint Kit**, a job card, **OptiGrid Job Card #4782 (back page)**, and a **Bypass Module Config Sheet**. Read the job card. It tells you whose print the crew used, and that they sign the duty round by hand. The Facility Layout Map in the operations office puts that log at the Hall 1 panel.
 
 **Learn it:** ==action: Read the Workshop Access Log and the Network Monitoring Station== before you leave. They show how long the crew had on this site.
 
@@ -363,7 +363,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 
 1. \==action: Open the Lock Pick Kit and pick the OptiGrid Tool Case==.
 2. \==action: Take the Fingerprint Kit, the job card and the Bypass Module Config Sheet==.
-3. \==action: Read the job card==. It names a panel in Battery Hall 1.
+3. \==action: Read the job card==. It mentions the duty round, which is logged at the panel in Battery Hall 1.
 
 </details>
 
@@ -412,7 +412,7 @@ This is quiet work that can be done before the server work, while nothing is cou
 
 </details>
 
-> Warning: If you reload the page between lifting the print and using it on the door, the lift is lost. Lift it again and the door will then open. Once the door is open, it stays open.
+> Warning: A lifted print is saved with the game, so it survives a page reload. Once the door is open, it stays open.
 
 ### The Plant Room {#hints-plant}
 
@@ -458,7 +458,7 @@ None of these is scored as right or wrong. They change what the debrief says abo
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
 3. \==action: Go east to the loading dock== and look at the **Abandoned Extraction Go-Bag**.
-4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. HaX names what you have not read yet, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
+4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. The warning lists what is still open, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
 5. \==action: Check nobody is still hunting you before you call==. If Relay is still on your tail, the call-in refuses and HaX tells you to get clear first.
 
 </details>
@@ -516,7 +516,7 @@ None of these is scored as right or wrong. They change who is safe at the end an
 
 </details>
 
-After you decide, ==action: finish anything you still want to read, then ring HaX from her thread to be brought in==.
+The disclosure choice comes at the debrief, after you have been brought in, so ==action: finish anything you want to read before you ring HaX==.
 
 ## What the Tools and Locks Are Telling You {#error-messages}
 
@@ -539,7 +539,7 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>The operations office and security office paperwork</summary>
 
-The Maintenance Work Orders, Facility Layout Map and Budget Cut Memo in the operations office, and the Camera System Logs, Security Camera Monitors and Access Control Export in the security office, tell the story of how the cell got in and which gaps they used. None of it gates progress, and the debrief rewards the curious.
+Vance's Email: Unscheduled Crew, the Facility Layout Map and Budget Cut Memo in the operations office, and the Camera System Logs, Security Camera Monitors and Access Control Export in the security office, tell the story of how the cell got in and which gaps they used. None of it gates progress, and the debrief rewards the curious.
 
 </details>
 
@@ -555,7 +555,7 @@ The **BMS Interlock-Bypass Module** in Battery Hall 2 can also take a print. It 
 
 Nine people are working in Hall 2, among them Gareth Price, Dee Okafor and Sam Whitlock. There is a way to get them out, but it needs someone with the evacuation alarm, and the phone will tell you what sounding it costs before you decide. It is your call. If the cell takes one of the crew first (Dee), the head count in Hall 2 and in the debrief drops to eight.
 
-The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. In his own thread, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be ready for you. If the attack is already mapped, she comes hunting.
+The alarm is on Robert Vance's desk. Once you have found out something is wrong (the dial, or how the cell took control), **[Can we get the night crew out of Hall 2?]** on HaX's phone points you to him. Vance will only take it on once he trusts you, so tell him who you are first. Face to face, he offers **[Is anyone working in the halls tonight?]** and, once you have asked, **[Sound the evacuation. Get the night crew out.]**. By phone, choose **[The night crew in Hall 2. Can you get them out?]** then **[Sound it. Get them out.]**. If a bank has already vented, it is too late and HaX says so. Sounding the alarm alerts the cell as well, so expect Relay to be ready for you. If the attack is already mapped, she comes hunting.
 
 If you leave the alarm where it is, keep an eye on the **H₂ Gas Detector Panel** in Battery Hall 1 once the hydrogen warnings start. It is off the control network, like the dial. While the cell is still quiet and nobody has warned the crew, it also shows that the local horn has been cut, so the people in Hall 2 are still trusting the board.
 
