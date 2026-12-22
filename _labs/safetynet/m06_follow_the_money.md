@@ -459,14 +459,14 @@ The clock starts here. Once you have found the fund and hold the release authori
 
 ![Kemal Aydin at the executive wing]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/13-executive-wing-minder-kemal.png)
 
-> Hint: Kemal walks a short loop between two doors and his cone of sight is drawn on the floor. The CEO's office is key-locked and he holds the key.
+> Hint: Kemal guards the CEO's door and his cone of sight is drawn on the floor. The CEO's office is key-locked and he holds the key.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
 Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. Repeat visits cycle a short refusal; the routes stay the same. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
 
-**Learn it:** ==action: Watch one full loop of his cone== from the west door before you decide.
+**Learn it:** ==action: Look at where his cone points from the west door== before you decide. Once you have found the fund he stops walking his loop and stands by the CEO's door.
 
 </details>
 
@@ -492,7 +492,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 <details markdown="1">
 <summary>Nudge: Satoshi Nakamoto II</summary>
 
-His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing is available only when you hold the recovery keys from the server work; watching is always available, and "not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. If you have not found the fund by then, the question waits: once you have, his menu offers **[About the fund. I'm ready to decide.]**. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** he gives his own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
+His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing and watching both need the fund found first, and freezing also needs the recovery keys from the server work. "Not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. If you have not found the fund by then, the question waits: once you have, his menu offers **[About the fund. I'm ready to decide.]**. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** she gives her own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
 
 </details>
 
@@ -519,7 +519,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
-After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out (if you ask again later, he says they are close now), so whatever you leave behind becomes their evidence. If The Architect's safe is still shut, HaX reminds you of it before letting you go. Choose **[Bring me in.]** to leave; if optional objectives are still open, the game lists them and asks whether to end the mission now, and **[Not yet. I'm still looking.]** leaves you in the building to go on. You can ring again from the same menu.
+After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out (if you ask again later, she says they are close now), so whatever you leave behind becomes their evidence. If you have not taken the file from the CEO's safe, HaX rings you first: choose **[Bring me in.]** to leave, or **[Not yet. I'm still looking.]** to stay and ring again later from the same menu. If you have the file, **[I'm done here. Bring me in.]** takes you straight out. Either way, if optional objectives are still open, the game lists them and asks whether to end the mission now.
 
 If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
 
@@ -554,7 +554,7 @@ Her office is west off the trading floor and the door wants her CTO Access Badge
 <details markdown="1">
 <summary>The executive safe</summary>
 
-A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office says what the safe is set to, without giving the number. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is a fourth source, one HaX does not name. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** gives a general steer first; ask again and it points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
+A four-digit safe in the CEO's office. The clue is spread across the building. The **Framed Press Clipping** in the executive wing gives his motto. The Architect's email in Dr Volkova's office has a postscript about the safe: he knows what the CEO set it to, but he does not say. Priya's **Privacy Coin Mixing Analysis** has a margin line. The **Desk Plaque: The Supply Clock** on his desk is a fourth source, one HaX does not name. Read them together and the safe's four digits follow. If you reach the fund without them, Agent HaX's phone nudge **[Where do I look for the safe?]** gives a general steer first; ask again and it points at the email, Priya's margin notes and the press clipping. Inside is a file on The Architect's identity, and skipping the safe means the debrief acknowledges the gap.
 
 **Learn it:** ==action: Work out the year yourself== from the margin line before you enter anything.
 

@@ -425,9 +425,9 @@ HaX's **[What does the Director need from me?]** option checks your progress and
 
 When you have all three, **[About the door audit, sir.]** becomes **[I can name the leak, sir.]**. Choose it and he asks for a name, with **[Not yet, sir]** as a way out. A name you have already filed is hidden.
 
-A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more, and it takes a second trip to the Director, because the conversation closes after each wrong name. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
+A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more. The conversation stays open after the first, so check your notes before you name anyone else. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
 
-The right name does not close it yet. He asks when the plan was opened, and if you have not found a clock he tells you which source has it. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that a sealed evaluation of the leak is in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
+The right name does not close it yet. He asks when the plan was opened. If you have not read HaX's timeline, he tells you where the time is written down. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that a sealed evaluation of the leak is in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
 
 If you walk out before the minute question, **[About when the plan was opened, sir.]** brings it back.
 
@@ -450,7 +450,7 @@ If you walk out before the minute question, **[About when the plan was opened, s
 
 If the Director is out of action (knocked out or hostile), HaX takes the reading from you by phone. Open your phone and choose **[I can name the leak.]**. It needs the audit and a clock. She asks who opened the plan and files whatever name you give as a report. A wrong name is recorded as a miss ("That's a miss, and it's on the record", then a question about who was still inside the lab when the plan opened), the names stay open, and you can try another. The miss is remembered in the debrief. There is no redial and no minute question. The right name closes the case board.
 
-HaX's **[Where would the door logs be?]** option points you at the Security Archives and the break room if you are missing a source.
+HaX's **[Where would the door logs be?]** option points you at the Security Archives and the break room until you have read the Badge Audit Printout. If you only need the clock, look at her timeline in the break room.
 
 Once the case is closed with the Director, he gives you the code for the interrogation suite if you have not already read the code card, and points you at his safe. The code goes into your notes. **[The suite code again, sir?]** repeats it.
 
@@ -576,7 +576,7 @@ If the Director already named the leak on the evidence, he has given you the cod
 
 **Where:** the Interrogation Suite, south of the Crypto Lab. **Goal:** face the leak. The confrontation opens when you have named the leak on the evidence and all the server evidence has come through the Evidence Relay Terminal. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
-> Hint: You can open the suite door before the evidence is in. The room is empty then, and the wall reads "Awaiting evidence". Come back when HaX tells you the chain is complete. When it is, the scene starts by itself a few seconds after you step in, so give it a moment.
+> Hint: You can open the suite door before the evidence is in. The room is empty then, and the wall says the case is still waiting. Come back when HaX tells you the chain is complete. When it is, the scene starts by itself a few seconds after you step in, so give it a moment.
 
 <details markdown="1">
 <summary>Nudge: before you go in</summary>
@@ -641,7 +641,7 @@ Several decisions run through the mission and show up in the ending:
 | The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
 | The Director corrects your name with a line about reading the row against the minute | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
 | The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Get root on the server and bring him the logs |
-| The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says which source has it if you have none |
+| The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says where to find it if you have not read HaX's timeline |
 | HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Go back to the audit and the clock |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
 | The Visitor Badge Printer rejects the PIN | It is a four-digit facilities PIN, from the sticky note, and is not the safe's code. A correct PIN hands you the badge straight away |
@@ -650,7 +650,7 @@ Several decisions run through the mission and show up in the ending:
 | The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Wait until he leaves, or use a suspect's key next time |
 | CyberChef output is gibberish after one operation | It is layered; undo the outer layer first, then decode again |
 | The stick's file reads "0 bytes. Last written: tonight." | The file was wiped after the floor heard you were looking; the print on the casing is still there |
-| The Interrogation Suite is empty and the wall reads "Awaiting evidence" | You have not yet named the leak, or the server evidence is not all in |
+| The Interrogation Suite is empty and the wall says the case is still waiting | You have not yet named the leak, or the server evidence is not all in |
 | Nightshade's Workstation reads "SESSION LOCKED" | It is scenery; it opens nothing |
 
 ## Optional Side Content {#optional}

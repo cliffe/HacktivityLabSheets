@@ -308,7 +308,7 @@ HaX's field guide and the Concepts section on RFID both cover read, crack and em
 <details markdown="1">
 <summary>Nudge: the bins and the print</summary>
 
-At the hatch she is feeding a shredder, and you can pull one thing from the bins before it goes in. There are three bins at the hatch: Derek Lawson's file, the Social Fabric letters, and, if Nightshade tidied his locker in an earlier mission, his own copy. You pull one through and the other two are shredded. Pick the one you want to save; if you never choose, the game hands you Derek's file.
+At the hatch she is feeding a shredder, and you can pull one of two bins through before it goes in: Derek Lawson's file, or the Social Fabric letters. If Nightshade tidied his locker in an earlier mission, his own copy takes the letters' place. You pull one through and the other is shredded. Pick the one you want to save; if you never choose, the game hands you Derek's file.
 
 Her **Rubber Stamp** sits on the shelf by the hatch. Dust it with the Fingerprint Kit and lift her print. The handle is textured, and the game tells you which lifter suits the surface. You use the print at the cage's plan cabinet.
 
@@ -325,7 +325,7 @@ Her **Rubber Stamp** sits on the shelf by the hatch. Dust it with the Fingerprin
 
 </details>
 
-> Warning: Knocking the director out skips the conversation and the credits record it. The clone and the print are both reachable without a fight.
+> Warning: The director can't be hurt at the hatch. Knocking her out later, in the cage, is possible, and the credits record it. The clone and the print are both reachable without a fight.
 
 ### The Restricted Cage and the Plan Cabinet {#hints-cage}
 
@@ -501,9 +501,9 @@ The owner flag opens the identity scene, and you answer in one of three ways. No
 
 After the call HaX texts that the field guide for the last step on Tomb Beta is ready. Ask her for it ("[I need a field guide.]", then "[Tomb Beta, the last step.]") when you want help with the control flag; the server work itself is in the companion sheet. The option goes away once the control flag is in.
 
-The control flag brings a text from HaX about the hour read, and then a call from the Architect's man that you hear, not just read.
+The control flag brings a text from HaX about the hour read, and then a call from the Architect himself that you hear, not just read.
 
-You can also decide the vendor notice. Sending it starts a fix for the four hundred sites that run the flaw, and SAFETYNET stops seeing what Critical Mass does through it; holding it keeps the flaw open and the watch running. HaX's phone carries the choice as "[His notice.]", with "[Hold it for now.]" as the other answer. That row appears once the identity scene is done.
+You can also decide the vendor notice. Sending it starts a fix for the four hundred sites that run the flaw, and SAFETYNET stops seeing what Critical Mass does through it; holding it keeps the flaw open and the watch running. Choose "[His notice.]" on HaX's phone, then answer "[Send it.]" or "[Hold it for now.]". The row appears once the identity scene is done.
 
 </details>
 
@@ -527,7 +527,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 
 The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
 
-You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet he tells you to leave his uplink alone; he does not stop you or cost you time, and when you pull it he rings his handler.
+You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet, and not already after you, he warns you once to leave his uplink alone. The warning does not stop you or cost you time. Pull the lead anyway and the wipe stops, then he attacks you: fight him or walk out.
 
 ![The salvage cage during the wipe. A red timer at the top reads Tomb Beta wiping, 00:25, and the Tomb Beta server rack on the left glows red.]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/12-two-minute-wipe-salvage-cage.png)
 
@@ -563,7 +563,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 <summary>Steps</summary>
 
 1. \==action: Finish anything you still want to read or do==. Optional tasks stay open until the debrief.
-2. \==action: Choose **[Bring me in.]** on HaX's phone==. A "Before the mission ends" box asks whether to keep going or end the mission now. Choose to end it, then confirm once more.
+2. \==action: Choose **[Bring me in.]** on HaX's phone, then choose it again to confirm==. If optional tasks are still open, a "Before the mission ends" box asks whether to keep going or end the mission now. Choose to end it.
 3. \==action: Report to Netherton in the hangar==. If you are not ready, choose **[Give me a minute, sir.]**. Nothing changes, and Netherton tells you to let HaX know when you are ready. Choose **[Bring me in.]** on her phone again to reopen the debrief (it also reopens if you reload the game).
 4. \==action: Watch the credits==, which list what you did and what you left.
 
