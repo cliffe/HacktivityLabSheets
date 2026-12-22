@@ -465,7 +465,7 @@ None of these are needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>The main office filing cabinet</summary>
 
-A chalkboard in the main office hints at the code ("think election year"). Opening the cabinet gives you Viral Dynamics's own strategy document, which shows the company's influence business is legal on paper and chilling in practice.
+A whiteboard in the main office hints at the code ("think election year"). Opening the cabinet gives you Viral Dynamics's own strategy document, which shows the company's influence business is legal on paper and chilling in practice.
 
 </details>
 

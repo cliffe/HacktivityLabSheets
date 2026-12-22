@@ -497,7 +497,9 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 <details markdown="1">
 <summary>Nudge</summary>
 
-The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. Your phone rings for it, with the task "Take the call with HaX and Netherton". The call waits for Nightshade's file: if you pick the file up only after the owner flag, it rings once you have matched the hand.
+The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. A new task, "Take the call with HaX and Netherton", appears first, and your phone rings a moment later. The call waits for Nightshade's file: if you pick the file up only after the owner flag, it rings once you have matched the hand.
+
+After the call HaX texts that the field guide for the last step on Tomb Beta is ready. Ask her for it ("[I need a field guide.]", then "[Tomb Beta, the last step.]") when you want help with the control flag; the server work itself is in the companion sheet. The option goes away once the control flag is in.
 
 The control flag brings a text from HaX about the hour read, and then a call from the Architect's man that you hear, not just read.
 

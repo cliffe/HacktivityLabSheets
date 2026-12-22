@@ -402,7 +402,7 @@ After the first patient in Bay B has died (paid, free keys or both key sets), th
 
 **Where:** the IT Department, east of the Night Handover room. **Lock:** a key lock on the door (easy). **Goal:** get the **Server Room Keycard** from Gary.
 
-![Picking the IT Department door with the override key]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
+![Choosing the override key for the IT Department door]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/09-it-door-key-lock.png)
 
 > Hint: The server room reader only takes a card that already exists, and Gary Whitlock holds the only one. What does a man who has been ignored for six months want from the next person through his door?
 
@@ -483,8 +483,6 @@ Read **Gary's Password List**. It lists a short run of passwords he describes as
 
 **Where:** the Main Corridor, then the **Security Office** at its west end, then the Server Room beyond. **Lock:** a key lock on the Security Office door (easy), with Val Okonkwo standing in front of it. **Goal:** get through the Security Office.
 
-![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
-
 > Hint: Whoever stands at that door decides if it opens tonight. A person can open it, a key can, a pick can. What does Val need to believe before she acts?
 
 <details markdown="1">
@@ -520,6 +518,8 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 1. \==action: Go to the Main Corridor and talk to Val Okonkwo==.
 2. \==action: Show her a lanyard (with a story that fits it), ask Bernie to vouch, or pick the route you prefer==.
 3. \==action: Walk through the Security Office to the west door==, the Server Room.
+
+![Val Okonkwo at the Security Office checkpoint, with the response choices]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/14-val-checkpoint.png)
 
 </details>
 
@@ -570,8 +570,6 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 
 **Where:** inside the rack door in the Server Room, with the CyberChef Workstation next to it. **Clue:** **Printed Note, Taped Inside the Rack**.
 
-![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
-
 > Hint: The letters are wrong, but the word lengths and the spaces look right. Whoever wrote it was hiding it from a passing glance, not from you. Think about what simple cipher keeps word lengths.
 
 <details markdown="1">
@@ -589,6 +587,8 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 1. \==action: Take the CyberChef Workstation== from the Server Room.
 2. \==action: Paste the note into **Input**==.
 3. \==action: Add **ROT13**== (search for it) and read the output. Thirteen is the usual shift.
+
+![The coded note from the rack decoded with ROT13 in CyberChef]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/16-cyberchef-rot13.png)
 
 **Learn it:** ==action: Decode the first word of the note by hand==, shifting each letter back 13 places, then check it in CyberChef.
 
@@ -895,7 +895,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | The Security Office door does not open | Val has not opened it. Pass her, or pick it while she is walking away from it |
 | The server room reader refuses | You do not hold the Server Room Keycard. No key or pick works on that door |
 | Gary's Workstation rejects the password | An entry is mistyped or in the wrong case. Copy it exactly as it is written on the note |
-| The Emergency Store Safe rejects a code | The clue you used is about something else. Check the audit list and the plaque |
+| The PIN-Locked Safe in Emergency Store rejects a code | The clue you used is about something else. Check the audit list and the plaque |
 | The PIN Cracker shows amber but no green | The right digit is in the wrong slot. Move it |
 | CyberChef output is still gibberish after ROT13 | The text is not ROT13, or you ran it twice. Check the shape against the table |
 | Val says "Stay where you are" | Your cover has been pulled. Show her a pass, have Bernie vouch, or find another way |
