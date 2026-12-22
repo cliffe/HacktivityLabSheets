@@ -229,6 +229,13 @@ Close the briefing and take the aside that follows; it opens the search for the 
 ![The blast tunnel, with the guard post, the guard's green sight cone and your agent standing outside it]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/02-blast-tunnel-guard-post.png)
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+Walk down the blast tunnel. The inner door opens as you reach it, so you do not need to do anything at it, but keep out of the guard's green sight cone. In the security office, the duty handset rings. Answer it: the **Take the call** task stays locked on your list until you are in the room, and HaX opens the stair down after the call. While you are in here, look at the Monitoring Desk, the Fitter's Locker and the Records Cupboard. They belong to later stages, and the Records Cupboard has its own code.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Go down the blast tunnel==; the inner door opens on a clean approach.
@@ -278,6 +285,15 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 > Hint: Two flags here: the release console and the sealed hatch. The gallery stair opens once both are in and the power is cut. On some runs Ghost can open that stair for you; HaX can open it without them.
 
 ![The server hall, with your agent at the release console and a doctor and two patrolling guards in the room]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/06-server-hall-release-console.png)
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Two things need doing here, in this order: look for what you can pick up, then submit the two flags. Look under the release console: the card tucked there opens the staging copy that the server work needs, and a duty sheet by the racks helps with the hatch. The console and the hatch each take one flag, and the gallery stair opens once both are in and the power is cut. Two guards watch the room, so if one challenges you, back off, or bring the raid team up and both stand down. The **Release Console: Share Controls** is a separate object from the Field Console. Read what each choice costs before you use it.
+
+**To learn more in game:** the server work for the flags is in the companion sheet.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
@@ -431,6 +447,18 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Finish anything you want to read or submit== before you go to the Architect's console. The decisions play through once they start.
+2. \==action: Go to the Architect's console== and talk to him. HaX names anything still open: the backdoor in the hall, or WREN still unnamed.
+3. \==action: Choose whether to stop the release or take the key==. Stopping it stops the Seattle count. If the sleeper is still free, she comes through the service door for the key: fight her yourself or call Quintero.
+4. \==action: Answer Netherton on the database==: secure it, coordinated disclosure, or wipe both copies. Wiping both ends the night there.
+5. \==action: Decide his end== if the night goes on: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits.
+6. The closing scene follows.
+
+</details>
+
 > Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. The first warning is at his "I'll wait"; later ending picks still warn, except the ten-second reach. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not. HaX names open work before "Stop it." If you answer "Not yet. I want to finish something." at that first warning, HaX tells you once that the clock is still running.
 
 ### The Closing Scene {#hints-closing}
@@ -440,6 +468,13 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 > Hint: The ending you chose sets the closing scene. Let it play; the credits follow and list what you did.
 
 ![The closing scene at the forward post a few minutes before six, with the Director and a short list of people to speak to]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/10-forward-post-before-six.png)
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+You do not need to do anything here. The ending you chose at the console sets the scene: six o'clock, or a hearing, or the Citadel. Talk to the Director and anyone on the short list if you want to hear what they have to say, then let the scene close. The credits follow and list what you did across the season.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
