@@ -81,7 +81,7 @@ Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID C
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start on the money trail?]** (early on), **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
-- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]** and **[RFID cloning.]**.
+- Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. A guide appears on that menu only once you have met the thing it covers. For this sheet the useful ones are **[Lockpicking.]**, **[RFID cloning.]** and, once you have tried the signing case, **[Fingerprints.]**.
 
 > Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
 
@@ -563,7 +563,7 @@ A four-digit safe in the CEO's office. The clue is spread across the building. T
 <details markdown="1">
 <summary>The print on the press clipping and the signing case</summary>
 
-The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface.
+The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface, and her **[Fingerprints.]** field guide covers dusting and lifting.
 
 </details>
 
@@ -683,7 +683,7 @@ Each step was a failure of one control: a cover nobody checked, a badge that ans
 
 ## Further Reading {#further-reading}
 
-- The SAFETYNET field guides handed out in this mission, published online: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/) and [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/).
+- The SAFETYNET field guides handed out in this mission, published online: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/), [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/) and [Fingerprints](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/fingerprint-lifting/).
 - The companion [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet, for the backend server work.
 - The Cyber Security Body of Knowledge (CyBOK) chapters on Authentication, Authorisation and Accountability, on Adversarial Behaviours, and on Applied Cryptography.
 - Public guidance on money laundering through cryptocurrency exchanges, such as the Financial Action Task Force's material on virtual assets.
