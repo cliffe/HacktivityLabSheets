@@ -615,7 +615,7 @@ Several decisions run through the mission and show up in the ending:
 
 **Where:** wherever you are once the confrontation is over. **Goal:** report to the Director.
 
-![The debrief with Agent HaX]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
+![The debrief with Director Netherton]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
 
 > Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
 
