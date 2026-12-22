@@ -127,7 +127,7 @@ If the kiosk has not reopened a short while after you finish, walk back to it an
 
 1. \==action: Read each situation and choose the response you would give at work==. There is no order to follow, and no response is hidden.
 2. \==action: If the kiosk offers a visit to the leaver's desk and you take it, go through the door on the east side of the training room into the open-plan office, and walk to the leaver's desk==.
-3. \==action: Pick up each item from the desk, press **E** on it to read what it is, and put it in the place whose label matches who it belongs to==. Each place on the desk has a label, and the item's description says more. A sealed box may appear on the desk later in the scene, so look again before you finish.
+3. \==action: Pick up each item from the desk, press **E** on it to read what it is, and put it in the place whose label matches who it belongs to==. Each place on the desk has a label, and the item's description says more.
 4. \==action: Walk back to the kiosk if it has not reopened on its own==.
 
 </details>

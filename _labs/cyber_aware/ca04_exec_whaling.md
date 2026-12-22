@@ -111,7 +111,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting, though not every fact you find is current, so prefer details that fit together. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
+The firm's site has a people page and an events page, and each is worth opening. The social media page has posts about the firm and the partner. Anything an attacker could use in a message is worth noting, though not everything you find is useful, so prefer details that fit together. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake message feel real. A name, a travel detail, a time and a job title each help the writer in a different way.
 

@@ -6,7 +6,7 @@ description: "A short walkthrough for the Cyber Aware episode Fake sign-in pages
 overview: |
   In this episode you spend a training day at Quayholt Insurance. You start as the attacker. You look at what Quayholt has made public, build a sign-in page that looks like the company's own, and send one email that carries its link. Nothing you build or write leaves the game.
 
-  Then you swap seats. You check five web pages that sit behind links in a Quayholt inbox, some real and some built to collect passwords. Each answer is explained as you go.
+  Then you swap seats. You check five web pages, most of them reached from emails, some real and some built to collect passwords. Each answer is explained as you go.
 
   This sheet is a walkthrough for office staff, with no technical background needed. It gets you started, lists the route, gives layered hints stage by stage for when you are stuck, and ends with a short note tying each sign to advice you can use at work.
 tags: ["cyber-aware", "fake-sign-in-pages", "credential-harvesting", "phishing", "social-engineering", "security-awareness", "osint", "break-escape", "game-based-learning"]
@@ -209,7 +209,7 @@ Each part the game picks out is one of your choices from the last two stages. No
 
 ### Stage 6: Check five pages {#hints-pages}
 
-**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of five pages, open the link in the inbox, look at the page, and decide what to do with it. Feedback comes straight after each answer.
+**Where:** the kiosk (the spot-it version starts here, after its short brief). **What it wants:** for each of five pages, select it in the list, look at the page, and decide what to do with it. Feedback comes straight after each answer.
 
 > Hint: Before you read the page, read the address it is on. Then ask whether anything about the address, the certificate details or the request is different from the real sign-in you already know.
 
@@ -241,7 +241,7 @@ Look at what the page asks you to type. Ask whether the page wants an extra deta
 
 For each page:
 
-1. \==action: Open the link from the inbox and read the full address in the address bar, character by character==.
+1. \==action: Select the page in the list and read the full address in the address bar, character by character==.
 2. \==action: Compare it with the address you already use to sign in==.
 3. \==action: Check what the page asks you to type, and whether that makes sense for a page on the address you hold==.
 4. \==action: If the address is not the one you hold, do not type anything. Report the page==.
