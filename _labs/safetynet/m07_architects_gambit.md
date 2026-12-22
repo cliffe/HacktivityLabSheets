@@ -596,11 +596,11 @@ The abort goes in when you put the root flag through the relay. The **Cascade Co
 <summary>Recipe</summary>
 
 1. \==action: Go into the SCADA control room== and, before you take the operator login, talk to Dr James Mercer. Ask what you want. Some options only appear once you hold the Signed Casualty Projection, Elena's account or the second document.
-2. \==action: Submit the operator login flag at the Relay Terminal==. The cascade clock starts and Mercer begins opening the breakers.
+2. \==action: Submit the operator login flag at the Relay Terminal in the server hall==. The cascade clock starts and Mercer begins opening the breakers.
 3. \==action: Go to the Feeder Reclose Panel== by the right-hand wall of the SCADA room, lift the guard, press the button and confirm. The board goes green a block at a time.
-4. \==action: Submit the root flag at the relay==. That is what puts the abort in. If the feeders were cut, reclose them first or the relay has no power.
+4. \==action: Submit the root flag at the relay==. That is what puts the abort in. If the backup power has been cut and Mercer's feeders are open, reclose them first or the relay has no power.
 5. \==action: Open the Cascade Control System== once the abort lands, and read the confirmation. Answer the Architect's sign-off call when it rings.
-6. \==action: Settle Mercer== if you want to: arrest, record, fight, let him walk, or choose **[Not yet. (Leave him for now.)]**. Do it within a minute of leaving or he is gone.
+6. \==action: Settle Mercer== if you want to: arrest, record, fight, let him walk, or choose **[Not yet. (Leave him for now.)]**, which appears once you have nothing left to ask him. If you leave him, he walks out about a minute and a half after you leave the room.
 
 </details>
 

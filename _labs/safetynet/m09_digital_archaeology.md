@@ -577,7 +577,7 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Hear HaX's warning== after the call, and choose the option that says you understand. The two-minute count starts when you do.
+1. \==action: Hear Tesseract's call and HaX's warning==, and choose the option that says you understand. The two-minute count starts when you do.
 2. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
 3. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
 4. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.

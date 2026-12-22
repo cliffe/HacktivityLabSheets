@@ -614,7 +614,7 @@ After a recruit, arrest or let-go choice, ==action: finish anything you still wa
 
 1. \==action: Check all four flags are in== from the server work. The confrontation does not open until they are, and Settle Accounts also waits for HaX's revelation call, so take that call.
 2. \==action: Go to Danny Foster's office, across from Sterling's==, read his assessment, his email and his notes, and talk to him. Choose whether to protect him, name him, or leave it to him.
-3. \==action: Ask Danny for the site list== if you want to stop the next hospital's sale. Protecting him gets it phoned in for you.
+3. \==action: Ask Danny for the site list== once the FTP flag is in, if you want to stop the next hospital's sale. Protecting him gets it phoned in for you.
 4. \==action: Read anything optional you still want==: Sterling's paper trail, the transaction log, the catalogue and the drive from her desk give you more to put to her.
 5. \==action: Go to the conference room and talk to Victoria Sterling==. Choose to work with her from inside, arrest her, or let her go.
 6. \==action: Close the conversation and hear the debrief==. If she has gone, choose **[I'm done in here. Bring me in.]** in HaX's thread, then **[On my way.]**. If the game asks about open optional objectives, choose Keep going or end the mission.

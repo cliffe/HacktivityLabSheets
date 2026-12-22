@@ -630,7 +630,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 1. \==action: Have the insider named and the key vault open== (the earlier stages).
 2. \==action: Walk into the key vault==. The conversation with David Torres starts by itself.
 3. \==action: Open by telling him it is over== or that you have seen what he has staged.
-4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. The menu only shows choices your evidence supports.
+4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. Two of the choices only appear if you hold the Recruiter's envelope.
 5. \==action: If you fight, press F (or right-click) to punch, hold Q to block, and face him==. If it goes badly, leave the room and ask HaX to send Security from the phone's hub.
 6. \==action: Stop the upload at the terminal==, for example by pulling the drive.
 7. \==action: Read anything left in the vault and call HaX==, in the next stage.
@@ -648,7 +648,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 <details markdown="1">
 <summary>Nudge</summary>
 
-The call to HaX only becomes available once the insider's fate is set, and the debrief waits for the server work to be finished as well. If **[I'm done here. Call me.]** is not in her thread, one of those is still open: check you have all four flags in and have decided what happens to the insider. Before you ring, read what is left in the vault: the schedule, the manifest and the envelope. HaX names anything you have not read when she rings.
+The call to HaX only becomes available once the insider's fate is set, and the mission will not end until the server work is finished as well. If **[I'm done here. Call me.]** is not in her thread, you have not yet decided what happens to the insider. If she then says the technical work is unfinished, get all four flags in first. Before you ring, read what is left in the vault: the schedule, the manifest and the envelope. HaX names anything you have not read when she rings.
 
 </details>
 
