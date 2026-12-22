@@ -304,6 +304,16 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Go east into Battery Hall 1== and look for Cipher at the far end. Nothing here is required.
+2. \==action: Keep out of his view cone== if you want to skip him. Nothing happens unless he sees you.
+3. \==action: If he challenges you, talk to him== and pick how to end it. You can also fight him. If he gets a call out on his radio, the cell is alerted.
+4. \==action: Carry on to the Duty Round Panel and Battery Hall 2== once you are done with him.
+
+</details>
+
 ### Getting the Level 2 Card from Relay {#hints-relay}
 
 **Where:** Battery Hall 2, past the Level 1 reader. **Goal:** a Level 2 card for the engineering workshop.
@@ -374,6 +384,13 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 > Hint: This is the one place in the plant that can show you how the cell took control. The terminal on the bench is your way onto their network, and the Drop-Site Terminal beside it is where you hand in what you find.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The workshop door wants the Level 2 workshop card, so you need the card from Relay first (see the stage before). The BMS Jump Server Terminal on the bench is how you get onto the cell's network, and the SAFETYNET Drop-Site Terminal beside it is where what you find gets submitted. This stage only gets you to them. The server work is in the companion sheet.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Enter the engineering workshop with the Level 2 card==.
@@ -442,6 +459,19 @@ None of these is scored as right or wrong. They change what the debrief says abo
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Open the plant-room door in Battery Hall 2== with the fingerprint you lifted. (The earlier stage covers the print.)
+2. \==action: Read Static's and Voltage's lines first==. Static's replies are tagged in brackets, so you can see a push from a retreat.
+3. \==action: Choose how to deal with Voltage==: fight, arrest (offered once Static is down), or go for the button. Stalling is free but does not move Static.
+4. \==action: If you fight, watch the countdown on the laptop== and put Voltage down when HaX tells you to.
+5. \==action: Make sure the hazard, the attack and Voltage are all dealt with==. The shutdown button lists whatever is missing.
+6. \==action: Fall back to the First Aid Kit in the engineering workshop== if a fight goes badly.
+7. \==action: Move on to the Emergency Shutdown pushbutton==, in the next stage.
+
+</details>
+
 > Warning: Your only healing is the First Aid Kit from the engineering workshop. If a fight is going badly, fall back before your health runs out. Once Static turns hostile he stays a threat until he is down, and HaX warns you when it happens.
 
 ### The Shutdown and the Sweep {#hints-esd}
@@ -451,6 +481,13 @@ None of these is scored as right or wrong. They change what the debrief says abo
 ![The emergency shutdown control, ready to arm]({{ site.baseurl }}/assets/images/safetynet/m04_critical_failure/33-esd-shutdown-firing.png)
 
 > Hint: The control opens in its own window. The button is behind a hinged guard: flip the guard to arm it. If it refuses you, it says which condition is missing. The button is on the wall, so stand right up against it.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+The pushbutton opens in its own window, and it is wired to the plant, not the network. The guard over it is hinged, so flip it up first. If it says NOT ARMED, read the message: it names which of the three conditions is missing (the hazard confirmed, the attack proven, Voltage dealt with). Once it has fired, take your time. Read the plant-room paperwork and the laptop and look at the go-bag on the loading dock before you ring HaX, because you do not come back afterwards.
+
+</details>
 
 <details markdown="1">
 <summary>Recipe</summary>
@@ -502,6 +539,13 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 > Hint: The debrief reads back what you did and who you protected. You will be asked how much of the story to tell the public.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+Open your phone and choose **[I'm done here. Bring me in.]** to start the debrief. HaX reads back what you did and who was safe, then takes you through what the cell got and how they got in. At the end she asks how much the public is told, and you choose one of three: full public disclosure, keep it classified, or say there was an incident and hold the details back. Each plays out differently in the credits. Nothing is scored right or wrong, and you can still read anything you have left before you ring.
+
+</details>
+
+<details markdown="1">
 <summary>Spoiler: the decisions that show in the ending</summary>
 
 Several choices run through the night and show up in the debrief and credits:
@@ -517,6 +561,17 @@ None of these is scored as right or wrong. They change who is safe at the end an
 </details>
 
 The disclosure choice comes at the debrief, after you have been brought in, so ==action: finish anything you want to read before you ring HaX==.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Finish any reading you want to do== before you ring HaX. You do not come back.
+2. \==action: Open your phone and choose **[I'm done here. Bring me in.]**==, then **[Bring me in.]**. If the game asks about optional tasks that are still open, choose to keep going or to end the mission.
+3. \==action: Work through the debrief with HaX==, choosing the questions you want answered.
+4. \==action: Choose the disclosure option you want==: full public disclosure, keep it classified, or an incident with the details held back.
+5. \==action: Say your goodbye to Vance if he is on your side==. The credits follow.
+
+</details>
 
 ## What the Tools and Locks Are Telling You {#error-messages}
 
