@@ -278,7 +278,16 @@ The username on the lockbox card is also a Linux account on the server. The pass
 > Hint: Each flag goes into the drop-site terminal on its own, and it takes them in any order. The case needs all four before the call to Agent HaX can open.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Drop-Site Terminal in the server room, in any order. Each one ticks its own objective, and the call to Agent HaX opens once all four are in. If one is refused, compare it with the text you copied: nothing should be added at either end.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Walk to the SAFETYNET Drop-Site Terminal in the server room==.
 2. \==action: Submit each flag you have, one at a time==, copied from where you found it.
