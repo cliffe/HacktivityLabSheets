@@ -177,6 +177,8 @@ Two things follow. A print is only as good as the lift, so a poor or smudged one
 
 In the mission, the key vault reader is enrolled to two people, and you will need to work out which print you can actually get hold of.
 
+To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The fingerprint guide.]**, once you have tried the key vault's reader.
+
 > Question: Why is a fingerprint reader weaker than it looks when a person drinks from a mug every day? What second factor would you add to the vault?
 
 ### Lockpicking {#lockpicking}
@@ -404,7 +406,7 @@ Ask Dr Halloran about her spare badge being in the server hallway at night. She 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Patricia holds vetting files on the cryptography team. Ask for them on her hub, **[I need your help with something.]** then **[I need the vetting files on the cryptography team.]**. She will not hand them over cold: she wants a name or a pattern first, so read the badge log or question Dr Halloran before you ask. There are three files, one each on Dr Halloran, David Torres and Ben Ashworth, a junior engineer on the evening test-run rota, and they are deliberately different. Lisa Park in the break room is chatty and notices who is not coping. The **Noticeboard Flyer** in the main corridor is about a collection for a colleague's family, and the **TalentStack Leaflet** behind the break-room coffee machine has handwriting on the back that you may recognise from elsewhere. In the open-plan office, a **Final Reminder: B. Ashworth** is lying at the end of a desk in the junior engineers' row, with a note stuck to it. Reading it, or his vetting file, makes HaX text you a short message: it is a lead, not a name.
+Patricia holds vetting files on the cryptography team. Ask for them on her hub, **[I need your help with something.]** then **[I need the vetting files on the cryptography team.]**. She will not hand them over cold: she wants a name or a pattern first, so read the badge log or question Dr Halloran before you ask. There are three files, one each on Dr Halloran, David Torres and Ben Ashworth, a junior engineer on the evening test-run rota, and they are deliberately different. Lisa Park in the break room is chatty and notices who is not coping. The **Noticeboard Flyer** in the main corridor is about a collection for a colleague's family, and the **TalentStack Leaflet** kicked under the break-room coffee machine has handwriting on the back that you may recognise from elsewhere. In the open-plan office, a **Final Reminder: B. Ashworth** is lying at the end of a desk in the junior engineers' row, with a note stuck to it. Reading it, or his vetting file, makes HaX text you a short message: it is a lead, not a name.
 
 **Learn it:** ==action: Read the three vetting files side by side== and list, for each person, what has changed in their circumstances, whether they declared it, and what each one's access would let them do. Money trouble alone fits more than one of them.
 
@@ -484,7 +486,7 @@ The option to ask for the office appears once your evidence points at one person
 <summary>Steps</summary>
 
 1. \==action: Ask Patricia for the office, then ask Owen for **[I need into David Torres' office.]**==.
-2. \==action: Take the Spare Office Card==.
+2. \==action: Take the IT Spare Office Card==.
 3. \==action: Use the card at the office door==.
 4. \==action: Pick Torres' Briefcase with the Lock Pick Kit==.
 5. \==action: Read the Personal Journal and the Medical Bills==, and take the Visitor Spare.
@@ -520,7 +522,7 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 
 </details>
 
-> Warning: A "Partial read" means the lift is too faint, not the wrong person. A "No match" means you lifted someone else's print. Dust again with a lighter touch.
+> Warning: A "Partial read" means the lift is too faint, not the wrong person: dust the same print again with a lighter touch. A "No match" means you lifted someone else's print: match your lift against the references and present the right one.
 
 ### Inside the Key Vault {#hints-vault-inside}
 
@@ -757,6 +759,7 @@ Work through these after you finish. Use your own run: your choices and your end
 ## Further Reading {#further-reading}
 
 - The SAFETYNET field guides handed out in this mission, published online: [RFID Cloning](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/rfid-cloning/) and [Lockpicking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/lockpicking/).
+- Background on dusting, lifting and fingerprint readers: [SAFETYNET Field Guide: Fingerprints](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/fingerprint-lifting/).
 - The companion [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m05-insider-trading-vm-technical-steps/) sheet, for the server work.
 - The Cyber Security Body of Knowledge (CyBOK) chapters on Adversarial Behaviours, on Authentication, Authorisation and Accountability, and on Physical Layer and Telecommunications Security.
 - National Protective Security Authority (NPSA) guidance on insider risk, and CERT Insider Threat Center material on the signs and patterns of insider incidents.
