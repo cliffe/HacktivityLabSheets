@@ -136,6 +136,8 @@ The backend sits on the same subnet as the attack box. The box's own address and
 
 **Learn it:** ==action: Work out the subnet by hand== from an address and a prefix length.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -160,7 +162,7 @@ Find the live hosts first, then scan the backend for services and versions. If t
 
 **Learn it:** ==action: Compare a scan of the default ports with a scan of all ports== and note what the second scan finds that the first one missed.
 
-**To learn more in game:** ask Agent HaX on your phone for the reconnaissance guide. It is offered once you have used the server terminal.
+**To learn more in game:** ask Agent HaX on your phone for the reconnaissance guide. It is offered once you have used the server terminal. The published copy is at [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/).
 
 </details>
 
@@ -188,7 +190,7 @@ The exploit needs two addresses: the backend, which you attack, and your attack 
 
 **Learn it:** ==action: Check a version string against a list of affected releases== before you run an exploit against that service.
 
-**To learn more in game:** ask Agent HaX for the Apache Druid guide. It is offered once you have used the server terminal.
+**To learn more in game:** ask Agent HaX for the Apache Druid guide. It is offered once you have used the server terminal. The published copy is at [Apache Druid RCE](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/apache-druid-rce/).
 
 </details>
 
@@ -218,7 +220,7 @@ Two files hold what you need. The account names are in one, and the hashes are i
 
 **Learn it:** ==action: Read a `$6$` line in a shadow file== and find the salt, the hash, and the method code.
 
-**To learn more in game:** ask Agent HaX for the offline cracking guide. It is offered once you have used the server terminal.
+**To learn more in game:** ask Agent HaX for the offline cracking guide. It is offered once you have used the server terminal. The published copy is at [Offline Password Cracking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/offline-password-cracking/).
 
 </details>
 
@@ -249,6 +251,8 @@ The account names in `/etc/passwd` tell you who else has a login. Trying one pas
 
 **Learn it:** ==action: Sign in to each account you know about, one at a time== with the password you have, and note which one accepts it.
 
+**To learn more:** read the published [SSH Access and Bruteforce](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-bruteforce/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -273,6 +277,8 @@ The account names in `/etc/passwd` tell you who else has a login. Trying one pas
 John cracks every hash in the file you give it, not only the first one it finds. The account you need may already be in your output from the earlier run.
 
 **Learn it:** ==action: Read `john --show` as a list== and compare each cracked line with the accounts in `/etc/passwd`.
+
+**To learn more:** read the published [Offline Password Cracking](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/offline-password-cracking/) field guide.
 
 </details>
 
@@ -300,7 +306,7 @@ John cracks every hash in the file you give it, not only the first one it finds.
 
 **Learn it:** ==action: Read the `sudo -l` output on your own account== and say in your own words what the rule lets you do.
 
-**To learn more in game:** ask Agent HaX for the privilege escalation guide. It is offered once you submit the first flag.
+**To learn more in game:** ask Agent HaX for the privilege escalation guide. It is offered once you submit the first flag. The published copy is at [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/).
 
 </details>
 
@@ -323,7 +329,16 @@ John cracks every hash in the file you give it, not only the first one it finds.
 > Hint: Each flag goes into the drop-site terminal separately. Submit each one when you find it, not all at the end.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Financial Intelligence Drop in the server room. Each one ticks its own objective, and the fourth also pays out in the game. If one is refused, compare it with the text you copied: the flag is the whole line, with nothing added.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Walk back to the Financial Intelligence Drop in the server room==.
 2. \==action: Submit each flag you have, one at a time==, copying each from the file where you found it.

@@ -48,7 +48,7 @@ There are four flags, one at each station, and each station takes one flag. The 
 
 1. **The monitoring foothold** goes in at the **gate terminal**, up at the forward post.
 2. **The staging schedule** goes in at the **release console** in the server hall.
-3. **The release host** goes in at the **sealed section's hatch**, at the east end of the server hall.
+3. **The release host** goes in at the **sealed section's hatch**, in the server hall.
 4. **The core host** goes in at the **core host terminal**, the desk nearest the door you came in by, once you are in the core. The field console beside it is the wrong desk for the flag.
 
 The stations are gated by the bunker's room locks, so the order is fixed by the game, not by the network. Submit each flag at its own station: a flag put in at the wrong terminal is read as a hint, not an answer.
@@ -192,6 +192,8 @@ The attack box and the three targets share one network. Your own address tells y
 
 **Learn it:** ==action: Work out the network by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -250,7 +252,7 @@ This stage is credentialed, not an exploit. The staging schedule lives in its ow
 
 **Learn it:** ==action: From the Stage 1 foothold, try to read the `staging` account's home== and watch it refuse with `Permission denied`. That is why you need the card, not the foothold.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
 
 </details>
 
@@ -339,9 +341,33 @@ The access code on the **Core Access Code** envelope on the desk beside the fiel
 
 ### Submitting the Four Flags {#hints-vm-submit}
 
-> Tip: Submit each flag at its own station as soon as you have it: flag 1 at the gate terminal, flag 2 at the release console, flag 3 at the sealed hatch, flag 4 at the core host terminal.
+**Where:** four stations: the gate terminal, the release console, the sealed section's hatch and the core host terminal. **Goal:** submit each flag once, at its own station.
 
-Copy each flag exactly as it appears in the output. A flag put in at the wrong station is read as a hint, not an answer, so it will not count.
+> Hint: Each flag has its own station, and a flag put in at the wrong one is read as a hint, not an answer. Match the flag to the box it came from.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Work out which box each flag came from, then walk to the station that names it. The foothold on the monitoring host goes in at the **gate terminal** at the forward post. The staging schedule goes in at the **release console** in the server hall. The release host's flag goes in at the **sealed section's hatch**, in the server hall. The core host's flag goes in at the **core host terminal** in the core, not at the field console beside it. Each one you submit ticks its own objective, and opens the way on in the game.
+
+**Learn it:** ==action: Note, as you collect each flag, which box it came from and which station takes it==.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Submit flag 1 at the gate terminal== in the forward post, copied from the monitoring host's status note.
+2. \==action: Submit flag 2 at the release console== in the server hall, copied from the staging schedule.
+3. \==action: Submit flag 3 at the sealed section's hatch==, in the server hall, copied from the release host.
+4. \==action: Submit flag 4 at the core host terminal== in the core, copied from the sealed archive on the core host.
+5. \==action: Check the objectives panel== for all four after each submission.
+
+</details>
+
+> Warning: A flag read inside the container or the jail does not count. Submit only what you read on the host after the escape, copied exactly.
+
+> Tip: Submit each flag at its own station as soon as you have it.
 
 ## Try It on the Command Line (Optional) {#command-line}
 

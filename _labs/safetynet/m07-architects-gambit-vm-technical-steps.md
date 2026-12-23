@@ -152,6 +152,8 @@ The target is on the same network as the attack box, so the box's own address te
 
 **Learn it:** ==action: Work out the network by hand== from an address and a prefix length. A `/24` keeps the first three numbers fixed and lets the last one vary, so it covers 256 addresses.
 
+**To learn more:** read the published [Reconnaissance and Network Mapping](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/reconnaissance-and-network-mapping/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -174,6 +176,8 @@ The target is on the same network as the attack box, so the box's own address te
 The host publishes its exports to anyone who asks. Find the export, mount it read-only into an empty folder on the attack box, and list what is there. The share holds a file that names the operator account and carries this stage's flag. Note the account name. You will need it in stage 3.
 
 **Learn it:** ==action: Make an empty folder and list it before you mount anything==. Then list it again after mounting and compare the two listings.
+
+**To learn more:** read the published [NFS Shares and Open Ports](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/nfs-and-netcat-leaks/) field guide.
 
 </details>
 
@@ -202,6 +206,8 @@ A default scan checks only the most common ports, so it can miss the one you wan
 
 **Learn it:** ==action: Connect to a listener you start yourself== and read the first line it sends. The command-line section below does this on your own machine.
 
+**To learn more:** read the published [NFS Shares and Open Ports](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/nfs-and-netcat-leaks/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -228,6 +234,8 @@ A default scan checks only the most common ports, so it can miss the one you wan
 Log in over SSH with the name and password you have. Once you are in, check who you are and where you are, then list the home folder with its hidden files. The flag is in a file in that folder. The game counts submitting this flag as the moment the host notices you, so do the other things you want first.
 
 **Learn it:** ==action: Run `id -un`, `pwd` and `ls -la ~` on your own machine== and compare the output with what you expect. That is the check you will run at the prompt after you log in.
+
+**To learn more:** read the published [SSH Access and Bruteforce](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-bruteforce/) field guide.
 
 </details>
 
@@ -256,6 +264,8 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 
 **Learn it:** ==action: Run `awk 'BEGIN { print "hello" }'` on your own machine==, then change `print` to `system` with a command in it. Say what the output shows and who runs it.
 
+**To learn more:** read the published [Privilege Escalation via Sudo](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide.
+
 </details>
 
 <details markdown="1">
@@ -277,7 +287,16 @@ Log in over SSH with the name and password you have. Once you are in, check who 
 > Hint: Each flag goes into the Relay Terminal on its own. The debrief needs all four.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+All four flags go in at the SAFETYNET Relay Terminal in the server room. Each one ticks its own objective. If the terminal says the relay has no power, the fault is in the game, not in your flag: the feeders need closing first, at the panel named in the Recipe. If one is refused, compare it with the text you copied.
+
+**Learn it:** ==action: Open the objectives panel after each submission==. A task that did not tick means that flag was not accepted.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Go back to the SAFETYNET Relay Terminal==.
 2. \==action: Submit each flag you have, one at a time==, copying each one from where you found it.
