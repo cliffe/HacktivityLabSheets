@@ -117,11 +117,11 @@ A **door log** (an audit trail) is the record a reader keeps: a door, a time, an
 Here is the shape of the reasoning, with made-up names:
 
 ```
-Door log:   02:10  core service door  badge: MALHOTRA
-Alibi:      Malhotra was on the line with the handler at 02:10.
+Door log:   02:10  core service door  badge: BRENNAN
+Alibi:      Brennan was on the line with the handler at 02:10.
 ```
 
-Both cannot be true of the same person at once. Either the alibi is wrong, or the badge was not Malhotra's to use at 02:10. A planted badge is the classic way an insider throws the log at a colleague. The lesson is that a log narrows the field and names a card; a second source, an alibi or a bench log, is what turns a card into a person.
+Both cannot be true of the same person at once. Either the alibi is wrong, or the badge was not Brennan's to use at 02:10. A planted badge is the classic way an insider throws the log at a colleague. The lesson is that a log narrows the field and names a card; a second source, an alibi or a bench log, is what turns a card into a person.
 
 In the game three things point somewhere: the door log at the security office, the alibis you can check, and the bench log in the workshop. The door log and the bench log are the two you must have read before any accusation is on the table; HaX can then walk you through who was where. Your handler reminds you that the call is yours and that you do not have to make it.
 
@@ -135,7 +135,7 @@ In the game three things point somewhere: the door log at the security office, t
 
 ### Naming a Suspect, and the Cost of a Wrong Name {#naming}
 
-You can name the sleeper on the phone to HaX ("I know who WREN is.") or face to face, with a teammate who offers "You're WREN." as a line. Both routes appear only once you have read the door log and the bench log. A name you can support with the door log, an alibi and the bench log holds up. A name on instinct does not, and a wrong accusation has a cost: an officer is sent back, the real sleeper hears that you are looking, and the credits record it. A wrong name on Malhotra keeps his relay down until you name the right person. A second wrong name closes the hunt: HaX will not pull anyone else off the line, and WREN stays unnamed. This is the difference between an investigation and a hunch, and the game makes you feel it.
+You can name the sleeper on the phone to HaX ("I know who WREN is.") or face to face, with a teammate who offers "You're WREN." as a line. Both routes appear only once you have read the door log and the bench log. A name you can support with the door log, an alibi and the bench log holds up. A name on instinct does not, and a wrong accusation has a cost: an officer is sent back, the real sleeper hears that you are looking, and the credits record it. Some wrong names also take that teammate's help away until you name the right person. A second wrong name closes the hunt: HaX will not pull anyone else off the line, and WREN stays unnamed. This is the difference between an investigation and a hunch, and the game makes you feel it.
 
 > Question: What is the smallest set of evidence you would want before you named a colleague as a traitor on an open line, and why is instinct the worst of the things you could use?
 
@@ -185,7 +185,7 @@ The end for him depends on how well you argued. If you landed enough points in t
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in play order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in play order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want? And have I checked what my phone says now, since HaX reads your progress and her answer changes through the night?
 
@@ -207,7 +207,7 @@ Close the briefing and take the aside that follows; it opens the search for the 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Close the briefing and take the aside==.
 2. \==action: Talk to Netherton== and make the tether choice.
@@ -229,7 +229,14 @@ Close the briefing and take the aside that follows; it opens the search for the 
 ![The blast tunnel, with the guard post, the guard's green sight cone and your agent standing outside it]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/02-blast-tunnel-guard-post.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+Walk down the blast tunnel. The inner door opens as you reach it, so you do not need to do anything at it, but keep out of the guard's green sight cone. In the security office, the duty handset rings. Answer it: the **Take the call** task stays locked on your list until you are in the room, and HaX opens the stair down after the call. While you are in here, look at the Monitoring Desk, the Fitter's Locker and the Records Cupboard. They belong to later stages, and the Records Cupboard has its own code.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Go down the blast tunnel==; the inner door opens on a clean approach.
 2. \==action: Take the call on the duty handset in the security office==; HaX opens the stair down afterward.
@@ -251,17 +258,17 @@ Close the briefing and take the aside that follows; it opens the search for the 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Clone Imran's card the usual way (read, crack if needed, save, emulate at the reader), or talk him into opening it. If neither works for you, pick the Fitter's Locker back in the security office; the Spare Power-Room Card is inside. In the power room, the fitter Wendell cuts the power if you name the gallery shutter and tell him to cut it; if he will not, cut it by hand at the isolator on the wall by the old board. HaX gives that as one instruction: key first, then the breaker, and the third breaker from the left on the top row feeds the shutter. Either way, HaX confirms the gallery shutter is down. After his cut he rings the hall and sends the next shift home.
+Clone Imran's card the usual way (read, crack if needed, save, emulate at the reader), or talk him into opening it. If neither works for you, pick the Fitter's Locker back in the security office; the Spare Power-Room Card is inside. In the power room, the fitter Wendell cuts the power if you name the gallery shutter and tell him to cut it; if he will not, cut it by hand at the isolator on the wall by the old board. HaX gives that as one instruction: key first, then the breaker, and she says which breaker. Either way, HaX confirms the gallery shutter is down. After his cut he rings the hall and sends the next shift home.
 
 The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip that is Base64 (see **Optional Side Content** below). It is optional.
 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Clone Imran's card in the workshop, or pick the Fitter's Locker in the security office for the spare==.
-2. \==action: Open the power room and tell Wendell to cut the gallery shutter==, or cut it by hand.
+2. \==action: Open the power room and tell Wendell to cut the gallery shutter==, or cut it by hand at the isolator: key first, then the third breaker from the left on the top row.
 
 </details>
 
@@ -280,7 +287,16 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 ![The server hall, with your agent at the release console and a doctor and two patrolling guards in the room]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/06-server-hall-release-console.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+Two things need doing here, in this order: look for what you can pick up, then submit the two flags. Look under the release console: the card tucked there opens the staging copy that the server work needs, and a duty sheet by the racks helps with the hatch. The console and the hatch each take one flag, and the gallery stair opens once both are in and the power is cut. Two guards watch the room, so if one challenges you, back off, or bring the raid team up and both stand down. The **Release Console: Share Controls** is a separate object from the Field Console. Read what each choice costs before you use it.
+
+**To learn more in game:** the server work for the flags is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m10-full-disclosure-vm-technical-steps/).
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Pick up the **Schedule Copy Sign-in Card** from under the release console==. Read it; its login opens the staging copy. How to use it is in the companion. The **Operator's Duty Sheet** by the racks is the second find, for the hatch.
 2. \==action: Submit the flag at the release console==.
@@ -290,7 +306,7 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 
 </details>
 
-> Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in the companion. The staging schedule you read here names the cities and the head-start buyers.
+> Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m10-full-disclosure-vm-technical-steps/). The staging schedule you read here names the cities and the head-start buyers.
 
 > Note: Two guards watch the console rows here, and one challenges you on sight ("Hall's closed. Turn around."). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Something you do at the release console can undo this later (see the spoiler below). Without the team, each guard warns you twice before it comes to blows: a first challenge, then a final warning, and the next time they catch you it is the fight. Each time you can back off, and the guard returns to patrol. Closing the chat on a warning with X still counts as being warned. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and any sighting after it brings the next step, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
 
@@ -318,16 +334,16 @@ Killing the resale, or letting Zero Day's share run while you trace who gets it,
 <details markdown="1">
 <summary>Nudge</summary>
 
-Read the door log at the security office monitoring desk once the gate flag is in. It names a badge at the core's service door at a key minute. HaX's phone takes the sleeper topics one at a time: "The door log." first, then "Who signed for the case?" once you have read the Bench Log: Outgoing (the clipboard in the workshop), then "Who was where at ten past?", which gives the alibi. If you read the log while the phone was jammed, the sign-out topic waits on the door log. "I know who WREN is." is not offered until you have read both the door log and the bench log. Face to face, the line that puts the sign-out sheet to Kowalczyk also needs the sign-out read. HaX then reminds you the call is yours.
+Read the door log at the security office monitoring desk once the gate flag is in. It names a badge at the core's service door at a key minute. HaX's phone takes the sleeper topics one at a time: "The door log." first, then "Who signed for the case?" once you have read the Bench Log: Outgoing (the clipboard in the workshop), then "Who was where at ten past?", which gives the alibi. If you read the log while the phone was jammed, the sign-out topic waits on the door log. "I know who WREN is." is not offered until you have read both the door log and the bench log. Face to face, the line that puts the sign-out sheet to its signer also needs the sign-out read. HaX then reminds you the call is yours.
 
-You can name the sleeper on the phone to HaX or face to face. Name them from the evidence, not from a face. A wrong name sends an officer back and warns the real sleeper. A wrong name on Malhotra keeps his relay down; "Bring Malhotra back." appears once you have named the right person, and only before the gallery stair. A second wrong name closes the hunt.
+You can name the sleeper on the phone to HaX or face to face. Name them from the evidence, not from a face. A wrong name sends an officer back and warns the real sleeper. Some wrong names also take that teammate's help away; HaX offers to bring them back once you have named the right person, and only before the gallery stair. A second wrong name closes the hunt.
 
 **Learn it:** ==action: Write down the badge the door log names, and the alibi that contradicts it==, before you decide. The gap between the two is the whole clue.
 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the door log at the security office monitoring desk==.
 2. \==action: Check the named badge's owner against their alibi== with the team or your handler.
@@ -339,7 +355,7 @@ You can name the sleeper on the phone to HaX or face to face. Name them from the
 ![The workshop, with your agent beside the bench and its clipboard, and the contractor and a guard on the floor]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/04-workshop-bench-log.png)
 
 <details markdown="1">
-<summary>Spoiler: who the sleeper is, and what happens if you fight</summary>
+<summary>Recipe (spoiler, names the sleeper): who it is, and what happens if you fight</summary>
 
 The sleeper is Kowalczyk. While the hunt is live she turns up in the security office, the workshop, the power room and the server hall as you clear them, and she starts out friendly. If you hit her she turns hostile and stays that way, and she can knock you out. Guarding with **Q** and fighting back works, but nothing in those rooms needs a fight. Once you name her, Quintero goes to detain her, unless Quintero is already down or out; then HaX says she is heading for the core.
 
@@ -401,7 +417,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the **Core Access Code** envelope on the lower desk beside the field console== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
 2. \==action: Read the **Core Host: File Index** screen== if you want the argument that uses it.
@@ -431,6 +447,18 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Finish anything you want to read or submit== before you go to the Architect's console. The decisions play through once they start.
+2. \==action: Go to the Architect's console== and talk to him. HaX names anything still open: the backdoor in the hall, or WREN still unnamed.
+3. \==action: Choose whether to stop the release or take the key==. Stopping it stops the Seattle count. If the sleeper is still free, she comes through the service door for the key: fight her yourself or call Quintero.
+4. \==action: Answer Netherton on the database==: secure it, coordinated disclosure, or wipe both copies. Wiping both ends the night there.
+5. \==action: Decide his end== if the night goes on: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits.
+6. The closing scene follows.
+
+</details>
+
 > Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. The first warning is at his "I'll wait"; later ending picks still warn, except the ten-second reach. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not. HaX names open work before "Stop it." If you answer "Not yet. I want to finish something." at that first warning, HaX tells you once that the clock is still running.
 
 ### The Closing Scene {#hints-closing}
@@ -442,7 +470,14 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 ![The closing scene at the forward post a few minutes before six, with the Director and a short list of people to speak to]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/10-forward-post-before-six.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+You do not need to do anything here. The ending you chose at the console sets the scene: six o'clock, or a hearing, or the Citadel. Talk to the Director and anyone on the short list if you want to hear what they have to say, then let the scene close. The credits follow and list what you did across the season.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to do==.
 2. \==action: Let the closing scene play==, then close it.
@@ -471,7 +506,7 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 | HaX stops answering in the gallery | She jams there by design; gather what you need before you go up |
 | The sleeper beat says you named the wrong person | The door log names a card, not a person; check the badge against an alibi and the bench log. A second wrong name closes the hunt |
 | No accusation option appears | You have not read both the door log and the bench log, Mission 9 settled the question, or two wrong names already closed the hunt |
-| Malhotra's relay stays down | You named him wrongly; name the right person, then use "Bring Malhotra back." before the gallery stair |
+| A teammate's relay stays down | You named them wrongly; name the right person, then use the option to bring them back before the gallery stair |
 
 ## Optional Side Content {#optional}
 

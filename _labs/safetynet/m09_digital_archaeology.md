@@ -230,7 +230,7 @@ This mission puts several decisions in front of you, and it tells you the cost b
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in the order most players meet them, and the game lets you do several in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in the order most players meet them, and the game lets you do several in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want: a code, a card, a print, a password, a reading of the evidence? And have I actually looked everywhere the last room offered?
 
@@ -254,7 +254,7 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go north through the shutter into the open stacks==, and give the guard any answer when he challenges you.
 2. \==action: Carry on into the reading room==.
@@ -271,7 +271,16 @@ The other way is west: pick the dock office door (an easy key lock; Cody carries
 ![The reading room, with the field laptop on the desk and the drop terminal against the wall]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/03-reading-room.png)
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The drop terminal does nothing for you until the kit is set up, and the **Field Laptop** on the reading-room desk is what sets it up. The **Login Slip** stuck to the drop desk matters to the server work, so keep hold of it. When the catalogue flag goes in, the restricted stacks to the north open and HaX rings. The drop terminal screen then ends with a coded line that you need later at the salvage cage, so read it carefully, and HaX also saves it to your Notepad.
+
+**To learn more in game:** HaX offers the catalogue field guide once the laptop is set up.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Click the **Field Laptop** in the reading room== to set up the drop terminal. HaX offers the catalogue field guide.
 2. \==action: Read the **Login Slip** stuck to the drop desk==. Keep it: the server work needs it, and HaX points you to it if you ask about the catalogue.
@@ -317,7 +326,7 @@ Her **Rubber Stamp** sits on the shelf by the hatch. Dust it with the Fingerprin
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Margaret Sorensen at the hatch== and keep the conversation going while the cloner reads her card; press **Save** when it finishes.
 2. \==action: Choose which item to pull from the bins== when she offers it.
@@ -348,7 +357,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Emulate the cloned card at the cage gate== and go in.
 2. \==action: Use the lifted print on the **Plan Cabinet**== and confirm it is the director's.
@@ -365,7 +374,14 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 > Hint: HaX scanned an old training notebook. Read it, then look again at the file you took from the cabinet.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The notebook scan is in the reading room, and the Case File, Helena points to it. Read the margin hand on the scan, then look again at the file you took from the cabinet. You are comparing handwriting, so look at how the letters are formed, not at what the words say. Then open HaX's phone and tell her what you see. Only a match closes the task. The other two answers give you a hint and let you look again, so there is no penalty for being unsure.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Read the **Training Notebook (scan)** in the reading room== (the **Case File, Helena** points to it). Look at the margin hand.
 2. \==action: Open HaX's phone and choose **[The hand on Nightshade's file.]**==. If you have not read the notebook yet she sends you back to it.
@@ -384,7 +400,7 @@ Take **Nightshade's Candidate File (0x47, 2011)** from the cabinet. The director
 <details markdown="1">
 <summary>Nudge</summary>
 
-Submit the ledger flag at the drop terminal (the server work is in the companion), then open HaX's text about the ledger. Once you have read the ledger and are out of the cage, the recruiter rings on a voiced, forced call (when you leave, or about fifteen seconds after you enter another room). If it has not rung after a minute or so, HaX tells you to leave the cage and walk the building. She says one of the agents flying to Montana is hers, and offers the name in exchange for letting the tape deck in the director's office wipe. The task list calls this "Hear out the Recruiter's call". You have four answers, and the game states the cost of each before you commit:
+Submit the ledger flag at the drop terminal (getting it is server work, in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m09-digital-archaeology-vm-technical-steps/)), then open HaX's text about the ledger. Once you have read the ledger and are out of the cage, the recruiter rings on a voiced, forced call (when you leave, or about fifteen seconds after you enter another room). If it has not rung after a minute or so, HaX tells you to leave the cage and walk the building. She says one of the agents flying to Montana is hers, and offers the name in exchange for letting the tape deck in the director's office wipe. The task list calls this "Hear out the Recruiter's call". You have four answers, and the game states the cost of each before you commit:
 
 - take the name and let the deck wipe
 - take the name and pull her file anyway (a double-cross)
@@ -396,9 +412,9 @@ None is scored right or wrong. Answer, then make the deck choice she asks for. T
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
-1. \==action: Submit the ledger flag at the drop terminal==.
+1. \==action: Get the ledger flag== (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m09-digital-archaeology-vm-technical-steps/)) and submit it at the drop terminal.
 2. \==action: Answer the recruiter's call==, then make the deck choice.
 
 </details>
@@ -429,7 +445,7 @@ Inside are the **Reading** (several pages), the **Key Card, Tape Store**, a smal
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the **Rent Ledger** and the lease file== for the date.
 2. \==action: Enter the date as six digits on the **Floor Safe**==, or use the PIN Cracker.
@@ -468,7 +484,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 
 </details>
 
-> Warning: A wrong key gives wrong letters, not an error. If the output is gibberish, check the key against the Bay 12 row letter for letter. The keypad's own hint also says that letter case counts, so copy the decoded word as CyberChef shows it.
+> Warning: A wrong key gives wrong letters, not an error. If the output is gibberish, check you took the word for the right bay and copied it letter for letter. The keypad's own hint also says that letter case counts, so copy the decoded word as CyberChef shows it.
 
 ### The Server Work in the Salvage Cage {#hints-tomb-beta}
 
@@ -477,7 +493,14 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 > Hint: The rack in the cage is Tomb Beta's server. The drop link takes its two flags. The server work is in the companion.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The rack in the salvage cage is Tomb Beta's server, and the **Field Kit Link** is what connects your kit to it. The padlock on the crate stencilled BETA opens with the key from the director's safe, or you can pick it. The binder inside has a note in its back cover that the server work starts from. The two flags you get from that work go to the **Tomb Beta Drop Link** in the cage, not to the terminal in the reading room.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Use the **Field Kit Link** to set up your kit at the rack==.
 2. \==action: Open the padlock on the **Crate, Stencilled BETA**, with the key from the director's safe or by picking it, and read the **Enrolment Binder, Tomb Beta**== inside. The note in its back cover is what the companion's server work starts from.
@@ -497,7 +520,7 @@ HaX offers the archive-codes field guide once you have reached the keypad. The s
 <details markdown="1">
 <summary>Nudge</summary>
 
-The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. A new task, "Take the call with HaX and Netherton", appears first, and your phone rings a moment later. The call waits for Nightshade's file: if you pick the file up only after the owner flag, it rings once you have matched the hand.
+Getting the owner and control flags is server work, in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m09-digital-archaeology-vm-technical-steps/). The owner flag opens the identity scene, and you answer in one of three ways. None is scored right or wrong. A new task, "Take the call with HaX and Netherton", appears first, and your phone rings a moment later. The call waits for Nightshade's file: if you pick the file up only after the owner flag, it rings once you have matched the hand.
 
 After the call HaX texts that the field guide for the last step on Tomb Beta is ready. Ask her for it ("[I need a field guide.]", then "[Tomb Beta, the last step.]") when you want help with the control flag; the server work itself is in the companion sheet. The option goes away once the control flag is in.
 
@@ -508,7 +531,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Submit the owner flag with Nightshade's file in your hand and take the call==, then answer your handler.
 2. \==action: Submit the control flag==, read HaX's text about the hour read, and stay on for the call.
@@ -525,7 +548,7 @@ You can also decide the vendor notice. Sending it starts a fix for the four hund
 <details markdown="1">
 <summary>Nudge</summary>
 
-The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. If you are knocked out you wake in the loading dock and the count keeps running. The night guard stops challenging you once the count has started, so you can run.
+The count only starts when you choose the option that says you understand, so use the time before it to look at your map. The server closet is east of the open stacks. A lead there is labelled for Tomb Beta's uplink, and pulling it (the task "Pull his uplink in the server closet") is how you keep the full list of defences. If you heard the call but closed it without choosing the option that says you understand, no count has started yet; open HaX's thread and she repeats where the uplink is, and **[Understood.]** there starts the count. The night guard stops challenging you once the count has started, so you can run.
 
 You can see the wipe in the building while it runs. The Tomb Beta rack in the salvage cage pulses red, and the uplink lead in the server closet glows red until you pull it. If the contractor is still in the closet, and not already after you, he warns you once to leave his uplink alone. The warning does not stop you or cost you time. Pull the lead anyway and the wipe stops, then he attacks you: fight him or walk out.
 
@@ -551,6 +574,18 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Hear Tesseract's call and HaX's warning==, and choose the option that says you understand. The two-minute count starts when you do.
+2. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
+3. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
+4. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.
+5. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there.
+6. \==action: Go back to HaX's phone== once the wipe is settled. **[Bring me in.]** is hidden while the count runs.
+
+</details>
+
 > Warning: The identity scene and the call play through once they start. Read anything else you want first.
 
 ### The Debrief {#hints-debrief}
@@ -560,7 +595,14 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 > Hint: Once the wipe is settled, HaX can bring you in. The debrief opens from her phone, and the game warns you before it ends the mission.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+**[Bring me in.]** does not show on HaX's phone while the wipe count is running, so settle the race first. Once it is gone, finish any reading or optional tasks you want, because the debrief does not let you return. The game warns you before it ends the mission. At the debrief Netherton waits in the hangar, and if you are not ready you can ask for a minute and nothing changes.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to read or do==. Optional tasks stay open until the debrief.
 2. \==action: Choose **[Bring me in.]** on HaX's phone, then choose it again to confirm==. If optional tasks are still open, a "Before the mission ends" box asks whether to keep going or end the mission now. Choose to end it.

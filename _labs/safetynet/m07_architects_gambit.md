@@ -226,7 +226,7 @@ There is no answer in the briefs that the game marks as correct. The debrief rea
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock want: a card, a key, a PIN, a password, a flag? And have I actually read everything in the last room?
 
@@ -250,7 +250,7 @@ Whichever operation you pick, the game records it and the debrief reads it back.
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Threat Desk Summary== in your inventory.
 2. \==action: Ask the Director about each operation== you want to hear more about.
@@ -290,6 +290,18 @@ None of these is marked as wrong. They change what you hear and what the debrief
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Talk to Ray Hollis at the checkpoint==. A bluff about the contractor list fails, and pressing him on the money only rattles him.
+2. \==action: Read the Audited Visitor Log on the checkpoint desk==. It asks a question about him without answering it.
+3. \==action: Back off== ("Back off. I'm leaving.") and go through to the operations floor.
+4. \==action: Read the Shift Handover Sheet== on the operations floor. A line in it about a badge print history could only have come from his login. Pick it up.
+5. \==action: Go back and put the sheet to Hollis==. He gives you his server-zone badge and walks out, and tells you how the vault keypad was set.
+6. \==action: Or take another route== if you prefer: press him on the money while the cloner reads his belt, fight him, or print a badge at the Contractor Badge Station (see the next stage). Each changes what he tells you.
+
+</details>
+
 > Warning: Do not start a fight by accident. The choice that begins one is labelled "(Fight him.)" and the line before it says a fight is one step away.
 
 ### Getting a Server-Zone Badge {#hints-badge}
@@ -314,7 +326,7 @@ If you would rather be pointed at the sheet by a person, one of the operators on
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go to the operations floor and read the Shift Handover Sheet==. Pick it up if you want it for Hollis.
 2. \==action: Work out the PIN== from the date the sheet mentions (month and day, four digits).
@@ -343,6 +355,18 @@ The **Plant Maintenance Key** sits in the tray on the supervisor's desk with a t
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Walk onto the operations floor== and answer your phone when the Architect rings, or let it ring out.
+2. \==action: Read the Shift Handover Sheet, the wall map and the Grid Situation Board==. Look at the board again after each call.
+3. \==action: Read the Abandoned Operator Workstation==. A sticky under the keyboard is one place the control room login is written.
+4. \==action: Take the Plant Maintenance Key== from the tray on the supervisor's desk. It opens the generator hall and saves you a pick.
+5. \==action: Talk to Adaeze Okafor and Gwen Pritchard== if you like. They are optional and leave the floor once you enter the generator hall or the SCADA control room.
+6. \==action: Go on to the server hall== with your server-zone badge.
+
+</details>
+
 ### The Server Hall {#hints-server-hall}
 
 **Where:** the server hall, east of the operations floor. **Goal:** get inside and meet Elena Rodriguez.
@@ -359,7 +383,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk in and talk to Elena Rodriguez== at the backup rack.
 2. \==action: Ask what she was told== and listen. The other options appear as she answers.
@@ -383,7 +407,7 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 <details markdown="1">
 <summary>Nudge</summary>
 
-A second source comes either from Elena (if she opens up) or from a document the relay terminal hands you once you have put intelligence through it. Compare the two on one operation at a time. Look at the figure for how long it stays dormant, and at what the supply list actually contains. HaX gives you a menu to say which operation and which field.
+A second source comes either from Elena (if she opens up) or from a document the relay terminal hands you once you have put intelligence through it (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/) for that work). Compare the two on one operation at a time. Look at the figure for how long it stays dormant, and at what the supply list actually contains. HaX gives you a menu to say which operation and which field.
 
 A wrong guess costs nothing; HaX says it does not match and the menu comes back.
 
@@ -392,6 +416,17 @@ When the Architect rings, he gives you two ways to answer: **[Tell HaX: move the
 The window stays open for about 40 minutes from your commit, and it shuts early the moment you submit the operator login flag at the relay, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
 
 **Learn it:** ==action: Make your own two-column list== of the fields in the summary and the fields in the second document. Circle every field that differs, then pick the two that would change a decision.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Get a second source==, either from Elena if she opens up, or from the document the relay terminal hands you once you have put intelligence through it.
+2. \==action: Open your phone and choose **[Their schedule doesn't match our brief.]**==. HaX asks which operation and which field.
+3. \==action: Compare the two documents one operation at a time==, row by row. Look at how long it stays dormant and at what the supply list really contains. A wrong guess costs nothing.
+4. \==action: Answer when the Architect rings==. Choose **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you miss the call, the move is still on HaX's hub while the window is open.
+5. \==action: Decide==. The window stays open for about 40 minutes from your commit and closes early once you submit the operator login flag at the relay. Neither answer is marked as wrong.
 
 </details>
 
@@ -408,7 +443,7 @@ The window stays open for about 40 minutes from your commit, and it shuts early 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Elena Rodriguez knows it, and gives it if she chooses to help. It goes into your notes. A second sticky under the keyboard on the **Abandoned Operator Workstation** on the operations floor writes the same login. The third source is a capture the relay terminal hands over once you have submitted the listener flag. The companion sheet covers that route.
+Elena Rodriguez knows it, and gives it if she chooses to help. It goes into your notes. A second sticky under the keyboard on the **Abandoned Operator Workstation** on the operations floor writes the same login. The third source is a capture the relay terminal hands over once you have submitted the listener flag. [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/) covers that route.
 
 If you try the door before you have the password, HaX names Elena and the listener. She does not name the workstation.
 
@@ -419,7 +454,7 @@ The keypad is case-sensitive and reads capitals exactly as written.
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ask Elena for the control room password== (she needs to have helped you first), or \==action: read the second sticky under the keyboard on the Abandoned Operator Workstation==, or take it from the capture when the relay terminal produces it.
 2. \==action: Enter the password at the control room door== with the capitals exactly as given.
@@ -447,7 +482,7 @@ Use the **Plant Maintenance Key** from the operations floor, or pick the lock. P
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go back to the operations floor and take the Plant Maintenance Key== from the supervisor's tray, if you have not already.
 2. \==action: Use the key on the generator hall door==, or \==action: use the Lock Pick Kit on it==.
@@ -473,10 +508,10 @@ If you have not met either of them, open your phone and choose **[I'm stuck on s
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Plant Maintenance Log== for the reset entry.
-2. \==action: Get the rule== from Hollis, Elena, or the document the relay terminal produces.
+2. \==action: Get the rule== from Hollis, Elena, or the document the relay terminal produces (the server work that unlocks it is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/)).
 3. \==action: Read the rating plate on the Backup Power Transfer Switch==.
 4. \==action: Apply the rule to the serial number== to get four digits.
 5. \==action: Enter the four digits at the cable vault keypad==.
@@ -507,7 +542,7 @@ The vault also holds the **Trunk Cable Runs** (the splice that is newer than eve
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 Read the signed casualty projection on the console in the control room, then go back to the vault and put it in front of him from his talk menu, before he finishes. If you show up without it, backing off buys you a second visit, and he warns you there is no third. HaX will point you at the console if you ask. If he has already finished, you can ask who sent him or choose **[Let him go.]**. He takes the service stair and does not come back. The page no longer stops anything.
 
@@ -553,7 +588,19 @@ Mercer has several things he wants to say, and you choose what you ask. The best
 <details markdown="1">
 <summary>Nudge: the console</summary>
 
-The abort goes in when you put the root flag through the relay. The **Cascade Control System** then unlocks and shows the confirmation. If you open it before root, HaX says it takes nothing typed into it. When the abort lands, Agent HaX messages you. If the feeders were not lost she says the transformers are holding; if they were lost she says the twelve substations went dark. If they are still open after the sign-off call, she tells you to close them at the panel. The **Cascade Countdown Display** in the same room shows the clock. After the abort the Architect's sign-off call rings and cannot be missed. It cannot be closed early, and it ends by itself.
+The abort goes in when you put the root flag through the relay. Getting that flag is server work, covered in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/). The **Cascade Control System** then unlocks and shows the confirmation. If you open it before root, HaX says it takes nothing typed into it. When the abort lands, Agent HaX messages you. If the feeders were not lost she says the transformers are holding; if they were lost she says the twelve substations went dark. If they are still open after the sign-off call, she tells you to close them at the panel. The **Cascade Countdown Display** in the same room shows the clock. After the abort the Architect's sign-off call rings and cannot be missed. It cannot be closed early, and it ends by itself.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Go into the SCADA control room== and, before you take the operator login, talk to Dr James Mercer. Ask what you want. Some options only appear once you hold the Signed Casualty Projection, Elena's account or the second document.
+2. \==action: Get the operator login flag== (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/)) and submit it at the Relay Terminal in the server hall. The cascade clock starts and Mercer begins opening the breakers.
+3. \==action: Go to the Feeder Reclose Panel== by the right-hand wall of the SCADA room, lift the guard, press the button and confirm. The board goes green a block at a time.
+4. \==action: Submit the root flag at the relay==. That is what puts the abort in. If the backup power has been cut and Mercer's feeders are open, reclose them first or the relay has no power.
+5. \==action: Open the Cascade Control System== once the abort lands, and read the confirmation. Answer the Architect's sign-off call when it rings.
+6. \==action: Settle Mercer== if you want to: arrest, record, fight, let him walk, or choose **[Not yet. (Leave him for now.)]**, which appears once you have nothing left to ask him. If you leave him, he walks out about a minute and a half after you leave the room.
 
 </details>
 
@@ -594,6 +641,18 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Check the plant is clear==: the abort is in and the feeders are reclosed or lost. Ask **[Where do I stand?]** on your phone if you are unsure.
+2. \==action: Finish anything you still want to read== in the plant and the vault: the Tomb Gamma printout, the intercepted email and Dr Mercer's page.
+3. \==action: Open your phone and choose **[Bring me in.]**==. If a flag is still outstanding at the relay, HaX tells you to finish it first.
+4. \==action: Choose **[Put him through. That ends tonight.]**== to bring in Director Netherton, or **[Not yet. I'm still looking.]** to carry on and ask again later.
+5. \==action: If the game asks about open optional tasks, choose to end the mission or keep going==. If you never ask, the debrief starts by itself about nine minutes after the plant is clear.
+6. The debrief reads back your choices, then the credits roll.
+
+</details>
+
 ### What the Tools and Locks Are Telling You {#error-messages}
 
 | You see | It usually means |
@@ -605,7 +664,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | Hollis turns hostile | You chose the option marked "(Fight him.)" or pushed him past the corner |
 | The generator hall door will not open | It is a key lock; take the key from the operations floor or pick it |
 | The vault keypad rejects the code on the standing note | That code is marked void; use the rule and the plate |
-| The vault keypad rejects your four digits | Check you used the last four characters of the serial, not the first four, and that the plate you read is the transfer switch's |
+| The vault keypad rejects your four digits | Say the rule to yourself again and check you applied it to the right end of the serial, and that the plate you read is the transfer switch's |
 | The control room door rejects the password | The keypad is case-sensitive; copy it exactly |
 | Elena has left | She was pressured; she is gone for good and the control room password has to come from the workstation sticky or the listener capture |
 | Park swings at you on the second visit | He warned you; show him the page or expect a fight |
@@ -614,7 +673,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | HaX warns that going live as the operator locks the team assignment | Submitting the operator login flag at the relay is seen, and the team can no longer be moved; move the team first if you mean to (the window lasts 40 minutes, and a countdown appears once you have found the discrepancy) |
 | Netherton asks to be put through and you want longer | Choose **[Not yet. I'm still looking.]**; the debrief only starts once you choose to bring it in, or after the quiet-time fallback |
 | The operators on the operations floor are gone | They leave once you have entered the generator hall or the SCADA control room; they are optional |
-| The Cascade Control System will not open | The attack host is still running; finish the server work (see the companion sheet). The abort itself goes in with the root flag at the relay |
+| The Cascade Control System will not open | The attack host is still running; finish the server work (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/)). The abort itself goes in with the root flag at the relay |
 | HaX says the redirect window is shut | The 40 minutes ended, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
 | Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |

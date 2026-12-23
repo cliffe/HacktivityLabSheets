@@ -228,7 +228,7 @@ Running From Base64 straight away on `ET9ipvOznKWmqN==` gives bytes that are not
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. The stages are in the order most players meet them, and the game lets you do many of them in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. The stages are in the order most players meet them, and the game lets you do many of them in a different order. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the character want: a code, a password, a card, a key, a reading of the evidence? And have I actually looked everywhere the last room offered?
 
@@ -254,7 +254,7 @@ Once, during the briefing, he gives you the **Leak Inquiry file**. It is the cas
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to ATHENA at the reception console== (optional).
 2. \==action: Go north and talk to Director Magnus Netherton==.
@@ -284,7 +284,7 @@ The Director will not let you near his keycard until you have talked to all thre
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Vector on the Operations Floor==. Ask where he was and what the odd hours are about.
 2. \==action: Talk to Phantom in Intelligence Analysis== (north of the Operations Floor). Read **Phantom's Off-Book Notes** while you are there.
@@ -313,7 +313,7 @@ The Off-Duty Agent in the corner tells you his account of the morning the first 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Post-It On The Coffee Machine==.
 2. \==action: Read the Leak Timeline (HaX's working notes)==.
@@ -341,7 +341,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go to the Security Archives and enter the password from the Post-It==.
 2. \==action: Read the Badge Audit Printout -- Leak Window==.
@@ -370,7 +370,7 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Badge Audit Printout== first (see the previous stage).
 2. \==action: Talk to each suspect and choose the option that starts from the door audit==.
@@ -379,10 +379,10 @@ The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a pa
 
 </details>
 
-> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, the next time you walk into any room other than the Crypto Lab or the Break Room the USB stick has been wiped and the holdall emptied. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
+> Warning: Do not pick a locker while the Off-Duty Agent can see you, unless you accept the cost. The pick stops, he says he saw nothing, and the floor hears it anyway. Once the leak has heard, a later move around the building gives them the chance to wipe the USB stick and empty the holdall. Knocking out the Off-Duty Agent, the analyst, ATHENA or the relief watch has the same effect.
 
 <details markdown="1">
-<summary>Spoiler: what happens once you hold the door and the clock</summary>
+<summary>Recipe (spoiler, names the leak): what happens once you hold the door and the clock</summary>
 
 The leak reads door logs too. Once you have read the Badge Audit Printout and you hold a clock (the Leak Timeline, the Server Access Log excerpt or the root log from the server), Nightshade leaves the Crypto Lab the next time you walk into any room other than the lobby, the Break Room or the Interrogation Suite. If that room is the Crypto Lab, you see him walk out past you.
 
@@ -425,7 +425,7 @@ HaX's **[What does the Director need from me?]** option checks your progress and
 
 When you have all three, **[About the door audit, sir.]** becomes **[I can name the leak, sir.]**. Choose it and he asks for a name, with **[Not yet, sir]** as a way out. A name you have already filed is hidden.
 
-A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more. The conversation stays open after the first, so check your notes before you name anyone else. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs.
+A wrong name gets a warning that tells you which part of the row you misread. Check every row against the minute, not the man. A second wrong name costs more. The conversation stays open after the first, so check your notes before you name anyone else. If you hold the server's logs, he reads the box himself and names the leak for you, and the minutes he reads out are on the record. If you do not, he takes the audit back, the leak is tipped off, and he tells you to get root on the server and bring him its logs (that work is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/)).
 
 The right name does not close it yet. He asks when the plan was opened. If you have not read HaX's timeline, he tells you where the time is written down. Give him the minute from your clock. A wrong minute loops back with a line about the door and gates nothing. If you want to check your notes, choose **[Let me check my notes.]**, and come back with **[About when the plan was opened, sir.]**. The right minute makes him read the door against the clock aloud, and the case is closed. After that he tells you about the server box if you have not been there, warns that a sealed evaluation of the leak is in his safe, and gives you the suite code if you have not read the code card. The code goes into your notes.
 
@@ -436,7 +436,7 @@ If you walk out before the minute question, **[About when the plan was opened, s
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Badge Audit Printout== and the **Leak Timeline** (or the Server Access Log excerpt) for the clock.
 2. \==action: Take the audit to Vector or Nightshade== (their options start from the door audit) and let them confirm their own row. Phantom's confirmation does not count; he is not on the lab door.
@@ -485,7 +485,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 </details>
 
 <details markdown="1">
-<summary>Steps: the Director's card</summary>
+<summary>Recipe: the Director's card</summary>
 
 1. \==action: Talk to Vector, Phantom and Nightshade== (see the interviews stage).
 2. \==action: Talk to the Director== (choose **[I'll need access.]** if the clone option is not showing).
@@ -496,7 +496,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 </details>
 
 <details markdown="1">
-<summary>Steps: the printer</summary>
+<summary>Recipe: the printer</summary>
 
 1. \==action: Read the Post-It On The Coffee Machine== for the facilities PIN.
 2. \==action: Enter the PIN at the Visitor Badge Printer in the main lobby==. The **Printed Server-Zone Badge** goes straight into your inventory.
@@ -506,7 +506,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you walk into any room other than the Crypto Lab or the Break Room, unless you have already named the leak, found what was in his locker or knocked him out. Do the server work and read the logs promptly.
+> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up as you move on round the building, unless you have already named the leak or searched the right locker. Do the server work and read the logs promptly.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -552,7 +552,7 @@ Take the stick and open it. HaX offers the decoding field guide. To get it, open
 
 The **Personnel Print Job -- Director's Investigation Request** in the Operations Floor tray lists several service numbers. The header carries the one that matters, and the margin note says what everyone uses it for. The safe is the Director's, so it wants the Director's own number, not a suspect's. A suspect's number is the common wrong answer.
 
-If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and three sealed files, one per suspect: **Sealed Psych Evaluation -- Agent 0x47** (Nightshade, Dr Okafor's), **Sealed Vetting Query -- Agent 0x23** (Vector) and **Sealed Standards Referral -- Agent 0x88** (Phantom). The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
+If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and three sealed files, one per suspect: **Sealed Psych Evaluation -- Agent 0x47** (Nightshade, Dr Okafor's), **Sealed Vetting Query -- Agent 0x23** (Vector) and **Sealed Standards Referral -- Agent 0x88** (Phantom). The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (Stage 3 of [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/) says where). The pick kit cannot open a PIN lock, so there is no skipping this.
 
 If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. Once you have named the leak, the Director tells you which sealed file to read before you face him, and stops mentioning it once you have it.
 
@@ -561,7 +561,7 @@ If the Director already named the leak on the evidence, he has given you the cod
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Personnel Print Job on the Operations Floor==.
 2. \==action: Enter the Director's service number on the Director's Safe== in his office.
@@ -574,7 +574,7 @@ If the Director already named the leak on the evidence, he has given you the cod
 
 ### The Confrontation {#hints-finale}
 
-**Where:** the Interrogation Suite, south of the Crypto Lab. **Goal:** face the leak. The confrontation opens when you have named the leak on the evidence and all the server evidence has come through the Evidence Relay Terminal. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
+**Where:** the Interrogation Suite, south of the Crypto Lab. **Goal:** face the leak. The confrontation opens when you have named the leak on the evidence and all the server evidence has come through the Evidence Relay Terminal (the server work is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/)). What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
 > Hint: You can open the suite door before the evidence is in. The room is empty then, and the wall says the case is still waiting. Come back when HaX tells you the chain is complete. When it is, the scene starts by itself a few seconds after you step in, so give it a moment.
 
@@ -611,6 +611,18 @@ Several decisions run through the mission and show up in the ending:
 
 > Warning: The confrontation has no close button. If you want to read anything else first, do it before you walk in, or step out at the final choice with **[Not yet.]**.
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Name the leak on the evidence== (the earlier stage), and get the server evidence through the Evidence Relay Terminal (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/)). Wait for HaX to say the chain is complete. Ask **[Why isn't he in the interrogation room yet?]** if the room is empty.
+2. \==action: Read what you want first==: the sealed files in the Director's safe, the lockers, the Global Threat Database Catalogue and the print from the USB stick. The scene cannot be closed once it starts.
+3. \==action: Walk into the Interrogation Suite== and give the scene a few seconds to start by itself.
+4. \==action: Ask your questions in any order==, including where The Architect is.
+5. \==action: Choose what happens to the leak== at the end: detain them and hand them over with the case file, or keep them in place as a controlled asset. **[Not yet.]** lets you step out and come back.
+6. The debrief follows in the next stage.
+
+</details>
+
 ### The Debrief {#hints-debrief}
 
 **Where:** wherever you are once the confrontation is over. **Goal:** report to the Director.
@@ -620,7 +632,14 @@ Several decisions run through the mission and show up in the ending:
 > Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+Once the confrontation has ended, you do not need to go anywhere. The Director is waiting and the debrief starts by itself. If the Leak Inquiry case board opens first, close it. He asks you about the warning he sealed a year ago, and you can say he is not the one at fault or press him to own the gap. Neither is scored as right or wrong.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Finish anything you still want to read==.
 2. \==action: Talk to the Director when the debrief opens== and answer his questions.
@@ -640,7 +659,7 @@ Several decisions run through the mission and show up in the ending:
 | The Director says "You've brought me a door. Bring me a clock." | You need the minute the plan was opened; read the Leak Timeline in the Break Room |
 | The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
 | The Director corrects your name with a line about reading the row against the minute | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
-| The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Get root on the server and bring him the logs |
+| The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Do the server work in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/) and bring him the logs |
 | The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says where to find it if you have not read HaX's timeline |
 | HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Go back to the audit and the clock |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
@@ -650,7 +669,7 @@ Several decisions run through the mission and show up in the ending:
 | The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Wait until he leaves, or use a suspect's key next time |
 | CyberChef output is gibberish after one operation | It is layered; undo the outer layer first, then decode again |
 | The stick's file reads "0 bytes. Last written: tonight." | The file was wiped after the floor heard you were looking; the print on the casing is still there |
-| The Interrogation Suite is empty and the wall says the case is still waiting | You have not yet named the leak, or the server evidence is not all in |
+| The Interrogation Suite is empty and the wall says the case is still waiting | You have not yet named the leak, or the server evidence is not all in (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/)) |
 | Nightshade's Workstation reads "SESSION LOCKED" | It is scenery; it opens nothing |
 
 ## Optional Side Content {#optional}
