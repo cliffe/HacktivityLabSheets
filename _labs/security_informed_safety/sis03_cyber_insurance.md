@@ -356,12 +356,14 @@ Look in your Notes.
 
 **Where:** the Evidence Archive, then the **Warranty Compliance Checklist** in the claims office.
 
-> Hint: Read all three exhibits before you mark anything.
+> Hint: Read all three exhibits, and Meridian's own underwriting file, before you mark anything.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
 For each warranty, put two things side by side: the words in the policy binder and what the evidence shows was in place on 21 March. The checklist has a **Hint** button on each row if you want a pointer.
+
+The underwriting file is in a locked cabinet in the archive. Eleanor's access slip says where its code is recorded.
 
 </details>
 
@@ -369,8 +371,10 @@ For each warranty, put two things side by side: the words in the policy binder a
 <summary>Recipe</summary>
 
 1. Read Exhibit A (IT forensics), Exhibit B (OT forensics) and Exhibit C (warranty evidence).
-2. Open the checklist. Mark W-03, W-07, W-09 and W-12 as compliant, arguable or breached.
-3. Submit. Feedback is held back until you have talked through all four.
+2. Go to the Claims Management System terminal and look in **Policy Info** for the cabinet's reference code.
+3. Open the **Underwriting File Cabinet** and read the underwriting file, including the renewal memo. Ask yourself what it does to W-07.
+4. Open the checklist. Mark W-03, W-07, W-09 and W-12 as compliant, arguable or breached.
+5. Submit. Feedback is held back until you have talked through all four.
 
 </details>
 
@@ -395,7 +399,7 @@ Go through all four. These are starting points for both sides; pick the ones you
 | Warranty | Against Albion | For Albion |
 |---|---|---|
 | W-07 | The remediation deadline had passed and IT could still reach OT | Meridian renewed after its review; an extension request was open; the extent to which the gap caused this loss |
-| W-03 | The control relied on did not reach the SIS; the review was missed; the attack used the unpatched weakness | Recertification would have removed automatic protection for weeks; the attacker got to the weakness through other gaps |
+| W-03 | The control relied on did not reach the SIS; the review was missed; the attack used the unpatched weakness, which had been left open for eighteen months | Recertification would have removed automatic protection for weeks; the attacker got to the weakness through other gaps |
 | W-09 | A long-departed contractor's account opened the session that reached the engineering workstation | The attacker was already inside and held other credentials |
 | W-12 | A CastleTech account had wide administrative rights and its monitoring left out OT | The failure is CastleTech's, which may point to recovery from CastleTech instead |
 
@@ -403,16 +407,16 @@ After each scene, set your final mark. When all four are done, open the checklis
 
 </details>
 
-### Stage 6: The Loss, the Intelligence and What Meridian Knew {#stage-6}
+### Stage 6: The Loss and the Intelligence {#stage-6}
 
 **Where:** claims office, phone and Evidence Archive.
 
-> Hint: You have not yet read everything that bears on the decision, and some of it is about your own company.
+> Hint: You have not yet read everything that bears on the decision.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-There are three things to read: Hartley's loss report, the NCSC brief and Meridian's underwriting file. The file is in a locked cabinet. Its code is a reference recorded on one of Meridian's own systems.
+There are two things to read: Hartley's loss report and the NCSC brief.
 
 </details>
 
@@ -421,8 +425,6 @@ There are three things to read: Hartley's loss report, the NCSC brief and Meridi
 
 1. Read Hartley's loss adjustment report on Eleanor's desk, then message him with your questions.
 2. Read the **NCSC Attribution Brief** in the archive, then message Robert Ngata if you want to test it. He is optional.
-3. Go to the Claims Management System terminal and look in **Policy Info** for the cabinet's reference code.
-4. Open the **Underwriting File Cabinet** and read the underwriting file, including the renewal memo.
 
 </details>
 
@@ -461,7 +463,7 @@ Choose **[Let's decide the act-of-war exclusion]**. You have three positions.
 <details markdown="1">
 <summary>Nudge</summary>
 
-The warranties, the act-of-war decision and the underwriting file must come first. Read Hartley's loss report too: section 1 of the form rests on it. The form has three sections and cannot be changed once submitted.
+The warranty conversations and the act-of-war decision must come first. Read Hartley's loss report too: section 1 of the form rests on it. The form has three sections and cannot be changed once submitted.
 
 </details>
 
@@ -515,6 +517,7 @@ Choose **[I'm ready.]** when you are, or **[Give me a minute.]** to go back and 
 | The archive door asks for a code | Eleanor's access slip, after you confirm the chain and tell her |
 | The cabinet asks for a code | Look in the Claims Management System, under Policy Info |
 | The checklist says it is submitted but shows no notes | Talk all four warranties through with Eleanor first |
+| Eleanor will not go through your marks | Read the underwriting file in the archive cabinet first |
 | No option to discuss the act of war | Finish the four warranty conversations |
 | Eleanor will not hand over the form | Something is unread or undecided; she says which |
 
@@ -585,6 +588,10 @@ Work through these after you have finished. Use your own run. Other players will
 > Question: Q10. Whitworth questions whether an authenticated protocol would have stopped an attacker sitting on the engineering workstation. If he is right, where should the real safety barrier have been?
 
 > Question: Q11. Hartley treats the six-week outage as caused by the incident, because a tampered safety system must be recertified whether or not it was ever patched. Meridian could argue that part of that time was owed anyway. Who has the better argument, and what evidence would settle it?
+
+> Question: Q11b. Hartley says the battery racks were overcharged. Open the charging records under Historian Data on the forensic platform. Which of those records could the attacker have altered, and which would you rely on? What do they leave unsettled about the £5 million of module damage?
+
+> Question: Q11c. In September 2024 Albion could have patched and run for eight weeks with rounds of the halls, gas monitors and no fast charging. Compare that with the eighteen months the weakness stayed open. What would you have wanted to know before signing either option?
 
 > Question: Q12. What would change for your act-of-war position if the UK Government attributed the attack next month? What would not change?
 
