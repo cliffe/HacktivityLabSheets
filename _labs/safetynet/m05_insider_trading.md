@@ -83,13 +83,13 @@ The map is a single office block. From the reception lobby, Patricia's office is
 
 > Tip: Conversations carry the game. When a lock needs a person's help, such as a password or a spare card, the option to ask usually appears only after you have seen the lock or have something to say. If a menu looks thin, go and look at the problem first, then come back.
 
-> Tip: Fighting is only for the finale, and only if you choose it. Press **F** (or right-click, or the Punch button on a touch screen) to punch, and keep pressing for a jab, a jab and then a harder cross. Hold **Q** (or the Block button) to block. Clicking and **E** still work on documents and terminals the rest of the time.
+> Tip: The only fight the story may lead you into is at the finale, and only if you choose it. Press **F** (or right-click, or the Punch button on a touch screen) to punch, and keep pressing for a jab, a jab and then a harder cross. Hold **Q** (or the Block button) to block. Clicking and **E** still work on documents and terminals the rest of the time.
 
 > Warning: Not every character is a suspect. Knocking people out, or accusing someone the evidence does not support, is recorded and shows up in the debrief and the credits.
 
 > Note: The office has working staff in it besides the people you need. In the break room, two colleagues, Niamh Doherty (internal comms) and Thandiwe Moyo (office manager), sit at the second table, and now and then they get up for coffee or a drink at the corridor water cooler and chat there. They have no connection to the insider and hold nothing you can take, and nothing they say is a clue, so you can skip them. Thandiwe goes home once you have been into the server room. Niamh stays late, and an evening cleaner, Bernadette Lyons, comes on shift in the break room. Do not hit or knock out any of them. Agent HaX tells you to stand down, and the debrief and the credits record it.
 
-> Note: Lisa Park may leave her seat for a minute. After you have talked to her and walked away, she sometimes crosses the break room to the staff fridge for milk and then returns. She can be talked to wherever she is, and she is back at her seat within about fifteen seconds.
+> Note: Lisa Park may leave her seat for a minute. After you have talked to her and walked away, she sometimes crosses the break room to the staff fridge for milk and then returns. She can be talked to wherever she is, and she is back at her seat before long.
 
 ### Warm-up: Your First Badge Log {#warm-up}
 
@@ -348,7 +348,7 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 
 </details>
 
-> Warning: Owen's number is the one with his name on it. The log also holds Dr Halloran's spare and the cryptography lead's badge, and those are not the code.
+> Warning: The log holds several badge numbers. Check which person the lid points to before you type one in.
 
 ### Reading the Badge Log {#hints-badge-log}
 
@@ -402,7 +402,7 @@ Ask Dr Halloran about her spare badge being in the server hallway at night. She 
 
 </details>
 
-> Warning: Do not accuse her to Patricia before you have looked at her alibi. A wrong accusation is recorded: she is suspended, the damage is felt by the company, and it shows in the debrief and the credits.
+> Warning: Do not take a name to Patricia before you have checked where that person was. A wrong accusation is recorded: the person is suspended, the company feels the damage, and it shows in the debrief and the credits.
 
 ### Motive: Pressure and Money {#hints-motive}
 
@@ -441,7 +441,7 @@ Patricia holds vetting files on the cryptography team. Ask for them on her hub, 
 
 Naming is a choice from a list of names. The list only offers names you have a reason for. After a name, Patricia asks why, and the reason menu is the real test. Some reasons are accepted because they follow from the log (who came in at the front door, and when), and some are refused because they fit anyone (a job title, a bad mood, "he is clever"). A wrong reason ends that conversation, but you can try again. If you do not yet have both halves, a partial naming still helps: it opens the next part of the case.
 
-Ben Ashworth is on the list once you hold his folder, his notice or the badge log. Patricia asks why, and the reasons on offer are "He's broke, and he works evenings" and, once you hold the log, "His badge is on the server hallway on the log." Without the log she tells you to check his times with Owen and come back, and Patricia does not mark it against you. With the log in your hands, naming him is a guess like any other. If Patricia is knocked out, ring HaX instead and give the name to her. HaX also texts a nudge if you walk into the key vault before anyone has been named, telling you to take Patricia a name with the motive and how the data is leaving (or to ring HaX if Patricia is out). The full case needs a reason for the money and a piece of proof that data is leaving (the manifest or the upload schedule), alongside the log.
+Ben Ashworth is on the list once you hold his folder, his notice or the badge log. Patricia asks why, and the reasons on offer are "He's broke, and he works evenings" and, once you hold the log, "His badge is on the server hallway on the log." Without the log she tells you to check his times with Owen and come back, and does not mark it against you. With the log in your hands, naming him is a guess like any other. If Patricia is knocked out, ring HaX instead and give the name to her. HaX also texts a nudge if you walk into the key vault before anyone has been named, telling you to take Patricia a name with the motive and how the data is leaving (or to ring HaX if Patricia is out). The full case needs a reason for the money and a piece of proof that data is leaving (the manifest or the upload schedule), alongside the log.
 
 **Learn it:** ==action: Write your reason in a sentence== that someone who has never seen the log could check. If it needs the log to make sense, say which line.
 
@@ -470,7 +470,7 @@ The badge log pairs the cryptography lead's front-door swipe with the spare badg
 
 </details>
 
-> Warning: A wrong reason ends the call, and you can try again. Naming Dr Halloran without having checked her alibi has a recorded cost, so look at her alibi first. Naming Ben Ashworth is recorded as well, and the debrief notes whether you held that lead without spending a name on him.
+> Warning: A wrong reason ends the call, and you can try again. Names you put forward can be recorded, so check what each person can account for before you name them.
 
 ### The Suspect's Office {#hints-office}
 
@@ -502,9 +502,9 @@ The option to ask for the office appears once your evidence points at one person
 
 > Tip: In a 60-minute class, a natural stopping point is here, once the suspect's office is searched and you hold the motive. The key vault and the confrontation are a tidy session on their own.
 
-### The Mug and the Key Vault {#hints-vault}
+### The Key Vault {#hints-vault}
 
-**Where:** the Mug in the suspect's office, then the key vault north of the server room. **Lock:** a fingerprint reader. **Lock wants:** an enrolled print.
+**Where:** the key vault, north of the server room. **Lock:** a fingerprint reader. **Lock wants:** an enrolled print.
 
 ![Dusting the mug for a print]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/08-mug-fingerprint-dusted.png)
 
@@ -567,7 +567,7 @@ The **Upload Schedule** gives the window for tonight's upload and who is operati
 <details markdown="1">
 <summary>Nudge</summary>
 
-The first call rings while you are lifting the print from the mug. She knows what you have just done, and you can ask who she is, tell her to go ahead, or hang up. The second call comes after the insider's fate is settled, whether or not you answered the first. If you settle it in the key vault, which is where it usually happens, she rings a few seconds after you step back into the server room; anywhere else, a few seconds after the fate. The phone keeps ringing until you answer, and a missed call comes back. Once you have answered her offer she does not ring again. If you reload before answering her, she rings again and asks whether you’ve decided. If you call HaX in from inside the vault, she may never get the chance. Answer and she makes you an offer; if you turned him, or the envelope has already been posted, she tells you he is sending her something and to go home. You can ignore her either way. There is no right answer here. The game records what you do, and the credits reflect it.
+The first call rings while you are lifting the print from the mug. She knows what you have just done, and you can ask who she is, tell her to go ahead, or hang up. The second call comes after the insider's fate is settled, whether or not you answered the first. If you settle it in the key vault, which is where it usually happens, she rings shortly after you step back into the server room; anywhere else, shortly after the fate. The phone keeps ringing until you answer, and a missed call comes back. Once you have answered her offer she does not ring again. If you reload before answering her, she rings again and asks whether you’ve decided. If you call HaX in from inside the vault, she may never get the chance. Answer and she makes you an offer; if you turned him, or the envelope has already been posted, she tells you he is sending her something and to go home. You can ignore her either way. There is no right answer here. The game records what you do, and the credits reflect it.
 
 </details>
 
@@ -615,7 +615,7 @@ Several decisions run through the night and show up in the ending:
 - **Dr Halloran.** Accusing her wrongly costs her and the company. The debrief says so.
 - **Ben Ashworth.** A junior engineer in money trouble who works evenings. He is a lead, and what you do with a lead is recorded: the debrief has a line for a player who held it and did not spend a name on him.
 - **The staff.** Lisa, Niamh, Thandiwe and Bernadette are not involved and carry nothing you need. You can knock them out, but the credits record a member of staff hurt on your account, and the debrief counts it against how you handled the night.
-- **The administrator.** You cloned a colleague's badge, and he notices. Whether you log it, tell him your cover or leave it changes how easily he helps later, and whether Patricia hears about it.
+- **The administrator.** You cloned a colleague's badge, and he notices. Whether you log it, tell him what you are really there for or leave it changes how easily he helps later, and whether Patricia hears about it.
 - **The CEO's email.** Patricia kept a copy of the order that stopped her investigation. Whether you have read it changes a line in the debrief.
 - **The deal.** The Recruiter offers one. Taking it or refusing it changes who is warned.
 - **The early push.** The text that says the upload has started early is true: most of the data has gone before you reach him, and the debrief and the credits say so. This happens on almost every route, however quickly you play, so it is not a mark against you.
@@ -630,7 +630,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 1. \==action: Have the insider named and the key vault open== (the earlier stages).
 2. \==action: Walk into the key vault==. The conversation with David Torres starts by itself.
 3. \==action: Open by telling him it is over== or that you have seen what he has staged.
-4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. Two of the choices only appear if you hold the Recruiter's envelope.
+4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. If you hold the Recruiter's envelope, turning him comes in two versions.
 5. \==action: If you fight, press F (or right-click, or the Punch button) to punch, hold Q (or the Block button) to block, and face him==. If it goes badly, leave the room and ask HaX to send Security from the phone's hub.
 6. \==action: Stop the upload at the terminal==, for example by pulling the drive.
 7. \==action: Read anything left in the vault and call HaX==, in the next stage.
@@ -683,7 +683,7 @@ The call to HaX only becomes available once the insider's fate is set, and the m
 | Thandiwe is not in the break room any more | She goes home once you have been into the server room; she holds nothing you need |
 | The water cooler and espresso machine stop working and the staff stop their breaks | Someone on staff was attacked; the room is upset and the break routines stay off |
 | Patricia tells you to check Ben Ashworth's times with Owen | You named him on money and evening work alone; the log holds his own swipes, so test them |
-| The lockbox keypad does not open | The code is a badge number, Owen's, not the spare's or the lead's; check the log or your cloner's read-out |
+| The lockbox keypad does not open | The code is a badge number. Re-read the lid, then check whose number you used |
 | HaX texts you about a name when you enter the key vault | Nobody has been named yet; take a name, the motive and the proof to Patricia |
 | The debrief does not open | The server work is not finished, or you have not called HaX to bring you in |
 
