@@ -98,8 +98,8 @@ Agent HaX's phone reads your progress. Her hub shows at most five choices, and s
 Do this once you are at the **CyberChef Workstation**. It uses made-up data, not anything from the game.
 
 1. \==action: Open CyberChef and clear the recipe== if anything is in it.
-2. \==action: Type `VHJ1ZSByYW5nZSBpcyBoaWdoZXIu` into **Input**==.
-3. \==action: Search for `base64` and double-click **From Base64**==. The output reads `True range is higher.`
+2. \==action: Type `VGhlIGtldHRsZSBpcyBvbi4=` into **Input**==.
+3. \==action: Search for `base64` and double-click **From Base64**==. The output reads `The kettle is on.`
 4. \==action: Clear the input and type a word of your own==, add **To Base64**, and watch it turn into a block of mixed-case letters, digits and maybe `=` signs.
 
 That block is the shape you are looking for when a note is encoded. The next section explains why encoding is not protection.
@@ -156,7 +156,7 @@ A dusted keypad is a real attack. A four-digit PIN has ten thousand combinations
 A strip pinned beside the Casualty Sheet in the workshop (the **Margin Strip**) is written in **Base64**, the scheme Mission 2 taught. Base64 rewrites any data as printable text using `A`-`Z`, `a`-`z`, `0`-`9`, `+` and `/`, often ending in one or two `=` signs. It has no key, so it protects nothing; it only changes the alphabet the note is written in. One unbroken block of mixed-case letters and digits with no spaces is Base64, not English, and From Base64 reads it.
 
 ```
-True range is higher.   ->   VHJ1ZSByYW5nZSBpcyBoaWdoZXIu
+The kettle is on.   ->   VGhlIGtldHRsZSBpcyBvbi4=
 ```
 
 What the strip says matters to the story, and you may find someone in the bunker who has something to say about it. Decode it yourself. The encoding does not hide it from anyone with a decoder.
@@ -378,7 +378,7 @@ The sleeper is Kowalczyk. While the hunt is live she turns up in the security of
 <details markdown="1">
 <summary>Nudge</summary>
 
-Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. Once you have dusted it, HaX also offers a guide to dusting, lifting and comparing fingerprints: choose **[Field guide.]** and it arrives on your workstation. It says nothing about this keypad's code. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear. If he has already barked "Not my door" at you over the pad, he still challenges you if he sees you at it afterwards.
+Dust the Keypad Face Plate with the Fingerprint Kit. The worn keys are the digits in the PIN, which cuts the cracker's work to a short list of orderings. Run the **PIN Cracker (Kowalczyk's)** on it. Once you have dusted it, HaX also offers a guide to dusting, lifting and comparing fingerprints: choose **[Field guide.]** and it arrives in your inventory. It says nothing about this keypad's code. The lock guard, Sione Fonoti, challenges you if his sight cone is on you at the keypad, so wait until the cone is clear. If he has already barked "Not my door" at you over the pad, he still challenges you if he sees you at it afterwards.
 
 The **Keypad Job Sheet** at the gallery's monitor post says the lock was reset to the night-shift card the guard carries. It does not give the code. Fonoti carries the **Gallery Shift Code Card**, and Pieter Vos, the buyer waiting in the gallery, has a **Visitor's Code Card**. On some Mission 2 routes Ghost can also give you the outer lock's code on the first call. Decide what to do about the head-start share before you open the lock: a live share goes out the moment that lock opens.
 
@@ -541,8 +541,8 @@ These short exercises use your own data, not anything from the game. Use any cur
 \==action: Encode a sentence, then decode it back==:
 
 ```bash
-printf 'True range is higher.' | base64
-printf 'VHJ1ZSByYW5nZSBpcyBoaWdoZXIu' | base64 -d; echo
+printf 'The kettle is on.' | base64
+printf 'VGhlIGtldHRsZSBpcyBvbi4=' | base64 -d; echo
 ```
 
 > Question: Base64 has no key. Name one scheme that does protect the note, and say what the recipient needs that an attacker does not.

@@ -177,7 +177,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 > Tip: Before you open any hint, ask three things. Which hosts are up, and what does each one run? What does this service say when you connect? What can this account read?
 
-> Note: HaX sends a field guide for each stage to your workstation in game. Ask her on the phone and choose **[Field guide.]**; each guide matches the box you are playing, so follow it where it differs from the Recipe here.
+> Note: HaX sends a field guide for each stage to your inventory. Ask her on the phone and choose **[Field guide.]**; each guide matches the box you are playing, so follow it where it differs from the Recipe here.
 
 ### Getting Onto the Attack Box {#hints-vm-attack-box}
 
@@ -220,7 +220,7 @@ Fingerprint the monitoring platform and note the software name and version. Look
 
 **Learn it:** ==action: Write down the platform name and version, and the one input the login handler passes to a command==, before you send anything.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for their monitoring host to your workstation. The published [Scanning and Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/scanning-and-exploitation/) field guide is a second route.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for their monitoring host to your inventory. The published [Scanning and Exploitation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/scanning-and-exploitation/) field guide is a second route.
 
 </details>
 
@@ -252,7 +252,7 @@ This stage is credentialed, not an exploit. The staging schedule lives in its ow
 
 **Learn it:** ==action: From the Stage 1 foothold, try to read the `staging` account's home== and watch it refuse with `Permission denied`. That is why you need the card, not the foothold.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your workstation, and tells you the card is tucked under the console's edge. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the staging copy to your inventory, and tells you the card is tucked under the console's edge. The published copy is at [SSH Access and Linux System Navigation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/ssh-access-and-linux-basics/).
 
 </details>
 
@@ -286,7 +286,7 @@ The `relops` login signs you in as a plain operator with no admin rights, so it 
 
 **Learn it:** ==action: Check whether you are inside a container== with `ls -la /.dockerenv` and `head -1 /proc/1/cgroup` before you try to escape.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the release service's container to your workstation. The published [Privilege Escalation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide is a second route.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for the release service's container to your inventory. The published [Privilege Escalation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide is a second route.
 
 </details>
 
@@ -320,7 +320,7 @@ The access code on the **Core Access Code** envelope on the desk beside the fiel
 
 **Learn it:** ==action: List `/` inside the shell you land in== and compare it with a full host's root. A thin listing means you are confined.
 
-**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for his box to your workstation. The published [Privilege Escalation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide is a second route.
+**To learn more in game:** on the phone, ask HaX and choose **[Field guide.]**. She sends the guide for his box to your inventory. The published [Privilege Escalation](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/privilege-escalation/) field guide is a second route.
 
 </details>
 
