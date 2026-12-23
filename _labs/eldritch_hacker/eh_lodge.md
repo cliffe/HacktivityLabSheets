@@ -87,7 +87,7 @@ Other ways in turn up as you explore: PINs people build from dates (some members
 
 ## Stakes
 
-A tide gauge sits on your screen once the briefing is done, marked in feet of water. The tide follows the rite: as the circle's rite goes on, the water rises and Dagon gets stronger. Beating a cultist breaks part of the rite, so the water drops. Whatever the gauge says when you go below is what you fight. You can ask your handler about it at any time with **[How does the tide work?]**. The tide drifts up a little on its own, but what moves it is your calls. The casebook's Quests page also carries a **Below now** line that names how hard the finale is at the moment (Low water, Waking, Risen or Stands) and what made it harder.
+A tide gauge sits on your screen once the briefing is done, marked in feet of water. The tide follows the rite: as the circle's rite goes on, the water rises and Dagon gets stronger. Beating a cultist breaks part of the rite, so the water drops. The gauge is read once, when you go below, and that sets how strong the last creature is. The rite screen names what made it harder. You can ask your handler about it at any time with **[How does the tide work?]**. The tide drifts up a little on its own, but what moves it is your calls. The casebook's Quests page also carries a **Below now** line that names how hard the finale is at the moment (Low water, Waking, Risen or Stands) and what made it harder.
 
 - **Knock down an innocent** and the tide jumps. This is the biggest single rise.
 - **Finish an errand for a cultist** (hand over what they asked for) and they unmask, the tide rises, and a figure you helped joins the rite below.
@@ -98,11 +98,11 @@ A tide gauge sits on your screen once the briefing is done, marked in feet of wa
 
 Three warnings sit on the gauge, and each one makes what waits below worse:
 
-| Warning | What it means |
-|---|---|
-| Wave | Robes on the vestry stair. |
-| Eye | Dagon is awake below. |
-| Skull | The rite has begun: the water is at the top of the gauge. |
+| Warning | Water | What it means |
+|---|---|---|
+| Wave | 2.5 ft | Robes on the vestry stair. |
+| Eye | 3.5 ft | Dagon is awake below. |
+| Skull | 5 ft | The rite has begun: the water is at the top of the gauge, and the way below opens. |
 
 Pile up enough bad calls and what waits below gets worse; the last bell opens the way down whether you are ready or not. Weak information has a cost, so do not accuse people to fill the board.
 
@@ -132,13 +132,6 @@ What moves it:
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. An errand finished for a cultist feeds the rite, so check the board before you hand anything over.
 
-<details markdown="1">
-<summary>Spoiler: trouble before the finale</summary>
-
-Two rooms can hold a fight long before you go below: the terrace, once you have met Eddie Tarrant in the bar and he has gone out for some air, and the cloakroom, the first time you go in. Each is a single deep one. It is slow, it gives you a moment before it swings, and the door you came in by is behind you. Block the wind-up, then hit back. If it knocks you out you wake in the foyer, and it keeps the damage you did. Neither fight moves the tide or upsets a member, and neither tells you who is in the circle.
-
-</details>
-
 > Hint: A cold member still talks about the small things. Give them back something that was theirs.
 
 <details markdown="1">
@@ -162,12 +155,12 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 ## The Route at a Glance
 
-1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Note who is friends with whom, and take the errands they offer.
+1. **Meet everyone.** Talk to the five members and to the staff: Gwen Pryce the steward, Kwame Mensah the barman, and Siobhan Doyle the secretary. Eddie Tarrant, the odd-job man, is in the bar too, so say hello. Note who is friends with whom, and take the errands they offer.
 2. **Fill the four slots.** Use the errands, the machines, the bags and what people tell you to fill **Where**, **Online**, **Bag** and **Mail** on each card. Every slot has more than one route, and every person has one signature trick that opens another (optional, and it costs goodwill if it fails).
 3. **Read the counting rule.** The panel headed **The circle's signs** at the top of the board says two signs put someone in the circle, three ruled out clears them, and one sign proves nothing. **What the icons mean** stars the signs, and they are spelled out in the **Sign wanted** lines of the slot sections below.
 4. **Confirm the hearsay.** Turn every pencilled line to ink by checking it against something you can read or see. The board strikes out anything a clue contradicts.
 5. **Accuse.** Knock down the members who show two signs. Leave the rest alone. Three ruled out clears a member.
-6. **Go below and end it.** The way down opens in three ways: finish the errand of one honest member, unmask every cultist and then **Report in** to the handler, or wait for the last bell. Then take the stair down and settle the rite at the tide gate.
+6. **Go below and end it.** The way down opens when you finish the errand of one honest member, when you unmask every cultist and then **Report in** to the handler, or when the last bell rings. It also opens if the tide reaches the skull. Then take the stair down and settle the rite at the tide gate.
 
 ## Stuck? Hints, Stage by Stage
 
@@ -199,6 +192,43 @@ Gwen Pryce the steward and Kwame Mensah the barman see everything; Siobhan Doyle
 </details>
 
 > Warning: A member you push too far cools, and so can a friend of theirs, once. Do the easy talk first.
+
+### If a fight starts {#hints-fight}
+
+A fight can happen before you go below, as well as at the end. You can punch and block, and being knocked out does not wipe your progress.
+
+> Hint: A fight is about timing. Watch the other side before you swing.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Block while a blow is being wound up, then hit back once it has landed. Do not just mash the attack. If you go down you can get up and try again, and whoever beat you does not heal.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: fight, block and recover</summary>
+
+1. \==action: Punch with **F** or right-click== (jab, jab, cross in a quick run). **E** also punches a hostile NPC.
+2. \==action: Hold **Q** to block== when you see the wind-up, then let go and punch.
+3. On a touch screen use the **Punch** and **Block** buttons at the bottom right. Press Esc, then **Controls**, to see them all.
+4. If you are knocked out, \==action: press **Respawn**==. Your progress is kept and you wake nearby: in the foyer upstairs, or in the vestry once you have gone below. The one who beat you keeps the damage you did.
+5. The knock-out card also offers **Story mode**, which lightens enemy damage, if the fights are getting in the way.
+6. What it costs: losing a fight with a member you accused raises the tide a little.
+
+</details>
+
+<details markdown="1">
+<summary>Spoiler: trouble before the finale</summary>
+
+Two places can hold a fight long before you go below. Each is a single deep one.
+
+- **The terrace.** Once you have met Eddie Tarrant in the bar, he goes out there. Opening the tablet case on the terrace brings the scene on: the lamp goes out, and Eddie turns out to be a deep one.
+- **The cloakroom**, the first time you go in.
+
+It is slow, it gives you a moment before it swings, and the door you came in by is behind you. Block the wind-up, then hit back. If it knocks you out you wake in the foyer, and it keeps the damage you did. Neither fight moves the tide or upsets a member, and neither tells you who is in the circle.
+
+</details>
 
 ### Errands: the Quests page {#hints-quests}
 
@@ -484,7 +514,7 @@ A member is in the circle when two signs are inked on their card: the "Sign want
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler you're ready to go below** once the way has opened. It opens three ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once someone has been handed in, revealed or beaten). He says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
+Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler you're ready to go below** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once someone has been handed in, revealed or beaten). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
 
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
