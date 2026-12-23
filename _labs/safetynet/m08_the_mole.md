@@ -590,7 +590,7 @@ HaX's **[Why isn't he in the interrogation room yet?]** option explains why the 
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. You can ask the questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page mid-scene, you come back to the list of topics rather than the opening.
+The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. First you choose what to put to them. Some evidence only gets part of the story, so be ready to follow it with a second piece. Once they have admitted it, you can ask the remaining questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page after they have admitted sending the plan to The Architect, you come back to the list of topics rather than the opening.
 
 Before the final choice, the narrator says plainly what a court and a leash each cost, and the choice includes **[Not yet. There is something I want to finish first.]**. He waits, and you can walk out, finish anything else in the building and come back to the same choice, which then opens with one short line. If you have not yet heard where The Architect is, the choice also offers **[Wait. There are things I haven't asked him yet.]**, which takes you back to the questions. Once you pick an ending, the case closes and anything left undone stays undone.
 
