@@ -73,7 +73,7 @@ The mission takes about 100 to 110 minutes. Your progress is kept between sessio
 
 > Note: Wall displays and your phone show a story clock, in UTC, counting toward the head start at 04:00 and the release at 06:00. It steps forward with the raid as you clear each stage, and you cannot run it out. Handlers on the line use the same UTC clock: "our clock" is that raid clock.
 >
-> There is one real timer, and it starts late. When you finish on the Architect's host and HaX has spoken, a count appears in the corner of the screen for his first city, Seattle. It runs for eight minutes of play, and HaX gives you that figure when it starts. It pauses while you are in a conversation, and stops for good when you stop the release at his console. If it reaches zero, Seattle's list goes out and the night goes on without it. Anything you do elsewhere in the bunker uses up that time, so decide what is worth it.
+> There is one real timer, and it starts late. When you finish on the Architect's host and HaX has spoken, a count appears in the corner of the screen for his first city, Seattle. It runs for a limited time, and HaX tells you how long when it starts. It pauses while you are in a conversation, and stops for good when you stop the release at his console. If it reaches zero, Seattle's list goes out and the night goes on without it. Anything you do elsewhere in the bunker uses up that time, so decide what is worth it.
 
 > Tip: A natural stopping point for a 60-minute class is once you have cut the gallery's power and taken the release console and the hatch flags. The gallery, the core and the ending make a strong second session.
 
@@ -181,7 +181,7 @@ The night ends with up to three decisions: what happens at his console, what hap
 
 Stopping the release has its own cost. If the Architect's backdoor into other people's systems is still open when you stop him, its queue goes out at that moment. Closing it first at the release console in the server hall costs you nothing, and HaX tells you the backdoor is open if you ask what is still live.
 
-The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and a deal. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. A ten-second count shows on screen, and HaX tells you to keep your gun on him and not to stand down until she says the purge is off. That happens about five seconds in. Hold fire and he is arrested. Fire before she says it is off and it is lethal force; fire after "Purge is off." and, with his hands empty, it is an execution, which the game treats as a separate ending.
+The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and talking him into surrender. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. A ten-second count shows on screen, and HaX tells you to keep your gun on him and not to stand down until she says the purge is off. That happens after a few seconds. Hold fire and he is arrested. Fire before she says it is off and it is lethal force; fire after "Purge is off." and, with his hands empty, it is an execution, which the game treats as a separate ending.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -272,7 +272,7 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 
 </details>
 
-> Warning: Knocking out either fighter in the power room still cuts the power by hand, but it has a cost in the credits. The locker route needs nobody.
+> Warning: Knocking out whoever is in the power room still lets you cut the power by hand, but it has a cost in the credits. The locker route needs nobody.
 
 > Note: Who stands in the power room depends on Mission 4. By default it is the fitter, Wendell. If Voltage got away at the end of Mission 4, he is here instead, at his own switchgear, and the shutter stays live until he stands down. You can talk him down with the **Casualty Sheet** (he is the engineer who knows its figure is wrong), or, if you lifted his thumbprint from the **Bypass Panel** with the Fingerprint Kit, by naming it. Either way he isolates the shutter himself and goes out quietly. Knocking him down and cutting it by hand works too, at a cost in the credits.
 
@@ -308,7 +308,7 @@ Two things need doing here, in this order: look for what you can pick up, then s
 
 > Note: You pick up the **Schedule Copy Sign-in Card** here, tucked under the release console. How to use its login and take the server hall's two flags is in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m10-full-disclosure-vm-technical-steps/). The staging schedule you read here names the cities and the head-start buyers.
 
-> Note: Two guards watch the console rows here, and one challenges you on sight ("Hall's closed. Turn around."). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Something you do at the release console can undo this later (see the spoiler below). Without the team, each guard warns you twice before it comes to blows: a first challenge, then a final warning, and the next time they catch you it is the fight. Each time you can back off, and the guard returns to patrol. Closing the chat on a warning with X still counts as being warned. Backing off buys a short grace period (about 15 seconds). It ends sooner if you leave the hall or touch a console on the row, and any sighting after it brings the next step, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
+> Note: Two guards watch the console rows here, and one challenges you on sight ("Hall's closed. Turn around."). If the raid team has come up into the hall behind you, you can wave them up and both guards stand down with no fight. Something you do at the release console can undo this later (see the spoiler below). Without the team, each guard warns you twice before it comes to blows: a first challenge, then a final warning, and the next time they catch you it is the fight. Each time you can back off, and the guard returns to patrol. Closing the chat on a warning with X still counts as being warned. Backing off buys a short grace period. It ends sooner if you leave the hall or touch a console on the row, and any sighting after it brings the next step, so if you come back, come back when the row is clear. A fight in the hall has a cost in the credits, so the team route is the clean one.
 
 <details markdown="1">
 <summary>Spoiler: what killing Zero Day's share at the console costs</summary>
@@ -346,8 +346,8 @@ You can name the sleeper on the phone to HaX or face to face. Name them from the
 <summary>Recipe</summary>
 
 1. \==action: Read the door log at the security office monitoring desk==.
-2. \==action: Check the named badge's owner against their alibi== with the team or your handler.
-3. \==action: Read the Bench Log: Outgoing in the workshop==.
+2. \==action: Read the Bench Log: Outgoing in the workshop==.
+3. \==action: Check the named badge's owner against their alibi== with the team or your handler.
 4. \==action: Name the sleeper with "I know who WREN is." on the phone, or "You're WREN." face to face== when the evidence supports it, or leave it. If you named the wrong person, you may name one more; a second wrong name ends the hunt.
 
 </details>
@@ -419,7 +419,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read the **Core Access Code** envelope on the lower desk beside the field console== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
+1. \==action: Talk to the Architect once==, then \==action: read the **Core Access Code** envelope on the lower desk beside the field console== (the companion explains what it opens), and submit the core flag at the core host terminal (the desk nearest the door you came in by).
 2. \==action: Read the **Core Host: File Index** screen== if you want the argument that uses it.
 3. \==action: Hear the Architect's case==, then work through the three exchanges.
 
@@ -436,7 +436,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 <details markdown="1">
 <summary>Nudge</summary>
 
-At the console you stop the release or take the key. Before "Stop it.", HaX names anything still open: the backdoor in the hall, or WREN still unnamed. If the sleeper is still free, a red lamp lights over the service door and she comes through it for the key at that moment, and you either fight her yourself or call Quintero, who takes her at the cost of a hurt shoulder. Each choice says which it is before you pick. Closing that choice with X leaves her at the key; HaX texts you to talk to Tesseract again. Netherton then puts the database choice to you: secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
+At the console you stop the release or take the key. Before "Stop it.", HaX names anything still open: the backdoor in the hall, or WREN still unnamed. If the sleeper is still free, a red lamp lights over the service door and she comes through it for the key at that moment, and you either fight her yourself or call Quintero, who takes her at the cost of a hurt shoulder. Each choice says which it is before you pick. Closing that choice with X leaves her at the key; HaX texts you to talk to the Architect again. Netherton then puts the database choice to you: secure it, coordinated disclosure, or wipe both copies, each with the cost named in **Concepts**. Wiping both ends the night there. If you choose either of the others, his end follows: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits. The closing scene follows: six o'clock, or a hearing, or the Citadel.
 
 </details>
 
@@ -495,7 +495,7 @@ You do not need to do anything here. The ending you chose at the console sets th
 | The outer lock cracker runs long | Dust the plate first so the cracker only tries the worn digits |
 | The lock guard challenges you at the keypad | His sight cone was on you; wait until it is clear |
 | The door log says "Locked to their desk's own login" | The gate flag is not in yet |
-| The gallery stair stays shut | The two server-hall flags are not both in yet, or the power is not cut; the door's hint and your objective name which. On the refused Ghost route, his second call can open it, or HaX can |
+| The gallery stair stays shut | The two server-hall flags are not both in yet, or the power is not cut; the door's hint and your objective name which. On the refused Ghost route, Ghost's second call can open it, or HaX can |
 | Fonoti will not give up the card | Nothing you have shown him gives him a reason; find the rota, a word from someone he trusts, or another way through |
 | The Keypad Job Sheet has no code | The lock was reset to the night-shift card the guard carries; dust the plate, get that card, or use another route |
 | Vos's offer is gone | You tried to arrest him; the offer closes for good, so use another route to the lock |
@@ -504,9 +504,9 @@ You do not need to do anything here. The ending you chose at the console sets th
 | A count shows in the corner of the screen | Seattle's release timer, started by the last flag; it stops when you stop the release at his console |
 | A Base64 note reads as nonsense after decoding | Check you copied the whole block, with no stray spaces or line breaks |
 | HaX stops answering in the gallery | She jams there by design; gather what you need before you go up |
-| The sleeper beat says you named the wrong person | The door log names a card, not a person; check the badge against an alibi and the bench log. A second wrong name closes the hunt |
+| The game says you named the wrong person | The door log names a card, not a person; check the badge against an alibi and the bench log. A second wrong name closes the hunt |
 | No accusation option appears | You have not read both the door log and the bench log, Mission 9 settled the question, or two wrong names already closed the hunt |
-| A teammate's relay stays down | You named them wrongly; name the right person, then use the option to bring them back before the gallery stair |
+| A teammate's help stays withdrawn | You named them wrongly; name the right person, then use the option to bring them back before the gallery stair |
 
 ## Optional Side Content {#optional}
 
