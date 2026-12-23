@@ -51,7 +51,7 @@ The game teaches by doing. This sheet is a walkthrough: it says what to do, wher
 
 1. Read **Getting Started** and do the short CyberChef warm-up. It takes a few minutes.
 2. Play. Use **The Route at a Glance** to see where you are heading, and skim **Concepts** when you reach a new idea.
-3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe or set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
 
 The server work in the engineering workshop has its own companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m04-critical-failure-vm-technical-steps/), so you can play the rest without it. Open it only when you want the hints for that part.
 
@@ -77,9 +77,9 @@ Allow about 75 to 90 minutes. In a 60-minute class, stop once you are inside the
 1. Get past the guard at the main entrance with your regulator credentials.
 2. Find Robert Vance in the operations office and get a Level 1 card (clone it, or pick the spare in the security office locker).
 3. Read the SCADA screen in the control room, then the analogue dial in Battery Hall 1. They disagree.
-4. Use the Level 1 card on Battery Hall 2 and get Relay's Level 2 card (clone it, or take it from her).
+4. Use the Level 1 card on Battery Hall 2 and get the Level 2 card from Relay (clone it, or take it from her).
 5. Open the engineering workshop with the Level 2 card. Pick the OptiGrid Tool Case, then do the server work (companion sheet).
-6. Lift Vance's print from the Duty Round Panel in Battery Hall 1 and open the plant-room door in Battery Hall 2.
+6. Lift a print from the Duty Round Panel in Battery Hall 1 and open the plant-room door in Battery Hall 2.
 7. Deal with Static and Voltage, then arm and press the Emergency Shutdown.
 8. Sweep what you want to read: Voltage's Operation Log on the plant-room bench, his other papers and the go-bag card on the loading dock. The "call in after the sweep" aim only completes once you have found both the log and the card.
 9. Ask Agent HaX to bring you in, then make your debrief choices.
@@ -138,7 +138,7 @@ A proximity card is a tiny chip that answers a reader at close range. The oldest
 | Old prox | Broadcasts a fixed number to any reader | Stand close, read, play it back. Seconds |
 | A card with keys | Proves it holds a secret before it answers | A recovery attack that takes much longer, or the key itself |
 
-In the mission, Robert Vance's Level 1 card and Relay's Level 2 card are both the old kind. That makes the cloner fast, but it still needs you to be close. The trick is staying near the person long enough, without them noticing.
+In the mission, Robert Vance's Level 1 card and the Level 2 card that Relay carries are both the old kind. That makes the cloner fast, but it still needs you to be close. The trick is staying near the person long enough, without them noticing.
 
 To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]**. It covers read, crack and emulate. Because these cards have no keys, the "crack" step does not apply to them.
 
@@ -197,7 +197,7 @@ The Emergency Shutdown button arms only when grid control agrees it is safe to s
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** or **Recipe** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What kind of lock is this: a card reader, a key lock, a print reader, or something that wants a decision? What did the object's own description say? And have I actually looked everywhere the last room offered?
 
@@ -219,7 +219,7 @@ To learn more in game, open your phone and choose **[How do I get past the gate?
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to the Security Guard== and present your credentials.
 2. \==action: Walk south into the operations office== and find Robert Vance.
@@ -255,7 +255,7 @@ There is a **Security Equipment Locker** in the security office, south of the op
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Robert Vance, ask him a question== (the maintenance work, or the staff records) so the cloner line appears, then \==choose the cloner line== where you lean in over the site map.
 2. \==action: Let the cloner finish and save the card==.
@@ -281,7 +281,7 @@ Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the SCADA HMI: Main Display in the control room==.
 2. \==action: Go east into Battery Hall 1 and click the Analogue Thermometer: Rack Bank C Wall==.
@@ -301,6 +301,16 @@ Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue 
 <summary>Nudge</summary>
 
 Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is alerted and the next operative will be waiting for you. You can talk to him, and you can also fight him. What you choose changes how the next room feels. No route is a failure.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Go east into Battery Hall 1== and look for Cipher at the far end. Nothing here is required.
+2. \==action: Keep out of his view cone== if you want to skip him. Nothing happens unless he sees you.
+3. \==action: If he challenges you, talk to him== and pick how to end it. You can also fight him. If he gets a call out on his radio, the cell is alerted.
+4. \==action: Carry on to the Duty Round Panel and Battery Hall 2== once you are done with him.
 
 </details>
 
@@ -329,7 +339,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk into Battery Hall 2 and let Relay's challenge play out==.
 2. \==action: Choose the line that has you step in close for the cloner==, or fight.
@@ -359,7 +369,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Lock Pick Kit and pick the OptiGrid Tool Case==.
 2. \==action: Take the Fingerprint Kit, the job card and the Bypass Module Config Sheet==.
@@ -374,7 +384,14 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 > Hint: This is the one place in the plant that can show you how the cell took control. The terminal on the bench is your way onto their network, and the Drop-Site Terminal beside it is where you hand in what you find.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The workshop door wants the Level 2 workshop card, so you need the card from Relay first (see the stage before). The BMS Jump Server Terminal on the bench is how you get onto the cell's network, and the SAFETYNET Drop-Site Terminal beside it is where what you find gets submitted. This stage only gets you to them. The server work is in the companion sheet.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Enter the engineering workshop with the Level 2 card==.
 2. \==action: Approach the BMS Jump Server Terminal==.
@@ -384,7 +401,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 
 > Note: The server work has its own sheet, so you can play the rest spoiler-free and work it out yourself. Open [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m04-critical-failure-vm-technical-steps/) when you want the hints for the server.
 
-### Lifting Vance's Print {#hints-print}
+### Lifting a Fingerprint {#hints-print}
 
 **Where:** the Duty Round Panel in Battery Hall 1. **Goal:** a print the plant-room reader will accept.
 
@@ -404,7 +421,7 @@ This is quiet work that can be done before the server work, while nothing is cou
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Use the Fingerprint Kit on the Duty Round Panel== in Battery Hall 1 and choose **Dust for prints**.
 2. \==action: Dust, lift and compare in the minigame==.
@@ -442,6 +459,19 @@ None of these is scored as right or wrong. They change what the debrief says abo
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Open the plant-room door in Battery Hall 2== with the fingerprint you lifted. (The earlier stage covers the print.)
+2. \==action: Read Static's and Voltage's lines first==. Static's replies are tagged in brackets, so you can see a push from a retreat.
+3. \==action: Choose how to deal with Voltage==: fight, arrest (offered once Static is down), or go for the button. Stalling is free but does not move Static.
+4. \==action: If you fight, watch the countdown on the laptop== and put Voltage down when HaX tells you to.
+5. \==action: Make sure the hazard, the attack and Voltage are all dealt with==. The shutdown button lists whatever is missing.
+6. \==action: Fall back to the First Aid Kit in the engineering workshop== if a fight goes badly.
+7. \==action: Move on to the Emergency Shutdown pushbutton==, in the next stage.
+
+</details>
+
 > Warning: Your only healing is the First Aid Kit from the engineering workshop. If a fight is going badly, fall back before your health runs out. Once Static turns hostile he stays a threat until he is down, and HaX warns you when it happens.
 
 ### The Shutdown and the Sweep {#hints-esd}
@@ -453,7 +483,14 @@ None of these is scored as right or wrong. They change what the debrief says abo
 > Hint: The control opens in its own window. The button is behind a hinged guard: flip the guard to arm it. If it refuses you, it says which condition is missing. The button is on the wall, so stand right up against it.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The pushbutton opens in its own window, and it is wired to the plant, not the network. The guard over it is hinged, so flip it up first. If it says NOT ARMED, read the message: it names which of the three conditions is missing (the hazard confirmed, the attack proven, Voltage dealt with). Once it has fired, take your time. Read the plant-room paperwork and the laptop and look at the go-bag on the loading dock before you ring HaX, because you do not come back afterwards.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
@@ -502,6 +539,13 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 > Hint: The debrief reads back what you did and who you protected. You will be asked how much of the story to tell the public.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+Open your phone and choose **[I'm done here. Bring me in.]** to start the debrief. HaX reads back what you did and who was safe, then takes you through what the cell got and how they got in. At the end she asks how much the public is told, and you choose one of three: full public disclosure, keep it classified, or say there was an incident and hold the details back. Each plays out differently in the credits. Nothing is scored right or wrong, and you can still read anything you have left before you ring.
+
+</details>
+
+<details markdown="1">
 <summary>Spoiler: the decisions that show in the ending</summary>
 
 Several choices run through the night and show up in the debrief and credits:
@@ -517,6 +561,17 @@ None of these is scored as right or wrong. They change who is safe at the end an
 </details>
 
 The disclosure choice comes at the debrief, after you have been brought in, so ==action: finish anything you want to read before you ring HaX==.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Finish any reading you want to do== before you ring HaX. You do not come back.
+2. \==action: Open your phone and choose **[I'm done here. Bring me in.]**==, then **[Bring me in.]**. If the game asks about optional tasks that are still open, choose to keep going or to end the mission.
+3. \==action: Work through the debrief with HaX==, choosing the questions you want answered.
+4. \==action: Choose the disclosure option you want==: full public disclosure, keep it classified, or an incident with the details held back.
+5. \==action: Say your goodbye to Vance if he is on your side==. The credits follow.
+
+</details>
 
 ## What the Tools and Locks Are Telling You {#error-messages}
 

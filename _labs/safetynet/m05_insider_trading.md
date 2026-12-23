@@ -195,7 +195,7 @@ To learn more in game, the lockpicking guide is offered the first time you try t
 
 Evidence is a set of facts, and each one proves something narrow. A badge log proves that a badge was used at a time. It does not prove who held the badge. A document proves what was written, not what was meant. An alibi, such as a boarding pass or a conference lanyard, proves where a person was.
 
-Good reasoning combines them. The questions to ask of each piece are: what does this actually show, who else could it fit, and what would have to be true for the opposite explanation to work? A badge log that pairs one person's entrance with a second badge a few minutes later is strong, because it takes a coincidence three times over. A badge with an alibi is weak against that person.
+Good reasoning combines them. The questions to ask of each piece are: what does this actually show, who else could it fit, and what would have to be true for the opposite explanation to work? A badge log that pairs one person's entrance with a second badge a few minutes later proves little if it happens once. If it happens three times, coincidence is a poor explanation. A badge with an alibi is weak against that person.
 
 A lead is not a case. Someone who is short of money and works evenings fits the story, but so does half the building. Treat a lead as a reason to go and test one specific claim: do that person's own swipes ever line up with the times that matter? If they do not, the lead has told you something useful by failing.
 
@@ -203,7 +203,7 @@ A lead is not a case. Someone who is short of money and works evenings fits the 
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or the person want: a card, a password, a reason, a fingerprint? And have I actually looked everywhere the last room offered?
 
@@ -225,7 +225,7 @@ Talk to Patricia Morgan. She gives you a visitor badge and explains what Securit
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Go east into Patricia's office and talk to her==.
 2. \==action: Take the Visitor Badge==.
@@ -256,7 +256,7 @@ Dr Ruth Halloran in the research lab (west of the open-plan office) is worth ask
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Try the server-hallway door once with your visitor badge== so HaX offers the guide.
 2. \==action: Talk to Owen Gallagher and choose the option that leans over his log screen==.
@@ -279,14 +279,14 @@ Dr Ruth Halloran in the research lab (west of the open-plan office) is worth ask
 <details markdown="1">
 <summary>Nudge</summary>
 
-The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen for the password. He wants a reason he can write in his log, or Patricia's name on it. Two things move him. One is evidence: the Security Incident Log you read in Patricia's office, which shows a cryptography badge in the server hallway at night that never went through him. If you have not got that yet, ask him what counts as a reason. The evidence route only works if he has not just logged you cloning his badge. If you told him you would log the clone, or the clone is on record and he does not know your cover, he sends you to Patricia instead. The other is authority: ask Patricia, in person or by phone, for help with the server room (that option appears only after Owen has refused once), and then go back to Owen. When he agrees, he gives you a **Server Password Sticky Note**.
+The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen for the password. He wants a reason he can write in his log, or Patricia's name on it. Two things move him. One is evidence: the Security Incident Log you read in Patricia's office, which shows a cryptography badge in the server hallway at night that never went through him. If you have not got that yet, ask him what counts as a reason. The evidence route only works if he has not just logged you cloning his badge. If you told him to log the clone, he sends you to Patricia instead. The other is authority: ask Patricia, in person or by phone, for help with the server room (that option appears only after Owen has refused once), and then go back to Owen. When he agrees, he gives you a **Server Password Sticky Note**.
 
 **Learn it:** ==action: Write down in one line why Owen said no first==. Then write the one thing in the incident log that changed his risk.
 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Try the server-room door once== so HaX knows you have seen it.
 2. \==action: Talk to Owen and choose **[The server room wants a password.]**==. He refuses.
@@ -307,7 +307,14 @@ The **IT Notice: Server Room Access** by the door names who to contact. Ask Owen
 > Hint: This room is more than a place to pass through. It holds two terminals, and a door on the north wall that leads on to the key vault.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The door asks for a password, and you get that from the stage before this one. Inside you will find two terminals, and a door on the north wall that leads on to the key vault. One terminal is where you work on the research server, and the other is where you submit what you find. The north door is not part of this stage, so leave it until the insider is named. The server work itself is in the companion sheet.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Enter the password at the server-room door==.
 2. \==action: Walk in and look at the two terminals==.
@@ -333,11 +340,11 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Find Owen's badge number== on his swipes in the badge log, or on the cloned card's read-out.
 2. \==action: Type it into the lockbox keypad==.
-3. \==action: Take the card inside and read it==. The server sheet picks up from there.
+3. \==action: Take the card inside and read it==. The server work picks up from there: see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m05-insider-trading-vm-technical-steps/).
 
 </details>
 
@@ -361,7 +368,7 @@ With Patricia's log read, ask Owen whose badge was in the server hallway at 23:4
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Owen and choose **[Patricia's log has a crypto badge in the server hallway at 23:47. Whose?]**==.
 2. \==action: Take the After-Hours Badge Log (all doors) and read it==.
@@ -387,7 +394,7 @@ Ask Dr Halloran about her spare badge being in the server hallway at night. She 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Dr Halloran and choose **[Your spare badge has been through the server hallway at night. Four times.]**==.
 2. \==action: Read the Conference Lanyard on her monitor==.
@@ -413,7 +420,7 @@ Patricia holds vetting files on the cryptography team. Ask for them on her hub, 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: On Patricia's hub, choose **[I need your help with something.]** then ask for the vetting files on the cryptography team==.
 2. \==action: Read all three files==.
@@ -441,7 +448,7 @@ Ben Ashworth is on the list once you hold his folder, his notice or the badge lo
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ring Patricia and choose **[I know who it is.]**==, or \==action: talk to her in person and choose **[I think I know who it is.]**==.
 2. \==action: Pick a name from the list==.
@@ -450,7 +457,7 @@ Ben Ashworth is on the list once you hold his folder, his notice or the badge lo
 </details>
 
 <details markdown="1">
-<summary>Spoiler: why Ben Ashworth is not the answer</summary>
+<summary>Spoiler: the junior engineer lead</summary>
 
 The log has Ben through the front door once, at about eight on a Thursday evening, and in the server hallway six minutes later on his own badge. The transfers Patricia flagged run between two and four in the morning, and the first night went in on a spare, not on his badge. Money trouble and evening work make him a lead. His own swipes do not make him the insider.
 
@@ -474,7 +481,7 @@ The badge log pairs the cryptography lead's front-door swipe with the spare badg
 <details markdown="1">
 <summary>Nudge</summary>
 
-The option to ask for the office appears once your evidence points at one person. Ask Patricia first (in person or by phone), then Owen, who holds IT's spare. Before you suspect anyone, the menu offers a more general ask for a look inside someone's office, and that leads back to naming. If Owen is knocked out, HaX pushes a copy once you suspect someone. Inside the office are a **Mug**, a locked **Torres' Briefcase**, and a desk. The briefcase is a pin-tumbler lock: use the Lock Pick Kit, and open the lockpicking guide from HaX if you have not used one before. Inside it are a **Personal Journal**, **Medical Bills** and a **Visitor Spare** badge, the one missing from Dr Halloran's lab. The first two explain why; the third answers an earlier question, and it is another way into the server hallway if you have not got there yet. Dr Halloran has something to say if you tell her where it turned up.
+The option to ask for the office appears once your evidence points at one person. Ask Patricia first (in person or by phone), then Owen, who holds IT's spare. Before you suspect anyone, the menu offers a more general ask for a look inside someone's office, and that leads back to naming. If Owen is knocked out, HaX pushes a copy once you suspect someone. Inside the office are a **Mug**, a locked briefcase, and a desk. The briefcase is a pin-tumbler lock: use the Lock Pick Kit, and open the lockpicking guide from HaX if you have not used one before. Inside it are a **Personal Journal**, **Medical Bills** and a **Visitor Spare** badge, the one missing from Dr Halloran's lab. The first two explain why; the third answers an earlier question, and it is another way into the server hallway if you have not got there yet. Dr Halloran has something to say if you tell her where it turned up.
 
 **Learn it:** ==action: Read the Medical Bills and the journal together==, then say which is a fact and which is a feeling, and which one is more use to Patricia.
 
@@ -483,7 +490,7 @@ The option to ask for the office appears once your evidence points at one person
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Ask Patricia for the office, then ask Owen for **[I need into David Torres' office.]**==.
 2. \==action: Take the IT Spare Office Card==.
@@ -513,7 +520,7 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Use the Fingerprint Kit on the Mug in the suspect's office==.
 2. \==action: Lift the print and match it against the references==.
@@ -535,14 +542,14 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 <details markdown="1">
 <summary>Nudge</summary>
 
-The **Upload Schedule** gives the window for tonight's upload and who is operating it. The **Data Package Manifest** says what is being staged and which badge is staging it. The **TalentStack Envelope** under the keyboard is the part nobody asked you to look for. Walking into the vault also brings David Torres out to meet you (see The Confrontation), so read what you want to read before you take that step in earnest, or come back to it afterwards. The terminal's `transfer_queue.log` shows how far the upload has got. Reading these gives you the proof of exfiltration that Patricia needs, if you have not already got it from the server. The objective **Find out when the final upload runs** ticks as soon as you have read either the Upload Schedule or the `transfer_queue.log`, so you do not need both for it.
+The **Upload Schedule** gives the window for tonight's upload and who is operating it. The **Data Package Manifest** says what is being staged and which badge is staging it. The **TalentStack Envelope** under the keyboard is the part nobody asked you to look for. Walking into the vault also brings the insider out to meet you (see The Confrontation), so read what you want to read before you take that step in earnest, or come back to it afterwards. The terminal's `transfer_queue.log` shows how far the upload has got. Reading these gives you the proof of exfiltration that Patricia needs, if you have not already got it from the server. The objective **Find out when the final upload runs** ticks as soon as you have read either the Upload Schedule or the `transfer_queue.log`, so you do not need both for it.
 
 **Learn it:** ==action: Compare the badge number on the manifest with the badge numbers in the log you read earlier==.
 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the Upload Schedule==.
 2. \==action: Read the Data Package Manifest==.
@@ -564,9 +571,20 @@ The first call rings while you are lifting the print from the mug. She knows wha
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Lift the print from the mug== (the earlier stage). The first call rings while you do.
+2. \==action: Answer your phone== and decide: ask who she is, tell her to go ahead, or hang up. If you miss it, it rings again.
+3. \==action: Settle the insider's fate== (the next stage). The second call comes a few seconds after.
+4. \==action: Answer and hear her offer==. Take it, turn it down or ignore it. If you turned the insider or the envelope is already posted, she tells you to go home instead.
+5. \==action: Carry on to the debrief==. The credits record what you did.
+
+</details>
+
 ### The Confrontation {#hints-confrontation}
 
-**Where:** the key vault, where David Torres waits just outside, out of sight. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
+**Where:** the key vault, where the insider waits just outside, out of sight. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
 ![The confrontation in the key vault]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/14-confrontation-reached.png)
 
@@ -584,7 +602,7 @@ When you walk into the key vault with the insider named, the conversation with h
 <details markdown="1">
 <summary>Nudge: if the fight goes badly</summary>
 
-The insider is a scientist, not a fighter, but you can still lose. Press **F** (or right-click) to punch, keep pressing for a harder cross, hold **Q** to block, and face him squarely. If you cannot win, leave the room and ask HaX to send Security from the phone's hub; he swings while you are on your phone, so get clear first.
+The insider is a scientist, not a fighter, but you can still lose. Press **F** (or right-click, or the Punch button) to punch, keep pressing for a harder cross, hold **Q** (or the Block button) to block, and face him squarely. If you cannot win, leave the room and ask HaX to send Security from the phone's hub; he swings while you are on your phone, so get clear first.
 
 </details>
 
@@ -606,6 +624,19 @@ None of these is scored as right or wrong by the game; they change who is safe a
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Have the insider named and the key vault open== (the earlier stages).
+2. \==action: Walk into the key vault==. The conversation with David Torres starts by itself.
+3. \==action: Open by telling him it is over== or that you have seen what he has staged.
+4. \==action: Pick an approach from the menu==: turn him, hold him for the police, expose the programme publicly (your cover goes with it) or fight. Two of the choices only appear if you hold the Recruiter's envelope.
+5. \==action: If you fight, press F (or right-click, or the Punch button) to punch, hold Q (or the Block button) to block, and face him==. If it goes badly, leave the room and ask HaX to send Security from the phone's hub.
+6. \==action: Stop the upload at the terminal==, for example by pulling the drive.
+7. \==action: Read anything left in the vault and call HaX==, in the next stage.
+
+</details>
+
 ### Sweeping the Vault and Calling HaX {#hints-finish}
 
 **Where:** the key vault, then your phone. **Goal:** finish reading, then call HaX.
@@ -615,7 +646,14 @@ None of these is scored as right or wrong by the game; they change who is safe a
 > Hint: Whatever you have not read in the vault is still there. When you are ready to leave, HaX is the way out.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The call to HaX only becomes available once the insider's fate is set, and the mission will not end until the server work is finished as well. If **[I'm done here. Call me.]** is not in her thread, you have not yet decided what happens to the insider. If she then says the technical work is unfinished, get all four flags in first. Before you ring, read what is left in the vault: the schedule, the manifest and the envelope. HaX names anything you have not read when she rings.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Finish reading anything left in the vault== (the schedule, the manifest, the envelope).
 2. \==action: Open Agent HaX's thread and choose **[I'm done here. Call me.]**==; this appears once the insider's fate is set. HaX rings you, and names anything you have not read.
@@ -623,7 +661,7 @@ None of these is scored as right or wrong by the game; they change who is safe a
 
 </details>
 
-> Warning: The debrief waits until the server work is finished. If HaX says there is still something to do, the companion sheet has the hints.
+> Warning: The debrief waits until the server work is finished. If HaX says there is still something to do, the hints are in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m05-insider-trading-vm-technical-steps/).
 
 ## What the Tools and Locks Are Telling You {#error-messages}
 

@@ -51,7 +51,7 @@ The game teaches by doing. The questions are in this sheet, after the game.
 
 1. Read **Getting Started** and do the short warm-up. It takes a few minutes and saves you far more later.
 2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more. Use **The Route at a Glance** to see where you are heading.
-3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full set of Steps hidden behind "Show" buttons. Open one at a time, and go back to the game after each.
+3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger Nudge and a full Recipe, both hidden until you open them. Open one at a time, and go back to the game after each.
 4. After the game, work through **After the Game: Questions and Exercises**.
 
 The server work (the backend terminal in the server room) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/), so you can play the rest without it.
@@ -206,7 +206,7 @@ A four-digit PIN has ten thousand possibilities, but people do not pick at rando
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What kind of answer does the lock or person want: a word, a number, a card, a decision? And have I actually looked everywhere the last room offered?
 
@@ -237,7 +237,7 @@ You can skip the conversation and pick the door. The guard patrols a short loop 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk north from the reception lobby to the security checkpoint==.
 2. \==action: Talk to the Checkpoint Guard== and give your cover as the Financial Conduct Authority, on a routine supervisory visit.
@@ -275,7 +275,7 @@ Agent HaX can help here: **[How do I play Volkova?]** explains how to turn her, 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Dr Volkova== and choose an opener.
 2. \==action: Keep talking until she is at ease==, then choose **[I'll need to test your password strength. What do people here actually use?]**.
@@ -307,7 +307,7 @@ The lock compares exactly what you type. No space between the parts, and no capi
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Read the IT New Starter Checklist== on the checkpoint noticeboard and note the revision year.
 2. \==action: Open the Password Dictionary List== and note the first word.
@@ -336,7 +336,7 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Walk east from the trading floor into the Blockchain Analysis lab==.
 2. \==action: Take the ENTROPY Transaction Network Analysis== and read it.
@@ -352,7 +352,14 @@ Priya is also happy to explain the method. In conversation, her option **[How wo
 > Hint: The room holds the terminal onto the exchange's backend and a drop-site where your results are submitted. Three documents you will need later are paid out by that work, one for each of the second, third and fourth flags.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The door to the server room is not a key lock: it wants a passphrase, and the earlier stage tells you where to look for it. Once you are inside, there are two things in the room: the HashChain Backend Server Terminal, which is your way onto the exchange's backend, and the SAFETYNET Financial Intelligence Drop beside it, where you submit what you find. As you hand in flags, the Drop pays out documents you need later (the second, third and fourth flags each pay one). The server work is in the companion sheet.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Open the server room door== with the passphrase.
 2. \==action: Walk in and approach the HashChain Backend Server Terminal==.
@@ -376,7 +383,7 @@ Open the Door Controller Export from your inventory and look for the line that n
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Door Controller Export== from your inventory.
 2. \==action: Find the data centre line== and read the four digits.
@@ -415,7 +422,7 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Open the Settlement Tracer== and write down the fee and the minimum hold from POOL RULES.
 2. \==action: For each of the three deposits, work out the amount less the fee== and the earliest time it could land.
@@ -445,7 +452,7 @@ The clock starts here. Once you have found the fund and hold the release authori
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Take The Architect's Fund Allocation== from the Custody Console.
 2. \==action: Return to Dr Volkova on the trading floor== and choose **[Satoshi's wing. You've a badge for it.]**.
@@ -471,7 +478,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Enter the executive wing== and let Kemal challenge you.
 2. \==action: Choose the line that fits your situation== (Dr Volkova's word if you turned her, or the casualty figures).
@@ -499,7 +506,7 @@ His office holds a manifesto, a signing case and a safe. When you confront him, 
 <details markdown="1">
 <summary>Nudge: Dr Volkova</summary>
 
-You can turn her, detain her, or leave her undecided. Trust alone does not turn her: she wants proof of the fund page and of the mixer. Once you hold Priya's write-up and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**. If you matched all three deposits on the tracer, or read the settlement log, her later menu offers those routes instead. Her own research notes or the Ledger Hold Log give other ways in. Being pleasant without proof gets "Being pleasant isn't proof of what my mixer moved. Show me where the money went, and who sent it." After the fund is shown she asks you to show it came through her mixer. If Satoshi is out cold, she says so; she does not treat him as already in custody. Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions. Leaving her undecided is allowed: the debrief records it.
+You can turn her, detain her, or leave her undecided. Trust alone does not turn her: she wants proof that the money went through her mixer. Showing her the fund page as well helps to win her trust. Once you hold Priya's write-up and she trusts you, her menu offers **[There's something you need to see, Dr Volkova.]**. If you matched all three deposits on the tracer, or read the settlement log, her later menu offers those routes instead. Her own research notes or the Ledger Hold Log give other ways in. Being pleasant without proof gets "Being pleasant isn't proof of what my mixer moved. Show me where the money went, and who sent it." After the fund is shown she asks you to show it came through her mixer. If Satoshi is out cold, she says so; she does not treat him as already in custody. Detaining her hands her to the police. Her conversation also offers "Think about it" once. A turned Dr Volkova opens the mixer to you tonight and nothing she does carries into later missions. Leaving her undecided is allowed: the debrief records it.
 
 </details>
 
@@ -525,6 +532,18 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 
 > Tip: The safe is optional. If you want a nudge, once you have found the fund, HaX's menu offers **[Where do I look for the safe?]**.
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Find the fund and read the allocation==, if you have not. Freezing or watching it needs the fund found first, and freezing also needs the recovery keys from the server work (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/)).
+2. \==action: Read what you want from the CEO's office==: the manifesto, the signing case and the safe are optional.
+3. \==action: Confront Satoshi Nakamoto II in his office==. Put the authorisation line to him. Choose to freeze the fund, to watch it, or say not yet and go and get what you are missing. If you want to talk it through first, open your phone and choose **[I've found The Architect's Fund.]**.
+4. \==action: Go to Dr Volkova on the trading floor== and decide: turn her, detain her or leave her. To turn her you need her trust and proof that the money went through her mixer, such as Priya's write-up, the tracer matches or the settlement log.
+5. \==action: Finish anything you still want to read==, then open your phone and choose **[I'm done here. Bring me in.]**. If the game lists optional tasks that are still open, choose whether to end the mission now.
+6. The debrief follows, then the credits.
+
+</details>
+
 ### What the Tools and Locks Are Telling You {#error-messages}
 
 | You see | It usually means |
@@ -534,11 +553,11 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | The data centre door rejects the PIN | The PIN comes from the Door Controller Export, not from a guess |
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
 | Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
-| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the fund and the mixer trace, or use her research notes or the Ledger Hold Log |
+| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the mixer trace (the fund page helps too), or use her research notes or the Ledger Hold Log |
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
 | The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
 | The signing case reader stays red and says it is enrolled to one thumb | You have not lifted his print yet. Open the optional side content on the signing case |
-| **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished |
+| **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/)) |
 
 ## Optional Side Content {#optional}
 
