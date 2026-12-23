@@ -264,7 +264,7 @@ To learn more in the game, message James Whitworth, answer his opening question 
 
 ### Evidence Against Safety {#evidence}
 
-Insurers want evidence before accepting a causal chain. Making a plant safe can destroy it. An emergency shutdown, a restart or pulling a cable all change what is left to examine. The policy's cooperation clause asks Albion to "preserve all forensic evidence before restoring, rebuilding, or reimaging any affected system", and nobody sensible would hold back a shutdown to take one.
+Insurers want evidence before accepting a causal chain. Making a plant safe can destroy it. An emergency shutdown, a restart or pulling a cable all change what is left to examine. The policy's cooperation clause asks Albion to "preserve all forensic evidence before restoring, rebuilding, or reimaging any affected system", and nobody sensible would hold back a shutdown to capture that evidence first.
 
 > Question: Name one piece of evidence that exists only while a system is running. What would you accept in its place?
 
@@ -434,7 +434,7 @@ There are two things to read: Hartley's loss report and the NCSC brief.
 <summary>Recipe</summary>
 
 1. Read Hartley's loss adjustment report on Eleanor's desk, then message him with your questions.
-2. Read the **NCSC Attribution Brief** in the archive, then message Robert Ngata if you want to test it. He is optional.
+2. Read the **NCSC Attribution Brief** in the archive, then message Robert Ngata. You don't need him to make your decision, but reading the brief adds a Trent Water objective. To complete it, choose the Trent Water option in your chat with him, then ask one of the follow-up questions.
 
 </details>
 
@@ -571,7 +571,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 > Question: Q4b. On W-12 you chose between treating CastleTech's monitoring as Albion's breach, as grounds to recover from CastleTech, or both. Which did you pick, and what does subrogation give Meridian that a breach finding does not?
 
-> Question: Q4c. You put Trent Water in scope or referred it to its own insurer. What fact would make you change that call?
+> Question: Q4c. You put Trent Water in scope or referred it out. What fact would make you change that call?
 
 > Action: **E1. Risk register entry.** Rewrite Albion's register entry for the deferred SIS firmware update as it should have been in September 2024: the risk as cause, event and consequence; the owner; likelihood and impact before and after the compensating controls; each control with an owner and a date; and a review trigger that would have fired before March 2026.
 
@@ -625,7 +625,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 - The [**Information Pack**](/HacktivityLabSheets/labs/security_informed_safety/sis03-cyber-insurance-information-pack/) for the policy, warranty schedule, claims (CLAIM-INS-001 to 009), response chain and regulatory frameworks
 - The [**SIS02 Information Pack**](/HacktivityLabSheets/labs/security_informed_safety/sis02-energy-information-pack/) for what happened at Albion
-- The **Insurance Act 2015**, Parts 2 to 4 (fair presentation, warranties and remedies)
+- The **Insurance Act 2015**, Parts 2 to 4 (fair presentation, warranties and fraudulent claims)
 - The **Lloyd's Market Association** state-backed cyber operation exclusion clauses (LMA5564 to LMA5567)
 - **IEC 61511** on modifying a safety instrumented system, and **IEC 62443** for zones and conduits
 - The **NCSC Cyber Assessment Framework**, and the NCSC's guidance on cyber insurance
