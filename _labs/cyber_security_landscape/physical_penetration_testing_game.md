@@ -450,7 +450,7 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 
 1. \==action: Plant the **Network drop box** on a live port== at the patch panel in the comms cupboard.
 2. \==action: Open the box's view== and read the machines that answer; try the voice and guest ports to see segmentation.
-3. \==action: Open the view again from the briefing room== for the out-of-band remote finding.
+3. \==action: Open the view again from the briefing room== for the out-of-band remote finding: click **Drop box: comms cupboard** in your bag.
 4. \==action: Sign in to the door controller with Chris's captured password== through the box.
 
 </details>
@@ -493,9 +493,9 @@ Look at what is in the open recycling in the post and print room. Paper thrown a
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Finish any optional findings you want first== (the debrief rolls the credits).
+1. \==action: Finish any optional findings you want first== (the debrief ends the engagement).
 2. \==action: Go into the records office and talk to Ruth==.
-3. \==action: Take the debrief== and hear which findings the engagement produced and the control for each.
+3. \==action: Take the debrief==. For the main findings Ruth asks which control you would recommend before she tells you: pick the one that would have stopped the attack itself. A wrong pick costs nothing, and she says why it misses.
 
 </details>
 
@@ -516,7 +516,7 @@ Look at what is in the open recycling in the post and print room. Paper thrown a
 | The rogue AP refuses an SSID at Start | You picked a neighbour's network; that is out of scope. Clone Ledgerwell-Staff |
 | A member of staff says the snack machine is dead and heads off | You switched its wall socket off; they are walking to the staff kitchen fridge instead, so that desk is empty for longer |
 | "Out of scope" on a client deed box or a neighbour's Wi-Fi | Doing the out-of-scope version is a breach to note, not a tick; reaching the room or seeing the network was the finding |
-| The debrief warns you it will close the engagement | It rolls the credits; choose to go back if you want to finish other findings first |
+| The debrief warns you it will close the engagement | It ends the engagement and shows your incident review; choose **Keep going** if you want to finish other findings first |
 
 ## Optional Side Content {#optional}
 
