@@ -61,11 +61,11 @@ You play a prospective member being shown around. You can walk anywhere that is 
 - **Moving and talking.** Tap or click where you want to go. Walk up to a person or object and interact to talk, examine or pick up. In a face-to-face conversation, **Skip** (Space) moves on a line and **Skip all** (Shift+Space) runs to the next choice or the end. It stops for anything you have to act on.
 - **Computers.** A PC opens as a desktop with its apps. Closing an app takes you back to that PC's desktop, not out into the room, so you can open the next app straight away. On a login screen, **Add Postit** saves a note and leaves you on the login screen to carry on signing in.
 - **The casebook.** Open the board to see a card per member with four slots: **Where** (where they were when the bell rang), **Online** (who they are on the forum), **Bag** (what is in their bag) and **Mail** (what they did with the mail). A slot fills with ink when you confirm it with something you have seen or read. Something you were only told is pencilled in until you confirm it. A **sign** is a kind of find that counts towards the circle. The panel headed **The circle's signs** at the top of the board gives the rule: two signs put someone in the circle, three ruled out clears them. **What the icons mean** shows a star under each kind of find that is a sign; any other find is only a fact. A find on a card shows no star while the case is open, so compare it with the key yourself. The **Sign wanted** line in each slot section below says it in words.
-- **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says your marks are notes, not calls, that members only are suspects, and that to name someone you knock them down (see Accusing, below). Keep your own count of who has two signs.
+- **No verdict buttons.** The cards carry no guilty or clear buttons in this mission. A footer on the board says that staff aren't suspects, and that to accuse a member you knock them out in a fight (see Accusing, below). Keep your own count of who has two signs.
 
-![The casebook at the start: the circle's signs, the Quests panel with its Below now line, and the four slot icons]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
+![The casebook at the start: the circle's signs, and the key to what each icon means]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/07-casebook-board.png)
 
-![The five member cards with their four empty slots, and the footer note about marks]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
+![Member cards with their four empty slots, and the footer note about accusing]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/08-casebook-cards.png)
 
 - **The Quests page.** Members ask for errands. Each one is listed here with its steps. The page ticks a step from what the game has seen you do, so you do not need to report back for it to count; a finished step shows a tick. A step you finish fills a slot on that member's card. If both steps are done and you have not picked the item up, the row says where it is ("Both steps done. What was asked for is still in..."). When both steps are done and you hold it, the page says the errand is ready to hand over, and that you cannot take it back. Some errands only open once enough members trust you. If an errand shuts for good (you burned its source, you accused its owner, the case is over, or the story closed it), the steps you had not done are struck through with a dash and the row reads "Closed." When the story shut it, the row says why.
 - **Phone calls.** Calls and the handler's thread keep the earlier lines on screen and scroll, so you can read back what was said. A call that needs a form from you pauses at the form and carries on when you close it.
@@ -481,7 +481,7 @@ Four things close a route. A witness who goes Cold, or who refuses to show you s
 
 **Where:** to the member's face. **What it needs:** two inked signs on the card.
 
-> Hint: Marks on the board are notes, not calls. The call is made by knocking the member down, and the game asks you to confirm first. One sign proves nothing.
+> Hint: The board never tells you who is guilty. The call is made by knocking the member down, and the game asks you to confirm first. One sign proves nothing.
 
 <details markdown="1">
 <summary>Nudge</summary>
