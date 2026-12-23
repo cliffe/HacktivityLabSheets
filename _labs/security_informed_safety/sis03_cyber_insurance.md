@@ -85,13 +85,13 @@ type: ["game-based-learning", "lab-sheet"]
 source: "https://github.com/cliffe/BreakEscape/tree/main/scenarios/sis03_cyber_insurance"
 ---
 
-## Introduction {#introduction}
+## Introduction {#introduction-key-concepts}
 
 This lab puts you on the insurer's side of a cyber-physical incident. Albion Energy Storage runs a grid battery site. In March 2026 attackers changed the trip settings on its Safety Instrumented System (SIS), a hardwired emergency shutdown stopped the charging before thermal runaway, and seven weeks later Albion's £8.2 million claim is on your desk.
 
 You will decide what Meridian Cyber Insurance should do about it. Most of the decisions can be argued more than one way, and you are expected to argue them.
 
-The concepts in play, each with a short section under [Concepts](#concepts):
+The concepts in play, each with a short section under [Concepts](#security-informed-safety-core-concepts):
 
 - From cyber event to covered loss: what the policy insures, and what has to be shown
 - Security warranties and the Insurance Act 2015
@@ -140,7 +140,7 @@ By the end you should be able to explain:
 4. **Meridian's own position**: what it knew at renewal and what that does to its choices now
 5. **Your recommendation**, and the strongest argument against it
 
-### Starting the Game {#starting-the-game}
+### Starting the Game {#playing-the-scenario}
 
 You need no insurance or legal background. The people and documents explain what you need.
 
@@ -188,11 +188,21 @@ Read the two Insurance Act rules under [Security warranties](#warranties). One i
 
 </details>
 
-## Concepts {#concepts}
+## Concepts {#security-informed-safety-core-concepts}
 
 ### The Big Picture {#big-picture}
 
 SIS01 and SIS02 asked whether a safety argument still holds when someone is trying to defeat it. SIS03 asks what happens afterwards, when the same evidence is used to build an insurance argument about who pays. An engineer, an underwriter and a lawyer can mean different things by "breach", "cause", "confidence" and "accepted risk".
+
+### CyBOK Security-Informed Safety Topics Covered {#cybok-security-informed-safety-topics-covered}
+
+- **Language and Concept Alignment**: what "breach", "cause", "confidence" and "accepted risk" mean to an engineer, an underwriter and a lawyer
+- **Incident Response and Resilience**: how decisions made on the morning of an attack shape the evidence and the claim weeks later
+- **Requirements Reconciliation**: patching against recertification, and preserving evidence against making a plant safe
+- **Patching of Systems with Safety Cases** *(core focus)*: a deferred firmware update on a certified SIS, and what counts as a compensating control
+- **Architecture**: IT/OT segmentation, and IT shared with a neighbouring company
+- **Organisational Culture**: who accepts a risk, who reviews it, and what an insurer does with what it knows
+- **Tools and Standards**: IEC 61511, IEC 62443, the NCSC Cyber Assessment Framework, LMA5567A and the Insurance Act 2015
 
 ### From Cyber Event to Covered Loss {#from-cyber-event-to-covered-loss}
 
@@ -611,7 +621,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 ---
 
-## Further Reading {#further-reading}
+## Further Reading {#additional-resources}
 
 - The [**Information Pack**](/HacktivityLabSheets/labs/security_informed_safety/sis03-cyber-insurance-information-pack/) for the policy, warranty schedule, claims (CLAIM-INS-001 to 009), response chain and regulatory frameworks
 - The [**SIS02 Information Pack**](/HacktivityLabSheets/labs/security_informed_safety/sis02-energy-information-pack/) for what happened at Albion

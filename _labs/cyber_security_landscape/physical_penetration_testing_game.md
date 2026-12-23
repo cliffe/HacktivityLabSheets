@@ -43,6 +43,7 @@ By the end of this lab you should be able to:
 - describe what a network drop box on a live wall port reaches, and how segmentation, port security, 802.1X and shut unused ports each limit it
 - trace how one captured password turns into access to another system through password reuse, and name the controls that break that chain
 - explain how an everyday need, a hungry office, can be nudged to pull people off the floor, and why routine and convenience make openings an attacker can use
+- explain why a pretext with a true detail in it is harder to doubt, why an escort rule can exist on paper only, and why a disguise has less to do than you might expect
 - turn each finding into a mitigation a small organisation can afford, and justify your choice
 
 The game teaches by doing. The questions are in this sheet, after the game.
@@ -105,6 +106,38 @@ Two laws sit behind the wireless stage. Jamming radio is an offence under the **
 A professional engagement also has a challenge rule: if a member of staff stops you, you stop, you do not argue or push past, and you drop the cover and show the letter of authority. A challenge is the control working, so you note it for the report rather than treating it as a failure. The rule that never changes, in Ledgerwell's own words: do not harm the people you test, and never go past what the client signed.
 
 > Question: The engagement is authorised by the company, but the individual members of staff never agreed to be keylogged, cloned or followed through a door. What makes that acceptable, and where would it stop being acceptable?
+
+### Open-source recon: homework before the visit {#recon}
+
+A tester, like an attacker, learns what they can before walking through the door. **Open-source reconnaissance** means collecting what is already public: the company website and its staff page, job adverts that name the systems in use, social media photos with badges or door readers in the background, public company records that list the directors. Each item is small. Together they give you names to drop, a uniform to copy and a likely reason to visit.
+
+The game starts on site, so its version of this is reading what is in front of you, such as the visitor book and the Rules of Engagement board. On a real job the research is bounded by the scope like everything else. Collect only what the test needs, store it securely, and remember that facts about named staff are personal data.
+
+> Question: Think of an organisation you belong to. What could a stranger find out from public pages alone that would help them sound as if they belong there, and which item would you take down first?
+
+### Visitors, escorts and pretexts {#visitors}
+
+A **pretext** is a believable reason for being somewhere. A vague one ("someone is expecting me") invites questions. A story with a detail the listener already knows, such as the name of a real host or a job that really is booked, is far easier to accept: the listener recognises the detail and takes that as proof of the rest of the story. Knowing a fact about an organisation does not show that you were invited.
+
+Ledgerwell's visitor book says visitors are escorted. Look at what happens to you after reception lets you through. Many small organisations have an escort rule on paper that nobody follows, because walking a guest about takes someone away from their work several times a day. A rule that depends on staff having time to spare will lapse, so the doors inside have to hold up without it. A visitor badge that looks different from a staff one, and a check with the host before anyone goes through, ask less of people.
+
+> Question: An organisation's policy says every visitor is escorted. How would you find out whether that happens, and what would you put in place for the days when it does not?
+
+### Disguises: the missing badge and the wrong one {#disguise}
+
+People spot a missing badge quickly and a wrong one hardly ever. A gap on the chest is something you notice without trying. Checking that a badge is genuine means stopping the person and reading it. A borrowed role works the same way: a delivery driver is not expected to wear a staff badge, so a courier's jacket explains why there is none. The disguise only has to get past the people who will actually see it, and office staff rarely know what a particular firm's driver should look like.
+
+The control is to make checking normal. Give every visitor and contractor a visible badge, so that the lack of one stands out, and make it ordinary for staff to ask who someone has come to see.
+
+> Question: Why might a company with smart, well-designed badges still be no better at spotting an intruder? What would have to change in what staff do?
+
+### Doors and the fire alarm: fail-safe and fail-secure {#fail-safe}
+
+An electronic lock has to do something when the power goes or the fire alarm sounds. A **fail-safe** lock releases, so nobody is trapped. A **fail-secure** lock stays locked from the outside, although people inside must still be able to get out. Life comes before property, so anyone inside must be able to leave; many doors on escape routes are set to release, while others stay locked from outside and open freely from inside. That choice means an alarm can open doors an intruder could not. The answer is to plan for it: know which doors release, watch them during an evacuation, check that they lock again afterwards, and protect the most sensitive rooms in ways that do not put anyone at risk.
+
+Nothing in the game uses the fire alarm. Do not set one off on a real test unless the client has explicitly put it in scope: it empties a building and can get people hurt.
+
+> Question: For a records office with one way in, would you choose a fail-safe or a fail-secure lock? Say what you would need to know before deciding.
 
 ### Physical access control: badges, PINs and layers {#access-control}
 
@@ -424,6 +457,31 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 
 > Warning: The managed port refuses an unknown device on purpose: that is the control working, not a bug. The voice and guest ports give real footholds that reach the wrong things, which is the point.
 
+### Optional: A Story With a True Detail {#hints-known-detail}
+
+**Where:** reception, with a detour. **Goal:** get past Dev Malhotra on a story that has a true detail in it. Skip this if Dev has already accepted a story from you.
+
+> Hint: A story is easier to believe when part of it is already true. Somewhere in the building, someone may have left you a true part.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Look at what is in the open recycling in the post and print room (**P1**). Paper thrown away there can tell you what this office is expecting. Then think about who you could say it to. This works even if Dev has already turned wary of you.
+
+</details>
+
+<details markdown="1">
+<summary>Steps</summary>
+
+1. \==action: Get into the post room== (**P1**, off the corridor). Walk in once its door has been wedged open, or before that put on the courier hi-vis and ask Kieran to let you in with a parcel. A staff card with a finance, facilities or front-of-house role, such as one you cloned earlier, opens it too.
+2. \==action: Examine the **Confidential-waste console**== and read what has gone into the open recycling beside it.
+3. \==action: Go back to Dev at reception before you try any other story on him==.
+4. \==action: Choose the new story==, the one built on what you read.
+
+</details>
+
+> Warning: Dev accepts only one story from you. If an earlier one has already got you through, the new choice does not appear.
+
 ### The Debrief {#hints-debrief}
 
 **Where:** Ruth, in the records office (secure_area). **Goal:** close the engagement.
@@ -528,7 +586,7 @@ The post and print room (P1) is badge-only, but someone has wedged its door open
 <details markdown="1">
 <summary>Talk past reception on a pretext</summary>
 
-Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap. Have a real name ready: a vague story makes Dev wary, and his desk takes no more stories from you on this visit.
+Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap. Have a real name ready: a vague story makes Dev wary, and he will not listen to another off-the-cuff one on this visit. There is one more way round him, in [A Story With a True Detail](#hints-known-detail).
 </details>
 
 <details markdown="1">
