@@ -501,6 +501,13 @@ Kevin's own workstation is in his office off the west hallway, with a sticky not
 </details>
 
 <details markdown="1">
+<summary>Kevin's workstation: Recipe</summary>
+
+The sticky note is a sentence that stands for the password. \==action: Take the first letter of each word in the note, keep the digit as a digit, and type the result at the workstation==.
+
+</details>
+
+<details markdown="1">
 <summary>Kevin's paper log in the IT room</summary>
 
 Kevin keeps a paper **IT Incident Log** in the IT room, near the IT Monitoring Station. ==action: Take it==: it is his own record of the server room problems he has flagged, and it counts towards the full set of evidence at the debrief. Read it from your inventory whenever you like.
