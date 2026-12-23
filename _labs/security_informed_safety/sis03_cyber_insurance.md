@@ -244,7 +244,7 @@ To learn more in the game, message James Whitworth and ask about the IT-to-OT re
 
 ### Patching a Certified Safety System {#patching}
 
-A fix that is routine on a laptop can be a safety change on an SIS. Albion's SIS controller is certified under IEC 61511, so updating its firmware meant recertifying it: eight weeks and £180,000, with the automatic trip out of service and people watching the battery halls instead. Albion deferred the update in September 2024, to be reviewed in March 2025.
+A fix that is routine on a laptop can be a safety change on an SIS. Albion's SIS controller is certified under IEC 61511, so updating its firmware meant recertifying it: eight weeks and £180,000, with the automatic trip out of service and staff doing rounds of the battery halls every four hours instead. Albion deferred the update in September 2024, to be reviewed in March 2025.
 
 A compensating control is something done instead of the fix that lowers the same risk. To count, it has to exist, to reach the thing at risk, and to be checked. Made-up example: a water works cannot patch a dosing controller, so it "relies on the security team's monitoring". If that team's contract covers only office computers, the sentence in the risk register describes nothing.
 
@@ -354,7 +354,7 @@ Look in your Notes.
 
 ### Stage 4: Exhibits and Checklist {#stage-4}
 
-**Where:** the Evidence Archive, then the **Warranty Compliance Checklist** in the claims office.
+**Where:** the Evidence Archive and the Claims Management System terminal, then the **Warranty Compliance Checklist** in the claims office.
 
 > Hint: Read all three exhibits, and Meridian's own underwriting file, before you mark anything.
 
@@ -505,6 +505,8 @@ Think about what follows from your coverage position, why any warranty mark move
 <details markdown="1">
 <summary>Recipe</summary>
 
+After you submit, Whitworth, Robert Ngata and Hartley text their answers. Read them, then go to Eleanor.
+
 Choose **[I'm ready.]** when you are, or **[Give me a minute.]** to go back and re-read. Answer from the documents, then finish the debrief to reach the end of the mission.
 
 </details>
@@ -519,7 +521,7 @@ Choose **[I'm ready.]** when you are, or **[Give me a minute.]** to go back and 
 | The checklist says it is submitted but shows no notes | Talk all four warranties through with Eleanor first |
 | Eleanor will not go through your marks | Read the underwriting file in the archive cabinet first |
 | No option to discuss the act of war | Finish the four warranty conversations |
-| Eleanor will not hand over the form | Something is unread or undecided; she says which |
+| Eleanor will not hand over the form | Finish the four warranty conversations and the act-of-war decision |
 
 ## Reflection and Exercises {#reflection-and-exercises}
 
