@@ -87,7 +87,7 @@ source: "https://github.com/cliffe/BreakEscape/tree/main/scenarios/sis03_cyber_i
 
 ## Introduction {#introduction-key-concepts}
 
-This lab puts you on the insurer's side of a cyber-physical incident. Albion Energy Storage runs a grid battery site. In March 2026 attackers changed the trip settings on its Safety Instrumented System (SIS), a hardwired emergency shutdown stopped the charging before thermal runaway, and seven weeks later Albion's £8.2 million claim is on your desk.
+This lab puts you on the insurer's side of a cyber-physical incident. Albion Energy Storage runs a grid battery site. In March 2026 attackers got into its control systems, a hardwired emergency shutdown stopped the charging before thermal runaway, and seven weeks later Albion's £8.2 million claim is on your desk.
 
 You will decide what Meridian Cyber Insurance should do about it. Most of the decisions can be argued more than one way, and you are expected to argue them.
 
@@ -113,7 +113,7 @@ The concepts in play, each with a short section under [Concepts](#security-infor
 
 ### Background and Mission {#background-and-mission}
 
-On the night of Friday 20 to Saturday 21 March 2026, attackers inside Albion's network fed the operators false battery temperatures and raised the SIS trip thresholds for Battery Hall 1. A SCADA engineer read an analogue gauge that the attacker could not touch, and the emergency shutdown was pressed at about 06:34. Nobody was hurt. The site was offline until 2 May.
+On the night of Friday 20 to Saturday 21 March 2026, attackers inside Albion's network fed the operators false battery temperatures and tampered with the safety protection for Battery Hall 1. A SCADA engineer read an analogue gauge that the attacker could not touch, and the emergency shutdown was pressed at about 06:34. Nobody was hurt. The site was offline until 2 May.
 
 Albion filed its claim on 5 May. It is now Thursday 7 May. You are on Meridian's claims team in London, working to your Claims Manager, Eleanor Vance.
 
@@ -260,7 +260,7 @@ A compensating control is something done instead of the fix that lowers the same
 
 > Question: Who should be able to defer a security patch on a safety system, and what should force them to look at the decision again?
 
-To learn more in the game, message James Whitworth and ask about the deferred SIS patch.
+To learn more in the game, message James Whitworth, answer his opening question with any of the choices, then choose **[The deferred SIS patch]**.
 
 ### Evidence Against Safety {#evidence}
 
@@ -358,7 +358,7 @@ Look in your Notes.
 <summary>Recipe</summary>
 
 1. Open your Notes and read the access slip.
-2. Use the code on it at the archive door. If you have lost track of it, ask Eleanor **[Remind me of the Evidence Archive access code]**.
+2. Use the code on it at the archive door. If you have lost track of it, open your Notes again; Eleanor's **[Remind me of the Evidence Archive access code]** points you to the slip.
 
 </details>
 
@@ -525,9 +525,9 @@ Choose **[I'm ready.]** when you are, or **[Give me a minute.]** to go back and 
 
 | What happens | What it usually means |
 |---|---|
-| The causal chain button will not press | You have not opened the SIS Engineering Log |
+| The causal chain button will not press | You have not yet looked at the log that matters most (see Stage 2) |
 | The archive door asks for a code | Eleanor's access slip, after you confirm the chain and tell her |
-| The cabinet asks for a code | Look in the Claims Management System, under Policy Info |
+| The cabinet asks for a code | Your access slip says where that code is recorded |
 | The checklist says it is submitted but shows no notes | Talk all four warranties through with Eleanor first |
 | Eleanor will not go through your marks | Read the underwriting file in the archive cabinet first |
 | No option to discuss the act of war | Finish the four warranty conversations |
@@ -583,7 +583,7 @@ Work through these after you have finished. Use your own run. Other players will
 
 > Question: Q6. The falsified values in the battery management registers were overwritten at the emergency shutdown. Should anyone have captured them first? What may a cooperation clause ask for, and what should it not ask when people are at risk?
 
-> Question: Q6b. Eleanor asked whether the patching failure caused the loss or is a convenient reason to cut the claim. What in the evidence decides that, given Albion's view that the attackers were already inside on ALB-SRV-02?
+> Question: Q6b. Did the patching failure cause the loss, or is it only a convenient reason to cut the claim? What in the evidence decides that, given Albion's view that the attackers were already inside on ALB-SRV-02?
 
 > Question: Q7. The SIS keeps no log. How was the change to its thresholds timed and traced, and what would the investigation have been left with if that engineering workstation had been rebuilt before it was imaged?
 

@@ -128,14 +128,14 @@ Your mission is to:
 
 ### What You Will Do {#what-you-will-do}
 
-You will play through an interactive game-based learning scenario set at Northgate General Hospital on the morning after a ransomware attack. The scenario simulates a real-time incident response situation where you must investigate how the ransomware compromised the hospital's systems, determine if medical device networks have been affected, verify the safety of the InfusionGuard smart infusion pump system, and manage the 72-hour regulatory deadline for ICO (Information Commissioner's Office) breach notification. Your investigation will involve talking to nursing staff, the IT security manager, a clinical safety engineer, the CIO, the Caldicott Guardian, a pharmacist and an NCSC investigator. You will examine system logs, make decisions about network isolation and backup restoration, verify drug library integrity, and navigate the tension between conducting a thorough security investigation and restoring clinical operations to protect patients. Throughout the scenario, you will experience how security decisions have visible consequences—isolating the network takes electronic records and allergy checks off the wards, restoring backups could reinfect systems if the isolation isn't complete, and every action creates ripple effects across clinical operations and patient care.
+You will play through an interactive game-based learning scenario set at Northgate General Hospital on the morning after a ransomware attack. The scenario simulates a real-time incident response situation where you must investigate how the ransomware compromised the hospital's systems, determine if medical device networks have been affected, verify the safety of the InfusionGuard smart infusion pump system, and manage the 72-hour regulatory deadline for ICO (Information Commissioner's Office) breach notification. Your investigation will involve talking to nursing staff, the IT security manager, a clinical safety engineer, the CIO, the Caldicott Guardian, a pharmacist and an NCSC investigator. You will examine system logs, make decisions about network isolation and backup restoration, verify drug library integrity, and navigate the tension between conducting a thorough security investigation and restoring clinical operations to protect patients. Throughout the scenario, you will experience how security decisions have visible consequences—isolating the network has a cost for the wards, restoring backups could reinfect systems if the isolation isn't complete, and every action creates ripple effects across clinical operations and patient care.
 
 ### What You're Aiming For {#what-youre-aiming-for}
 
 By the end of the scenario, you should have a complete understanding of:
 1. **The attack chain**: How ransomware moved from the initial compromise point through the enterprise network
 2. **The safety impact**: Whether medical device networks were affected and whether the InfusionGuard's safety functions are still operating correctly
-3. **The security-safety trade-offs**: Which incident response decisions create clinical or safety consequences (e.g., network isolation takes the wards' read-only view of the EHR and the pump console, backup restoration timing affects reinfection risk)
+3. **The security-safety trade-offs**: Which incident response decisions create clinical or safety consequences (e.g., what network isolation takes away from the wards, and how backup restoration timing affects reinfection risk)
 4. **The organisational challenges**: How different teams (IT security focused on containment, clinical staff focused on patient care, clinical engineers focused on device safety) have different perspectives and priorities
 
 ### Starting the Game {#starting-the-game}
@@ -207,7 +207,7 @@ You do not need to read all of this before you play. Use it when you reach each 
 
 **Network Segmentation in Healthcare** aims to separate clinical systems (medical devices, EHRs, patient monitoring) from general IT systems (email, business applications). The theory is that if business systems are compromised by ransomware or general malware, the isolation will prevent that malware from reaching medical devices. The reality is that isolation is often incomplete: shared authentication systems, emergency access overrides, wireless networks, and legitimate data-sharing requirements mean that the boundary between IT and medical networks is often porous. An incident responder must assess whether the separation held, and make decisions about isolation that might reduce clinical capabilities.
 
-**Incident Response in Healthcare** follows different priorities than enterprise IT incident response. In enterprise IT, the priority is rapid containment, isolation, and restoration from backups. In healthcare, patient safety is the top priority. If isolating the network means losing electronic patient records and allergy checks on the wards, clinicians will resist isolation. If restoring from backups means updating medical devices in ways that are not yet validated for safety, biomedical engineers will resist the restore. An incident responder must coordinate across these different professional cultures and make decisions where the traditional security response creates patient safety or operational consequences.
+**Incident Response in Healthcare** follows different priorities than enterprise IT incident response. In enterprise IT, the priority is rapid containment, isolation, and restoration from backups. In healthcare, patient safety is the top priority. If isolating the network takes away something clinicians rely on, they will resist it. If restoring from backups means updating medical devices in ways that are not yet validated for safety, biomedical engineers will resist the restore. An incident responder must coordinate across these different professional cultures and make decisions where the traditional security response creates patient safety or operational consequences.
 
 **Regulatory Frameworks** in UK healthcare include UK GDPR (personal data, enforced by the ICO), the NIS Regulations 2018 (NHS trusts report significant incidents to NHS England), MHRA regulation of medical devices, the NHS Data Security and Protection Toolkit, and the NHS clinical risk management standards DCB0129 and DCB0160. They can pull against each other. UK GDPR Article 33 requires the ICO to be told within 72 hours of the Trust becoming aware of a breach, before any thorough investigation is finished; the report can describe measures taken or proposed and be completed in phases. Patching a medical device needs safety re-validation. Understanding these frameworks is essential for making decisions that satisfy security, safety and regulatory requirements at once.
 
@@ -254,7 +254,7 @@ A charge nurse plans staffing on what IT tells her. "Soon" and "hours" lead to d
 
 > Question: What evidence would you need before you told a charge nurse that her monitoring would be back "soon"? Where in the game could you have found it?
 
-To learn more in the game, ask Sarah **[What happened to the monitoring station?]** and **[Is anything else affected?]**, read the **Nursing Handover Notes** at the nursing station, and listen to the voicemail on the **Ward 7 Desk Phone**.
+To learn more in the game, ask Sarah **[Is anything else affected?]**, read the **Nursing Handover Notes** at the nursing station, and listen to the voicemail on the **Ward 7 Desk Phone**.
 
 ### Reading a SIEM: Signal and Noise {#concept-siem}
 
@@ -538,8 +538,6 @@ Sarah tells you what each answer means for the ward before you choose. Listen to
 
 **Where:** **Bed 2 — Infusion Pump Terminal**, at the foot of Ms Okafor's bed. **Lock:** the pump will not open until you have collected the paper charts. **Lock wants:** a rate in mg/hr. This task is optional, but Ms Okafor's bag is due to run out at about quarter to eight.
 
-![Pump warning: dose below the library minimum]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/04-bed2-conflict-modal.png)
-
 > Hint: Where is the rate written down? And what does the chart warn you about?
 
 <details markdown="1">
@@ -560,6 +558,8 @@ Read the pump's own screen as well. It shows the library range the pump is using
 2. \==action: Click the **Bed 2 — Infusion Pump Terminal**==.
 3. \==action: Type the prescribed rate exactly as the chart gives it== and press **CONFIRM**.
 4. If the pump challenges your entry, read the box carefully: it shows your entry, the library's limit and the paper prescription side by side. Its two buttons are **KEEP MY ENTRY** and **ENTER A NEW RATE**. Decide which matches what you know. If you keep an entry that is not the prescribed rate, the pump shows **PHARMACY: NOT PRESCRIBED** and nothing goes ahead. Afterwards, tell Sarah what the pump said.
+
+![Pump warning: dose below the library minimum]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/04-bed2-conflict-modal.png)
 
 </details>
 
@@ -619,8 +619,6 @@ Ignore the severity column at first. Read each description and ask which stage o
 
 **Where:** **VPN Authentication Log Terminal**, in the IT Security office. **It wants:** the one login that is not the real user, flagged.
 
-![VPN account investigation showing impossible travel]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/05-vpn-account-investigation.png)
-
 > Hint: Fifty logins. Which columns would tell you that someone is not who they say they are?
 
 <details markdown="1">
@@ -643,6 +641,8 @@ Use the **FILTER BUILDER** to cut the list down. One filter alone will leave you
 4. \==action: Click **[FLAG LOGIN]**, then **[CONFIRM: FLAG ACTIVE SESSION]**==.
 
 If you flag the wrong row, the terminal says **NOT THIS ONE** and nothing is escalated. Try another.
+
+![VPN account investigation showing impossible travel]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/05-vpn-account-investigation.png)
 
 </details>
 
@@ -705,13 +705,11 @@ Before you see David, you may also want to hear Dr Hartley on the same question:
 
 </details>
 
-> Warning: If David says "Not yet. I need Ravi's team to confirm what we're dealing with. Triage the SIEM first", go back to the SIEM console.
+> Warning: If David says "Not yet" and asks you to triage the alerts on Ravi's laptop first, go back to the SIEM console.
 
 ### Isolating at the Network Map {#hints-isolation}
 
 **Where:** **Network Architecture Map**, the touchscreen on the wall of the IT Security office. **Lock:** the SEVER button. **Lock wants:** at least one risk path reviewed. It then checks for both signatures.
-
-![SEVER confirmation showing the dual authorisation status]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/08-sever-dual-authorisation.png)
 
 > Hint: The SEVER button is greyed out. What does the note beside it ask you to do?
 
@@ -730,8 +728,8 @@ The map will let you cut the link without both signatures. If you do, the box wa
 1. \==action: Click an orange dashed line or its ! marker== and read what it carries.
 2. \==action: Click **SEVER ENTERPRISE → CLINICAL LINK**==.
 3. \==action: Read the confirmation box, including the authorisation status==.
-4. \==action: Click **YES — SEVER LINK**== when you are ready, or **NO — CANCEL** to go and get a missing signature.
-5. \==action: Read the results, then click **CONTINUE**== to close the map. The map stays open on the severed state until you do; the X also closes it.
+4. \==action: Click **YES — SEVER LINK**== when you are ready, or close the box with its **X** (or press Esc) to go and get a missing signature.
+5. \==action: Read the results, then close the map with the **X**==. The map stays open on the severed state until you do.
 
 Several people react once the link is cut. Talk to them: new options appear. The "Restore Safe Clinical Operations" aim, with the backup, drug library and NCSC tasks, appears only after the sever.
 
@@ -784,7 +782,7 @@ The ICO task stays on your objectives list until the report is sent or the deadl
 
 Read the **Backup Status Report** inside the console before you choose. It gives each source's restore time, restore point and how far it can be trusted. Helen will talk you through the trade-off if you ask **[How do we get the EHR back?]**.
 
-The NAS cannot be chosen until it has been scanned. The console says "Ask Ravi Anand in the IT Security office to scan the NAS first." If you want it as an option, ask Ravi **[Can we trust the NAS backups?]**. The scan takes a minute or two, and Ravi tells you when it is done. Note what he says the scan can and cannot promise.
+The NAS cannot be chosen until it has been scanned. The console says "Ask Ravi Anand in the IT Security office to scan the NAS first." If you want it as an option, ask Ravi **[Can we trust the NAS backups?]**. The scan takes a few minutes, and Ravi tells you when it is done. Note what he says the scan can and cannot promise.
 
 Every source warns that restoring onto a network that is not isolated may bring the attacker back. See "Backup and Recovery: RPO, RTO and Reinfection" in Concepts.
 
@@ -804,8 +802,6 @@ Every source warns that restoring onto a network that is not isolated may bring 
 
 **Where:** **Drug Library Integrity Terminal**, a laptop in the Major Incident Room. **Lock:** the restore button. **Lock wants:** the correct value confirmed from two independent sources.
 
-![Drug library integrity check showing a hash mismatch on morphine]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/10-drug-library-hash-fail.png)
-
 > Hint: The console can tell you that the library has changed. How would you prove what the right value is?
 
 <details markdown="1">
@@ -815,6 +811,8 @@ The terminal opens on **INTEGRITY CHECK**. Run it. It compares each drug's entry
 
 David's question, from HC-003, is the one to keep in mind: what would this change make a nurse do by mistake? See "Drug Libraries, Dose Limits and Decimal Points".
 
+![Drug library integrity check showing a hash mismatch on morphine]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/10-drug-library-hash-fail.png)
+
 </details>
 
 <details markdown="1">
@@ -823,7 +821,7 @@ David's question, from HC-003, is the one to keep in mind: what would this chang
 The restore button stays disabled until you have confirmed the correct value from two independent sources, each with its own button: **[READ MAR CHART]** and **[READ DATASHEET]**. If you click the locked restore button, it says "Read both sources first." Clicking a greyed source button says why too: the datasheet button points you to the InfusionGuard binder on the conference table.
 
 - **Paper MAR Charts** needs the charts from Ward 7. If you have not picked them up, the terminal tells you to go back to the nursing station.
-- **Manufacturer Datasheet** needs you to have read the **InfusionGuard GP — Manufacturer Safety Documentation** binder, on the conference table beside the laptops. David points you to it when you ask him about HC-003 after the tamper is found.
+- **Manufacturer Datasheet** needs you to have read the **InfusionGuard GP — Manufacturer Safety Documentation** binder, on the conference table beside the laptops. David points you to it when you talk to him after the tamper is found.
 
 </details>
 
@@ -1037,11 +1035,11 @@ Nothing that failed at Northgate was new. Each failure had been known about, and
 
 > Question: Q4. Helen Carver pressed to bring systems back for the Trust; David Osei said the safety case did not hold until the drug library was verified. How would you put that trade-off to the Board? What does "as low as reasonably practicable" (ALARP) ask of each of them?
 
-> Question: Q5. The ransom was never a serious option, but someone always asks. Using likelihood and impact, explain why paying would not have reduced the patient safety risk on Ward 7.
+> Question: Q5. What did you advise the Board about the ransom? Using likelihood and impact, say what that advice did and did not change about the patient safety risk on Ward 7.
 
 **Exercises**
 
-> Action: **E1. Risk register entry.** Write the register entry the Trust should have had for the contractor VPN account (`m.blake`). Include: the risk as cause, event and consequence; the risk owner; likelihood and impact on a 5×5 scale before and after controls; the existing controls; the treatment decision (avoid, reduce, transfer or accept) with a reason; and a review trigger.
+> Action: **E1. Risk register entry.** Ravi says the contractors' MFA exemption was on the risk register, and was never reviewed. Rewrite the entry for that VPN account as it should have read. Include: the risk as cause, event and consequence; the risk owner; likelihood and impact on a 5×5 scale before and after controls; the existing controls; the treatment decision (avoid, reduce, transfer or accept) with a reason; and a review trigger.
 
 > Action: **E2. Then and now.** Plot the three accepted risks from question 1 on a 5×5 likelihood × impact matrix twice: as they were probably scored when accepted, and as they turned out on Monday. Explain in a paragraph what changed: the threat, the impact, or the assumptions behind the scores.
 
@@ -1079,7 +1077,7 @@ The hazard chain at Northgate was: **cyber attack → loss of a safety function 
 
 > Question: Q12. Pick one safety case claim from the scenario (CLAIM-HC-001 segmentation, CLAIM-HC-003 drug library change control, or CLAIM-HC-007 integrated incident response). Was it valid before the attack began? Which part failed: the claim, the argument or the evidence?
 
-> Question: Q13. The tampered drug library raised the morphine minimum, so the pump challenged a correct dose as too low. Why is that more dangerous than simply removing a limit? How does it turn the habit of clearing pump warnings, a form of normalisation of deviance, into the attacker's tool?
+> Question: Q13. When a pump challenged a dose in your run, or if one had, what did you rely on to decide, and what about a busy ward would make clearing the warning feel reasonable?
 
 > Question: Q14. A safety case written for accidents assumes faults are random. What changes in the argument when the "fault" is an adversary who knows where the checks are? Give one example from the game.
 

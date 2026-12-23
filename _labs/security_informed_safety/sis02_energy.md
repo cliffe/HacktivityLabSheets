@@ -188,14 +188,14 @@ The people in the game are your first source of help, and the documents around t
 | Helen: **[That dial in the hall. Which do we believe?]** (later **[About that dial again.]**) | Helen's question about the dial and the screen. Your answer matters, because she acts on it | Once you have read the dial |
 | Helen: **[Should we shut Hall 1 down now?]** | Whether to press the ESD now. Helen answers what you say, and anyone may still press a station | Once you have a reason to think the hall is unsafe |
 | Helen: **[The hydrogen alarm. How bad is it?]** | The gas levels and what to do | Once the hydrogen alarm sounds |
-| Marcus: **[Where are we?]** | Where the response stands, from the security side | Always |
+| Marcus: **[Where are we?]** | Where the response stands, from the security side | After your first exchange with him |
 | Marcus: **[What am I looking for on the jump server?]** | How to read the jump server log | After your first message, until you find the session |
 | Marcus: **[Has anyone ever written up that jump server?]**, then **[About that boundary again.]** | The IT/OT boundary, why it was never fixed, and his view on the safety system's network | After your first message |
 | Marcus: **[About the NIS notification.]**, later **[Open the draft again.]** and **[The draft's ready to go.]** | The notification duty, then Marcus's draft, then sending or holding it | After you have read the form on the clipboard by the workshop door (the first time he only points you to it) |
 | Marcus: **[Why was the SIS patch deferred?]** | His risk assessment and its missing control | After you report the SIS change |
-| Tom: **[What exactly do you monitor for us?]** | What CastleTech can and cannot see | Always |
+| Tom: **[What exactly do you monitor for us?]** | What CastleTech can and cannot see | After your first exchange with him |
 | Tom: **[Now we've found that session. Would OT monitoring have caught it?]** | Whether CastleTech would have seen the intruder | Once the session is found, if you asked about monitoring before that |
-| Tom: **[Anything new your side?]** | News from the enterprise network | Always |
+| Tom: **[Anything new your side?]** | News from the enterprise network | After your first exchange with him |
 | **Incident Response Folder**, duty desk | The ESD rule, hydrogen levels, NIS duties, who may instruct CastleTech | Always |
 | **Network Architecture Diagram**, control room wall | The Purdue levels and the weak points. Click a box to read it | Always |
 | **IT/OT Boundary Rules Document**, workshop noticeboard | What the jump server and the historian were supposed to allow | Once you are in the workshop |
@@ -279,10 +279,10 @@ This scenario addresses the following topics from the CyBOK Security-Informed Sa
 
 This scenario demonstrates the chain: **Cyber Attack → Loss of Functional Safety → Emergent Physical Hazard**
 
-1. **Cyber Attack**: Tampered printer firmware gives a criminal group a foothold; a state-sponsored group buys the access, takes the domain and logs in to the jump server with a dormant contractor's account
-2. **Crossing into OT**: The attacker reaches the engineering workstation and, through the dual-homed historian, the SCADA network
-3. **Loss of Functional Safety**: The screens show a steady 28°C while the cells heat up, and at 03:22 the SIS trip is raised from 55°C to 85°C and the hydrogen alarm from 1.0% to 3.8% by volume
-4. **Emergent Physical Hazard**: Racks A1 to A4 are pushed to charge when nearly full, cells start to vent, and without an ESD the hall reaches the evacuation level and is lost to fire
+1. **Cyber Attack**: An outside group gets a foothold on the office network and works towards the control network
+2. **Crossing into OT**: The attacker uses links between office IT and the plant that should have been closed
+3. **Loss of Functional Safety**: What the operators see, and what the safety system will act on, can no longer be taken on trust
+4. **Emergent Physical Hazard**: Cells overheat and vent gas, and without a shutdown a battery hall can be lost to fire
 
 Your investigation and your decisions determine how far along this chain the morning goes.
 
@@ -347,7 +347,7 @@ A hazardous plant does not rely on one safeguard. It has **layers of protection*
 | --- | --- | --- | --- |
 | Control system | PLC-BMS, which stops charging at 90% state of charge, run from the SCADA server | The values in its registers | Yes. Modbus/TCP has no authentication |
 | Operator | Jay Patel on the night shift, watching HMI-OPS-01 | The screen | Yes, through the screen |
-| Safety Instrumented System (SIS) | A separate safety controller, SIL 2 under IEC 61511, with its own sensors. Trips Racks A1 to A4 off charge at 55°C; alarms and ventilates at 1.0% hydrogen by volume | Its configuration (its setpoints) | Its engineering port was reachable from the SCADA network, through HMI-ENG-02 |
+| Safety Instrumented System (SIS) | A separate safety controller, SIL 2 under IEC 61511, with its own sensors. Trips Racks A1 to A4 off charge at 55°C; alarms and ventilates at 1.0% hydrogen by volume | Its configuration (its setpoints) | Find out in the workshop: which network could reach its engineering port? |
 | Hardwired emergency shutdown (ESD) | Pushbuttons wired through relays to the battery contactors and the cooling. No software anywhere in the path | The wiring, proved by an annual test with everything digital switched off | No |
 | People and procedure | The dial, the gas alarm, evacuation, the fire service | Someone noticing, and acting | No, but they need a person |
 
@@ -439,7 +439,6 @@ and back again:  25% LEL = 0.25 x 4.0 = 1.0% by volume
 | 0.4 | 10 | Not normal: a healthy hall reads close to zero, so cells are venting |
 | 1.0 | 25 | The certified alarm: alarm and ventilate; everyone stays out of the hall |
 | 2.0 | 50 | Evacuate the hall and shut it down |
-| 3.8 | 95 | Where the attacker moved the alarm |
 | 4.0 | 100 | The gas can burn |
 
 Alarms are set well below 100% LEL because gas is not evenly mixed: a detector reading 25% LEL may sit next to a pocket that is much richer. That gap is the time people have to get out.
@@ -473,7 +472,7 @@ At Albion the export is the **Export PLC-BMS Register Table** file on HMI-OPS-01
 
 **Isolation** cuts the attacker's paths into the control network. It stops them doing anything new. It does not undo what they have already done, and it cuts things the site still uses. Before you isolate, you need to know which paths there are, and what each cut costs.
 
-At Albion the attacker had two ways in, and each option closes a different set:
+At Albion there may be more than one path from the office network into the control network, and each option closes a different set:
 
 | Option | What it closes | What it costs |
 | --- | --- | --- |
@@ -515,7 +514,7 @@ Others need telling for other reasons, and none of them replaces the NIS notific
 | NESO | It buys Albion's grid services, and the overcharge disturbed the local frequency | For anything that affected the grid connection |
 | A neighbour sharing your systems | Duty of care, not a NIS duty | As soon as you know they may be affected |
 
-> Question: If the 72 hours ends on a bank holiday, does the limit move?
+> Question: If your team held the notification, what would you need to show Ofgem to argue that the delay was not undue?
 
 At Albion the **Incident Response Folder** on the duty desk sets this out, and the **NIS Notification Form** on the clipboard by the workshop door shows what a notification asks for. In the game the countdown is game time: 45 minutes of play stand in for the 72 hours. To learn more in the game, read the form, then ask Marcus **[About the NIS notification.]**. He has a draft ready for you to check.
 
@@ -613,7 +612,7 @@ The **H₂ Gas Detector Panel** on the back wall is worth reading while you are 
 
 **Where:** Helen Marsh, in the control room. **Decision:** which reading you believe: the dial or the screen.
 
-![Reading the analogue dial at Rack A2, far hotter than the screen]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/03-hall-dial-gauge.png)
+![Reading the analogue dial at Rack A2]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/03-hall-dial-gauge.png)
 
 Helen puts this question once the dial has been read, and before the hydrogen alarm. If the ESD is already in by then, she asks which one you went on rather than which one you would bet on. If the ESD went in before anyone read the dial, she skips it.
 
@@ -646,7 +645,7 @@ Think about what each reading depends on. The screen shows the battery controlle
 
 The viewer opens on the last 12 hours for Racks A1 to A4 (use 12h or 24h: on 1h, 3h and 6h the step is off the chart). Follow the lines from left to right and look for a step followed by a line that never moves again. Click or tap a reading at the start of the flat part (hovering only shows the number). If you mark too early the viewer says "Still moving like a real sensor reading. The moment is later."; too late, "Not moving, but it was already like this before. Find where it starts."; and if the start is off the left edge of a short range, "The start is before this time range: widen the range."
 
-The **dZ/dt** button overlays the rate of change, which is exactly zero where the data is being written. **COMPARE RACKS** puts all four racks side by side. **COMPARE RACKS** puts all four racks side by side so you can see they all stop at once; it does not mark the moment for you. You still mark it yourself, and only then does **[ANNOTATE FINDING]** unlock. The dZ/dt overlay only shows you where the rate drops to zero. See "A Flat Line: Data That Is Written, Not Measured" in Concepts.
+The **dZ/dt** button overlays the rate of change, which is exactly zero where the data is being written. **COMPARE RACKS** puts all four racks side by side so you can see they all stop at once; it does not mark the moment for you. You still mark it yourself, and only then does **[ANNOTATE FINDING]** unlock. The dZ/dt overlay only shows you where the rate drops to zero. See "A Flat Line: Data That Is Written, Not Measured" in Concepts.
 
 **Learn it:** ==action: Hover over five readings in a row, before the flat part, and write them down==. Subtract each from the next. Then do the same for five readings on the flat part, and compare.
 
@@ -696,7 +695,7 @@ If you tell Marcus you are about to shut down, he raises this himself and asks w
 <summary>Steps: pressing a station</summary>
 
 1. Optional, and only before you press: \==action: click **HMI-OPS-01 Workstation** and open **Export PLC-BMS Register Table**==.
-2. \==action: Click one of the ESD stations==. The panel says "Flip guard to arm ESD control."
+2. \==action: Click one of the ESD stations==. The panel says "Click the flap to lift it, then press the button."
 3. \==action: Click the guard==. The panel says "Guard open. Press button to continue."
 4. \==action: Press the red button==, read **CONFIRM EMERGENCY SHUTDOWN?**, and press **CONFIRM - INITIATE SHUTDOWN**.
 5. The panel shows "ISOLATED - COOLING ACTIVE", and the RACKS ISOLATED lamp on the alarm panel reads ESD ACTIVATED. If you open a station again afterwards, it reads "Emergency shutdown already active. Racks A1 to A4 are isolated."
@@ -753,8 +752,6 @@ Jay Patel's handover sheet is on top of the **Duty Officer Desk**. It says where
 
 **Where:** the **HMI-ENG-02 Engineering Workstation**, in the engineering workshop. **To finish:** flag the session that should not be there, and read the workstation's engineering tool history.
 
-![Jump server access log with the unexpected session]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/07-jump-log-session-detail.png)
-
 > Hint: Most of this log is engineers doing their jobs. One session fails all three questions: who, when and where from.
 
 <details markdown="1">
@@ -778,17 +775,17 @@ Flagging the session is half of it. The workstation also has an **ENG TOOL HISTO
 5. The terminal says "Session flagged. Open the ENG TOOL HISTORY tab to see what that session did to the safety system." \==action: Press **[VIEW ENG TOOL HISTORY →]**== (or the **ENG TOOL HISTORY** tab) and read it.
 6. The log shows "✓ INVESTIGATION COMPLETE: Session flagged. Engineering tool history reviewed."
 
+![Jump server access log with the unexpected session]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/07-jump-log-session-detail.png)
+
 </details>
 
-When it completes, Helen radios you and points you at the SIS panel, the "Investigate the SIS" and "Isolate the Attacker" aims open, and Tom at CastleTech sends you a message about the shared file server.
+When it completes, Helen radios you and points you at the SIS panel, the "Investigate the SIS", "Cut the Jump Server" and "Isolate the Attacker" aims open, and Tom at CastleTech sends you a message about the shared file server.
 
 > Tip: In a 60-minute class, this is a good place to stop if the ESD is already in. Hall 1 is safe, and everything after this point can wait for next time.
 
 ### The SIS Panel and the Certified Setpoints {#hints-sis}
 
 **Where:** the **SIS Configuration Panel** and the **Filing Cabinet: ICS Documentation**, both in the engineering workshop. **Lock:** the cabinet is locked. **Lock wants:** the **Filing Cabinet Key**. **To finish "Investigate the SIS":** read the panel, find the certified setpoints, and report the changes.
-
-![SIS panel comparing live and certified setpoints]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/09-sis-compare.png)
 
 > Hint: The panel shows what the safety controller holds now. What would you compare it with, and where would a site keep that?
 
@@ -810,13 +807,15 @@ The cabinet's own description says where its key is: on a keyring labelled ICS D
 4. \==action: Press **Compare with Certification Document**== and compare the two columns.
 5. \==action: Press **Confirm SIS Tamper - Report to Security**==. A dialog titled **Confirm SIS Tamper Report** opens: press **Confirm Tamper Report**.
 
+![SIS panel comparing live and certified setpoints]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/09-sis-compare.png)
+
 </details>
 
 When you report it, the SIS STATUS lamp on the alarm panel turns red, and Helen and Marcus each have something new to say about the SIS and the patch.
 
 ### Isolating the Attacker {#hints-isolate}
 
-**Where:** the **Jump Server Ethernet Cable** in the engineering workshop, and Marcus and Tom on the phone. **To finish "Isolate the Attacker":** pull the jump server's cable, and get CastleTech to shut the enterprise side off from SCADA. **Decision:** how far to cut.
+**Where:** the **Jump Server Ethernet Cable** in the engineering workshop, and Marcus and Tom on the phone. **To finish:** "Cut the Jump Server" needs the jump server's cable pulled; "Isolate the Attacker" needs CastleTech to shut the enterprise side off from SCADA. **Decision:** how far to cut.
 
 ![Facility alarm panel showing safe state]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/10-alarm-panel-safe-state.png)
 
@@ -827,7 +826,7 @@ When you report it, the SIS STATUS lamp on the alarm panel turns red, and Helen 
 
 The **Jump Server Rack (JS-ALBION-01)** says where its cable to the SCADA switch is: the right-hand panel, labelled JS-SCADA-LAN. Pulling it cuts the remote session. It does not touch the historian.
 
-Tell Marcus what you found on HMI-ENG-02 (**[ENG-02 shows c.ellison on the jump server since 01:47.]**). He gives his view on the cable and on CastleTech, and he signs off the firewall change. After that, **[How far do we cut them off?]** asks you to choose a scope: cut the historian's enterprise leg too, leave it connected and watch it, or shut SCADA down. Each option costs something different, and Marcus tells you what before you choose. See "How Far to Cut: Isolation Scope" in Concepts. The NETWORK STATUS lamp on the alarm panel follows what you choose.
+Tell Marcus what you found on HMI-ENG-02. He gives his view on the cable and on CastleTech, and he signs off the firewall change. After that, **[How far do we cut them off?]** asks you to choose a scope: cut the historian's enterprise leg too, leave it connected and watch it, or shut SCADA down. Each option costs something different, and Marcus tells you what before you choose. See "How Far to Cut: Isolation Scope" in Concepts. The NETWORK STATUS lamp on the alarm panel follows what you choose.
 
 </details>
 
@@ -937,7 +936,7 @@ Tom works for both companies, so he needs Albion's consent to tell Trent Water. 
 
 ### The Finale: Priya S. and the Debrief {#hints-finale}
 
-**Where:** the control room. Priya S. from the NCSC arrives once Hall 1 is shut down and CastleTech have cut the attacker off. She says: "Priya, from the NCSC. I was the nearest when this came in. Finish what you're doing, then come and find me."
+**Where:** the control room. Priya S. from the NCSC arrives once Hall 1 is shut down and CastleTech have cut the attacker off. If Hall 1 has been evacuated, she arrives straight away. She says: "Priya, from the NCSC. I was the nearest when this came in. Finish what you're doing, then come and find me."
 
 ![Priya S. opening the debrief]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/12-priya-debrief-start.png)
 
@@ -970,7 +969,7 @@ The closing credits list what you decided at each point. ==action: Note them dow
 | The Battery Hall 1 door will not open | You need Helen's **Battery Hall Access Badge** in your inventory. Talk to her if you do not have it |
 | The engineering workshop door will not open | You need the **Engineering Workshop RFID Key** from the **Duty Officer Desk** |
 | The filing cabinet is locked | The **Filing Cabinet Key** is on the workshop desk, on a keyring labelled ICS Docs |
-| "Flip guard to arm ESD control." | Click the guard over the button first, then press the button |
+| "Click the flap to lift it, then press the button." | Click the guard over the button first, then press the button |
 | "Emergency shutdown already active. Racks A1 to A4 are isolated." | Someone has already pressed a station: you, or Helen during an evacuation. All three stations work the same relays |
 | "Still moving like a real sensor reading. The moment is later." | The reading you marked is still real data. Look further along, where the lines go flat |
 | "Not moving, but it was already like this before. Find where it starts." | You marked too late into the flat part: go back to where the step happens |
@@ -1123,13 +1122,13 @@ The hazard chain at Albion was: **cyber attack → loss of a safety function →
 
 > Question: Q14. Priya put one claim to you. Albion's safety case claimed that the safety system trips whatever happens to SCADA (CLAIM-EN-002). The argument was that the SIS sat on its own network. The evidence would have been a test showing its engineering port could not be reached from SCADA, and there had not been one since commissioning. Did you say the claim held or broke? Which part failed, the claim, the argument or the evidence, and when did it fail?
 
-> Question: Q15. Priya says the ESD claim (CLAIM-EN-008) held: Helen's team tests it every year with SCADA and the network switched off. The dial claim (CLAIM-EN-007) held only in part: nothing compared it with the screen, and it took a person walking into the hall. What turns a test into evidence for a claim? What does it say about Albion's defences that the barrier that found the attack depended on Helen not trusting a perfect screen?
+> Question: Q15. Priya says the ESD claim (CLAIM-EN-008) held: Helen's team tests it every year with SCADA and the network switched off. The dial claim (CLAIM-EN-007) held only in part (she may not have said so in your run): nothing compared it with the screen, and it took a person walking into the hall. What turns a test into evidence for a claim? What does it say about Albion's defences that the barrier that found the attack depended on Helen not trusting a perfect screen?
 
 > Question: Q16. The SIS configuration panel showed a thermal trip of 85°C and a hydrogen alarm of 3.8% by volume, against the certified 55°C and 1.0% in the safety requirements specification in the filing cabinet. Why might an attacker choose those values rather than switch the SIS off? A safety argument written for accidents assumes faults are random; what changes when the "fault" is an adversary who read the setpoints from the historian weeks before? The SIS kept no record of the change: the 03:22 time survives only in the engineering workstation's own tool history on HMI-ENG-02. What does that do to the evidence for its configuration?
 
 > Question: Q17. Using IEC 62443, name Albion's zones (enterprise, DMZ, SCADA, control, safety) and the conduits between them. Which conduits allowed more than the design said? IEC 61511 requires the SIS to be independent of the control system and, since its 2016 edition, a security risk assessment of the SIS. Where did Albion's architecture fall short of each?
 
-> Question: Q18. Marcus wants the SIS air-gapped: "If it's not plugged in, they can't reach it." Priya answers that air gaps get bridged, usually by a laptop or a USB stick, and would put the SIS in its own zone with one way in, someone watching it, and a key switch that has to be turned on site (in the Triton attack in 2017 the key switch was left in program mode; she raises it only if you chose to defer the patch). Remember how this attack began. Make the best case for each view. Which would you write into the safety case, and what evidence would show it still holds a year later?
+> Question: Q18. Marcus, if you ask him what the safety system's network should look like, wants the SIS air-gapped: "If it's not plugged in, they can't reach it." One answer, which Priya gives if you heard him, is that air gaps get bridged, usually by a laptop or a USB stick. The other view is to put the SIS in its own zone with one way in, someone watching it, and a key switch that has to be turned on site (in the Triton attack in 2017 the key switch was left in program mode). Remember how this attack began. Make the best case for each view. Which would you write into the safety case, and what evidence would show it still holds a year later?
 
 > Question: Q19. The patch is where security and safety requirements collide: the NCSC CAF and IEC 62443 say fix a known vulnerability, while IEC 61511's modification management says any change to a certified SIS needs impact analysis, retesting and sign-off, here eight weeks without the automatic trip. Compare CLAIM-EN-005 (patch, with compensating controls during recertification) with CLAIM-EN-006 (defer, with compensating cyber controls). Which is the stronger claim, and what did eighteen months of deferral at Albion show about the weaker one?
 
