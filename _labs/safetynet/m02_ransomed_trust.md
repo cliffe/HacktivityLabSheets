@@ -75,7 +75,7 @@ You are a SAFETYNET field agent. ENTROPY's Ransomware Incorporated cell has encr
 
 ![The reception lobby at the start]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/00-starting-room.png)
 
-![The mission brief notebook page at the start of the game]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/02-mission-brief.png)
+![The Mission Brief, a pinned note card, at the start of the game]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/02-mission-brief.png)
 
 You do not need any prior knowledge before you start. The field guides teach each idea as you reach it.
 

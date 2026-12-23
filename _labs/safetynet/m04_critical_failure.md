@@ -469,8 +469,6 @@ None of these is scored as right or wrong. They change what the debrief says abo
 
 **Where:** the loading dock. **Lock:** a key lock on the go-bag (an easy one). **Clue:** a card with a long block of letters.
 
-![The CyberChef Workstation decoding the encoded safehouse card]({{ site.baseurl }}/assets/images/safetynet/m04_critical_failure/14-cyberchef-decode.png)
-
 > Hint: The card in the bag is one unbroken run of mixed-case letters and digits. You already have a tool for that.
 
 <details markdown="1">
@@ -490,6 +488,8 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 1. \==action: Pick the go-bag and take the card==.
 2. \==action: Open the CyberChef Workstation and paste the card into **Input**==.
 3. \==action: Add **From Base64**== (or try **Magic**) and read the result.
+
+![The CyberChef Workstation decoding the encoded safehouse card]({{ site.baseurl }}/assets/images/safetynet/m04_critical_failure/14-cyberchef-decode.png)
 
 </details>
 
