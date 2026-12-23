@@ -133,7 +133,7 @@ The control is to make checking normal. Give every visitor and contractor a visi
 
 ### Doors and the fire alarm: fail-safe and fail-secure {#fail-safe}
 
-An electronic lock has to do something when the power goes or the fire alarm sounds. A **fail-safe** lock releases, so nobody is trapped. A **fail-secure** lock stays locked from the outside, although people inside must still be able to get out. Doors on an escape route are normally set to release, because life comes before property. That choice means an alarm can open doors an intruder could not. The answer is to plan for it: know which doors release, watch them during an evacuation, check that they lock again afterwards, and protect the most sensitive rooms in ways that do not put anyone at risk.
+An electronic lock has to do something when the power goes or the fire alarm sounds. A **fail-safe** lock releases, so nobody is trapped. A **fail-secure** lock stays locked from the outside, although people inside must still be able to get out. Life comes before property, so anyone inside must be able to leave; many doors on escape routes are set to release, while others stay locked from outside and open freely from inside. That choice means an alarm can open doors an intruder could not. The answer is to plan for it: know which doors release, watch them during an evacuation, check that they lock again afterwards, and protect the most sensitive rooms in ways that do not put anyone at risk.
 
 Nothing in the game uses the fire alarm. Do not set one off on a real test unless the client has explicitly put it in scope: it empties a building and can get people hurt.
 
@@ -457,7 +457,7 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 
 > Warning: The managed port refuses an unknown device on purpose: that is the control working, not a bug. The voice and guest ports give real footholds that reach the wrong things, which is the point.
 
-### Optional: A Story Reception Has Heard {#hints-known-detail}
+### Optional: A Story With a True Detail {#hints-known-detail}
 
 **Where:** reception, with a detour. **Goal:** get past Dev Malhotra on a story that has a true detail in it. Skip this if Dev has already accepted a story from you.
 
@@ -473,7 +473,7 @@ Look at what is in the open recycling in the post and print room (**P1**). Paper
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Get into the post room== (**P1**, off the corridor). Walk in once its door has been wedged open, or before that put on the courier hi-vis and ask Kieran to let you in with a parcel.
+1. \==action: Get into the post room== (**P1**, off the corridor). Walk in once its door has been wedged open, or before that put on the courier hi-vis and ask Kieran to let you in with a parcel. A staff card with a finance, facilities or front-of-house role, such as one you cloned earlier, opens it too.
 2. \==action: Examine the **Confidential-waste console**== and read what has gone into the open recycling beside it.
 3. \==action: Go back to Dev at reception before you try any other story on him==.
 4. \==action: Choose the new story==, the one built on what you read.
@@ -586,7 +586,7 @@ The post and print room (P1) is badge-only, but someone has wedged its door open
 <details markdown="1">
 <summary>Talk past reception on a pretext</summary>
 
-Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap. Have a real name ready: a vague story makes Dev wary, and he will not listen to another off-the-cuff one on this visit. There is one more way round him, in [A Story Reception Has Heard](#hints-known-detail).
+Read the visitor book on Dev's counter at reception to see who is expected, then give him a reason to be there and watch whether he checks your name against the booking. The desk, not the person, is the gap. Have a real name ready: a vague story makes Dev wary, and he will not listen to another off-the-cuff one on this visit. There is one more way round him, in [A Story With a True Detail](#hints-known-detail).
 </details>
 
 <details markdown="1">
