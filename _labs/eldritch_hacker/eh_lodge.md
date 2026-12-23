@@ -50,6 +50,8 @@ You play a prospective member being shown around. You can walk anywhere that is 
 
 ![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
 
+> Note: Each new game deals its own cultists, PINs and passwords. Codes from an earlier game, or from a friend, won't work, so read them from the clues in front of you.
+
 > Tip: Allow about an hour for a first run. The handler warns you that you have about an hour before the last bell, which opens the way below whether or not you have finished the case. Nothing is taken from you when it rings, but you go down with whatever you have proved so far. A good stopping point for a class is the moment you have two inked signs on each person you mean to name, and before you knock anyone down (see the route below).
 
 ### How to Play
@@ -520,7 +522,16 @@ Before the way opens you can also choose **[I'm ready to go below.]**. If it is 
 
 Once it opens, a rite screen shows the tide and why it stands there, with a **Go below** button, and the handler says "Opening the way down. Go when you're ready, and not before." Under it is **Restart**, which asks first: "Start the evening again? Everything you found tonight is lost, and the suspects change." If an errand or the last bell opened the way, you can also close the screen and choose **[Go below]** in his thread later. The vestry and the stair unlock, and if Tomasz's errand paid off, the sea door opens too. Nothing flashes "complete" when the mission ends; that is on purpose, so finish up before you commit.
 
-There is one way to lose the night outright. If the only errands you finished were for the circle, you finished one for every cultist, and you knocked down no innocent, going below shows the rite already finished. There is no fight, and the night ends as lost. **Restart** on the rite screen is the way back before you go down.
+Going below counts your mistakes. A member you knocked down who was honest, a cultist you never caught, and a cultist whose errand you finished each count as one. Nobody else is counted, and one mistake never ends the night by itself.
+
+| Mistakes | What it means |
+|---|---|
+| None | Nobody is lost. |
+| One | The evening costs you that one person. The credits name them. |
+| Two or three | Each of them is named in the credits, and the rite below is usually harder. |
+| Four or more | The rite is already finished when you get there. There is no fight, and the night ends as lost. |
+
+**Restart** on the rite screen is the way back before you go down.
 
 </details>
 
