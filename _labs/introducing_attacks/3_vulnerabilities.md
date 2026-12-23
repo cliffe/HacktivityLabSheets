@@ -471,7 +471,7 @@ You will not be able to open this VM directly, and that is expected.
 
 ==hint: Make a note of the server's IP address.==
 
-You can determine the IP address of the Victim VM by starting with the same 3 octets of the IP address as your Kali and Windows VMs, but ending in ".3". 
+You can determine the IP address of the Victim VM by starting with the same 3 octets of the IP address as your Kali and Windows VMs, but ending in ".3". If nothing answers there, find it by scanning your network from Kali: `nmap -sn` followed by the first three octets and `.1-254`. 
 
 This server is vulnerable because it contains Distcc, software that has security weaknesses known as **CVE-2004-2687**. Distcc is a program to distribute compilation of C/C++ code across systems on a network. Distcc has a [documented security issue](https://distcc.github.io/security.html), where anyone who can connect to the port can execute arbitrary commands as the distcc user. Take a look at the information contained within the links - does this seem similar to previous vulnerabilities we've examined? If not, what's different?
 
