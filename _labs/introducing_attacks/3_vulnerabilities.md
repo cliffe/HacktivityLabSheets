@@ -31,6 +31,8 @@ However, we aim to provide a well planned and fluent experience. If you notice a
 
 ## Preparation {#preparation}
 
+> Note: **Doing this lab in Break Escape?** Talk to the instructor first. Start the VMs at the terminals in the VM Lab Room, through the north door. There is one flag, on the Linux server: enter it at the Lab Flag Submission Terminal in the same room. If you get stuck, ask the instructor about the exercise. You get a nudge first, and the full commands if you ask again.
+
 ==action: For all of the labs in this module, start by logging into Hacktivity.==
 
 [**Click here for a guide to using Hacktivity.**](https://docs.google.com/document/d/17d5nUx2OtnvkgBcCQcNZhZ8TJBO94GMKF4CHBy1VPjg/edit?usp=sharing) This includes some important information about how to use the lab environment and how to troubleshoot during lab exercises. If you haven't already, have a read through.
@@ -589,7 +591,7 @@ ls /home
 
 **Find the flag**
 
-> Flag: There is a flag in the distccd user's home directory. Find and read the flag, and then submit the flag to Hacktivity.
+> Flag: There is a flag in the distccd user's home directory. Find and read the flag, and then submit it to Hacktivity (in Break Escape, use the Lab Flag Submission Terminal in the VM Lab Room).
 
 When you are done, press:
 
