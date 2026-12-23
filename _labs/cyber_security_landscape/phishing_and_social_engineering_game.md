@@ -320,7 +320,7 @@ The objective is about learning how far an attack gets and reporting the gaps, n
 
 ![The Case File, with a Stuck? pointer open on Chris's card]({{ site.baseurl }}/assets/images/cyber_security_landscape/phishing_and_social_engineering_game/05-case-file-board.png)
 
-Use the research browser on the OSINT Workstation. You record a fact by selecting the line that says it. The team page gives roles; the team notes and the staff social posts on Friendface give what each person trusts and is waiting for; the How to apply page says what files the careers inbox takes; a lookup under **Tools** gives the email pattern, so you can write any staff address (Hunter and the name search only appear in Tools once you have read Our Team). One card needs the company's **username** convention, not just the address pattern, and that comes from a different kind of source.
+Use the research browser on the OSINT Workstation. You record a fact by selecting the line that says it (each line carries a **Pin** label). The team page gives roles; the team notes and the staff social posts on Friendface give what each person trusts and is waiting for; the How to apply page says what files the careers inbox takes; a lookup under **Tools** gives the email pattern, so you can write any staff address (Hunter and the name search only appear in Tools once you have read Our Team). One card needs the company's **username** convention, not just the address pattern, and that comes from a different kind of source.
 
 Chris's Friendface profile is hidden at first. It appears once you select the careers inbox line on the company's Careers page, so a card that will not fill often means a line you read but did not select. The **Stuck?** pointer on Chris's card names that line and the profile.
 
