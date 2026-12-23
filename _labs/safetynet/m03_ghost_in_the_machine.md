@@ -79,7 +79,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once the da
 
 1. Sign in with Ffion, clone her staff badge, and open the conference room.
 2. Interview Sterling, clone her executive card while you are with her, then step into the main hallway to end the day.
-3. At night, open the server room with Sterling's card and take the four training-network flags (companion sheet). The price-list flag needs something from the office work in step 4, so do that first, or see [the decoding stage](#hints-decode). Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
+3. At night, get into the server room and take the four training-network flags (companion sheet). The price-list flag needs something from the office work in step 4, so do that first, or see [the decoding stage](#hints-decode). Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
 4. Enter the executive wing, get past Terry, pick Sterling's office, and work the computer, roster, drive and safe.
 5. See Danny, then settle with Sterling, or ring HaX if she is gone or knocked out. Hear the debrief.
 
@@ -95,7 +95,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 - Calls. When the distcc flag is in, HaX texts **Got the distcc logs. Ring me, it's bad.** Ring HaX: tap the call button in the thread, or choose **[You wanted to talk about the distcc logs.]**. If you do nothing for a little while, HaX rings you instead; answer it, or ring back from the thread if you missed it. After Sterling is knocked out, or after the leaving clock runs out, choose **[I'm done in here. Bring me in.]** when you are ready to go. The call then offers **[On my way.]** or **[Not yet. I'm still looking.]**.
 - Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. Each guide appears on that menu only once you have reached the challenge it covers. The exact options are listed in the stages below.
 
-> Tip: The RFID flow is always the same three steps: read the card, crack the keys, then emulate the saved card at the reader. If a door will not open, check you emulated the right card: the conference door wants the receptionist's badge, the server room wants Sterling's executive card.
+> Tip: The RFID flow is always the same three steps: read the card, crack the keys, then emulate the saved card at the reader. If a door will not open, check you emulated the right saved card for that reader.
 
 > Tip: The office computer and the wall safe each want an exact value. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
 
@@ -195,15 +195,15 @@ So `Hi` becomes `4869`, and `Zero Day` becomes `5a65726f20446179`. Only digits a
 
 One scheme can be wrapped inside another. If you decode once and the output still looks like nonsense, it is probably layered, so decode again.
 
-The order matters: you undo the layers in the reverse of the order they were applied. If something was ROT13'd and then Base64'd, you run **From Base64** first, then **ROT13**.
+The order matters: you undo the layers in the reverse of the order they were applied. If something was written as hex and then Base64'd, you run **From Base64** first, then **From Hex**.
 
 ```
-plain          Grid first
-ROT13          Tevq svefg
-then Base64    VGV2cSBzdmVmZw==
+plain          Blue door
+hex            426c756520646f6f72
+then Base64    NDI2Yzc1NjUyMDY0NmY2ZjcyCg==
 ```
 
-To recover it: From Base64 gives `Tevq svefg` (still scrambled), then ROT13 gives `Grid first`. In CyberChef you just stack the two operations in that order.
+To recover it: From Base64 gives `426c756520646f6f72` (still not readable), then From Hex gives `Blue door`. In CyberChef you just stack the two operations in that order.
 
 > Question: You run From Base64 on a block and get text that is readable characters but still makes no sense. What does that tell you, and what is the next operation to try?
 
@@ -367,7 +367,7 @@ The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's ca
 
 ![The server room, lit by its motion sensor]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/04-server-room-entry.png)
 
-> Hint: This door wants Sterling's executive card, not the receptionist's. Inside is a terminal onto their training network and a drop-site terminal where flags are submitted.
+> Hint: This reader wants a different card from the conference door. Inside is a terminal onto their training network and a drop-site terminal where flags are submitted.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -386,15 +386,13 @@ The reader wants the executive keycard you saved from Sterling, not the receptio
 
 </details>
 
-> Warning: The server room reader wants Sterling's executive card. If it refuses you, check you emulated the right saved card.
+> Warning: If the reader refuses you, check which saved card you emulated.
 
 > Note: The server work has its own sheet, so you can play the rest spoiler-free and tackle the network yourself. Open [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m03-ghost-in-the-machine-vm-technical-steps/) when you want the hints for the training network and its four flags.
 
 ### Decoding What You Find {#hints-decode}
 
 **Where:** the CyberChef workstation (a laptop in the server room). **Clues:** the web price list, the whiteboard note, the client roster, and the drive from Sterling's desk.
-
-![CyberChef decoding the whiteboard note with ROT13]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/05-cyberchef-rot13-decode.png)
 
 > Hint: None of these is encrypted, only encoded. Look at the shape of each to tell ROT13 from Base64 from hex. If one decode still looks like nonsense, it is layered: decode again. If a plain ROT13 gives you nonsense with normal word shapes, someone picked a different shift, and the number is written down somewhere in the building.
 
@@ -419,6 +417,8 @@ The web price list is the odd one out. Sable moved it off ROT13 onto her own shi
 3. \==action: For the client roster, paste it and add **From Hex**==.
 4. \==action: For the whiteboard note, paste it and add **ROT13**==.
 5. \==action: For the desk drive, paste it, add **From Base64**, then add **ROT13**==.
+
+![CyberChef decoding the whiteboard note with ROT13]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/05-cyberchef-rot13-decode.png)
 
 </details>
 
@@ -448,7 +448,7 @@ If you agree to leave and he catches you in the wing again, he gives you one las
 
 If you knock the guard out after he has gone to her (because you lied about Sterling or told him you are SAFETYNET), Sterling texts your phone herself, once, to say he has stopped answering his radio. Treat it as a sign she is alerted.
 
-An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you still need flags, go to the server room and follow [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m03-ghost-in-the-machine-vm-technical-steps/). If you can stop the lies from becoming alerts, you keep both the time and the quiet.
+An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. HaX tells you a car is waiting and that you have about eight minutes to reach her in the conference room. If you still need flags, go to the server room and follow [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m03-ghost-in-the-machine-vm-technical-steps/). If you can stop the lies from becoming alerts, you keep both the time and the quiet.
 
 </details>
 
@@ -478,8 +478,6 @@ Sterling's office is a key lock, so you need the pick kit, and picking takes tim
 
 **Where:** Sterling's office, north off the executive wing. **Locks:** a key lock on the door, a password on the computer.
 
-![Sterling's executive computer and its helpdesk slip]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/07-sterling-computer-unlocked.png)
-
 > Hint: The door is a pick. The computer password is not hidden: someone wrote the format down and left it on the monitor, and the missing piece is on a plaque you walked past.
 
 <details markdown="1">
@@ -499,13 +497,13 @@ Pick the office door. The helpdesk slip on the monitor says the password was res
 3. \==action: Enter the surname and founding year as one word== (case-sensitive) to unlock the computer.
 4. \==action: Take the client roster and read it; decode it with From Hex== at the CyberChef workstation.
 
+![Sterling's executive computer and its helpdesk slip]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/07-sterling-computer-unlocked.png)
+
 </details>
 
 ### The Wall Safe {#hints-safe}
 
 **Where:** the server-room wall safe (a four-digit PIN). **Goal:** open it for the exploit catalogue.
-
-![The wall safe and its contents panel]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/11-wall-safe-open.png)
 
 > Hint: The code is not written on the whiteboard, and it is not the founding year. The whiteboard tells you who changed it and where the new code went. Follow that trail.
 
@@ -524,13 +522,13 @@ The server-room whiteboard is encoded. Decode it to learn who changed the code a
 3. \==action: Paste the email into CyberChef and add From Base64==; read the four-digit code.
 4. \==action: Enter that code on the server-room wall safe==.
 
+![The wall safe and its contents panel]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/11-wall-safe-open.png)
+
 </details>
 
 ### The Phase 2 Directive {#hints-directive}
 
 **Where:** the hidden drive in Sterling's desk drawer. **Goal:** decode it and tell HaX what it says.
-
-![CyberChef decoding the desk drive with Base64 and ROT13]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/09-cyberchef-usb-directive.png)
 
 > Hint: The drive is one unbroken block of letters, digits, `+` and `/`, and one decode may not be enough. When you have it in plain English, HaX wants to hear it from you.
 
@@ -551,6 +549,8 @@ The drive has more than one layer. Work them off one at a time at the CyberChef 
 3. \==action: Add From Base64, then ROT13==, and read the output. It should now be plain English about Phase 2.
 4. \==action: Open your phone, choose **[About the drive from her desk.]**==.
 5. \==action: Pick the reading that matches your own decode==. Two of the three are near-misses.
+
+![CyberChef decoding the desk drive with Base64 and ROT13]({{ site.baseurl }}/assets/images/safetynet/m03_ghost_in_the_machine/09-cyberchef-usb-directive.png)
 
 </details>
 
@@ -603,7 +603,7 @@ Several decisions run through the night and show up in the ending:
 - **Civilians and the guard.** Ffion, Terry, Zainab and Yusuf are not Zero Day. You can knock them out to save trouble, but the debrief and credits record it, HaX tells you to leave the staff alone, and Sterling notices an empty front desk.
 - **How much you read.** The filing cabinet, the wall-safe catalogue and the desk drive are optional, but leaving them unread is noted, and a Victoria you knock out ends the confrontation with that paper still in the building.
 
-None of these is scored as right or wrong by the game; they change who is safe at the end and what SAFETYNET walks away with.
+The game does not mark any of these choices right or wrong, although the credits end with a score out of 100. The choices change who is safe at the end and what SAFETYNET walks away with.
 
 </details>
 
@@ -626,7 +626,7 @@ After a recruit, arrest or let-go choice, ==action: finish anything you still wa
 
 | You see | It usually means |
 | --- | --- |
-| The conference or server-room reader refuses a card | Wrong card emulated: the conference door wants the staff badge, the server room wants the executive card |
+| The conference or server-room reader refuses a card | You emulated the wrong card: check which saved card you picked for that reader |
 | The cloner shows "Access Denied" briefly | You emulated the wrong saved card at that reader |
 | A clone did not stick | You closed the cloner before pressing Save; read the card again |
 | Sterling steps away mid-interview and the read drops | She is suspicious; drift back to the whiteboard and keep the questions to the work |
@@ -694,11 +694,11 @@ printf '5a65726f20446179\n' | xxd -r -p; echo
 \==action: Wrap one scheme in another, then undo it in the right order==:
 
 ```bash
-printf 'Grid first' | tr 'A-Za-z' 'N-ZA-Mn-za-m' | base64
-printf 'VGV2cSBzdmVmZw==' | base64 -d | tr 'A-Za-z' 'N-ZA-Mn-za-m'; echo
+printf 'Blue door' | xxd -p | base64
+printf 'NDI2Yzc1NjUyMDY0NmY2ZjcyCg==' | base64 -d | xxd -r -p; echo
 ```
 
-> Question: The encode pipeline runs ROT13 then Base64. The decode pipeline runs base64 -d then ROT13. Why is the decode the reverse order, and what happens if you try From Hex on a Base64 string?
+> Question: The encode pipeline runs hex then Base64. The decode pipeline runs base64 -d then the hex step. Why is the decode the reverse order, and what happens if you try From Hex on a Base64 string?
 
 ## After the Game: Questions and Exercises {#after-the-game}
 

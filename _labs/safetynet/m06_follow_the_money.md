@@ -491,8 +491,6 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 
 **Where:** the CEO's office, then Dr Volkova on the trading floor. **Goal:** confront the man at the top, then make two decisions. What you choose is your decision. No ending is a failure, and these hints help you understand what you hold, not pick for you.
 
-![Confronting Satoshi Nakamoto II in his office]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/16-satoshi-confrontation.png)
-
 > Hint: The money decision closes the mission. What happens to Dr Volkova is still yours if you want it. Read what you are holding before you decide.
 
 <details markdown="1">
@@ -541,6 +539,8 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 5. \==action: Finish anything you still want to read==, then open your phone and choose **[I'm done here. Bring me in.]**. If the game lists optional tasks that are still open, choose whether to end the mission now.
 6. The debrief follows, then the credits.
 
+![Confronting Satoshi Nakamoto II in his office]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/16-satoshi-confrontation.png)
+
 </details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
@@ -551,9 +551,9 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | The server room door rejects your passphrase | One part is wrong. Re-read the checklist and the wordlist, and type it exactly as the rule describes |
 | The data centre door rejects the PIN | The PIN comes from the Door Controller Export, not from a guess |
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
-| Dr Volkova will not hand over the wordlist | Trust is low. Talk about her research or her anti-laundering procedures, or repair the conversation, then ask again |
-| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the mixer trace (the fund page helps too), or use her research notes or the Ledger Hold Log |
-| Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
+| Dr Volkova will not hand over the wordlist | Trust is low. See the hints for The Trading Floor: Dr Volkova |
+| Dr Volkova says being pleasant is not proof | Trust alone will not turn her. See the hints for Satoshi Nakamoto II and Dr Volkova |
+| Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. See the hints for Satoshi's Minder |
 | The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
 | The signing case reader stays red and says it is enrolled to one thumb | You have not lifted his print yet. Open the optional side content on the signing case |
 | **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/)) |

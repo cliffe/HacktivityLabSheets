@@ -159,9 +159,9 @@ A strip pinned beside the Casualty Sheet in the workshop (the **Margin Strip**) 
 True range is higher.   ->   VHJ1ZSByYW5nZSBpcyBoaWdoZXIu
 ```
 
-The strip decodes to a few sentences and a password for a bench terminal. Its content matters to the story: the Architect's own analyst corrected his casualty figure and he knew. If you read her corrected model, Dr Abena Asante in the server hall has a line about it, and so does the Architect at the core. The encoding did not hide it from anyone with a decoder.
+What the strip says matters to the story, and you may find someone in the bunker who has something to say about it. Decode it yourself. The encoding does not hide it from anyone with a decoder.
 
-> Question: The analyst wrote the correction in Base64 in a margin. Who was that meant to keep the note from, and who could still read it? What would she have needed to actually protect it?
+> Question: Someone wrote a note in Base64 in a margin. Who might that have been meant to keep it from, and who could still read it? What would the writer have needed to actually protect it?
 
 ### Vulnerability Disclosure: The Database Choice {#disclosure}
 
@@ -177,11 +177,11 @@ There is a fourth idea in the background, the one the Architect champions: **ful
 
 ### The Endings and Their Cost {#endings}
 
-The night ends with up to three decisions: what happens at his console, what happens to the database, and what happens to him. There are six endings. One, joining ENTROPY, is reached by deliberate picks at the console, each with a warning and a way back, and it ends the mission as a failure by design. Wiping both copies of the database is itself an ending, and the other four (arrest, talking him into surrender, lethal force as he reaches for the key, and shooting him where he stands or sits when his hands are empty) come from what you do about him. None of those five is scored right or wrong. The game states the cost of each before you commit. The first warning comes when he says he will wait: "Go on, then." or "Step away from the console first." Later ending picks still ask you to confirm, except the ten-second reach. The hints help you understand what each holds; they do not pick for you.
+The night ends with up to three decisions: what happens at his console, what happens to the database, and what happens to him. There is more than one ending. One is a failure by design, and the game warns you and offers a way back at every step towards it. None of the others is scored right or wrong. The game states the cost of each choice before you commit, and most of them ask you to confirm. The hints help you understand what each holds; they do not pick for you.
 
 Stopping the release has its own cost. If the Architect's backdoor into other people's systems is still open when you stop him, its queue goes out at that moment. Closing it first at the release console in the server hall costs you nothing, and HaX tells you the backdoor is open if you ask what is still live.
 
-The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and talking him into surrender. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. A ten-second count shows on screen, and HaX tells you to keep your gun on him and not to stand down until she says the purge is off. That happens after a few seconds. Hold fire and he is arrested. Fire before she says it is off and it is lethal force; fire after "Purge is off." and, with his hands empty, it is an execution, which the game treats as a separate ending.
+The end for him depends on how well you argued in the three exchanges. The hints for the console stage cover what happens.
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
@@ -241,9 +241,11 @@ Walk down the blast tunnel. The inner door opens as you reach it, so you do not 
 1. \==action: Go down the blast tunnel==; the inner door opens on a clean approach.
 2. \==action: Take the call on the duty handset in the security office==; HaX opens the stair down afterward.
 
+> Note: On most runs the inner door opens as you reach it. If you agreed to use Agent 0x47 "Nightshade's" map for the way in and did not challenge his note for the inner door, that door is rigged: opening it trips a wire that sounds in the guardroom and warns the sleeper you are coming. HaX then points you to the **Guard Post Ladder** in the blast tunnel, which takes you up and round into the security office. To keep the quiet approach, go by Helena's plans instead, or put the discrepancy to Nightshade before you set out (his note calls the 1962 inner door plain steel with no interlock; the drawings show an interlock).
+
 </details>
 
-> Note: On most runs the inner door opens as you reach it. If you agreed to use Agent 0x47 "Nightshade's" map for the way in and did not challenge his note for the inner door, that door is rigged: opening it trips a wire that sounds in the guardroom and warns the sleeper you are coming. HaX then points you to the **Guard Post Ladder** in the blast tunnel, which takes you up and round into the security office. To keep the quiet approach, go by Helena's plans instead, or put the discrepancy to Nightshade before you set out (his note calls the 1962 inner door plain steel with no interlock; the drawings show an interlock).
+> Note: On most runs the inner door opens as you reach it. If you agreed to use Agent 0x47 "Nightshade's" map for the way in, check it against Helena's plans before you set out.
 
 > Note: This is also where the sleeper hunt starts. The Monitoring Desk: Door Log is "locked to their desk's own login" until the gate flag is in, then it reads out to you. The hints for the hunt are under **Finding the Sleeper** below. The Fitter's Locker and the Records Cupboard are in this room too.
 
@@ -270,11 +272,13 @@ The workshop also holds a Casualty Sheet and, pinned beside it, a Margin Strip t
 1. \==action: Clone Imran's card in the workshop, or pick the Fitter's Locker in the security office for the spare==.
 2. \==action: Open the power room and tell Wendell to cut the gallery shutter==, or cut it by hand at the isolator: key first, then the third breaker from the left on the top row.
 
+> Note: Who stands in the power room depends on Mission 4. By default it is the fitter, Wendell. If Voltage got away at the end of Mission 4, he is here instead, at his own switchgear, and the shutter stays live until he stands down. You can talk him down with the **Casualty Sheet** (he is the engineer who knows its figure is wrong), or, if you lifted his thumbprint from the **Bypass Panel** with the Fingerprint Kit, by naming it. Either way he isolates the shutter himself and goes out quietly. Knocking him down and cutting it by hand works too, at a cost in the credits.
+
 </details>
 
 > Warning: Knocking out whoever is in the power room still lets you cut the power by hand, but it has a cost in the credits. The locker route needs nobody.
 
-> Note: Who stands in the power room depends on Mission 4. By default it is the fitter, Wendell. If Voltage got away at the end of Mission 4, he is here instead, at his own switchgear, and the shutter stays live until he stands down. You can talk him down with the **Casualty Sheet** (he is the engineer who knows its figure is wrong), or, if you lifted his thumbprint from the **Bypass Panel** with the Fingerprint Kit, by naming it. Either way he isolates the shutter himself and goes out quietly. Knocking him down and cutting it by hand works too, at a cost in the credits.
+> Note: Who stands in the power room depends on Mission 4. By default it is the fitter, Wendell. If Voltage got away at the end of Mission 4, he is here instead, at his own switchgear, and the shutter stays live until he stands down. The Recipe above covers him.
 
 > Warning: If Voltage is in the power room, "Not yet." or a failed attempt to talk him round (an argument that loses him) makes him lift his handset and ring the gallery, then go quiet. Fonoti, the lock guard, says so when you first speak to him: the power room rang about you, and he is watching.
 
@@ -429,7 +433,7 @@ The Architect is waiting at the core. Talk to him once to hear what went out at 
 
 ### The Console, the Database and His End {#hints-end}
 
-**Where:** the Architect's console. **Goal:** decide what happens at the console, to the database, and to him. What you choose is your decision; no ending but Join is a failure.
+**Where:** the Architect's console. **Goal:** decide what happens at the console, to the database, and to him. What you choose is your decision; only one ending is a failure, and it warns you first.
 
 > Hint: Three decisions in a row: the console, the database, and his end. **Concepts** lays out what each option costs. The game states the cost before you commit.
 
@@ -457,17 +461,17 @@ Joining ENTROPY is a real, signposted ending. It takes deliberate picks at the c
 5. \==action: Decide his end== if the night goes on: arrest, surrender, lethal force as he reaches for the key, or shooting him where he stands or sits.
 6. The closing scene follows.
 
+The end for him depends on how well you argued. If you landed enough points in the three exchanges, he stands with empty hands and you choose between arrest and talking him into surrender. If you did not, he stays seated, and when you tell him he is under arrest he reaches for a second key under the console that would seal and purge the room. A ten-second count shows on screen, and HaX tells you to keep your gun on him and not to stand down until she says the purge is off. That happens after a few seconds. Hold fire and he is arrested. Fire before she says it is off and it is lethal force; fire after "Purge is off." and, with his hands empty, it is an execution, which the game treats as a separate ending.
+
 </details>
 
-> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. The first warning is at his "I'll wait"; later ending picks still warn, except the ten-second reach. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not. HaX names open work before "Stop it." If you answer "Not yet. I want to finish something." at that first warning, HaX tells you once that the clock is still running.
+> Warning: The console decisions play through once started. Finish anything you want to read or submit before you commit. The first warning is at his "I'll wait"; later ending picks still warn, except one timed moment. Stopping the release stops the Seattle count. Walking away from the console without stopping it does not. HaX names open work before "Stop it." If you answer "Not yet. I want to finish something." at that first warning, HaX tells you once that the clock is still running.
 
 ### The Closing Scene {#hints-closing}
 
 **Where:** the closing scene after your decisions. **Goal:** see the night out.
 
 > Hint: The ending you chose sets the closing scene. Let it play; the credits follow and list what you did.
-
-![The closing scene at the forward post a few minutes before six, with the Director and a short list of people to speak to]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/10-forward-post-before-six.png)
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -482,6 +486,8 @@ You do not need to do anything here. The ending you chose at the console sets th
 1. \==action: Finish anything you still want to do==.
 2. \==action: Let the closing scene play==, then close it.
 3. \==action: Watch the credits==, which list your choices across the season.
+
+![The closing scene at the forward post a few minutes before six, with the Director and a short list of people to speak to]({{ site.baseurl }}/assets/images/safetynet/m10_full_disclosure/10-forward-post-before-six.png)
 
 </details>
 
@@ -577,7 +583,7 @@ Work through these after you finish. Use your own run: your choices and your end
 
 ### 3. Encoding and Disclosure {#q-disclosure}
 
-> Question: The margin note was Base64, not encrypted. Explain the difference to a non-technical colleague and say what the analyst should have used if she wanted the note kept from the Architect.
+> Question: The margin note was Base64, not encrypted. Explain the difference to a non-technical colleague and say what the writer should have used to keep the note private.
 
 > Question: You chose what happened to the database. Lay out the case for securing it, for coordinated disclosure, and for wiping it, and say which you chose and what it cost. Where does the Architect's full-disclosure argument fit, and why did you reject or accept it?
 

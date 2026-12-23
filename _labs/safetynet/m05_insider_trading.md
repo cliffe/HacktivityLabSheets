@@ -171,7 +171,7 @@ The second is people. The administrator who holds the password wants to be helpf
 
 ### Fingerprints and Biometrics {#biometrics}
 
-A fingerprint reader checks the ridge pattern of a finger against the prints enrolled. You do not have to be the person, only to present a good enough copy of their print. Anywhere someone has touched a smooth surface, such as a mug, a print is left behind. Dusting it brings the ridges up, and a lift copies them.
+A fingerprint reader checks the ridge pattern of a finger against the prints enrolled. You do not have to be the person, only to present a good enough copy of their print. Anywhere someone has touched a smooth surface, a print is left behind. Dusting it brings the ridges up, and a lift copies them.
 
 Two things follow. A print is only as good as the lift, so a poor or smudged one gives a partial read, and a cleaner lift of the same print is needed. And a biometric cannot be changed. You can reset a password after it leaks; you cannot give anyone new fingers. Owen makes that point when he mentions the key vault, and it is the reason a fingerprint should not be the only thing guarding something precious.
 
@@ -179,7 +179,7 @@ In the mission, the key vault reader is enrolled to two people, and you will nee
 
 To learn more in game, open your phone, choose **[Send me a field guide.]** then **[The fingerprint guide.]**, once you have tried the key vault's reader.
 
-> Question: Why is a fingerprint reader weaker than it looks when a person drinks from a mug every day? What second factor would you add to the vault?
+> Question: Why is a fingerprint reader weaker than it looks when a person handles everyday objects all day? What second factor would you add to the vault?
 
 ### Lockpicking {#lockpicking}
 
@@ -354,8 +354,6 @@ HaX points you at the lockbox when the server work reaches it. The code is a bad
 
 **Where:** Owen, in the open-plan office, once you have read Patricia's log. **Clue:** the **After-Hours Badge Log (all doors)**. **Goal:** work out whose badge was in the server hallway.
 
-![The server hallway badge log]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/05-badge-log-deduction.png)
-
 > Hint: The incident log tells you a badge was there at night but not whose. Owen can print the swipes. When you have them, read the main-entrance lines as well as the hallway ones.
 
 <details markdown="1">
@@ -373,6 +371,8 @@ With Patricia's log read, ask Owen whose badge was in the server hallway at 23:4
 1. \==action: Talk to Owen and choose **[Patricia's log has a crypto badge in the server hallway at 23:47. Whose?]**==.
 2. \==action: Take the After-Hours Badge Log (all doors) and read it==.
 3. \==action: List every server-hallway swipe and the main-entrance swipe before it==.
+
+![The server hallway badge log]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/05-badge-log-deduction.png)
 
 </details>
 
@@ -506,8 +506,6 @@ The option to ask for the office appears once your evidence points at one person
 
 **Where:** the key vault, north of the server room. **Lock:** a fingerprint reader. **Lock wants:** an enrolled print.
 
-![Dusting the mug for a print]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/08-mug-fingerprint-dusted.png)
-
 > Hint: The vault reader is enrolled to two people. You can only lift one print in this building. Where does that person leave their fingers?
 
 <details markdown="1">
@@ -526,6 +524,8 @@ The Mug on the desk has a thumbprint on the glaze. Use the Fingerprint Kit to du
 2. \==action: Lift the print and match it against the references==.
 3. \==action: Go to the server room, then north to the key vault door==.
 4. \==action: Present the lift at the reader==.
+
+![Dusting the mug for a print]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/08-mug-fingerprint-dusted.png)
 
 </details>
 
@@ -586,8 +586,6 @@ The first call rings while you are lifting the print from the mug. She knows wha
 
 **Where:** the key vault, where the insider waits just outside, out of sight. **Goal:** decide what happens to the insider and stop the upload. What you choose is your decision; no ending is a failure, and these hints help you understand what you hold, not pick for you.
 
-![The confrontation in the key vault]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/14-confrontation-reached.png)
-
 > Hint: You have a motive, proof of what was staged, and the person's own words. What each choice costs, and who it protects, is what you decide on.
 
 <details markdown="1">
@@ -635,6 +633,8 @@ None of these is scored as right or wrong by the game; they change who is safe a
 6. \==action: Stop the upload at the terminal==, for example by pulling the drive.
 7. \==action: Read anything left in the vault and call HaX==, in the next stage.
 
+![The confrontation in the key vault]({{ site.baseurl }}/assets/images/safetynet/m05_insider_trading/14-confrontation-reached.png)
+
 </details>
 
 ### Sweeping the Vault and Calling HaX {#hints-finish}
@@ -667,22 +667,22 @@ The call to HaX only becomes available once the insider's fate is set, and the m
 
 | You see | It usually means |
 | --- | --- |
-| The server-hallway reader refuses your visitor badge | It wants a staff badge; clone Owen's. Dr Halloran's spare is missing, and a visitor spare turns up later in the suspect's briefcase |
+| The server-hallway reader refuses your visitor badge | It wants a staff badge. See the hints for The Server Hallway Reader |
 | Owen says he has "just logged you cloning my badge" | You told him you would log the clone; get Patricia's say-so, then go back to him |
 | Patricia says the vetting files are restricted | She wants a name or a pattern first; read the badge log or question Dr Halloran, then ask again |
 | HaX says the research server is not finished | All four flags are needed, plus the insider's fate, before you can be brought in |
 | "You closed the cloner before the copy was saved" | Talk to Owen again and lean over his screen once more |
-| Owen refuses the password | You have not given him a reason he can write down; bring Patricia's log (if the clone is not logged against you) or Patricia's authority |
+| Owen refuses the password | You have not given him a reason he can write down; see the hints for The Server-Room Password |
 | The ask for Patricia's help with the server room is missing | Owen has not refused you yet; ask him first |
 | No option to ask for the suspect's office | The evidence does not yet point at one person; read the log, the files or the bills |
-| "Partial read" at the vault | Your lift is too faint; dust the mug again with a lighter touch |
+| "Partial read" at the vault | Your lift is too faint; dust the same print again with a lighter touch |
 | "No match" at the vault | You lifted someone else's print; match the lift against the references |
 | Patricia refuses a name | You do not have both a motive and proof of exfiltration, or your reason does not follow from the evidence |
 | The naming call ends after a reason | The reason fits anyone; try again with one that follows from the log |
 | Lisa is not in her seat when you come back to the break room | She has gone to the staff fridge for a minute; talk to her where she is, or wait for her to return |
 | Thandiwe is not in the break room any more | She goes home once you have been into the server room; she holds nothing you need |
 | The water cooler and espresso machine stop working and the staff stop their breaks | Someone on staff was attacked; the room is upset and the break routines stay off |
-| Patricia tells you to check Ben Ashworth's times with Owen | You named him on money and evening work alone; the log holds his own swipes, so test them |
+| Patricia tells you to check someone's times with Owen | You named them on money and evening work alone; the log holds their own swipes, so test them |
 | The lockbox keypad does not open | The code is a badge number. Re-read the lid, then check whose number you used |
 | HaX texts you about a name when you enter the key vault | Nobody has been named yet; take a name, the motive and the proof to Patricia |
 | The debrief does not open | The server work is not finished, or you have not called HaX to bring you in |
@@ -768,7 +768,7 @@ Work through these after you finish. Use your own run: your choices and your end
 
 ### 2. Physical Access, Badges and Biometrics {#q-access}
 
-> Question: You cloned a staff badge during a friendly chat, and you lifted a print from a mug. What would have protected each, and what does that say about relying on one factor alone?
+> Question: You cloned a staff badge during a friendly chat, and you lifted a print from an everyday object. What would have protected each, and what does that say about relying on one factor alone?
 
 > Question: Owen gave up the password after evidence and after authority. Which of those two would you want in a real company's policy, and why?
 

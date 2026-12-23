@@ -814,8 +814,6 @@ The offer does not come during the Ward 3 emergency. It waits until the ward is 
 
 **Where:** the **Hospital Recovery Console** in the Server Room. **Goal:** choose how St. Catherine's recovers.
 
-![The Hospital Recovery Console in the server room]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/30-recovery-console-decision.png)
-
 > Hint: The console shows what it still needs for each option. Read the list before you choose, and think about what each option costs, not only how fast it is.
 
 <details markdown="1">
@@ -841,6 +839,8 @@ Refusing to pay is whichever of the other routes you can actually reach. A short
 2. \==action: Check the slots show what you hold== (the manifest, the offline keys and the attacker's key drive). There is nothing to load by hand.
 3. \==action: Pick a route and read its cost bullets==, then confirm or back out.
 4. \==action: Check your phone and the ward== afterwards if HaX says someone needs you.
+
+![The Hospital Recovery Console in the server room]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/30-recovery-console-decision.png)
 
 </details>
 

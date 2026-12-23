@@ -400,8 +400,6 @@ The **Cabling Survey Note** on the rack door is hers. It says where the survey c
 
 **Where:** anywhere, once you hold a second document or have spoken to Elena. **Goal:** decide whether the figures you committed on still hold.
 
-![Agent HaX's phone offering the option to move the team]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/12-hax-phone-redirect-option.png)
-
 > Hint: Your phone gains an option, **[Their schedule doesn't match our brief.]**, once you hold the second document. Put your Threat Desk Summary next to it and compare row by row. When you have found what is wrong, HaX hands you the phone because the Architect is calling. That call is where you decide to move the team.
 
 <details markdown="1">
@@ -427,6 +425,8 @@ The window stays open for a limited time from your commit, and it shuts early th
 3. \==action: Compare the two documents one operation at a time==, row by row. Look at how long it stays dormant and at what the supply list really contains. A wrong guess costs nothing.
 4. \==action: Answer when the Architect rings==. Choose **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you miss the call, the move is still on HaX's hub while the window is open.
 5. \==action: Decide==. The window stays open for a limited time (watch the countdown) and closes early once you submit the operator login flag at the relay. Neither answer is marked as wrong.
+
+![Agent HaX's phone offering the option to move the team]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/12-hax-phone-redirect-option.png)
 
 </details>
 
@@ -524,8 +524,6 @@ If you have not met either of them, open your phone and choose **[I'm stuck on s
 
 **Where:** the cable vault. **Goal:** deal with Thomas Park, who is cutting a cable run.
 
-![Thomas Park in the cable vault, with the cable run behind him]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/19-park-in-the-vault.png)
-
 > Hint: He is working against a clock, and he will not stop for words alone. Think about what he was told the job was, and what nobody told him. Do not spend long on the rest of the building first.
 
 <details markdown="1">
@@ -551,6 +549,8 @@ Read the signed casualty projection on the console in the control room, then go 
 3. \==action: Talk to Park and choose the option to show him the page==.
 4. \==action: Read the Trunk Cable Runs, the Tomb Gamma printout and the intercepted email== before you leave.
 
+![Thomas Park in the cable vault, with the cable run behind him]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/19-park-in-the-vault.png)
+
 </details>
 
 > Warning: Talking him down and fighting him both stop him, but the state of the transfer switch and the debrief differ. The game records which you chose.
@@ -560,8 +560,6 @@ Read the signed casualty projection on the console in the control room, then go 
 ### The Control Room and the Console {#hints-console}
 
 **Where:** the SCADA control room. **Goal:** face Dr James Mercer, then put the abort through the relay.
-
-![The Cascade Control System after the sequence is aborted]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/31-cascade-console-open.png)
 
 > Hint: Mercer will talk if you let him, and he cannot help explaining himself. Once you submit the operator login flag at the relay, he stops talking and starts opening breakers. The abort goes in with the root flag at the relay, not by typing at his console.
 
@@ -601,6 +599,8 @@ The abort goes in when you put the root flag through the relay. Getting that fla
 4. \==action: Submit the root flag at the relay==. That is what puts the abort in. If the backup power has been cut and Mercer's feeders are open, reclose them first or the relay has no power.
 5. \==action: Open the Cascade Control System== once the abort lands, and read the confirmation. Answer the Architect's sign-off call when it rings.
 6. \==action: Settle Mercer== if you want to: arrest, record, fight, let him walk, or choose **[Not yet. (Leave him for now.)]**, which appears once you have nothing left to ask him. If you leave him, he walks out a short while after you leave the room.
+
+![The Cascade Control System after the sequence is aborted]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/31-cascade-console-open.png)
 
 </details>
 
@@ -659,12 +659,12 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | --- | --- |
 | The server hall reader refuses you | You are holding a visitor pass or the wrong item; you need a server-zone badge from Hollis, a copy of it, or the station |
 | The cloner closes without a copy | You did not press Save, or the read was interrupted; read again |
-| The Contractor Badge Station rejects the PIN | The PIN is four digits, and it is the same as a date on the handover sheet; check the format |
+| The Contractor Badge Station rejects the PIN | The PIN is four digits. See the hints for Getting a Server-Zone Badge |
 | Hollis keeps challenging you | You have not resolved him; talk, back off, or choose a different route |
 | Hollis turns hostile | You chose the option marked "(Fight him.)" or pushed him past the corner |
 | The generator hall door will not open | It is a key lock; take the key from the operations floor or pick it |
 | The vault keypad rejects the code on the standing note | That code is marked void; use the rule and the plate |
-| The vault keypad rejects your four digits | Say the rule to yourself again and check you applied it to the right end of the serial, and that the plate you read is the transfer switch's |
+| The vault keypad rejects your four digits | Say the rule to yourself again and check how you applied it, and which plate you read |
 | The control room door rejects the password | The keypad is case-sensitive; copy it exactly |
 | Elena has left | She was pressured; she is gone for good and the control room password has to come from the workstation sticky or the listener capture |
 | Park swings at you on the second visit | He warned you; show him the page or expect a fight |
@@ -676,7 +676,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 | The Cascade Control System will not open | The attack host is still running; finish the server work (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m07-architects-gambit-vm-technical-steps/)). The abort itself goes in with the root flag at the relay |
 | HaX says the redirect window is shut | The window ran out, or you submitted the operator login flag and the cascade clock started; it goes in the report as found |
 | Your phone rings and you cannot hang up | It is the Architect; some calls cannot be dismissed and end by themselves |
-| Park says "It's done. You're late." | His cut finished before you reached him; the casualty page no longer works on him |
+| Park says "It's done. You're late." | His cut finished before you reached him; the page no longer works on him |
 | The lights dip in every room at once | Park's cut has gone through (the site backup is offline), Mercer's feeder clock ran out, or the cascade clock ran out and Seattle has gone dark; HaX or the Grid Situation Board tells you which, and the game carries on |
 | Mercer will not talk and the board is red | He has opened the feeders; use the Feeder Reclose Panel in the SCADA room |
 | The Feeder Reclose Panel says nothing to reset | Nothing is open yet, or you already closed them |
@@ -748,7 +748,7 @@ Work through these after you finish. Use your own run: your ending may differ fr
 
 > Question: Describe the routes you had into the server hall. Which did you use, what trail did it leave, and which would a defender find hardest to detect?
 
-> Question: A badge print station was left logged in and a PIN was written on a handover sheet. List two small changes, neither of which costs money, that would have made the station useless to you.
+> Question: A badge print station was left logged in and its PIN could be worked out from the paperwork. List two small changes, neither of which costs money, that would have made the station useless to you.
 
 > Action: Write a half-page access-control review for a small plant, covering card technology, visitor control and one control that would catch a cloned badge being used. Map each point to something you did in the game.
 
@@ -770,7 +770,7 @@ Work through these after you finish. Use your own run: your ending may differ fr
 
 ### 4. Insiders, Evidence and Choices {#q-choices}
 
-> Question: The visitor log, the handover sheet and the print history each said something small. How did putting them together turn suspicion into something you could say to Hollis's face?
+> Question: The visitor log, the handover sheet and the print history each said something small. How did putting them together turn suspicion into something you could say to someone's face?
 
 > Question: Which operation did you commit the team to, and what did you know when you decided? If you changed your mind, or chose not to, what was the deciding fact?
 

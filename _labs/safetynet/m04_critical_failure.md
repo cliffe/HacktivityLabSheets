@@ -533,8 +533,6 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 
 **Where:** HQ, once you are brought in. What you choose is your decision. No ending is a failure, and these hints help you understand what you hold, not pick for you.
 
-![The HQ debrief with Agent HaX]({{ site.baseurl }}/assets/images/safetynet/m04_critical_failure/37-debrief-start.png)
-
 > Hint: The debrief reads back what you did and who you protected. You will be asked how much of the story to tell the public.
 
 <details markdown="1">
@@ -569,6 +567,8 @@ The disclosure choice comes at the debrief, after you have been brought in, so =
 3. \==action: Work through the debrief with HaX==, choosing the questions you want answered.
 4. \==action: Choose the disclosure option you want==: full public disclosure, keep it classified, or an incident with the details held back.
 5. \==action: Say your goodbye to Vance if he is on your side==. The credits follow.
+
+![The HQ debrief with Agent HaX]({{ site.baseurl }}/assets/images/safetynet/m04_critical_failure/37-debrief-start.png)
 
 </details>
 

@@ -171,9 +171,9 @@ A lock is only as strong as the way its secret is looked after. This building is
 | Staff lockers | A key | Picked, or handed over by their owners |
 | Server Room door | An RFID card | A cloned keycard, or the printed badge |
 
-The common failures are the ones the game shows you. A secret is copied onto a sticky note so facilities can find it. A policy says to choose your own safe code, and everyone chooses their own service number. A printout carries a requester's number in its header. Each is a small convenience that undoes the lock.
+The common failures are the ones the game shows you. A secret is copied onto a sticky note so facilities can find it. A policy says to choose your own safe code, and everyone chooses a number that is easy to find. A printout carries a requester's number in its header. Each is a small convenience that undoes the lock.
 
-> Question: A policy tells staff to choose their own safe code, and in this building everyone chooses their own service number. Why does that policy end up there, and what would a better policy ask for?
+> Question: A policy tells staff to choose their own safe code, and in this building everyone chooses a number that can be read off a printout. Why does that policy end up there, and what would a better policy ask for?
 
 ### RFID Cloning: Custom Keys {#rfid}
 
@@ -293,7 +293,7 @@ The Director will not let you near his keycard until you have talked to all thre
 
 </details>
 
-> Warning: Once you hold the door audit, each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise. Two of the three suspects have an apology in the game. One does not.
+> Warning: Once you hold the door audit, each suspect has an option to accuse them aloud, with the whole floor listening. If you take it before you have named anyone on the evidence, word gets round and the person you are hunting hears that you are looking, whether you were right or not. An innocent suspect you accuse will also stop helping you until you apologise.
 
 ### The Break Room: The Post-It, the Timeline and the Witness {#hints-break-room}
 
@@ -543,8 +543,6 @@ Take the stick and open it. HaX offers the decoding field guide. To get it, open
 
 **Where:** the Director's office safe (four digits), then the keypad south of the Crypto Lab. **Goal:** open the safe for the code card, or get the code from the Director.
 
-![The Director's Safe, opened in its own window, with its five items]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/06-directors-safe-open.png)
-
 > Hint: The safe belongs to the Director and the policy says everyone uses the same kind of number for theirs. The page you want is on the Operations Floor, and its header says who requested it.
 
 <details markdown="1">
@@ -568,9 +566,11 @@ If the Director already named the leak on the evidence, he has given you the cod
 3. \==action: Read the Interrogation Suite Code Card==.
 4. \==action: Go to the Crypto Lab, then south, and enter the code on the Interrogation Suite keypad==.
 
+![The Director's Safe, opened in its own window, with its five items]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/06-directors-safe-open.png)
+
 </details>
 
-> Warning: A suspect's number fails. If the safe stays shut, check which person asked for the printout.
+> Warning: If the safe stays shut, read the printout's header and margin note again.
 
 ### The Confrontation {#hints-finale}
 
@@ -627,8 +627,6 @@ Several decisions run through the mission and show up in the ending:
 
 **Where:** wherever you are once the confrontation is over. **Goal:** report to the Director.
 
-![The debrief with Director Netherton]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
-
 > Hint: Once you have decided, the Director is waiting and the debrief starts on its own. If the Leak Inquiry case board opens first, close it.
 
 <details markdown="1">
@@ -644,6 +642,8 @@ Once the confrontation has ended, you do not need to go anywhere. The Director i
 1. \==action: Finish anything you still want to read==.
 2. \==action: Talk to the Director when the debrief opens== and answer his questions.
 3. \==action: Watch the credits==, which list what you did and what you left.
+
+![The debrief with Director Netherton]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/37-debrief-opening.png)
 
 </details>
 
@@ -664,7 +664,7 @@ Once the confrontation has ended, you do not need to go anywhere. The Director i
 | HaX says "That's a miss, and it's on the record" | The name you gave her is wrong; the names stay open. Go back to the audit and the clock |
 | The Security Archives door rejects the password | The password is case-sensitive with no spaces; it is on the sticky note in the Break Room |
 | The Visitor Badge Printer rejects the PIN | It is a four-digit facilities PIN, from the sticky note, and is not the safe's code. A correct PIN hands you the badge straight away |
-| The Director's Safe stays shut | The safe wants the Director's own service number, not a suspect's |
+| The Director's Safe stays shut | Check whose safe it is, then read the printout's header and margin note again |
 | The Interrogation Suite keypad refuses and no pick option appears | It is a PIN lock; the code comes from the safe's card or from the Director |
 | The pick stops and the Off-Duty Agent says "Oi. That's not yours." | He saw you; word reaches the leak a few minutes later. Wait until he leaves, or use a suspect's key next time |
 | CyberChef output is gibberish after one operation | It is layered; undo the outer layer first, then decode again |

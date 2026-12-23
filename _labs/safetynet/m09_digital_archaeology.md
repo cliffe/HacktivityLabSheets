@@ -218,7 +218,7 @@ Because the shift changes along the message, the same plaintext letter can come 
 
 In the game the coded line comes from your handler, and the key is painted on the wall of the tape store as "shelf marks". You read the key off the wall, type the coded line into CyberChef, set the key, and the decoded word is what the salvage cage keypad wants.
 
-> Question: You have a Vigenere ciphertext and you try the key `BONE`. The output is readable for the first four letters and then turns to nonsense. What does that tell you about the key, and what would you try next?
+> Question: You try the key `LEMO` on the warm-up line. The output is readable for the first four letters and then turns to nonsense. What does that tell you about the key, and what would you try next?
 
 ### Matching a Hand {#handwriting}
 
