@@ -78,6 +78,7 @@ Plan on a full session. For a 60-minute class, stop once you are through the ser
 You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**.
+
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
 - Contextual hints, such as **[Where do I start on the money trail?]** (early on), **[Any tips on their passwords?]**, **[How do I play Volkova?]** and, later, **[Which cold slot is the fund?]**. There is always **[Remind me where we are.]** for a read of where you are.
@@ -228,7 +229,7 @@ The guard asks two questions: who you are, and who you are here to see. The brie
 <details markdown="1">
 <summary>Nudge: picking the lock</summary>
 
-You can skip the conversation and pick the door. The guard patrols a short loop and his cone of sight is drawn on the floor. He faces away from the door for part of each loop. Start the pick only when the cone points away. If he sees the pick, the cover is strained for the night, he refuses your story until you leave and re-enter the lobby, and Agent HaX will mention it.
+You can skip the conversation and pick the door. The guard patrols a short loop and his cone of sight is drawn on the floor. Watch where it points, and start the pick only when it is off the door. If he sees the pick, the cover is strained for the night, he refuses your story until you leave and re-enter the lobby, and Agent HaX will mention it.
 
 **Learn it:** ==action: Stand at a distance and watch two full loops of his cone== before you start the pick. Note where the cone is when he turns.
 
@@ -296,9 +297,7 @@ Agent HaX can help here: **[How do I play Volkova?]** explains how to turn her, 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Read Step 4 of the IT New Starter Checklist. It gives the convention as two parts and tells you the case of the first part. The second part is a year, and the checklist has a revision date on it. The checklist says the term is whichever one Dr Volkova's audit finds staff pick most, and her list is ranked: it is headed "Most-picked first". The first part is whatever tops it. The convention is the same for every restricted door in the building and nobody changed this one after it was set.
-
-The lock compares exactly what you type. No space between the parts, and no capital letters unless the convention says so.
+Read Step 4 of the IT New Starter Checklist. It gives the convention as two parts. Then look at how Dr Volkova's list is ordered, and at the dates on the checklist. The lock compares exactly what you type.
 
 **Learn it:** ==action: Write your best two candidates on paper== (word, then year, run together) and say out loud which part of each came from which document. Then try the stronger one.
 
@@ -312,11 +311,11 @@ The lock compares exactly what you type. No space between the parts, and no capi
 1. \==action: Read the IT New Starter Checklist== on the checkpoint noticeboard and note the revision year.
 2. \==action: Open the Password Dictionary List== and note the first word.
 3. \==action: Run the two together with no space== and type the result at the server room door.
-4. \==action: If it refuses, try the next word on the list==.
+4. \==action: If it refuses, check the word, the year and your typing==.
 
 </details>
 
-> Warning: A refusal usually means the wrong word from the list, not the wrong convention. The list is ranked most-picked first, so check you took the top word and not one you recognised lower down.
+> Warning: A refusal usually means one part is wrong. Go back to both documents and check the word, the year and how you typed them.
 
 ### The Blockchain Analysis Lab {#hints-lab}
 
@@ -378,7 +377,7 @@ The door to the server room is not a key lock: it wants a passphrase, and the ea
 <details markdown="1">
 <summary>Nudge</summary>
 
-Open the Door Controller Export from your inventory and look for the line that names the data centre. It gives the type of lock and the PIN. Enter the PIN exactly.
+The drop-site paid you a document about the restricted doors. Look through your inventory and match a line in it to the door in front of you.
 
 </details>
 
@@ -397,7 +396,7 @@ Open the Door Controller Export from your inventory and look for the line that n
 
 A mixer takes a fee on every output and holds each coin for a minimum time. Match a deposit by taking the amount less the fee, then looking for that credit landing no sooner than the hold. One match could be luck. Three deposits that land in the same slot is not.
 
-> Note: There are two routes to the slot, and both lead to the same number. The one on this sheet is the arithmetic: use the Settlement Tracer to match the three deposits to the credits they became and read off the slot they share. If you take the server attack on the backend instead, that work may give you the slot as well. The game's own lines do not name the fund's slot, so this sheet does not rely on it. The in-game match is the intended puzzle and a cross-check; the server route is the hands-on one. Either way you reach the console with the same answer. The server route has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
+> Note: The intended way to the slot is arithmetic: use the Settlement Tracer to match the three deposits to the credits they became, and read off the slot they share. The server work may also point to it, which makes a useful cross-check. It has its own [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/) sheet.
 
 ![The custody console PIN pad]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/10-custody-console-pin-pad.png)
 
@@ -445,9 +444,9 @@ Agent HaX offers **[Which cold slot is the fund?]** once you have read the settl
 
 Take **The Architect's Fund Allocation** and read it. It lists what each cell was paid up front, what is still pending, and who authorised it. Then go back to Dr Volkova on the trading floor. Once you have found the fund, her menu has **[Satoshi's wing. You've a badge for it.]** and she hands over the spare Executive Access Badge. If she has been knocked out, struck, or detained and taken away, Agent HaX can relay a copy through **[I need the executive badge she signed out.]**.
 
-An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Wing". If you try the reader with only her office badge, it refuses, and before you have found the fund HaX texts "Reader says no. Message me if you want the why."; his phone option **[The executive wing reader won't take my badge.]**, offered once before the fund is found, then says whose badge it wants and where it is. She stops offering the badge once you have confronted Satoshi or knocked him out. To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
+An RFID reader checks what the chip says, not who is holding it. Emulate the badge at the executive wing's RFID reader. The door is signed "Executive Wing". If you try the reader with only her office badge, it refuses. Before you have found the fund, HaX also texts "Reader says no. Message me if you want the why." The phone option **[The executive wing reader won't take my badge.]**, offered once, then says whose badge the reader wants and where it is. Dr Volkova stops offering the badge once you have confronted Satoshi or knocked him out. To learn more in game, choose **[Send me a field guide.]** then **[RFID cloning.]**. That option appears once you reach the trading floor.
 
-The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. Every couple of minutes another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
+The clock starts here. Once you have found the fund and hold the release authorisations from the vault account, going into the executive wing starts Satoshi's sweep: a FUND SWEEP timer appears on screen after a short message from HaX. From time to time another tranche of the money is moved out of reach. The clock holds while you are in a conversation or reading notes, and your freeze or watch decision stops it. Work steadily, and know that what you have not secured by then is gone.
 
 </details>
 
@@ -471,9 +470,9 @@ The clock starts here. Once you have found the fund and hold the release authori
 <details markdown="1">
 <summary>Nudge</summary>
 
-Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. Repeat visits cycle a short refusal; the routes stay the same. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** step aside or I'll move you. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
+Once you have found the fund, Kemal meets you with your badge on the door log and a stand-off follows, and he stays beside the CEO's door. Repeat visits cycle a short refusal; the routes stay the same. The ways through are these. **Talk:** once the fund is found the FCA line is gone, whatever your cover. He accepts Dr Volkova's word only if you have turned her. You can also put the casualty figures on the fund to him, or back off and come back. **Fight:** choose the line telling him to step aside or you will move him. A knocked-out Kemal drops the key. Setting off the custody console's alarm turns him hostile on sight, and the quiet slip past him is closed once the fund is found.
 
-**Learn it:** ==action: Look at where his cone points from the west door== before you decide. Once you have found the fund he stops walking his loop and stands by the CEO's door.
+**Learn it:** ==action: Look at where his cone points before you decide==.
 
 </details>
 
@@ -549,10 +548,10 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | You see | It usually means |
 | --- | --- |
 | The guard says he does not know who you are and will not take your word now | He saw your pick. Leave and re-enter the lobby to reset him, but the cover stays strained |
-| The server room door rejects your passphrase | One part is wrong. Check the word is the first on Dr Volkova's list, the year is on the checklist, and there are no spaces or capitals you added |
+| The server room door rejects your passphrase | One part is wrong. Re-read the checklist and the wordlist, and type it exactly as the rule describes |
 | The data centre door rejects the PIN | The PIN comes from the Door Controller Export, not from a guess |
 | The Custody Console closes after one wrong slot | It takes one try per opening. Work the arithmetic out first, then reopen it |
-| Dr Volkova will not hand over the wordlist | Trust is low. Ask a second time, or repair the conversation first |
+| Dr Volkova will not hand over the wordlist | Trust is low. Talk about her research or her anti-laundering procedures, or repair the conversation, then ask again |
 | Dr Volkova says being pleasant is not proof | Trust alone will not turn her. Show her the mixer trace (the fund page helps too), or use her research notes or the Ledger Hold Log |
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. Use Dr Volkova's word, the casualty figures, or a fight |
 | The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
@@ -582,7 +581,7 @@ A four-digit safe in the CEO's office. The clue is spread across the building. T
 <details markdown="1">
 <summary>The print on the press clipping and the signing case</summary>
 
-The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit while Kemal's back is turned. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface, and **[Send me the fingerprint guide.]**, near the top of her options, gets you the field guide on dusting and lifting.
+The **Framed Press Clipping** in the executive wing carries a thumbprint on the glass. Dust it with the Fingerprint Kit when Kemal's cone is not on you. The comparison step shows the CEO's print and one other; choose the match. The **Signing Case** on his desk opens to his print and holds the Release Signing Record, which the debrief and credits both mention. Without a lift, its reader stays red and says it is enrolled to one thumb. Once you have tried it, Agent HaX's **[His signing case wants a thumbprint.]** gives two graded nudges, the second naming the surface, and **[Send me the fingerprint guide.]**, near the top of her options, gets you the field guide on dusting and lifting.
 
 </details>
 
