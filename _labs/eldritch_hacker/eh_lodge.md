@@ -533,6 +533,8 @@ Going below counts your mistakes. A member you knocked down who was honest, a cu
 
 **Restart** on the rite screen is the way back before you go down.
 
+If you reload the page after the way has opened, the rite screen stays shut so you can finish what you were doing. When you are ready, choose **[Go below]** in the handler's thread, or **[Report in]** if you got there by unmasking every cultist. The exception is the tide: once it has reached the skull, the screen comes back by itself.
+
 </details>
 
 <details markdown="1">
