@@ -64,7 +64,7 @@ The work on the repository server in the server room is in the linked companion 
 2. **Interviews.** Talk to Vector, Phantom and Nightshade.
 3. **Break Room.** Read the Post-It and the Leak Timeline.
 4. **Archives.** Read the Badge Audit Printout. It fills the case board's door clues.
-5. **Confirm rows.** Vector and Nightshade each confirm their own row on the printout.
+5. **Confirm rows.** Ask the people named on the printout to confirm their own rows.
 6. **Name the leak.** Give the Director a name on the evidence, or ring HaX if he is out of action.
 7. **Server Room.** Get in with a cloned Director keycard or the printed badge. The server work is in the companion sheet.
 8. **Safe and suite.** Open the Director's safe and the Interrogation Suite.
@@ -76,7 +76,7 @@ Lockers and the USB stick are optional but they feed the confrontation. Doing it
 
 You are Agent 0x00, a SAFETYNET field agent. Nine days ago you were sent to Portland, the one site where a person on the ground could change the outcome. ENTROPY already had your name. Director Netherton has pulled you back to the Citadel, where security is at Level Red and every badge reader blinks red, and given you three suspects: Agent 0x23 "Vector", Agent 0x88 "Phantom" and Agent 0x47 "Nightshade". Agent HaX, your handler, has known all three for years and is on your phone. ATHENA, the building's AI, logs everything.
 
-You do not need any prior knowledge before you start. The first encoding is taught in the warm-up below, and the door audit is explained in a short box in the naming stage.
+You do not need any prior knowledge before you start. The first encoding is taught in the warm-up below, and the door audit is explained in Concepts.
 
 1. \==action: Start the Break Escape mission **The Mole**==.
 2. \==action: Listen to ATHENA's welcome in the main lobby==.
@@ -179,7 +179,7 @@ The common failures are the ones the game shows you. A secret is copied onto a s
 
 A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
 
-In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes about fifteen seconds. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
+In earlier missions the cards were simple and copied in one read. The Director's card is a MIFARE Classic with custom keys, so the cloner has to run a recovery attack before it can read it, which takes a few seconds. The cloner is passive until you start it, so the trick is to stand close and keep the owner there until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
 
 When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
 
@@ -361,7 +361,7 @@ HaX's **[Where would the door logs be?]** option tells you roughly where to look
 
 Each owner will hand over their locker key if you ask, once you have put the door audit to them. Once you have read the audit, each suspect has an option that starts from it. After that, **[Your locker in the break room. I want to see inside it.]** appears. The key opens that locker quietly.
 
-The pick kit also works, but the Off-Duty Agent is watching. If you try one in his sight, he stops you ("You don't pick a locker with me sat right here"), tells you he will say he saw nothing, and a toast reminds you to wait until he leaves or use a key. HaX texts that you have about four minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
+The pick kit also works, but the Off-Duty Agent is watching. If you try one in his sight, he stops you ("You don't pick a locker with me sat right here"), tells you he will say he saw nothing, and a toast reminds you to wait until he leaves or use a key. HaX texts that you have a few minutes before the word reaches the leak. Pick as many as you like in that window, but expect the cost afterwards.
 
 The lockers hold a hardware token, a boarding-pass stub and a folded sheet, a packed bag, a page from a recruitment document and a USB stick. The stick shows a file name and a long block of text.
 
@@ -395,7 +395,7 @@ If you follow him into the Break Room before he has finished, you find him at lo
 
 Closing the conversation without choosing counts as letting him finish. HaX steps out of the Break Room while this happens and comes back afterwards. Either way he walks back to his bench, and the confrontation, the debrief and the credits each say what your choice cost. Neither option stops you finishing the mission, and neither is scored as right or wrong.
 
-If you go somewhere else instead, he clears the locker unseen, about 15 seconds after you enter any room other than the Crypto Lab or the Break Room: the USB stick is wiped and the holdall emptied, as with any other tip-off, and in the confrontation he tells you how he knew.
+If you go somewhere else instead, he clears the locker unseen, shortly after you enter any room other than the Crypto Lab or the Break Room: the USB stick is wiped and the holdall emptied, as with any other tip-off, and in the confrontation he tells you how he knew.
 
 Other cases:
 
@@ -467,7 +467,7 @@ Once the case is closed with the Director, he gives you the code for the interro
 <details markdown="1">
 <summary>Nudge: the Director's card</summary>
 
-Talk to all three suspects first. Then go back to the Director. He turns to the window and leaves his lanyard within reach, and **[Step up beside him and let the cloner read his keycard.]** appears (if it does not, choose **[I'll need access.]** first). Choose it. The card has custom keys, so the cloner needs to crack them before it can read it, and that takes about fifteen seconds while you stand beside him.
+Talk to all three suspects first, then go back to the Director and watch for a chance to get the cloner close to his lanyard. The card has custom keys, so give the cloner time beside him.
 
 Do it through that dialogue option. Opening the cloner from your inventory on its own shows "No keycards in inventory", because the clone only works on a card its holder is standing beside.
 
@@ -506,7 +506,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up as you move on round the building, unless you have already named the leak or searched the right locker. Do the server work and read the logs promptly.
+> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have a few minutes. Soon the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After a few minutes HaX texts that your route has been read, and the leak tidies up as you move on round the building, unless you have already named the leak or searched the right locker. Do the server work and read the logs promptly.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -657,7 +657,7 @@ Once the confrontation has ended, you do not need to go anywhere. The Director i
 | The Server Room reader refuses | Open the cloner at the reader, choose **Netherton Keycard** from **Saved**, and emulate it |
 | The Director says "Doors keep their own records. Bring me the door's." | You have not read the Badge Audit Printout yet |
 | The Director says "You've brought me a door. Bring me a clock." | You need the minute the plan was opened; read the Leak Timeline in the Break Room |
-| The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need one of the two people on the lab door, Vector or Nightshade, to confirm their own row. Phantom is not on that door. He rephrases each time you ask |
+| The Director says "Not yet. A row nobody has owned is only paper." (or a similar line) | You need someone on the lab door to confirm their own row. Check the printout for who that is. He rephrases each time you ask |
 | The Director corrects your name with a line about reading the row against the minute | The name is wrong; go back to the audit and the clock and check every row against the minute. A second wrong name has a cost |
 | The Director says "Enough. Two wrong names. I am taking the audit back." | You gave two wrong names without the server's logs. Do the server work in [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m08-the-mole-vm-technical-steps/) and bring him the logs |
 | The Director asks "When was the plan opened?" and loops back | The minute is wrong; use the clock from the timeline, the access log excerpt or the root log. He says where to find it if you have not read HaX's timeline |
