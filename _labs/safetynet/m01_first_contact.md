@@ -47,7 +47,7 @@ The game teaches by doing. The questions are in this sheet, after the game.
 
 ## How to Use This Sheet {#how-to-use}
 
-1. Read **Getting Started** and do the short CyberChef warm-up. It takes a few minutes and saves you far more later.
+1. Read **Getting Started**. Do the short CyberChef warm-up once you find the CyberChef workstation; it saves you time later.
 2. Play. Skim **Concepts** as you reach each new idea, or come back to it when something in the game leaves you wanting more.
 3. If you get stuck, go to **Stuck? Hints, Stage by Stage** and find the stage you are on. Each stage has a hint you can read straight away, then a stronger nudge and the full recipe hidden behind "Show" buttons. Open one at a time, and go back to the game after each: a lock you open on the first hint teaches you more than one you open with the recipe.
 4. After the game, work through **After the Game: Questions and Exercises**.
@@ -114,14 +114,14 @@ Most of the office locks are a PIN pad or a password box. The weakness is not th
 | --- | --- |
 | A circled date, an anniversary, a birthday | That date as four digits, in either order (day-month or month-day) |
 | The company name everywhere | The company name, with or without a year |
-| A "secure but easy to remember" note | A phrase turned into initials plus a digit |
+| A memorable phrase left as a reminder | A password built from that phrase |
 | A counting pattern on a sticky note | The pattern itself |
 
-The game also shows how one person keys a date: Derek writes dates month first, then day, so 7 November is `1107`.
+People do not all key a date the same way: 3 April could be `0304` or `0403`, so look for a clue to the order.
 
 The same habit shows up on the server later, which has its own companion sheet.
 
-> Question: Kevin's workstation password is written on a sticky note as "this is a secure password but is quite easy 2 remember". Look at the first letters of that sentence. What kind of password is this, and why is writing the reminder next to the machine the real mistake?
+> Question: Kevin has left a sticky note by his workstation to remind him of its password. What kind of password is this, and why is writing the reminder next to the machine the real mistake?
 
 ### Encoding Is Not Security: Base64 {#base64}
 
@@ -292,7 +292,7 @@ Either route works:
 <details markdown="1">
 <summary>Nudge</summary>
 
-Kevin tells you Derek uses his birthday or anniversary in everything. One of the encoded notes on Derek's desk, once decoded (see [The Encoded Notes and CyberChef](#hints-decode)), is a password reminder that names the anniversary. An anniversary card in the break room recycling bin has the date circled, and the card itself says Derek keys dates month first, then day. Those four digits are the password here. This is the lesson of the mission in one object: reuse one memorable secret and it opens everything.
+Kevin tells you Derek uses his birthday or anniversary in everything. One of the encoded notes on Derek's desk, once decoded (see [The Encoded Notes and CyberChef](#hints-decode)), says which. Look for something thrown away that marks that date.
 
 </details>
 
@@ -345,7 +345,7 @@ Encoded Note (1) ends in `=` and uses only letters and digits: that is Base64. E
 <details markdown="1">
 <summary>Nudge</summary>
 
-The filing cabinet uses the anniversary date again. The storage closet safe uses the code from the decoded Base64 note. The personal safe against the back wall uses his birthday: a note in a desktop folder tells you so, and the date is marked on the Break Room Calendar. Key it the same way (month first, then day). Collect the operational documents inside: the casualty projections, the manifesto and the campaign materials are the key physical evidence, and the end credits record whether you secured them.
+Each lock takes a date or code you have met or can find in the office. Use the notes and files to match them. The casualty projections, the manifesto and the campaign materials are the key physical evidence, and the end credits record whether you secured them.
 
 </details>
 
@@ -354,7 +354,7 @@ The filing cabinet uses the anniversary date again. The storage closet safe uses
 
 1. \==action: Open the filing cabinet with the anniversary date== and take the three documents. Securing them is optional for finishing the mission, but the debrief and credits count what you took.
 2. \==action: Open the storage closet safe with the decoded Base64 code== to get the server address, username and the password list.
-3. \==action: Read the personal note on the computer, find Derek's birthday on the Break Room Calendar, then open the personal safe with it== for The Architect's letter.
+3. \==action: Read the personal note on the computer, find Derek's birthday on the Break Room Calendar, then open the personal safe with it==, keyed month first, then day, for The Architect's letter.
 
 </details>
 
@@ -420,7 +420,7 @@ The mission only closes once every server flag is in: the archive key, the two f
 
 Talk to Derek in the break room. If you have not read that document, he brushes you off; go back and finish the server work first. If you have already been into the server room, Agent HaX texts you after that first brush-off to say which file he is waiting for. Once you confront him, you can fight him, arrest him, ask him to work with you, expose him publicly or demand his surrender. Each path plays out differently in the room and reaches its own ending. Surrender works whatever you hold; what Derek says as he gives in depends on your evidence, such as the casualty projections and The Architect's letter from his personal safe. The debrief and credits reflect what you did and who you protected along the way.
 
-A fight has a clock on it. If you choose to fight him, or hit him first once you have read the archive, Derek starts typing in his launch code and a **SENDING** bar fills over 60 seconds. Each hit on him stops it for 4 seconds. ==action: Knock him out before the bar fills== and the code never goes in. Have the launch code from the server work ready before you start.
+A fight has a clock on it. If you choose to fight him, or hit him first once you have read the archive, Derek starts typing in his launch code and a **SENDING** bar starts to fill. Each hit on him holds it up briefly. ==action: Knock him out before the bar fills== and the code never goes in. Have the launch code from the server work ready before you start.
 
 </details>
 
@@ -429,7 +429,7 @@ A fight has a clock on it. If you choose to fight him, or hit him first once you
 
 After the confrontation the launch device ends up with you. On most paths Derek hands it over and it goes straight into your inventory; if he goes down in a fight, he drops it on the break room floor, so ==action: pick it up==. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching does not stop the game, but it counts as SAFETYNET failing the operation.
 
-If Derek filled the **SENDING** bar in a fight, a **SHATTER LAUNCH** countdown starts at five minutes. ==action: Deal with Derek, take the device and abort it with the code== before the clock reaches zero. You can also launch at once. The countdown stands still and reads **PAUSED** while you are on the Kali terminal or its VM Controls, the drop-site terminal or the launch device, or in another tab or window, so fetching the code does not cost you time on the clock. It carries on about two seconds after you come back.
+If Derek filled the **SENDING** bar in a fight, a **SHATTER LAUNCH** countdown starts. ==action: Deal with Derek, take the device and abort it with the code== before the clock reaches zero. You can also launch at once. The countdown stands still and reads **PAUSED** while you are on the Kali terminal or its VM Controls, the drop-site terminal or the launch device, or in another tab or window, so fetching the code does not cost you time on the clock. It carries on shortly after you come back.
 
 If it runs out, the messages go out. That is a failure for SAFETYNET, not a game over: deal with Derek if he is still up, ==action: enter the code on the device anyway== for the prosecution, and report to Agent HaX. The debrief and credits still play.
 
