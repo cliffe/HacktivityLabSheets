@@ -327,7 +327,7 @@ Read the **Attack Timeline** tab, then check it against the other tabs. Ask whic
 1. Open the terminal and read the **Attack Timeline**.
 2. Open the **SIS Engineering Log**. The jump server, historian, implant and SOC tabs fill in the rest.
 3. Press the button that confirms the causal chain.
-4. Talk to Eleanor and choose **[We've traced the causal chain]**. She asks which link carried the physical hazard. Answer from what you read. She gives you an access slip afterwards.
+4. Talk to Eleanor and choose **[We've traced the causal chain]**. She asks which step took the safety protection away. Answer from what you read. She gives you an access slip afterwards.
 
 </details>
 
