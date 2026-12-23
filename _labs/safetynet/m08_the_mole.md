@@ -68,7 +68,7 @@ The work on the repository server in the server room is in the linked companion 
 6. **Name the leak.** Give the Director a name on the evidence, or ring HaX if he is out of action.
 7. **Server Room.** Get in with a cloned Director keycard or the printed badge. The server work is in the companion sheet.
 8. **Safe and suite.** Open the Director's safe and the Interrogation Suite.
-9. **Confrontation and debrief.** Face the leak, choose their fate, then report to the Director.
+9. **Confrontation and debrief.** Face the leak, choose his fate, then report to the Director.
 
 Lockers and the USB stick are optional but they feed the confrontation. Doing it in a different order is fine.
 
@@ -506,7 +506,7 @@ At reception, the **Visitor Badge Printer** is still logged in from the day shif
 
 > Warning: The clone only counts once you press Save. If you close the cloner early, you see "The cloner did not get a clean read." and the Director's menu offers the clone again. After a good clone he says plainly that whatever you carry, he did not see it.
 
-> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you walk into any room other than the Crypto Lab or the Break Room, unless you have already named the leak, found what was in their locker or knocked them out. Do the server work and read the logs promptly.
+> Warning: Walking in is not free. Entering the server room is noticed. HaX warns you as you walk in that you have about four minutes. Within a minute the mole has read your route: ATHENA may mention a read of your server-room entry the next time you pass the lobby, and you may hear it remarked on elsewhere. After four minutes HaX texts that your route has been read, and the leak tidies up the next time you walk into any room other than the Crypto Lab or the Break Room, unless you have already named the leak, found what was in his locker or knocked him out. Do the server work and read the logs promptly.
 
 Inside the Server Room are the **Evidence Relay Terminal**, where recovered evidence is submitted, a **Server Access Log (excerpt)** left by the rack, and the **Field Console (Kali)** racked beside the repository server. The excerpt is an auth-log printout with the account redacted. It gives a terminal and a time, which is a second source for the minute the plan was opened.
 
@@ -554,7 +554,7 @@ The **Personnel Print Job -- Director's Investigation Request** in the Operation
 
 If the Director has already named the leak and you have not found the card, HaX points you at the same printout (her hint appears only after naming and before you read the card). The safe opens in its own framed window and holds five items: the **Portland Intercept -- Full Decrypt**, the **Interrogation Suite Code Card** and three sealed files, one per suspect: **Sealed Psych Evaluation -- Agent 0x47** (Nightshade, Dr Okafor's), **Sealed Vetting Query -- Agent 0x23** (Vector) and **Sealed Standards Referral -- Agent 0x88** (Phantom). The card carries the code for the keypad. Read the intercept too: its last lines say what ENTROPY's drop was sealed under, and the server work needs that phrase later (the companion sheet's Stage 3 says where). The pick kit cannot open a PIN lock, so there is no skipping this.
 
-If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. Once you have named the leak, the Director tells you which sealed file to read before you face them, and stops mentioning it once you have it.
+If the Director already named the leak on the evidence, he has given you the code aloud, and **[The suite code again, sir?]** repeats it. You do not need the safe for that. Once you have named the leak, the Director tells you which sealed file to read before you face him, and stops mentioning it once you have it.
 
 **Learn it:** ==action: Read the margin note on the printout aloud== and ask who it blames. Then ask why a policy that tells people to choose their own code ends in this.
 
@@ -590,7 +590,7 @@ HaX's **[Why isn't he in the interrogation room yet?]** option explains why the 
 <details markdown="1">
 <summary>Nudge: the conversation</summary>
 
-The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. You can ask the questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page after they have admitted sending the plan to The Architect, you come back to the list of topics rather than the opening.
+The scene cannot be closed once it starts. A RECORDING lamp over the door lights for the scene. First you choose what to put to him. Some evidence only gets part of the story, so be ready to follow it with a second piece. Once he has admitted it, you can ask the remaining questions in any order. At the end you choose what happens to the leak. The Detention Disposition Screen on the wall only shows the result. If you reload the page after he has admitted sending the plan to The Architect, you come back to the list of topics rather than the opening.
 
 Before the final choice, the narrator says plainly what a court and a leash each cost, and the choice includes **[Not yet. There is something I want to finish first.]**. He waits, and you can walk out, finish anything else in the building and come back to the same choice, which then opens with one short line. If you have not yet heard where The Architect is, the choice also offers **[Wait. There are things I haven't asked him yet.]**, which takes you back to the questions. Once you pick an ending, the case closes and anything left undone stays undone.
 
@@ -604,7 +604,7 @@ Several decisions run through the mission and show up in the ending:
 - **Who you accused, and when.** Accusing a suspect aloud, the wrong one or the right one, is recorded. So are apologies (for Vector and Phantom). Both appear in the debrief and credits.
 - **Force.** You can knock out colleagues and bystanders, including the two night-duty officers on the Operations Floor. The game records it, and the debrief and credits reflect it, including a blow to Agent HaX in the break room if you strike her. A knock-down before you have named the leak can tip the mole off, and the Director's debrief mentions the night watch if you put them down.
 - **The locker.** If you followed the leak to locker 0x47 once you held the door and the clock (see the spoiler in the locker stage), you either made him put the bag back or let him empty it. Each has a cost, and he names it in the confrontation, the Director names it in the debrief and the credits record it. If he cleared the locker while you were elsewhere, that is recorded instead.
-- **The fate.** You can have the leak detained and handed to the police with the case file, or keep them in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest them, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock them out first, that counts as an arrest: after the scene has started and he has confessed, the credits and the debrief say he confessed on tape and was then knocked down, and the police get the file and the recording. **[Not yet.]** leaves the choice open and starts no ending.
+- **The fate.** You can have the leak detained and handed to the police with the case file, or keep him in place as a controlled asset on the Director's signature. They lead to different futures. Neither is scored as right or wrong. If you arrest him, the debrief says where The Architect is only if you asked "Where's The Architect?" in the confrontation; otherwise The Architect is named but not located. If you knock him out first, that counts as an arrest: after the scene has started and he has confessed, the credits and the debrief say he confessed on tape and was then knocked down, and the police get the file and the recording. **[Not yet.]** leaves the choice open and starts no ending.
 - **The debrief.** The Director asks about the warning he sealed a year ago. You can say he is not the one at fault, or press him to own the gap. Neither is scored as right or wrong.
 
 </details>
