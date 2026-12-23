@@ -43,7 +43,7 @@ By the end you should be able to:
 You play a prospective member being shown around. You can walk anywhere that is open, talk to anyone, pick things up, examine objects and read records. Everything you confirm goes on your **casebook**. When you are sure, you knock the member down, then you go below.
 
 1. \==action: Launch **Eldritch Hacker: The Lodge** from your course or event and press **Start**==.
-2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five members, the two-signs rule, errands, how to name someone, the warnings on your tide gauge and the last bell. Then he offers a lesson: **[Talk me through the first few clues.]** or **[I'll work it out myself.]**. In the lesson he texts you when a clue lands, and in his thread asks whether it shows the sign, for up to three clues. If you turn it down, you can ask later in his thread with **[Go on, then. Show me how the clues work.]**.
+2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five members, the two-signs rule, errands, how to name someone, the warnings on your tide gauge and the last bell. Then he offers a lesson: **[Talk me through the first few clues.]** or **[I'll work it out myself.]**. In the lesson he texts you when a clue lands, and in his thread asks whether it shows the sign, for up to three clues (not about a member you have already settled). If you turn it down, you can ask later in his thread with **[Go on, then. Show me how the clues work.]**.
 3. \==action: Take the quay steps up to the chapel door==. The door bolts behind you, so you are in for the night. Finish anything outside first.
 4. \==action: Open your casebook first==. It holds **The circle's signs** (the counting rule), **What the icons mean** (which kinds of find are signs), a card for each of the five members, and a Quests page.
 5. \==action: Walk the foyer and say hello to the staff before anything else==. They set the scene and warm you up for the members.
@@ -225,7 +225,7 @@ Block while a blow is being wound up, then hit back once it has landed. Do not j
 
 Two places can hold a fight long before you go below. Each is a single deep one.
 
-- **The terrace.** Once you have met Eddie Tarrant in the bar, he goes out there. Opening the tablet case on the terrace brings the scene on: the lamp goes out, and Eddie turns out to be a deep one.
+- **The terrace.** Meet Eddie Tarrant in the bar and open the tablet case on the terrace, in either order. Once you have done both, the lamp goes out and Eddie turns out to be a deep one. If you open the case first, your handler texts you to find Eddie.
 - **The cloakroom**, the first time you go in.
 
 It is slow, it gives you a moment before it swings, and the door you came in by is behind you. Block the wind-up, then hit back. If it knocks you out you wake in the foyer, and it keeps the damage you did. Neither fight moves the tide or upsets a member, and neither tells you who is in the circle.
@@ -241,7 +241,7 @@ It is slow, it gives you a moment before it swings, and the door you came in by 
 <details markdown="1">
 <summary>Nudge: what each errand asks</summary>
 
-Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag. Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water; he left its case out on the terrace, by the bench. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Gwen and Kwame each ask for something too (the hatch card mail, the till), and helping staff lowers the tide a little. Reading the Quests page tells you what to do next.
+Each member's errand is listed on the Quests page with two steps. Prof. Quayle wants her slides. Ravi Menon wants his stick out of his laptop bag (you need the sign-in for his laptop first). Delphine Oduya wants someone to trace who is sending sale notices in her name. Tomasz Wrona wants help getting into his tablet for tonight's high water; he left its case out on the terrace, by the bench. Mei Lin Hargreaves wants you to get into her locked phone, on charge on her library desk, and bring it to her. Gwen and Kwame each ask for something too (the hatch card mail, the till), and helping staff lowers the tide a little. Some errands pay off by opening that member's locked luggage. Reading the Quests page tells you what to do next.
 
 **Learn it:** each errand is a **pretext** handed to you. The member gives you a reason to open their machine, bag or log, and an excuse for being there.
 
@@ -277,7 +277,7 @@ Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and 
 <details markdown="1">
 <summary>Nudge: the members</summary>
 
-Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves answers a **fellow-researcher pretext** built on what the library's loan register tells you. For Hargreaves and Quayle the trick and the plain show-me route are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
+Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves answers a **fellow-researcher pretext** built on what the library's loan register tells you. For Hargreaves and Quayle the trick and simply asking to see (Quayle's cuff pocket, Hargreaves's folder) are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
 
 **Learn it:** pretexting works when your story matches what the person already expects. Find out what each person expects before you try.
 
@@ -290,7 +290,7 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 2. \==action: Ask Siobhan whether it is a busy night for the office==. She mentions what her badge opens, and a new option appears to borrow it. The option needs the card copier from your kit, and it goes once the log is open.
 3. \==action: Choose to borrow the badge==. If she trusts you she holds it out for the copier. If not, **Try anyway** is a gamble: she may give in, at a cost in goodwill, or clip the badge inside her cardigan, which ends the route. You can cancel the copy screen at no cost and ask again.
 4. \==action: Pick up the cloakroom ticket in the foyer==, ask Gwen how the night is going, then tell her you are collecting the bag the ticket belongs to. It pays a fact on Delphine Oduya's card.
-5. \==action: Take Ravi Menon's errand and read the bar tab slip in the bar==, then ask Kwame whether anything there is worth a closer look. A new line lets you tell him something wrong about Ravi's bag, and he corrects you with the card he keeps on Ravi. If it fails, he rings Ravi and Ravi cools towards you.
+5. \==action: Take Ravi Menon's errand and read the bar tab slip in the bar==, then ask Kwame **Busy night?**. A new line lets you tell him something wrong about Ravi's bag, and he corrects you with the card he keeps on Ravi. If it fails, he rings Ravi and Ravi cools towards you.
 
 </details>
 
@@ -509,14 +509,14 @@ A member is in the circle when two signs are inked on their card: the "Sign want
 
 **Where:** through the vestry, down the stair, once the way below has opened. **What it needs:** put Dagon down, then close the tide gate.
 
-![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor around him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
+![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor in front of him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
 
 > Hint: What you did upstairs decides what you meet down here. Fewer wrong calls, and fewer errands done for the circle, mean a weaker thing to face.
 
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler you're ready to go below** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once someone has been handed in, revealed or beaten). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
+Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler to start the rite** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once a member has been handed in, revealed, beaten or wrongly knocked out). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
 
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
@@ -555,11 +555,11 @@ Who you meet below depends on your calls:
 <details markdown="1">
 <summary>Steps: ending it</summary>
 
-Below, your objectives read **Stop the rite**: **Go down to the undercroft**, **Find the tide gate**, **Close the tide gate**.
+Below, your objectives read **Stop the rite**: **Go down to the undercroft (the vestry stair, or the sea door if you know of it)**, **Find the tide gate**, **Close the tide gate**.
 
 1. \==action: Survive the rite==. Block his heavy swings, break off to strike, and step out of each ring before it lands.
 2. \==action: Put Dagon down==. The tide gate reads "NOT ARMED" and will not answer while he stands.
-3. \==action: Go to the tide gate and close it== once Dagon is down.
+3. \==action: Go to the tide gate and close it== once Dagon is down: lift the flap, then press the button.
 4. The credits roll on a quiet note. Nothing flashes "complete": that is deliberate.
 
 </details>
@@ -596,7 +596,7 @@ Below, your objectives read **Stop the rite**: **Go down to the undercroft**, **
 
 ### For defenders
 
-The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one login, and that login was a shared admin account. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking. Correcting a stranger's wrong claim about someone hands over the true version, so let it pass.
+The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one captured login, and the forum's admin login was shared. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking. Correcting a stranger's wrong claim about someone hands over the true version, so let it pass.
 
 ## Further Reading
 
