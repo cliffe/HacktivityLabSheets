@@ -928,7 +928,7 @@ After the drug library tamper is found, Helen wants the pump console back as soo
 <details markdown="1">
 <summary>CLAIM-HC-007 and the rehearsal that lapsed</summary>
 
-Ask Helen **[What does the safety case say about isolating?]**. She explains the claim behind dual sign-off and when the plan was last rehearsed. Useful for question Q8 and exercise E7.
+Ask Helen **[What does the safety case say about isolating?]**. She explains the claim behind dual sign-off and when the plan was last rehearsed. Useful for question Q8, and for Q12 if you pick CLAIM-HC-007.
 
 </details>
 
