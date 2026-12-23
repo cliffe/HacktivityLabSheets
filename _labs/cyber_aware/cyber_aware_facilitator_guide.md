@@ -141,7 +141,7 @@ Five fictional companies host the episodes: Brightwell Foods, Tarrowby Logistics
 | E17 | Acceptable use | Tarrowby Logistics | All staff | Starts as an outsider with a free file converter on a shared PC and one file to take, then sits at that desk and sorts everyday "can I?" questions against the firm's rules, and a short inbox | ~16 min (one version) | n/a |
 | E18 | Password guessing at scale | Merrin & Sallow Architects | All staff | As the attacker, sprays one common password across every account at once and runs a stolen breach list, then tells genuine security alerts from fakes | ~15 min | ~8 min |
 | E19 | Malware, ransomware and updates | Quayholt Insurance | All staff | Consequence episode: everyday calls at a desk, and where they led | ~15 min | ~8 min |
-| E20 | Working away from the office | Tarrowby Logistics | Staff who work away from the office | As the attacker, sets up a box in a café that copies its Wi-Fi, then works a day on the road (a train, the café, a hotel, a morning at home) and sorts safe networks and sign-in pages | ~15 min | ~8 min |
+| E20 | Working away from the office | Tarrowby Logistics | Staff who work away from the office | As the attacker, sets up a box in a café that copies its Wi-Fi, then works a day on the road (a train, the café, a lost tablet) and sorts safe networks, sign-in pages and lost-device messages from fakes, including a hotel's | ~15 min | ~8 min |
 
 All times are estimates from the episodes' own descriptions. The opening brief tells learners that most episodes take about 15 minutes and the spot-it versions are shorter; a careful first-timer may take longer.
 

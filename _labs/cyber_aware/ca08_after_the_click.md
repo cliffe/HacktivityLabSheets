@@ -204,7 +204,7 @@ In the full episode the account holds more than one kind of thing: messages, a p
 <details markdown="1">
 <summary>Nudge: the sender looks right</summary>
 
-A familiar name or address does not tell you the owner started it. Ask whether it fits something she was doing, and whether it asks you to use a contact route other than the one you already hold.
+A familiar name or address does not tell you the owner started it. Ask whether it fits something the owner was doing, and whether it asks you to use a contact route other than the one you already hold.
 
 </details>
 

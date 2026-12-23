@@ -107,9 +107,9 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has three pages worth opening: one about the leadership, one about the team, and a finance news page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
+The company site has three pages worth opening: one about the leadership, one about the team, and the Finance update page. The social media page shows posts by the chief executive. Anything a scammer could use in a message is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
-**Learn it:** write down one thing from each page that would make a fake request feel real. A name, an address and a payment reference each help the writer in a different way.
+**Learn it:** write down one thing from each page that would make a fake request feel real. A name, an address and a payment that is due each help the writer in a different way.
 
 </details>
 
@@ -132,7 +132,7 @@ Nothing warns you when you close the research browser. If **Send** stays greyed 
 
 1. \==action: On the company site, open the leadership page and pin the chief executive, with his email address==.
 2. \==action: Open the team page and pin the accounts payable clerk==.
-3. \==action: Open the finance news page and pin the open payment and its reference==.
+3. \==action: Open the Finance update page and pin the note about the supplier payment due this week==.
 4. \==action: Open the social media page and read the chief executive's posts, pinning any that tell you where he is==.
 
 </details>
@@ -143,14 +143,14 @@ Nothing warns you when you close the research browser. If **Send** stays greyed 
 
 **Where:** the mail window on the kiosk. **What it wants:** one email, built from parts. You get one go. Spot-it readers: go to Stage 5.
 
-> Hint: A believable email is one the target would act on without stopping to think. Who would she not want to keep waiting, and what could she already be expecting?
+> Hint: A believable email is one the target would act on without stopping to think. Who would he not want to keep waiting, and what could he already be expecting?
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-You choose who it is from, a subject, a greeting, a reason (labelled **Pretext**) and a request (labelled **Ask**). The reason has more than one option, and so may the subject. The game may also offer hints and a red-flag meter as you build. Use someone she already trusts, tie the message to something she can find in her own work, and set the sender to the person you are pretending to be.
+You choose who it is from, a subject, a greeting, a reason (labelled **Pretext**) and a request (labelled **Ask**). The reason has more than one option, and so may the subject. The game may also offer hints and a red-flag meter as you build. Use someone he already trusts, tie the message to something he can find in his own work, and set the sender to the person you are pretending to be.
 
-**Learn it:** compare the two reasons for writing. One refers to a specific payment and one is more general. Ask yourself which would give a payments clerk something she could act on, and which she could wave off. Then ask what the request part adds that the reason does not.
+**Learn it:** compare the two reasons for writing. One refers to a specific payment and one is more general. Ask yourself which would give a payments clerk something he could act on, and which he could wave off. Then ask what the request part adds that the reason does not.
 
 </details>
 
@@ -161,7 +161,7 @@ You choose who it is from, a subject, a greeting, a reason (labelled **Pretext**
 2. \==action: Pick the greeting==.
 3. \==action: Pick a reason for writing that refers to the open payment you noted==.
 4. \==action: Pick a subject==.
-5. \==action: Pick a request that asks her to pay it==.
+5. \==action: Pick a request that asks him to pay it==.
 6. \==action: Send it==. You can send only one.
 
 </details>
@@ -273,7 +273,7 @@ In the spot-it version there is no visit to a colleague's desk. The debrief foll
 
 ## What You Did {#what-you-did}
 
-- **You used public details (full episode).** A name, an email address, a team page and a payment reference were all on pages anyone can read. Real scammers do the same. At work, think before you publish who runs payments, who signs them off, or which payments are open.
+- **You used public details (full episode).** A name, an email address, a team page and a payment that is due were all on pages anyone can read. Real scammers do the same. At work, think before you publish who runs payments, who signs them off, or which payments are open.
 - **You borrowed a trusted name (full episode).** A senior name is the quickest way to stop a clerk asking questions. At work, a request that leans on who is asking, rather than on the usual process, is a reason to check, not to act.
 - **You tied the request to something real (full episode).** A message that fits a task someone is already expecting is the hardest kind to doubt. At work, a request that fits perfectly still needs checking if it moves money or changes who is paid.
 - **You weighed up a familiar voice or name.** Both can be copied, and a voice can now be copied from a short recording taken from a public video or call. At work, do not treat how someone sounds as proof. Confirm any unusual request by ringing them back on a number you already hold, and never use a number left in the message.

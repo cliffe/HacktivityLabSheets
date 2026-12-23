@@ -259,7 +259,7 @@ For each alert:
 <details markdown="1">
 <summary>Nudge</summary>
 
-In the full episode, the kiosk offers you a step into the office before the debrief. You can take it or carry on, and the wording of the offer can differ from run to run. If you take it, a colleague is waiting, and what happens next plays out in front of you. Answer the way you would at work. The kiosk reopens by itself once the conversation is over, after a short pause.
+In the full episode, the kiosk offers you a step into the office before the debrief. You can usually carry on without it, and the wording of the offer can differ from run to run; if the card is headed Sign-in trouble at reception, the only button is Go and see Lorna. If you take it, a colleague is waiting, and what happens next plays out in front of you. Answer the way you would at work. The kiosk reopens by itself once the conversation is over, after a short pause.
 
 In the spot-it version there is no step into the office. Ama Owusu may say something once you finish.
 

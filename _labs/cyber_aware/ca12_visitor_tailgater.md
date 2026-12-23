@@ -192,7 +192,7 @@ The officer, Yusuf Demir, is on a walking route. He looks at people, and how you
 <summary>Steps</summary>
 
 1. \==action: If the desk let you through, walk to the studio door you were pointed to==.
-2. \==action: The door opens only for staff. If the desk cleared you, it lets you in; if not, wait near it until a colleague goes through and follow them before it shuts==.
+2. \==action: The door opens only for staff. If the desk cleared you, go straight there: the door is only held for a few seconds. If not, wait near it until a colleague goes through and follow them before it shuts==.
 3. \==action: If he stops you, talk to him and close the conversation when it ends==.
 
 </details>

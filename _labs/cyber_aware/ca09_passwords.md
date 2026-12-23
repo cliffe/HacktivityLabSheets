@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has a team page and an about page. The social media page shows a handful of posts by the manager. Anything an attacker could use in a guess is worth noting. A fact only counts once you have noted it, so use the note option as you read.
+The company site has an Our people page and an About us page. The social media page shows a handful of posts by the manager. Anything an attacker could use in a guess is worth noting. A fact only counts once you have noted it, so use the note option as you read.
 
 **Learn it:** for each post, ask whether it tells you something a person might use in a password, such as a name, a team, a date or a place.
 
@@ -130,14 +130,14 @@ Nothing warns you when you close the research pages. In the password guesser, an
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: On the company site, open the team page and note the warehouse manager and his role==.
+1. \==action: On the company site, open the Our people page and note the warehouse manager and his role==.
 2. \==action: Open the social media page and note each post that says something personal about him: the one about his sports team, the one about his pet, and the one about a forum. A post that adds nothing can stay un-noted==.
-3. \==action: Read the about page, and note any year or date==.
+3. \==action: Read the About us page, and note any year or date==.
 4. \==action: Close the research browser==.
 
 </details>
 
-> Warning: Do not leave noting out. The guesser needs the manager himself, his team post, his pet post, his post about a forum and the year on the about page. Without them the guesser has nothing believable to offer you.
+> Warning: Note what you find before you leave. The guesser can only use facts you have noted.
 
 ### Stage 3: Build a guess list (full episode) {#hints-guess}
 

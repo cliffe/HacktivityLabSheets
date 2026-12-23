@@ -129,12 +129,12 @@ Nothing warns you when you close the research pages. If **Send** stays greyed ou
 
 1. \==action: On the firm's site, open the people page and pin the managing partner and her PA==.
 2. \==action: Pin the PA's email address as well, so you know where to send==.
-3. \==action: Open the events page and pin the diary entry about the partner's trip==.
+3. \==action: Open the events page and pin both the diary entry about the partner's trip and the speaker note that says how to reach her while she travels==.
 4. \==action: Open the social media page and read the posts that show where she is or what she is doing==.
 
 </details>
 
-> Warning: Do not leave the pinning out. Without the managing partner, her PA and the diary entry on the events page, the email builder has nothing believable to offer you.
+> Warning: Do not leave the pinning out. Without the managing partner, her PA, the diary entry on the events page and that speaker note, the email builder has nothing believable to offer you.
 
 ### Stage 3: Write one email {#hints-write}
 

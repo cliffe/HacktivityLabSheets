@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-Several kinds of fact are worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and what the staff say about their work. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
+Several kinds of fact are worth finding, spread across the public pages: the name and address of the company's sign-in portal, the way staff get IT help, an announced change to how people sign in, and who works there. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake sign-in page feel real. A name, an address and a reason to sign in each help the builder in a different way.
 
@@ -127,7 +127,7 @@ Nothing warns you when you close the research pages. If **Send** stays greyed ou
 2. \==action: Pin how staff sign in, including the portal's name==.
 3. \==action: Pin how staff reach IT help==.
 4. \==action: Pin the announced change to signing in==.
-5. \==action: Pin what staff say about their work==.
+5. \==action: Pin the staff member you will write to, from the company's Our people page==.
 
 </details>
 
@@ -216,7 +216,7 @@ Each part the game picks out is one of your choices from the last two stages. No
 <details markdown="1">
 <summary>Nudge: the page looks right</summary>
 
-A page that looks exactly like your company's sign-in proves very little, because the look is the easy part to copy. A padlock in the address bar shows that the connection is encrypted. It does not show that the page belongs to the company you expect. Compare the full address with the one you already use, letter by letter. Small swaps of one character for a similar one, or the real name tucked inside a longer address, are the classic tricks.
+A page that looks exactly like your company's sign-in proves very little, because the look is the easy part to copy. A padlock in the address bar shows that the connection is encrypted. It does not show that the page belongs to the company you expect. Read the address up to the first single / and check that the name it ends in is your organisation's own, letter by letter. Small swaps of one character for a similar one, or the real name tucked inside a longer address, are the classic tricks.
 
 **Learn it:** open your own sign-in page and read its address aloud, one part at a time. You will find you normally look at the logo and overlook the address.
 
@@ -232,7 +232,7 @@ Look at what the page asks you to type. Ask whether the page wants an extra deta
 <details markdown="1">
 <summary>Nudge: report or trust?</summary>
 
-**Report** passes the page to the people whose job it is to look at it, and it is always allowed when you are unsure. A genuine page that asks for nothing unusual, on the address you already use, does not need one.
+**Report** passes the page to the people whose job it is to look at it, and it is always allowed when you are unsure. A genuine page that asks for nothing unusual, on an address ending in your organisation's own name, does not need one.
 
 </details>
 
@@ -241,13 +241,14 @@ Look at what the page asks you to type. Ask whether the page wants an extra deta
 
 For each page:
 
-1. \==action: Select the page in the list and read the full address in the address bar, character by character==.
-2. \==action: Compare it with the address you already use to sign in==.
-3. \==action: Check what the page asks you to type, and whether that makes sense for a page on the address you hold==.
-4. \==action: If the address is not the one you hold, do not type anything. Report the page==.
-5. \==action: If it is your usual address and asks for nothing unusual, choose to trust it==.
-6. \==action: If you are not sure, report it==. It is always allowed. Leaving a page you suspect without reporting it warns nobody.
-7. \==action: Read the explanation that follows each answer==.
+1. \==action: Select the page in the list and read the full address in the address bar, up to the first single /==.
+2. \==action: Check that the name it ends in is your organisation's own, such as the one you know from your sign-in page==.
+3. \==action: Check what the page asks you to type, and whether that makes sense==.
+4. \==action: If the name it ends in is not your organisation's own, do not type anything. Report the page==.
+5. \==action: If it ends in your organisation's own name and asks for nothing unusual, choose Trust==.
+6. \==action: If you are not sure, choose Report==. It is always allowed. Leaving a page you suspect without reporting it warns nobody.
+7. \==action: Choose Trust, Report or Delete, then tick what you noticed==.
+8. \==action: Read the explanation that follows each answer==.
 
 </details>
 
@@ -295,7 +296,7 @@ If you played the full episode, the first four apply to what you built. If you p
 
 - **You used public details.** The company's sign-in portal, how staff get IT help and an announced change were all on pages anyone can read. Real attackers do the same. At work, think before you publish how staff sign in, which tools you use or when a system is changing.
 - **You copied a look.** A page can match a company's logo, colours and wording exactly, and it takes very little effort. At work, never judge a sign-in page by how it looks. Read the address first.
-- **You chose an address that passes a glance.** A few swapped letters, or the real name tucked into a longer address, is enough for a busy reader. At work, read the full address and compare it with the one you already use. If you are not sure, type the real address yourself or use your saved shortcut instead of the link.
+- **You chose an address that passes a glance.** A few swapped letters, or the real name tucked into a longer address, is enough for a busy reader. At work, read the full address and check that the name it ends in is your organisation's own. If you are not sure, type the real address yourself or use your saved shortcut instead of the link.
 - **You tied the email to something real.** A message that fits something already going on is the hardest kind to doubt. At work, a message that fits perfectly and asks you to sign in through a link still needs checking. Ring or message the sender on a number or address you already hold.
 - **You saw what a password gives away.** A typed password goes straight to whoever runs the page, and they can sign in as you. At work, if you think you have typed a password into the wrong page, change it from the real site and tell your IT team straight away. Being quick is thanked.
 - **You chose between trusting and reporting.** The padlock does not make a page the company's. Reporting when you are unsure is always fine, and so is asking a colleague. At work, use the reporting route your organisation gives you.
