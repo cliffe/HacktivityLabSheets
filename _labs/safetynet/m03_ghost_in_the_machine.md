@@ -80,7 +80,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once the da
 1. Sign in with Ffion, clone her staff badge, and open the conference room.
 2. Interview Sterling, clone her executive card while you are with her, then step into the main hallway to end the day.
 3. At night, get into the server room and take the four training-network flags (companion sheet). The price-list flag needs something from the office work in step 4, so do that first, or see [the decoding stage](#hints-decode). Ring HaX after the distcc flag. The call ends with one pointer to what to do next.
-4. Enter the executive wing, get past Terry, pick Sterling's office, and work the computer, roster, drive and safe.
+4. Enter the executive wing, get past Terry, pick Sterling's office, and work the computer, roster and drive. Then take what you found back to the wall safe in the server room.
 5. See Danny, then settle with Sterling, or ring HaX if she is gone or knocked out. Hear the debrief.
 
 ### How to Play {#how-to-play}
@@ -652,7 +652,14 @@ None of these is needed to finish. Each adds evidence or context.
 <details markdown="1">
 <summary>Sterling's filing cabinet</summary>
 
-A locked cabinet in her office (pick it) holds the **Night Team Induction Sheet**: how a legitimate pentest firm grew a marketplace in its back rooms, who Sable answers to, and where the target surveys are drawn up.
+A locked cabinet in her office (pick it) holds the **Night Team Induction Sheet**: how a legitimate pentest firm grew a marketplace in its back rooms, who Sable answers to, and where the target surveys are drawn up. It also gives the year the firm was founded, if you missed the plaque.
+
+</details>
+
+<details markdown="1">
+<summary>The packed bag</summary>
+
+Sterling has a bag packed, with a change of clothes and a rail timetable. Compare the day circled on the timetable with her unsent email.
 
 </details>
 
