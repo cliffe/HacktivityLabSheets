@@ -146,7 +146,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 <details markdown="1">
 <summary>Recipe: thawing a Cold or Wary member</summary>
 
-![The lost-property box in the cloakroom]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
+![The lost-property box, by the door in the cloakroom, after the fight there]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
 1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her errand, **The hatch card mail**), or use the lockpick. Gwen calls its door the cloak hatch.
 2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That thaws them one step, once per person, and only while they are Wary or Cold. A Friendly owner is unchanged.
