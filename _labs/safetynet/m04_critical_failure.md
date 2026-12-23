@@ -100,7 +100,7 @@ Your kit at the start is:
 
 There is no PIN cracker this time. Some people in the plant are dangerous, and combat is real: hits cost health. There is one **First Aid Kit**, in the engineering workshop; take it and use it from your inventory when you are hurt. To fight, face the person and press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both when a fight starts. If you are standing beside someone who could fight but has not turned hostile, and your character is facing away, the first press only turns you to face them. The next press throws the punch.
 
-> Warning: Once an operative has your scent, the plant turns on you. If Relay is still up once the attack is mapped and the cell is alerted (in either order), she comes hunting. HaX texts you, and a few seconds later she leaves Hall 2 and patrols Battery Hall 1, challenging you on sight until she is put down. If the attack is already mapped when she raises the alarm herself, face to face with you, that does not start a hunt. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
+> Warning: Once an operative has your scent, the plant turns on you. If Relay is still up once the attack is mapped and the cell is alerted (in either order), she comes hunting. HaX texts you, and soon afterwards she leaves Hall 2 and patrols Battery Hall 1, challenging you on sight until she is put down. If the attack is already mapped when she raises the alarm herself, face to face with you, that does not start a hunt. Once the attack is mapped, the lights go out in both halls. The loading dock shutter stays down until Voltage is dealt with. While any hostile is still on you, HaX's call-in refuses, and says to lose them or put them down first.
 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
@@ -226,7 +226,7 @@ To learn more in game, open your phone and choose **[How do I get past the gate?
 
 </details>
 
-> Warning: Nobody hands you a card. Vance says auditors get escorted, not carded. Your way to a Level 1 card is the cloner, not the conversation.
+> Warning: Vance will not hand you a card at the start, because auditors get escorted, not carded. Copy his with the cloner, or pick the spare out of the security office locker.
 
 ### Getting a Level 1 Card {#hints-level1}
 
@@ -239,7 +239,7 @@ To learn more in game, open your phone and choose **[How do I get past the gate?
 <details markdown="1">
 <summary>Nudge: the cloner route</summary>
 
-Vance wears his card on a lanyard. Your cloner reads old prox cards from close range, and he does not notice while he is busy talking about the site map. The cloner line is not in his opening menu: ask him a question first (about the maintenance work, or the staff records), and then the choice that has you lean in over the map appears. Choose it. If the read is cancelled or fails, the same choice comes back. After you reveal who you really are, you can instead ask him to let you copy it.
+Vance wears his card on a lanyard, and your cloner reads old prox cards from close range. The chance to get close is not in his opening menu, so get him talking about his work first. If the read is cancelled or fails, you can try again. After you reveal who you really are, you can instead ask him to let you copy it.
 
 **Learn it:** ==action: Note what the cloner shows when it works==. The card is read, then saved, then played back at a reader. That is the whole attack.
 
@@ -274,7 +274,7 @@ There is a **Security Equipment Locker** in the security office, south of the op
 <details markdown="1">
 <summary>Nudge</summary>
 
-Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue Thermometer: Rack Bank C Wall**. It is an old mechanical dial. Compare what it says with what the SCADA display says. If they disagree, only one of them can be trusted, and only one of them can be changed from a keyboard.
+Look beyond the control room for an old mechanical instrument. Compare what it says with the SCADA display. If they disagree, only one of them can be changed from a keyboard.
 
 **Learn it:** ==action: Read the SCADA HMI: Main Display first==, then read the dial (the number is in the pop-up), and write down both numbers. The gap is the lie.
 
@@ -295,7 +295,7 @@ Walk through the SCADA control room into Battery Hall 1. Look at the **Analogue 
 
 **Where:** the far end of Battery Hall 1. **Goal:** nothing required. He is an optional encounter.
 
-> Hint: Stay out of his view cone and nothing happens. If he sees you, he challenges you. Talk to him and you have more than one way to end it.
+> Hint: Stay out of his view cone if you want to avoid him. If he sees you, he challenges you. Talk to him and you have more than one way to end it.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -308,7 +308,7 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 <summary>Recipe</summary>
 
 1. \==action: Go east into Battery Hall 1== and look for Cipher at the far end. Nothing here is required.
-2. \==action: Keep out of his view cone== if you want to skip him. Nothing happens unless he sees you.
+2. \==action: Keep out of his view cone== if you want to skip him.
 3. \==action: If he challenges you, talk to him== and pick how to end it. You can also fight him. If he gets a call out on his radio, the cell is alerted.
 4. \==action: Carry on to the Duty Round Panel and Battery Hall 2== once you are done with him.
 
@@ -323,7 +323,7 @@ Cipher is an ENTROPY operative with a radio. If he gets a call out, the cell is 
 <details markdown="1">
 <summary>Nudge: the quiet route</summary>
 
-Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. You get the card, but she hears the cloner buzz and turns hostile even when the read goes well, so be ready to leave. A hostile Relay is slower than you, and she gives up a chase when you leave the room. Put her down, or get out and regroup.
+Relay's card is old prox, like Vance's. During her standoff, keep her talking and step in close enough for the cloner to find her card. You get the card, but she hears the cloner buzz and turns hostile even when the read goes well, so be ready to leave. You can leave the room to get clear of her, then put her down or regroup.
 
 </details>
 
@@ -347,7 +347,7 @@ To learn more in game, open your phone and choose **[Relay's got the workshop ca
 
 </details>
 
-> Warning: Do not go through the plant-room door yet. It is not a card reader. HaX will tell you when you try it, and you cannot open it with anything you have now.
+> Warning: The plant-room door will not open yet. It is not a card reader, HaX will tell you so when you try it, and nothing you have now will open it.
 
 ### The Workshop and the Tool Case {#hints-workshop}
 
@@ -453,7 +453,7 @@ To learn more in game, open your phone and choose **[Voltage. How do I play this
 <details markdown="1">
 <summary>Spoiler: how the options differ</summary>
 
-With Static still up, you can fight or go for the button. With Static down, an arrest is also offered, and the arrest has its own sub-menu. If you fight, Voltage warns you that fighting him starts a clock on the laptop. There is a short race to it shown on screen as a countdown, and Agent HaX will tell you to drop him. If you put him down, he stays down: a knocked-out Voltage cannot be talked to, and HaX tells you where that leaves you. If you go for the button, Voltage escapes through the loading dock. If you are too slow in the race, one bank is lost but the shutdown still protects the others.
+With Static still up, you can fight or go for the button. With Static down, an arrest is also offered, and the arrest has its own sub-menu. If you fight, Voltage warns you that fighting him starts a clock on the laptop. There is a short race against the laptop, shown on screen as a countdown, and Agent HaX will tell you to drop him. If you put him down, he stays down: a knocked-out Voltage cannot be talked to, and HaX tells you where that leaves you. If you go for the button, Voltage escapes through the loading dock. If you are too slow in the race, one bank is lost but the shutdown still protects the others.
 
 None of these is scored as right or wrong. They change what the debrief says about the night.
 
@@ -495,8 +495,7 @@ The pushbutton opens in its own window, and it is wired to the plant, not the ne
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
 3. \==action: Go east to the loading dock== and look at the **Abandoned Extraction Go-Bag**.
-4. \==action: Open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. The warning lists what is still open, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
-5. \==action: Check nobody is still hunting you before you call==. If Relay is still on your tail, the call-in refuses and HaX tells you to get clear first.
+4. Check nobody is still hunting you (the call-in refuses if Relay is on your tail), then \==action: open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. The warning lists what is still open, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
 
 </details>
 
