@@ -147,7 +147,7 @@ All times are estimates from the episodes' own descriptions. The opening brief t
 
 ## The Checks {#checks}
 
-Each course except Refresher drills and Annual refresher has a pair of checks: a **starting check** before the episodes and a **final check** after them. Annual refresher has the final check only. Each is ten items from a fictional company's inbox, phone or queue, such as emails, a sign-in prompt, a web page, calls or texts. The learner sorts each one the same way as in the episodes. Answers are explained at the end of a check, not item by item. The final check uses new items of the same kinds, and its end screen compares the result with the starting check.
+Each course except Refresher drills and Annual refresher has a pair of checks: a **starting check** before the episodes and a **final check** after them. Annual refresher has the final check only. Each is ten items from a fictional company's inbox, phone or queue, such as emails, a sign-in prompt, a web page, calls or texts. The learner sorts each one the same way as in the episodes. Answers are explained at the end of a check, not item by item: until then the learner sees which answer they gave, but not whether it was right. The final check uses new items of the same kinds, and its end screen compares the result with the starting check.
 
 ### Default and role versions
 
@@ -165,6 +165,7 @@ In practice:
 
 - Use the first course each person takes as your baseline-and-result. If you want a clean measure, pick that first course with care.
 - In the checks, reporting a genuine item is never marked down, so a high result on its own does not show careful judgement: a learner who reports everything can still score well. The game keeps a separate figure that tells the two apart, but Hacktivity does not show it yet (see [What you see](#what-you-see)).
+- Scores from before and after the change to the check inbox are not strictly comparable. In earlier versions, a cross appeared beside a wrong answer as soon as the learner gave it, which may have helped with the items that followed. The checks now hold this back until the end. Take care when comparing an earlier group with a later one, or a learner whose starting check came before the change and final check after it.
 - A rise from the starting check to the final check within one sitting tells you about that course. It does not prove people will behave differently months later.
 
 ## Running Cyber Aware in Hacktivity {#hacktivity}
@@ -257,7 +258,7 @@ Full accessibility work on the course has been deferred. This section describes 
 | Display | The pause menu's Display page has a theme, HUD size and game zoom. |
 | Reading text | Messages, web addresses and pages are set in a plain, readable typeface (Source Sans 3), with look-alike web addresses drawn exactly as typed. |
 | Pausing | Esc or the menu button opens a pause menu. Sorting items in the checks and episodes has no countdown or time limit. A colleague who asks the learner a question waits a short while, then goes ahead without an answer; these moments are not scored. |
-| Colour | Right and wrong answers are marked with a tick or a cross as well as colour. |
+| Colour | Right and wrong answers are marked with a tick or a cross as well as colour. In the checks these marks appear only in the review at the end. |
 | Motion | Animations in the course windows are turned off when the device asks for reduced motion. The training rooms have no flickering lights. |
 | Screen readers | The course windows have labels and announce score changes politely. |
 | Small screens | Course windows switch to a single column on narrow screens, with large touch targets. |
