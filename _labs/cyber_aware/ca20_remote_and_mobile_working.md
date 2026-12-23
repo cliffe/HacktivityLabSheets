@@ -201,7 +201,7 @@ If you walk away from your laptop, the barista may speak to you about it.
 <details markdown="1">
 <summary>Nudge: the day will not wrap up</summary>
 
-When you have done what you came to do, the kiosk takes you back on its own after a short pause. If it has not reopened after a short while, walk back to the training room and press **E** at the kiosk.
+The day ends once you are online, have ordered and have finished with your call; then the kiosk takes you back on its own after a short pause. To end it sooner, go back to the kiosk and press **I'm done in the café**. If it has not reopened after a short while, walk back to the training room and press **E** at the kiosk.
 
 </details>
 
@@ -210,7 +210,7 @@ When you have done what you came to do, the kiosk takes you back on its own afte
 
 1. \==action: Go to your laptop, press **E**, open its Wi-Fi panel and pick a way to get online==.
 2. \==action: If a sign-in page appears, fill it in or close it, as you would on a real morning on the road==.
-3. \==action: Go to the counter and talk to Kofi Mensah==, if you want a coffee or to ask about the Wi-Fi.
+3. \==action: Go to the counter, talk to Kofi Mensah and order your coffee==. You can ask him about the Wi-Fi too.
 4. \==action: If your phone rings, answer it, leave it or ring back later, as you would at work==.
 5. \==action: When the day is done, wait for the kiosk to come back==.
 

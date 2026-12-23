@@ -198,7 +198,7 @@ A name you recognise proves very little, because the name is the easy part to co
 <details markdown="1">
 <summary>Nudge: a code you cannot read</summary>
 
-You cannot see where a QR code leads before you scan it, and anyone can print one and put it up. For a printed notice, ask who put it up, whether you can confirm it with the team it claims to come from, and what you are asked to enter after the scan. A real notice can be confirmed by a route you already hold. The code itself cannot confirm anything.
+You cannot see where a QR code leads before you scan it, and anyone can print one and put it up. Here you can press **Where does this code go?** on a notice to read the address behind the code before you decide. For a printed notice, ask who put it up, whether you can confirm it with the team it claims to come from, and what you are asked to enter after the scan. A real notice can be confirmed by a route you already hold. The code itself cannot confirm anything.
 
 </details>
 
@@ -221,7 +221,7 @@ Treat any request for card details, a payment or a sign-in as a request to be ch
 
 For each item:
 
-1. \==action: Read who it is from, or where the notice was put up, then what it asks you to do==.
+1. \==action: Read who it is from, or where the notice was put up, then what it asks you to do. On a printed notice, press **Where does this code go?** and read the address==.
 2. \==action: Decide whether it asks for money, card details or a sign-in, asks you to hurry or keep quiet, or sends you to a link, number or code you did not already hold==.
 3. \==action: If it does, do not tap, scan or reply. Choose **Verify** and imagine checking with the person or team using a route from your own records==.
 4. \==action: If it is the ordinary kind of message from a known contact, asking for nothing unusual, choose **Trust**==.

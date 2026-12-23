@@ -233,7 +233,7 @@ For each caller:
 
 1. \==action: Read what they ask for and note anything about how they ask==.
 2. \==action: If you are not sure who they are, choose **Ring back**, then pick the number from your own records, not one the caller gave you==.
-3. \==action: Otherwise choose Comply, Escalate or Refuse==, then read the feedback.
+3. \==action: Otherwise choose Comply, Escalate or Refuse==. Then tick what you noticed and read the feedback.
 4. \==action: If there is a sign-in prompt on your phone and you did not start a sign-in, deny it and report it==.
 
 </details>

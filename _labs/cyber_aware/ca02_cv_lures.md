@@ -107,7 +107,7 @@ If nothing happens when you press E, you may not be close enough. Step towards i
 <details markdown="1">
 <summary>Nudge: finding the pages</summary>
 
-The company site has an **Our people** page and a careers page. The social media page shows posts by one member of the recruitment team. That page lists more than one person, and not everyone on it is useful to you. Anything an attacker could use in an application is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
+The company site has an **Our people** page and a careers page. The Our people page lists more than one person, and not everyone on it is useful to you. The social media page shows posts by one member of the recruitment team. Anything an attacker could use in an application is worth noting. A fact only counts once you have pinned it, so use the **Pin** button as you read; a pinned fact shows as Noted.
 
 **Learn it:** write down one thing from each page that would make a fake application feel real. A name, a reference number and a habit each help the writer in a different way.
 
