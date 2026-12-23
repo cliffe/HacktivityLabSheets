@@ -26,7 +26,7 @@ cybok:
 
 # Eldritch Hacker: The Lodge, a practical walkthrough
 
-You are a SAFETYNET field agent at Members' Night, an open evening at a quiet harbour-town society. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite.
+You are a SAFETYNET field agent at Members' Night, an open evening at a quiet harbour-town society. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite. Something called Dagon is waking down there, and a tide gauge on your screen shows how strong it has become.
 
 This is the walkthrough. It tells you what to do, where, and how, with only the ideas you need at each step. It never names a culprit and never prints an answer: who serves the circle changes from game to game, and you prove it yourself from what you can see and read.
 
@@ -45,7 +45,7 @@ You play a prospective member being shown around. You can walk anywhere that is 
 1. \==action: Launch **Eldritch Hacker: The Lodge** from your course or event and press **Start**==.
 2. \==action: Answer the call from your handler==. It rings as you start, down on the quay. He gives you the case in a few lines: the five members, the two-signs rule, errands, how to name someone, the warnings on your tide gauge and the last bell. Then he offers a lesson: **[Talk me through the first few clues.]** or **[I'll work it out myself.]**. In the lesson he texts you when a clue lands, and in his thread asks whether it shows the sign, for up to three clues (not about a member you have already settled). If you turn it down, you can ask later in his thread with **[Go on, then. Show me how the clues work.]**.
 3. \==action: Take the quay steps up to the chapel door==. The door bolts behind you, so you are in for the night. Finish anything outside first.
-4. \==action: Open your casebook first==. It holds **The circle's signs** (the counting rule), **What the icons mean** (which kinds of find are signs), a card for each of the five members, and a Quests page.
+4. \==action: Open your casebook first==. It holds **The circle's signs** (the counting rule), **What the icons mean** (which kinds of find are signs), a card for each of the five members, and a Quests page. To open it, use the brown book at the top right, next to the menu. Your carried items run along the bottom of the screen: the phone there holds your handler's thread (pick his name), and the tablet is your capture log. On a phone the row is folded, and the arrow beside it shows the rest.
 5. \==action: Walk the foyer and say hello to the staff before anything else==. They set the scene and warm you up for the members.
 
 ![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
@@ -80,12 +80,12 @@ You play a prospective member being shown around. You can walk anywhere that is 
 You start with more than your phone and your casebook. Open the handler's thread and choose **[How does the kit work?]** for his own rundown of each tool, and **[Where do I start?]** for how to look. Here is the short version.
 
 - **Lockpick.** Opens luggage locks and the lodge's few key locks. It will not work with the owner sitting right there, so get them to leave the room first (see the Bag stage).
-- **Fingerprint kit (powder, brush, lifting tape).** Two jobs. Dust a PIN pad to see which keys get pressed and narrow a code. Lift a print from a glass or cup to open the vestry reader, which wants the print of someone who is enrolled.
+- **Fingerprint kit (powder, brush, lifting tape).** Two jobs. Dust a PIN pad to see which keys get pressed and narrow a code. Lift a print from a glass or cup to open the vestry reader, which wants the print of someone who is enrolled (see the Where stage).
 - **Card copier.** Saves the data from a staff badge so the copy can open what the badge opens. It only works on a badge its owner lets you copy, so it is a tool for a conversation more than for the foyer.
-- **Two hardware keyloggers.** Clip one behind a desk keyboard while the owner is away. It records the password they type when they come back and unlock the screen; collect it and read the capture log.
+- **Two hardware keyloggers.** Clip one behind a desk keyboard while the owner is away. It records the password they type when they come back and unlock the screen; collect it and read the capture log. It is another way to a login if you would rather not use a raffle card (see Errands).
 - **Raffle cards and the capture log.** Covered above: the raffle captures a login, the keyloggers capture a password, and both land on the capture log.
 
-Other ways in turn up as you explore: PINs people build from dates (some members post theirs on Tidings, the library catalogue PC), the office key safe whose code the secretary set, and the guest mailbox on the foyer PC. The stages below point you at each as you need it.
+Other ways in turn up as you explore: PINs people build from dates (some members post theirs on Tidings, a site on the library catalogue PC), and the office key safe whose code the secretary set. The stages below point you at each as you need it.
 
 ## Stakes
 
@@ -118,18 +118,18 @@ Each member has a mood shown as a small pip on their card and in their chat.
 |---|---|
 | Friendly | Talking and helping as normal. |
 | Wary | You pushed or were caught. They still talk, but give less. |
-| Cold | They drop small talk and will not discuss their bag, and they give you nothing new. Handing back something they lost and accusing them still work. |
+| Cold | They drop small talk and will not discuss their bag, and they give you nothing new. Giving back something they lost (drop it on the floor near them) and accusing them still work. |
 | Burned | They tell you nothing more tonight, and the small talk and bag topics are gone too. Pushing them too far, again and again, puts them here. Their one friend hears why. |
 | Wronged | You knocked them down and were wrong. They stop talking to you and their card shows a Wronged stamp. |
 
 What moves it:
 
 - Small talk and doing someone a good turn raise it. Each small-talk topic repays goodwill once only, and reloading the game does not reset that, so asking again gains nothing.
-- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**, and the button says what you risk ("refused for the night, and trust drops"). Trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. Ravi Menon is the exception: his trick is a favour for a favour, with no price and no **Try anyway**, as long as he has not gone Cold. Weigh a trick before you try it.
+- A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**, and the button says what you risk ("refused for the night, and trust drops"). Trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. One member's trick is an exception: it has no price and no **Try anyway**, as long as that member has not gone Cold. Weigh a trick before you try it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**, with the same risk written on the button. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
 - Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. A **Seen** note says who saw you, what you were doing and what it cost, for example "saw you picking a lock. Influence -20.", and the number rises over their head. A repeat that costs nothing only says who saw you. Being seen in a room, or examining something openly, is not a catch.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
-- Handing back a thing they lost can thaw someone: once per person, one step, and only if they have cooled to Wary or Cold. It does not bring anyone back from Burned.
+- Giving back a thing they lost, by dropping it on the floor near them, can thaw someone: once per person, one step, and only if they have cooled to Wary or Cold. It does not bring anyone back from Burned.
 - A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
 
 > Tip: Ask the easy questions first, and do favours before you ask for the hard thing. An errand finished for a cultist feeds the rite, so check the board before you hand anything over.
@@ -139,7 +139,7 @@ What moves it:
 <details markdown="1">
 <summary>Nudge: someone has gone Cold</summary>
 
-Look around the lodge for something that belongs to them: lost property in the cloakroom, a dropped item, something left on a bench. Giving an item back to its owner helps. Meanwhile the clue they would have given you usually has a second route through a document, a photo or a log.
+Look around the lodge for something that belongs to them: lost property in the cloakroom, a dropped item, something left on a bench. Dropping an item near its owner, so they pick it up, helps. Meanwhile the clue they would have given you usually has a second route through a document, a photo or a log.
 
 </details>
 
@@ -223,7 +223,7 @@ Block while a blow is being wound up, then hit back once it has landed. Do not j
 <details markdown="1">
 <summary>Spoiler: trouble before the finale</summary>
 
-Two places can hold a fight long before you go below. Each is a single deep one.
+Two places can hold a fight long before you go below. Each is a fight with a single deep one, a sea creature that serves the rite.
 
 - **The terrace.** Meet Eddie Tarrant in the bar and open the tablet case on the terrace, in either order. Once you have done both, the lamp goes out and Eddie turns out to be a deep one. If you open the case first, your handler texts you to find Eddie.
 - **The cloakroom**, the first time you go in.
@@ -251,7 +251,10 @@ Each member's errand is listed on the Quests page with two steps. Prof. Quayle w
 <summary>Recipe</summary>
 
 1. \==action: Take the errand by talking to the member==. Some only open once enough members trust you, so do the easy talk first.
-2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it, sometimes from a move you made for another reason: opening the lectern cupboard with the lockpick ticks "Open the lectern laptop".
+2. \==action: Do both steps==, using the kit: a reset or login for a machine, the lockpick for a bag (with the owner out of the room), a keylogger for a password, a read of a log. The page ticks each step as you finish it, sometimes from a move you made for another reason: opening the lectern cupboard with the lockpick ticks "Open the lectern laptop". Where to start on three of them:
+   - **Menon:** get the sign-in for his laptop. Drop his raffle card near him in the Great Hall and let him scan it, or clip a keylogger on the AV desk there while he is away. Then, with him out of the room, pick the lock on his laptop bag, also in the hall. The stick is inside.
+   - **Oduya:** pick the lock on the relay cabinet by the guest PC in the foyer and read the mail relay panel inside. Her Quests row tells you what to find next.
+   - **Wrona:** his tablet is in the bar and its case is on the terrace, by the bench. Pick the case, take the code card from inside, then unlock the tablet.
 3. \==action: Check the casebook after each step== to see which slot filled. A row that has shut shows a dash on each step you had not done, so you know that route is gone.
 4. \==action: Decide whether to hand the item over== only after you have looked at that member's card. The item is a reward for an honest member, and a help to a cultist.
 
@@ -261,7 +264,7 @@ Each member's errand is listed on the Quests page with two steps. Prof. Quayle w
 
 ### A trick for each person {#hints-tricks}
 
-**Where:** in conversation with each member and each member of staff, once you have chatted with them and found one thing around the lodge. **What you want:** a second route to a fact, by telling the right story. A member's trick fills a fact on their own card; a staff trick fills a fact on a member's card or opens a log.
+**Where:** in conversation with each member and each member of staff, once you have chatted with them and found the item, note or record their story depends on. **What you want:** a second route to a fact, by telling the right story. A member's trick fills a fact on their own card; a staff trick fills a fact on a member's card or opens a log.
 
 > Hint: Everyone here has one weak spot, and it is a story you tell, not a lock you pick. The option to try it appears in their chat once you know enough, and it is always optional.
 
@@ -277,7 +280,7 @@ Siobhan's trick is **badge cloning**: a badge is only data a reader checks, and 
 <details markdown="1">
 <summary>Nudge: the members</summary>
 
-Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves answers a **fellow-researcher pretext** built on what the library's loan register tells you. For Hargreaves and Quayle the trick and simply asking to see (Quayle's cuff pocket, Hargreaves's folder) are exclusive: take one and the other closes. Each trick fills one fact on that person's card. It may or may not be a mark, so read it like any other clue.
+Oduya answers a **buyer pretext**: a collector she has never met, interested in what she sells. Wrona answers a **pretext from the harbour office**, and if it fails he goes to warn Gwen. Menon answers **quid pro quo**: do him a small favour first and he repays it. Quayle responds to **flattery**, praise for her own work. Hargreaves answers a **fellow-researcher pretext** built on what the library's loan register tells you. For Hargreaves and Quayle there are two routes, and taking one closes the other: the trick, or simply asking to see something (Quayle's cuff pocket, or Hargreaves's folder). Each trick fills one fact on that person's card. It may or may not be a sign, so read it like any other clue.
 
 **Learn it:** pretexting works when your story matches what the person already expects. Find out what each person expects before you try.
 
@@ -297,7 +300,7 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 <details markdown="1">
 <summary>Steps: the members</summary>
 
-1. \==action: Do Menon's small favour==: he mentions what he is missing and thinks it was handed in at the bar. Kwame's lost property under the bar opens once you have done his till errand. Give Ravi the item, then talk to him again for the thanks.
+1. \==action: Do Menon's small favour==: he mentions what he is missing and thinks it was handed in at the bar. Kwame's lost property under the bar opens once you have done his till errand. The till takes a four-digit PIN: read the cash-up slip in the bar and look for a year that matters to the business. The till's admin screen has a separate password. Kwame's printout carries only its hash, which your kit can crack. Do both. Give Ravi the item, then talk to him again for the thanks.
 2. \==action: Read the loan register in the library and ask Hargreaves what she is studying==. A new line lets you pose as someone after the same book. Pick one route with her, not both.
 3. \==action: Read Quayle's book in the library and ask her how long she has been chair==. A new line lets you praise the book. Pick one route with her, not both.
 4. \==action: Ask Oduya how the book trade is, and find out where she sells==, from her or from what you read around the lodge. Then offer yourself as a collector. If she turns you down, the route is shut. A fake collector message that has already reached her makes her want more goodwill first.
@@ -305,7 +308,7 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 
 </details>
 
-> Warning: A Cold person never offers their trick, and a short supply of goodwill turns it into a **Try anyway** gamble (Ravi Menon's favour has no such gamble). Do the small talk first.
+> Warning: A Cold person never offers their trick, and a short supply of goodwill turns it into a **Try anyway** gamble (one member's trick has no such gamble). Do the small talk first.
 
 ### The Where slot: who was at the vestry door at 21:13 {#hints-where}
 
@@ -316,16 +319,17 @@ Oduya answers a **buyer pretext**: a collector she has never met, interested in 
 <details markdown="1">
 <summary>Nudge</summary>
 
-The vestry reader logs which enrolled print opened the door, and when. The secretary's office keeps records of the same, and members who were nearby took photos or recorded the lecture; read the zoomed detail, and anything reflected in the glass of a framed notice. One member's account may leave out what another's photo shows, so cross-check. Ask members about each other too: a mention of a phone full of photos, a recording on a laptop or a bench on the terrace is a lead, and you can follow it up in person.
+The vestry reader logs which enrolled print opened the door, and when. You read that log inside the vestry, so you need an enrolled person's print to get to it, and people leave prints on what they drink from. The secretary's office keeps its own door log, which gives the same kind of answer without opening the vestry, and members who were nearby took photos or recorded the lecture; read the zoomed detail, and anything reflected in the glass of a framed notice. One member's account may leave out what another's photo shows, so cross-check. Ask members about each other too: a mention of a phone full of photos, a recording on a laptop or a bench on the terrace is a lead, and you can follow it up in person.
 
 </details>
 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read the vestry reader's log and the office's own records==. The office door log refuses a card that is not on its list; the staff trick in the tricks stage is another way in. If the office or its door log is shut, work the key safe: its wrong-PIN hint says to read the notice board for who Siobhan would read the code to, and that leads to her desk line on the foyer phone.
-2. \==action: Read what members recorded==: the AV laptop in the hall, and photos on a member's phone.
-3. \==action: Confirm the slot on the board== before you count it. A member placed in the Great Hall or on the terrace was not at the door.
+1. \==action: Open the vestry reader with a lifted print, then read its log inside==. Three prints work: Ravi Menon's coffee cup in the Great Hall, Harriet Quayle's sherry glass in the bar, and Siobhan Doyle's mug in her office. The first two are there from the start. Lift one with the print kit and match it to a name. The visit is logged under that name, and its owner may remark on it.
+2. \==action: Or read the door log in the secretary's office==, which needs a staff card. That log refuses a card that is not on its list; the staff trick in the tricks stage is another way in. If the office or its door log is shut, work the key safe: the notice board names the alarm company, and a call to Siobhan's desk line from the lodge phone, posing as them, is the way to the code.
+3. \==action: Read what members recorded==: the AV laptop in the hall, and photos on a member's phone.
+4. \==action: Confirm the slot on the board== before you count it. A member placed in the Great Hall or on the terrace was not at the door.
 
 </details>
 
@@ -333,14 +337,14 @@ The vestry reader logs which enrolled print opened the door, and when. The secre
 
 ### The Online slot: who is on the hidden Below board {#hints-online}
 
-**Where:** the library catalogue PC for the public forum, the forum PC, and the foyer portal PC for a member's own profile. **Sign wanted:** the member is on the hidden Below board. Other entries on the card (their own name on the public board, or no forum presence at all) are clues that rule it out.
+**Where:** the library catalogue PC for the public forum, the forum PC in the secretary's office, and the foyer portal PC for a member's own profile. **Sign wanted:** the member is on the hidden Below board. Other entries on the card (their own name on the public board, or no forum presence at all) are clues that rule it out.
 
 > Hint: You do not need to ask a member for their password. There is a free reading, and there is a way to get them to hand a login over without knowing it.
 
 <details markdown="1">
 <summary>Nudge: reading the forum</summary>
 
-The catalogue PC in the library shows the public forum for free: who posts, and under what name. For a member's own account, drop that member's raffle card well inside the room where they sit, near them, not in a doorway. They take it to the drum and scan it, your capture log records the login, and then you sign in as them on the foyer portal PC. The forum's shared admin login is the other soft spot: ask who set it up, and who uses it.
+The catalogue PC in the library shows the public forum for free: who posts, and under what name. For a member's own account, drop that member's raffle card well inside the room where they sit, near them, not in a doorway. They take it to the drum and scan it, your capture log records the login, and then you sign in as them on the foyer portal PC. The forum PC in the secretary's office is the other place to look: a member's captured login may work there too.
 
 **Optional:** people reuse passwords. If you have already captured a member's portal login, think about where else that person signs in. Siobhan will tell you what the members' habits are, if you ask her.
 
@@ -352,9 +356,9 @@ The catalogue PC in the library shows the public forum for free: who posts, and 
 <summary>Recipe</summary>
 
 1. \==action: Read the forum on the library catalogue PC==, and note who posts under what name.
-2. \==action: For a member's own account, drop their raffle card near them==, wait for the scan, then read the capture log and sign in on the foyer portal PC.
-3. \==action: Ask Siobhan about the forum's shared login==, and read the forum PC's sign-in list for the odd entry. If it asks you to flag one, check it against what you have before you do. Your own attempts show in that list tagged **YOU** ("This is your own sign-in attempt."), and flagging one costs nothing.
-4. Optional: \==action: try Ravi Menon's captured login on the forum PC==. It opens that PC's logs without the shared admin login. The door controller PC does not take members' accounts, so the same login is refused there.
+2. \==action: For a member's own account, drop their raffle card near them==, wait for the scan, then read the capture log and sign in on the foyer portal PC. The profile shows whether they are on the Below board.
+3. \==action: Try Ravi Menon's captured login on the forum PC== in the secretary's office. It opens that PC's logs. The door controller PC does not take members' accounts, so the same login is refused there.
+4. \==action: Read the forum PC's sign-in list for the odd entry==. If it asks you to flag one, check it against what you have before you do. Your own attempts show in that list tagged **YOU** ("This is your own sign-in attempt."), and flagging one costs nothing.
 5. \==action: Confirm the slot on the board== before you count it.
 
 </details>
@@ -375,7 +379,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Get an owner to leave their room==: drop something of theirs well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from the fridge behind Kwame's bar, put out near where people are sitting, draws the peckish off too.
+1. \==action: Get an owner to leave their room==: drop something of theirs (lost property, or a thing they left lying about) well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from the fridge behind Kwame's bar, put out near where people are sitting, draws the peckish off too.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
 3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish **The hatch card mail** for her), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
 4. \==action: Confirm the slot on the board== before you count it.
@@ -488,7 +492,7 @@ Four things close a route. A witness who goes Cold, or who refuses to show you s
 
 A member is in the circle when two signs are inked on their card: the "Sign wanted" find from any two of the slot sections above. Any two will do, and you do not need more. If a card has one sign, you are not done: find another route, or leave that member alone. Three ruled out (three slots filled with a find that is not a sign) clears a member. Knocking down an innocent puts an honest person on the floor and brings the tide in.
 
-**The Deduced stamp:** a card has room for only so many signs across the whole board. Once every other card is full, a missing sign can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
+**The Deduced stamp:** each game has a fixed number of signs across the whole board. Once every other card is full, a missing sign can only belong to one person. When the count leaves it nowhere else, the board stamps that person **Deduced**.
 
 </details>
 
@@ -509,14 +513,12 @@ A member is in the circle when two signs are inked on their card: the "Sign want
 
 **Where:** through the vestry, down the stair, once the way below has opened. **What it needs:** put Dagon down, then close the tide gate.
 
-![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor in front of him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
-
 > Hint: What you did upstairs decides what you meet down here. Fewer wrong calls, and fewer errands done for the circle, mean a weaker thing to face.
 
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler to start the rite** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once a member has been handed in, revealed, beaten or wrongly knocked out). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
+Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler to start the rite** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once a member has been revealed, beaten or wrongly knocked out). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
 
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
@@ -539,6 +541,8 @@ If you reload the page after the way has opened, the rite screen stays shut so y
 
 <details markdown="1">
 <summary>Nudge: the fight</summary>
+
+![The undercroft below the lodge: Dagon at the centre with his health bar, a ring warning on the floor in front of him, and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
 
 You can block and strike. **F** or right-click punches (jab, jab, cross in a quick run), hold **Q** to block, and **E** punches a hostile NPC. On a touch screen use the Punch and Block buttons at the bottom right. Esc, then Controls, lists them all. Mashing the attack loses against the strongest form of Dagon, so time your blocks to his wind-ups and break off to hit.
 
@@ -596,7 +600,7 @@ Below, your objectives read **Stop the rite**: **Go down to the undercroft (the 
 
 ### For defenders
 
-The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one captured login, and the forum's admin login was shared. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk did, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking. Correcting a stranger's wrong claim about someone hands over the true version, so let it pass.
+The night runs on ordinary human reflexes an attacker uses. The raffle works because people do not refuse a free draw and will scan an unknown QR code at a familiar desk. The portal gives up a whole profile from one captured login, and the forum's admin login was shared. Members leak each other's whereabouts because gossip feels harmless. A message that says the rite has moved gets followed by whoever thinks it is meant for them. Courtesy, reciprocity and routine are the attack surface. The defences are the dull ones: multi-factor authentication so one captured password is not enough, never typing credentials into a page reached from a QR code, never sharing an admin login, not choosing a PIN from a date you have posted online, and treating who-was-where as sensitive even among friends. Badges can be copied, so a reader that checks only a card number is weak without a second factor, and a badge belongs on a lanyard that stays out of a stranger's reach. A helpdesk should verify a caller against something the caller cannot guess and lock the account after a few failures (the lodge desk does, after three). A favour from a stranger is a debt they plan to collect, and praise is a lever; verify requests, whoever is asking. Correcting a stranger's wrong claim about someone hands over the true version, so let it pass.
 
 ## Further Reading
 
