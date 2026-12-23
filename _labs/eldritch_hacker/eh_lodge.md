@@ -326,7 +326,7 @@ The vestry reader logs which enrolled print opened the door, and when. You read 
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Open the vestry reader with a lifted print, then read its log inside==. Three prints work: Ravi Menon's coffee cup in the Great Hall, Harriet Quayle's sherry glass in the bar, and Siobhan Doyle's mug in her office. The first two are there from the start. Lift one with the print kit and match it to a name. The visit is logged under that name, and its owner may remark on it.
+1. \==action: Open the vestry reader with a lifted print, then read its log inside==. Three prints work: Ravi Menon's coffee cup in the Great Hall, Harriet Quayle's sherry glass in the bar, and Siobhan Doyle's mug in her office. Lift one with the print kit and match it to a name. The visit is logged under that name, and its owner may remark on it.
 2. \==action: Or read the door log in the secretary's office==, which needs a staff card. That log refuses a card that is not on its list; the staff trick in the tricks stage is another way in. If the office or its door log is shut, work the key safe: the notice board names the alarm company, and a call to Siobhan's desk line from the lodge phone, posing as them, is the way to the code.
 3. \==action: Read what members recorded==: the AV laptop in the hall, and photos on a member's phone.
 4. \==action: Confirm the slot on the board== before you count it. A member placed in the Great Hall or on the terrace was not at the door.
@@ -518,7 +518,7 @@ A member is in the circle when two signs are inked on their card: the "Sign want
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler to start the rite** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once a member has been revealed, beaten or wrongly knocked out). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
+Your objectives show **Unmask every cultist, or do an errand for an honest member** from the start, and **Tell your handler to start the rite** once the way has opened. It opens four ways. First, the seal route: finish the errand of one honest member. Second, the last bell, an hour after the briefing. Third, with every cultist unmasked, choose **[Report in]** in the handler's thread (it appears once you have given a member the result of their errand, or a member has been revealed, beaten or wrongly knocked out). Fourth, the tide: if the water reaches the skull, the rite screen opens by itself and cannot be closed. With every cultist unmasked he says "That's every cultist unmasked. Say when and the rite starts." with **[Start the rite.]** or **[Not yet.]**. If you are short he says "That's not all of them. Keep at it.", and if the line is down, "The line's down. Try again."
 
 Before the way opens you can also choose **[I'm ready to go below.]**. If it is too soon he says "Not yet. The way down opens once every cultist is unmasked, or once you've done an errand for an honest member." A wrong knock-out does not open the way.
 
@@ -585,14 +585,14 @@ Below, your objectives read **Stop the rite**: **Go down to the undercroft (the 
 | "Someone has been at the evidence…" | A wrong accusation warned the circle, and evidence you had not found is gone. Your board shows what was lost. |
 | "Ready to hand over. You cannot take it back." | Both steps of an errand are done. Check the member's card before you decide. |
 | A member's greeting turns curt | Their mood dropped to Wary or Cold. Ease off and look for a favour. |
-| A member stops giving you anything new | Cold. Hand back lost property to thaw them. Burned is final. A member you wrongly knocked down shows Wronged and stays silent. |
+| A member stops giving you anything new | Cold. Drop their lost property near them to thaw them. Burned is final. A member you wrongly knocked down shows Wronged and stays silent. |
 | "NOT ARMED" at the tide gate | Dagon is still standing. Put him down, then the gate will close. |
 
 ## What You Did
 
 - **Elicitation and rapport.** You got people to volunteer what they knew by being easy to talk to and doing favours first, rather than interrogating.
 - **Pretexting.** Your cover as a prospective member, and each errand you took on, was a pretext: a story that let you move around, open things and ask questions without being challenged.
-- **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The guest mailbox on the foyer PC carries lures of the same kind, and the rite-moved message is one more.
+- **A phishing lure and credential harvesting.** The raffle card was bait. A free draw and a code to scan is the everyday shape of a QR phishing lure, and it harvested a members'-portal login. The rite-moved message is a lure of the same kind.
 - **Unauthorised account access.** Signing in as a member with a captured login and reading their profile is account takeover. Where the same password also opened the forum PC, that was password reuse: one captured login becomes two. A different password for each service stops it. The free reading of the public forum on the catalogue PC is the OSINT half.
 - **Vishing, keyloggers and physical bypass.** You talked a helpdesk into a password reset over the phone, clipped a hardware keylogger behind a keyboard, dusted and picked locks, and lifted a fingerprint to fool a reader.
 - **Signature tricks.** Each person had one weak spot: a badge you could clone (badge cloning), a favour that earned a favour (quid pro quo), praise (flattery), a buyer, researcher or harbour-office story (pretexting), a borrowed name (impersonation), and a wrong claim the barman could not leave uncorrected (a deliberate false statement, a kind of elicitation). A trick was free with someone who trusted you; forcing one cost goodwill, and a failed try sometimes sent a warning to someone else.
