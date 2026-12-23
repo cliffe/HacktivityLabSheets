@@ -537,7 +537,7 @@ Note that the victim user has the extra ability to act as a superuser (root). As
 sudo cat /home/bystander/flag
 ```
 
-> Flag: **Submit all flags to Hacktivity to show you have completed these tasks.**
+> Flag: **Submit all flags to Hacktivity (in Break Escape, use the Flag Submission Terminal) to show you have completed these tasks.**
 
 ## Conclusion {#conclusion}
 

@@ -460,7 +460,7 @@ Based on what you have learned:
 
 \==action: Run a SYN scan against the VM(s), but don't randomise the port order during scanning.==
 
-\==action: Run a SYN scan against the VMs, checking every possible port (this may take a while - check the man page if you're not sure how to scan all ports).== ==hint: There is a service you may have missed earlier, and a familiar vulnerability! Find and submit the flag to Hacktivity!==
+\==action: Run a SYN scan against the VMs, checking every possible port (this may take a while - check the man page if you're not sure how to scan all ports).== ==hint: There is a service you may have missed earlier, and a familiar vulnerability! Find and submit the flag to Hacktivity (in Break Escape, use the Flag Submission Terminal)!==
 
 ### Nmap timing and performance {#nmap-timing-and-performance}
 
@@ -536,7 +536,7 @@ The above command will connect to each port from 1 to 2000 (with a timeout of 1 
 
 \==action: Connect to each of the open ports you detected earlier, and view any banners.==
 
-> Flag: **Find and submit flags to Hacktivity!**
+> Flag: **Find and submit flags to Hacktivity (in Break Escape, use the Flag Submission Terminal)!**
 
 > Hint: One of the flags is encoded using a common encoding method, and you will need to decode it.
 
