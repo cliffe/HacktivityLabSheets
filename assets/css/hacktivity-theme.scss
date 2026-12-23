@@ -1006,6 +1006,15 @@ table {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+// The page itself can't scroll sideways on a phone, so a table wider than the
+// screen scrolls inside its own box; otherwise its last columns are cut off.
+@media (max-width: 767px) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 th, td {
   border: 1px solid var(--panelborder-color);
   padding: 0.75rem 1rem;
