@@ -61,7 +61,7 @@ You are Agent 0x00, a SAFETYNET field agent. SAFETYNET read ENTROPY's order to b
 You do not need any prior knowledge before you start. The Vigenere cipher is taught in the warm-up and in **Concepts**; everything else builds on skills from earlier missions.
 
 1. \==action: Start the Break Escape mission **Digital Archaeology**==.
-2. \==action: Watch the opening briefing, then close it==. You get one answer to give the team. Agent HaX rings your phone a couple of seconds later.
+2. \==action: Watch the opening briefing, then close it==. You get one answer to give the team. Agent HaX rings your phone shortly afterwards.
 3. \==action: Go north through the shutter into the open stacks==, or pick the dock office door to the west and go through the front desk.
 4. \==action: Open your phone whenever you are unsure==. Agent HaX offers hints and field guides as you go.
 
@@ -149,7 +149,7 @@ The safe is the clearest lesson. The policy says choose your own code, so the di
 
 A keycard is a small chip that answers a reader at short range. The cloner has three steps: **read** the card, **crack** its keys if they are not defaults, then **emulate** the saved card at a reader.
 
-Some cards are simple (an EM4100 badge answers with a fixed number and copies in one read). Others are harder: a MIFARE Classic with custom keys makes the cloner run a recovery attack before it can read it, which takes about fifteen seconds here. The cloner is passive until you start it, so the trick is to stand close to the owner and keep them there, in conversation, until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
+Some cards are simple (an EM4100 badge answers with a fixed number and copies in one read). Others are harder: a MIFARE Classic with custom keys makes the cloner run a recovery attack before it can read it, which takes a little while here. The cloner is passive until you start it, so the trick is to stand close to the owner and keep them there, in conversation, until it finishes. A card anyone can read from an arm's length away is a key you have handed out.
 
 When the keys are cracked, press **Save**. The read is not kept until you do. To use the copy, open the cloner at the reader, choose the card from **Saved**, and emulate it.
 
@@ -222,7 +222,7 @@ In the game the coded line comes from your handler, and the key is painted on th
 
 ### Matching a Hand {#handwriting}
 
-Two documents in the restricted area carry the same handwriting: an old training notebook that HaX scanned, and Nightshade's candidate file from the plan cabinet. Comparing them is not a cipher, it is a reading: the same hand on both pages ties the person who wrote the notebook to the person assessed in the file. The game asks you to hold them side by side and say whether it is the same hand. This is how an investigator ties a document to a person when there is no signature to trust.
+Two documents are worth comparing by handwriting: an old training notebook that HaX scanned, and Nightshade's candidate file from the plan cabinet. Comparing them is not a cipher, it is a reading: you look at how the letters are formed. The game asks what you see when you hold them side by side. This is how an investigator ties a document to a person when there is no signature to trust.
 
 ### The Choices and Their Cost {#choices}
 
@@ -466,7 +466,7 @@ Inside are the **Reading** (several pages), the **Key Card, Tape Store**, a smal
 <details markdown="1">
 <summary>Nudge</summary>
 
-Use the tape store card to get in. The **Shelf Marks** chart on the wall is the key for the cipher. The coded line is the **Catalogue: salvage cage** note HaX gives you after the first flag (it is also at the foot of the drop terminal screen, and she quotes it if you ask about the keypad). The chart lists a word for each bay and says each keypad's code is keyed to its own bay's word. The keypad guards the salvage cage, which is Bay 12. At the CyberChef Workstation, paste the coded line, add **Vigenère Decode**, and set the key to that bay's word. The decoded word opens the salvage cage keypad.
+Use the tape store card to get in. Something on the tape store wall is the key, and the coded line came from the drop terminal after your first flag. Work out which entry on the wall belongs to the room with the keypad.
 
 HaX offers the archive-codes field guide once you have reached the keypad. The shelf marks chart is on the tape store wall.
 
@@ -577,11 +577,11 @@ Many choices from this night carry into Mission 10, including the recruiter's sa
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Hear Tesseract's call and HaX's warning==, and choose the option that says you understand. The two-minute count starts when you do.
-2. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
-3. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
-4. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.
-5. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there.
+1. \==action: Hear the Architect's call and HaX's warning==, and choose the option that says you understand. The two-minute count starts when you do.
+2. \==action: If you closed the call without choosing== the option that says you understand, open HaX's thread and choose **[Understood.]** there.
+3. \==action: Run to the open stacks and east to the server closet==. The night guard stops challenging you once the count has started.
+4. \==action: Find the lead labelled for Tomb Beta's uplink== on the floor, glowing red.
+5. \==action: Pull the uplink lead== (the task "Pull his uplink in the server closet"). The wipe stops. If the contractor is still in the closet, he warns you once, then attacks after you pull it: fight him or walk out.
 6. \==action: Go back to HaX's phone== once the wipe is settled. **[Bring me in.]** is hidden while the count runs.
 
 </details>
@@ -649,7 +649,7 @@ If you pulled the Alpha recordings from the recruiter's deck, the tape store's r
 <details markdown="1">
 <summary>The shredder and the tape wipe</summary>
 
-Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage. At the cabinet it goes once you have taken Nightshade's file and closed the screen: you hear the shredder, and the box on the feed table is left empty. Talking her down needs Nightshade's file in your hand, so by then the box has gone: it stops the rest of her night's shredding, not that box. Knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him: the Social Fabric letters give you something to say to him, and without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. Until you first go into the closet, the **IT Closet Card Reader** beside its door in the open stacks shows that his card went in and he is still inside. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
+Two more things burn tonight, and neither is needed to finish. In the cage the director is shredding a box of legacy files. HaX warns that the box goes into the shredder the moment you go to the plan cabinet or step out of the cage. At the cabinet it goes once you have taken Nightshade's file and closed the screen: you hear the shredder, and the box on the feed table is left empty. Talking her down needs Nightshade's file in your hand, so by then the box has gone: it stops the rest of her night's shredding, not that box. Knocking her out or leaving carries its own cost. In the server closet off the open stacks, the contractor Jesse Tran is wiping old interview reels; what you saved from the bins decides what you can say to him. The Social Fabric letters give you a line to use; without them the only way to stop him is to grab his arm, which makes him hostile and ends in a fight in the server closet. The **Legacy Interviews Wipe Console** (Series LI) is his, and it is locked to his session. Until you first go into the closet, the **IT Closet Card Reader** beside its door in the open stacks shows that his card went in and he is still inside. The **Alpha Tape Deck Controller** in the director's office is the other wipe in the building. The optional tasks "Stop Sorensen's shredding" and "Stop Jesse Tran's tape wipe in the server closet" track both. Neither choice is scored right or wrong.
 
 ![The IT Closet Card Reader open in the open stacks. It reads: IT CLOSET. Last card: J. TRAN, IT contractor, 22:52. Still in.]({{ site.baseurl }}/assets/images/safetynet/m09_digital_archaeology/14-it-closet-card-reader.png)
 
@@ -719,7 +719,7 @@ Work through these after you finish. Use your own run: your choices and your end
 
 > Question: In the identity scene you answered your handler. What did you say to her, and what would you have needed to know to answer differently?
 
-> Question: With two minutes on the clock you could keep only one thing. What did you go for, what did you leave, and how did you decide so fast?
+> Question: With two minutes on the clock, what did you go for, what did you leave, and how did you decide so fast?
 
 > Action: Write a short debrief of your own run, as if to Agent HaX. State what you saved from the bins, what you did with the recruiter's offer, whether you sent the notice, and one thing you would do differently.
 
@@ -735,7 +735,7 @@ These questions are about the work you did on the two servers. The steps are in 
 
 ## What You Did {#what-you-did}
 
-You got into a records archive after hours, cloned a card across a counter, lifted a thumbprint off a stamp, matched a handwriting sample, and worked a six-digit safe out from the director's own paperwork. You decoded a Vigenere line with a key painted on a wall, took two servers with the companion sheet, and finished with a two-minute race to keep the last server's defences list. Along the way you chose what to save from the bins, how to answer a recruiter, and whether to send a vendor notice. Your credits record each of those.
+You got into a records archive after hours, cloned a card across a counter, lifted a thumbprint off a stamp, compared two samples of handwriting, and worked a six-digit safe out from the director's own paperwork. You decoded a Vigenere line with a key painted on a wall, took two servers with the companion sheet, and finished with a two-minute race to keep the last server's defences list. Along the way you chose what to save from the bins, how to answer a recruiter, and whether to send a vendor notice. Your credits record each of those.
 
 ## Further Reading {#further-reading}
 
