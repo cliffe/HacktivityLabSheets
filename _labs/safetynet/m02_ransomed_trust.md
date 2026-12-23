@@ -67,7 +67,7 @@ The game teaches by doing. The questions are in this sheet, after the game.
 
 The work on the hospital's backup server (the Kali Console, the Drop-Site Terminal and the flags) is in the linked companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/), so you can play the rest without it.
 
-> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** gives exact steps, and none of them prints a code or a name, so leave those closed until you have tried.
+> Note: The server challenge is generated for your game. The flag values are not the same as anyone else's, so this sheet never gives you one. A few codes in the building are fixed, but each is something you work out from clues in the hospital. The hints and Nudges say where a clue is and what shape the answer takes. Only a **Recipe** walks through the whole stage step by step, so leave those closed until you have tried. Even a Recipe never prints a flag, password, PIN or code: it tells you where to find it.
 
 ## Getting Started {#getting-started}
 
@@ -473,7 +473,7 @@ Read **Gary's Password List**. It lists a short run of passwords he describes as
 
 1. \==action: Read Gary's Password List==.
 2. \==action: Try the entries on Gary's Workstation one at a time==, exactly as written.
-3. \==action: Open the notes it holds and read them==. They are about the backup server; the companion sheet picks that up.
+3. \==action: Open the notes it holds and read them==. They are about the backup server; [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/) picks that up.
 
 </details>
 
@@ -554,6 +554,15 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 > Hint: This door wants Gary's card, not a key and not a pick. Inside, the **Spare Network Port** is the only connection in the building that reaches the backup server, and your **SAFETYNET Field Kit** plugs into it. That sets up the Kali Console and the **SAFETYNET Drop-Site Terminal**. The room also holds the CyberChef Workstation, the Hospital Recovery Console and a rack with a lockbox in it.
 
 <details markdown="1">
+<summary>Nudge</summary>
+
+The Server Room card reader does not take a key and cannot be picked, so the way in is the keycard from Gary Whitlock in the earlier stages. Once you are inside, the one thing to do before anything else is plug the **SAFETYNET Field Kit** into the **Spare Network Port**. That is what puts the Kali Console and the Drop-Site Terminal in the room. Then look at the rest of the room: the Printed Note in the rack and the lockbox beside it each have a stage of their own below.
+
+**To learn more in game:** the server work itself is in the companion sheet. This stage only gets you in and set up.
+
+</details>
+
+<details markdown="1">
 <summary>Recipe</summary>
 
 1. \==action: Use the Server Room Keycard on the reader==.
@@ -614,9 +623,9 @@ Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
-1. \==action: Get the fourth flag from the server work== (the companion sheet covers how).
+1. \==action: Get the fourth flag from the server work== (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/)).
 2. \==action: Enter it at the ENTROPY Lockbox in the rack==, not at the drop-site terminal.
 3. \==action: Take Ghost's Key Drive and read the manifesto and the Affiliate Handling Note==.
 4. \==action: Go to the Patient Ward at once== if the Ward 3 clock has started. It does not start if you have already paid or already used Ghost's keys.
@@ -645,11 +654,11 @@ The sales letter in **Dr. Kim's Safe** is a separate thing (see Optional Side Co
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Watch the briefing and ask HaX how they got in==, then take the job. The aim appears when you arrive.
 2. \==action: Read the Ransomware Incorporated Proposal in the Boardroom== (optional, and it points you at the server).
-3. \==action: Submit the second flag from the backup server at the drop-site== (the companion sheet covers the server work).
+3. \==action: Submit the second flag from the backup server at the drop-site== (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/) for the server work).
 4. \==action: Read Ghost's Deployment Log and Invoice== from your inventory.
 
 </details>
@@ -727,7 +736,7 @@ The badge number you compare against comes from Ghost's operational log. The fou
 
 </details>
 
-> Warning: On the phone, HaX only pushes back on a wrong name or a weak reason, and it costs nothing. Accusing someone to their face is different. Put it to Val, Dr. Kim or Gary without a document behind it and it is recorded as a wrong suspect. Dr. Kim and Gary both end the conversation, and Val ends the conversation. If you never name the insider, they find you at the Emergency Comms Relay and walk out past you.
+> Warning: On the phone, HaX only pushes back on a wrong name or a weak reason, and it costs nothing. Accusing someone to their face is different. Put it to Val, Dr. Kim or Gary without a document behind it and it is recorded as a wrong suspect. Dr. Kim, Gary and Val each end the conversation. If you never name the insider, they find you at the Emergency Comms Relay and walk out past you.
 
 ### Ghost Reaches the Ward: Ward 3 {#hints-ward3}
 
@@ -829,9 +838,9 @@ Refusing to pay is whichever of the other routes you can actually reach. A short
 <summary>Recipe</summary>
 
 1. \==action: Open the Hospital Recovery Console== and read each slot.
-2. \==action: Load what you hold== (the manifest and the offline keys, if you have them).
-3. \==action: Choose a restore source and confirm==.
-4. \==action: Read the cost bullets for each route before you confirm==, then check your phone and the ward if HaX says someone needs you.
+2. \==action: Check the slots show what you hold== (the manifest, the offline keys and the attacker's key drive). There is nothing to load by hand.
+3. \==action: Pick a route and read its cost bullets==, then confirm or back out.
+4. \==action: Check your phone and the ward== afterwards if HaX says someone needs you.
 
 </details>
 
@@ -886,6 +895,19 @@ The credits also say what happened on Ward 3, who you named as the insider, whet
 </details>
 
 After you decide, ==action: finish anything you still want to read, then take the debrief with HaX==.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Get the Boardroom door open==. It is a four-digit keypad. If you have not already, find the note someone in the building keeps of it.
+2. \==action: Check you have finished the server work for the second and fourth flags== (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m02-ransomed-trust-vm-technical-steps/)). The relay stays locked until both are submitted.
+3. \==action: Use the Emergency Comms Relay terminal==. If it says INCIDENT STATEMENT ON HOLD, read why: Ward 3 may still have an emergency, or the hospital may not yet have chosen how to recover, or the wards may still be reporting in after your choice. Deal with that and come back.
+4. \==action: Read what the relay lists== and choose to transmit everything or keep it internal. Confirm, or back out and think again first.
+5. \==action: Deal with the insider== if you have not named them. When you close the relay they step between you and the door, and that scene ends the mission.
+6. \==action: If a **Before the mission ends** box appears, choose Keep going or End the mission now==. Keep going lets you finish optional tasks first.
+7. \==action: Take the debrief with HaX at headquarters== and choose the questions you want answered. The credits follow.
+
+</details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 

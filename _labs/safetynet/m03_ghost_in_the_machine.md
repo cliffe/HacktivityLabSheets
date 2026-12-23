@@ -236,7 +236,7 @@ The records you recover describe Zero Day as a supplier, not an attacker: it arm
 
 ## Stuck? Hints, Stage by Stage {#hints}
 
-Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** or **Steps** last.
+Find the stage you are on. Read the hint, then go back and try. If you are still stuck, open **Nudge**. Open **Recipe** last.
 
 > Tip: Before you open any hint, ask yourself three questions. What is this clue made of, and what does its own description say? What shape does the lock or terminal want: a card, a password, a PIN, a flag? And have I actually looked everywhere the last room offered?
 
@@ -258,7 +258,7 @@ Talk to Ffion Rees and sign in for your visitor badge. The conference-room door 
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Ffion Rees and sign in== to get your visitor badge.
 2. \==action: Choose **[Lean in and let the cloner read her badge.]**== (after the briefing's cloner explanation, trying the reader, or asking HaX about cloning).
@@ -293,7 +293,7 @@ If she gets back while you are reading, she says "That's my laptop. Can I help y
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Ffion, then close the conversation== so Yusuf is sent for coffee and Zainab follows.
 2. \==action: Watch the coffee station== and listen to the pair chat there.
@@ -322,7 +322,7 @@ Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Talk to Victoria Sterling== (this meets her).
 2. \==action: Choose **[Step to the whiteboard and let the cloner read her badge.]**== to go to the board and start the read.
@@ -331,6 +331,8 @@ Choose **[Step to the whiteboard and let the cloner read her badge.]**. Going to
 5. \==action: Press Save in the cloner== to keep the Executive Keycard.
 
 </details>
+
+> Tip: If you closed the cloner after the read finished and before pressing Save, talk to Sterling again and choose **[Lean back towards the whiteboard. The cloner needs another read.]**.
 
 > Warning: If you knock Sterling out instead, her card comes off when she goes down. Pick it up. HaX can also send Nightshade's copy if it never reached your kit. You lose the interview and it goes on the record. Cloning quietly is the clean route.
 
@@ -349,6 +351,16 @@ The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's ca
 
 </details>
 
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Finish anything you want to do by day== (there is little).
+2. \==action: Walk out of the conference room into the main hallway==. The night scene plays.
+3. \==action: Talk to Ffion at the desk== if she is there, and answer in your own way. She then packs up and leaves.
+4. \==action: Head for the executive wing and the server room==. The building is shut and a guard is on patrol, so take the next two stages in turn.
+
+</details>
+
 ### The Server Room {#hints-server-room}
 
 **Where:** the server room, north off the main hallway, at night. **Goal:** get in and reach the Training Lab Terminal.
@@ -358,7 +370,16 @@ The day staff are gone by then. Zainab and Yusuf vanish the moment Sterling's ca
 > Hint: This door wants Sterling's executive card, not the receptionist's. Inside is a terminal onto their training network and a drop-site terminal where flags are submitted.
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Nudge</summary>
+
+The reader wants the executive keycard you saved from Sterling, not the receptionist's. Open your saved cards, pick the one that is Sterling's, and emulate it at the reader. Inside, the Training Lab Terminal is the way onto their training network, and the drop-site terminal is where flags are submitted.
+
+**To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The RFID cloning guide.]** if you want the card work again.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
 
 1. \==action: Emulate the saved Executive Keycard at the server-room reader==.
 2. \==action: Walk in and approach the Training Lab Terminal==.
@@ -423,11 +444,11 @@ Terry patrols a short loop. He stands at his post facing the office door, then w
 
 Lying to Terry about Sterling, or telling him you are SAFETYNET, does not end the matter. He leaves the wing to speak to her (after a lie he tells you he is going), so you get about twenty seconds of empty corridor. Then Sterling is alerted: HaX texts that a car has pulled up at the front, and Terry walks back in. A lie is challenged again on sight ("She sent nobody"); if you told him who you work for he comes back with a short excuse and you are not challenged a second time. Running from him in a confrontation also alerts her, because he radios her by name as he chases. Tackling him, waiting, bribing him or never meeting him does not.
 
-If Terry has already turned you back and you talk to him again, **[Wait, wait! Hear me out.]** gets you one offer: leave now and he won't call it in. Take it and the police stay out of it, though he won't talk the next time he catches you in the wing. Running or attacking from there is a fight, as above. If he has already rung it in, there is no offer, only an order to go.
+If you agree to leave and he catches you in the wing again, he gives you one last warning. You can go, offer him something or tell him you are SAFETYNET. The time after that, he reaches for his radio, and **[Wait, wait! Hear me out.]** gets you one offer: leave now and he won't call it in. Take it and the police stay out of it for now, but he won't talk the next time he catches you. Running or attacking from there is a fight, as above. If he has already rung it in, there is no offer, only an order to go.
 
 If you knock the guard out after he has gone to her (because you lied about Sterling or told him you are SAFETYNET), Sterling texts your phone herself, once, to say he has stopped answering his radio. Treat it as a sign she is alerted.
 
-An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you can stop the lies from becoming alerts, you keep both the time and the quiet.
+An alerted Sterling is packing. If you reach her before all four flags are in, you find her on the phone and you back out. Once she is alerted and all four flags are in, the **STERLING LEAVING** clock starts. If you still need flags, go to the server room and follow [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m03-ghost-in-the-machine-vm-technical-steps/). If you can stop the lies from becoming alerts, you keep both the time and the quiet.
 
 </details>
 
@@ -437,6 +458,17 @@ An alerted Sterling is packing. If you reach her before all four flags are in, y
 Sterling's office is a key lock, so you need the pick kit, and picking takes time out in the open. If the guard sees the pick in your hands he does not stop at talking: he turns hostile and you are in a fight. The game checks his line of sight once, at the moment the pick starts, so start the pick only once he has turned away.
 
 **To learn more in game:** open your phone, choose **[Send me a field guide.]** then **[The lockpicking guide.]**.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Go into the executive wing at night== and look along the corridor.
+2. \==action: Watch Terry Mott's loop==. He stands facing the office door, walks west with his back to it, waits, then comes back.
+3. \==action: Move while his back is turned== towards Sterling's office. If he challenges you, you can talk your way out, but each way costs you a clean night, so a fight or a lie is a choice, not a requirement.
+4. \==action: Start the lock pick only once he has turned away==. Sterling's office is a key lock, and he checks his line of sight once, at the moment you start.
+5. \==action: Go into the office== and carry on with her computer and desk.
 
 </details>
 
@@ -460,7 +492,7 @@ Pick the office door. The helpdesk slip on the monitor says the password was res
 </details>
 
 <details markdown="1">
-<summary>Steps</summary>
+<summary>Recipe</summary>
 
 1. \==action: Pick the office door==.
 2. \==action: Read the helpdesk slip on the monitor== for the password format.
@@ -510,6 +542,17 @@ The chain: whiteboard (ROT13) tells you where → Sterling's computer (password 
 The drive is Base64 over ROT13. At the CyberChef workstation, run From Base64 first, then ROT13, until it reads as plain text about Phase 2. Then open your phone and choose **[About the drive from her desk.]**. HaX asks what it says. The three readings appear only after CyberChef has shown the decoded text; pick the one that matches your own decode. This beat is optional, but it is the only way to get the "decoded by the agent" result; if you guess, the search team decodes it later instead.
 
 **Learn it:** ==action: Read your decoded text closely before you answer HaX==. Two of the three options are near-misses, so answer from what you actually decoded, not from memory.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Take the hidden drive from the drawer in Sterling's desk==.
+2. \==action: Open the CyberChef workstation and paste in the drive's text==.
+3. \==action: Add From Base64, then ROT13==, and read the output. It should now be plain English about Phase 2.
+4. \==action: Open your phone, choose **[About the drive from her desk.]**==.
+5. \==action: Pick the reading that matches your own decode==. Two of the three are near-misses.
 
 </details>
 
@@ -567,6 +610,19 @@ None of these is scored as right or wrong by the game; they change who is safe a
 </details>
 
 After a recruit, arrest or let-go choice, ==action: finish anything you still want to read, then close the conversation== and hear the debrief. If Sterling is knocked out, or the leaving clock has run out, ==action: choose **[I'm done in here. Bring me in.]** in HaX's thread, then **[On my way.]**==. If optional objectives are still open, the game asks before you commit, both at Sterling's final choice and at the bring-in; **Keep going** puts you back at the same choices (or leaves the call open, and you hang up to carry on). The debrief is followed by the credits.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Check all four flags are in== from the server work (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m03-ghost-in-the-machine-vm-technical-steps/)). The confrontation does not open until they are, and Settle Accounts also waits for HaX's revelation call, so take that call.
+2. \==action: Go to Danny Foster's office, across from Sterling's==, read his assessment, his email and his notes, and talk to him. Choose whether to protect him, name him, or leave it to him.
+3. \==action: Ask Danny for the site list== once the FTP flag is in, if you want to stop the next hospital's sale. Protecting him gets it phoned in for you.
+4. \==action: Read anything optional you still want==: Sterling's paper trail, the transaction log, the catalogue and the drive from her desk give you more to put to her.
+5. \==action: Go to the conference room and talk to Victoria Sterling==. Choose to work with her from inside (this needs the drive from her desk), arrest her, or let her go.
+6. \==action: Close the conversation and hear the debrief==. If she has gone or has been knocked out, choose **[I'm done in here. Bring me in.]** in HaX's thread, then **[On my way.]**. If the game asks about open optional objectives, choose Keep going or end the mission.
+7. The credits follow the debrief.
+
+</details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 

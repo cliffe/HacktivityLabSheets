@@ -394,7 +394,7 @@ Use Kevin's server room keycard on the reader. Inside is the IT Audit Station, t
 
 Submit the decryption key at the ENTROPY Encrypted Archive to open it. Inside are three documents: the Architect's authorisation, the ENTROPY Network Architecture and the Operation Shatter Target Database. Reading the network architecture is the reveal that ENTROPY is far bigger than Derek. Then open your phone and choose **Shatter is fake emergency alerts to millions. They expect people to die.** in Agent HaX's thread to report it. You must report before she will take your debrief call.
 
-The mission only closes once every server flag is in: the archive key, the two flags you submit at the SAFETYNET Drop-Site Terminal, and the launch code at the end. The companion sheet covers finding them.
+The mission only closes once every server flag is in: the archive key, the two flags you submit at the SAFETYNET Drop-Site Terminal, and the launch code at the end. The companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m01-first-contact-vm-technical-steps/), covers finding them.
 
 </details>
 
@@ -427,13 +427,13 @@ A fight has a clock on it. If you choose to fight him, or hit him first once you
 <details markdown="1">
 <summary>Nudge: stopping the attack</summary>
 
-After the confrontation the launch device ends up with you. On most paths Derek hands it over and it goes straight into your inventory; if he goes down in a fight, he drops it on the break room floor, so ==action: pick it up==. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching shows as a failed mission.
+After the confrontation the launch device ends up with you. On most paths Derek hands it over and it goes straight into your inventory; if he goes down in a fight, he drops it on the break room floor, so ==action: pick it up==. It is armed. The launch authorisation code from the server work aborts it. Enter that code and choose to abort, and Operation Shatter is dead. The device also offers a launch option; the game lets you make that choice, and the end credits and debrief record what followed. Launching does not stop the game, but it counts as SAFETYNET failing the operation.
 
 If Derek filled the **SENDING** bar in a fight, a **SHATTER LAUNCH** countdown starts at five minutes. ==action: Deal with Derek, take the device and abort it with the code== before the clock reaches zero. You can also launch at once. The countdown stands still and reads **PAUSED** while you are on the Kali terminal or its VM Controls, the drop-site terminal or the launch device, or in another tab or window, so fetching the code does not cost you time on the clock. It carries on about two seconds after you come back.
 
 If it runs out, the messages go out. That is a failure for SAFETYNET, not a game over: deal with Derek if he is still up, ==action: enter the code on the device anyway== for the prosecution, and report to Agent HaX. The debrief and credits still play.
 
-**To learn more:** the launch code comes from the server work. The companion sheet covers that stage if you do not have it yet.
+**To learn more:** the launch code comes from the server work. The companion sheet, [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m01-first-contact-vm-technical-steps/), covers that stage if you do not have it yet.
 
 </details>
 
@@ -450,6 +450,17 @@ None of these are scored as right or wrong by the game; they change who is safe 
 </details>
 
 After you decide, ==action: finish the launch device==. If you abort, Agent HaX rings you with a short stay-put call (if you have already reported, it offers **Debrief now**); if you launch, she sends a text. You need to have reported Operation Shatter before the debrief (see the archive stage). If you report after using the device, she offers it straight away: choose **I'm ready now.**, or **Give me a minute.** to finish up first. Otherwise ==action: open her thread and choose **Operation Shatter resolved, I'm ready for debrief**== (after a launch the option reads **It went through. I'm ready to report.**). That starts the debrief, and the mission ends when the debrief is over. If you still have optional objectives open, the game first asks whether to end the mission now or keep going; if you keep going, the option stays in her thread.
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Read the ENTROPY Network Architecture document== from the opened archive, if you have not already. Derek will not engage until you have.
+2. \==action: Go to the break room and talk to Derek Lawson==. Choose how to resolve it: fight, arrest, try to recruit him, expose him publicly or demand his surrender. Each hands you the ENTROPY Launch Device (if you knock him out, pick it up from the floor).
+3. \==action: Open the launch device== and enter the launch authorisation code from the server work. Choose to abort.
+4. \==action: Answer Agent HaX's call or text== once the abort is confirmed. If you have not yet reported Operation Shatter, do that in her thread first.
+5. \==action: Choose to head in for the debrief== when you have finished in the office. The credits follow it.
+
+</details>
 
 ### What the Tools and Locks Are Telling You {#error-messages}
 
