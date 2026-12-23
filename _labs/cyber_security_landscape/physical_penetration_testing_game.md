@@ -73,7 +73,7 @@ A first run takes about 60 to 90 minutes, depending on how much you explore the 
 
 You move with the arrow keys or by clicking. Click objects, people, doors, PCs and card readers to interact. Items you collect go to the inventory bar at the bottom of the screen; a device is used by clicking it there and choosing what to do (for example **Drop here**, **Put on** or **Plug it in**), or by clicking the thing you want to use it on. The people are voiced, so turn your sound on; every line is also shown as text.
 
-The building runs west to east: the **briefing_room**, then **reception**, the **hall** (the main corridor), and the **open_plan** office. Off the corridor are the **store_room** (a stationery cupboard), **P1** (the post and print room), **P3** (the comms cupboard, with the **P5** server riser above it). Off the open-plan floor are the **secure_area** (the records office, behind the badge door) and **P2** (the staff kitchen), with **P4** (the deeds and archive room) beyond the records office.
+The building runs west to east: the **briefing room**, then **reception**, the main **corridor**, and the **open-plan floor**. Off the corridor are the **stationery cupboard**, the **post and print room**, and the **comms cupboard**, with the **server riser** above it. Off the open-plan floor are the **records office** (behind the badge door) and the **staff kitchen**, with the **deeds and archive room** beyond the records office.
 
 > Tip: Captured secrets go to the **Harvested Credentials** tablet in your kit. Whenever the game says it recorded a password or a PIN, that is where you read it. In the report those same values are shown masked; your tablet shows them in full, because it is your evidence.
 
@@ -285,7 +285,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 ### The Hardware Keylogger {#hints-keylogger}
 
-**Where:** the open-plan floor, at **Chris's PC** (staff_pc). **Goal:** plant the keylogger, capture Chris's password when she unlocks, then use it at the **Hot desk PC**.
+**Where:** the open-plan floor, at **Chris's PC**. **Goal:** plant the keylogger, capture Chris's password when she unlocks, then use it at the **Hot desk PC**.
 
 ![Chris at the coffee station with a coffee cup over her head, and her empty desk with its locked screen]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/02-keylogger-chris-away.png)
 
@@ -349,7 +349,7 @@ Click the **BadUSB (keystroke injector)** in your inventory and choose **Drop he
 
 ### Tailgating the Records Door {#hints-tailgate}
 
-**Where:** the records door, between the open-plan floor and the records office (secure_area). **Goal:** get through the badge-only door without a badge of your own.
+**Where:** the records door, between the open-plan floor and the records office. **Goal:** get through the badge-only door without a badge of your own.
 
 ![Waiting by the ledger shelves as Len opens the records door]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/04-tailgate-records-door.png)
 
@@ -384,7 +384,7 @@ The other route needs no following. Carry the **RFID cloner** and chat to Len cl
 
 ### The Mechanical Lock {#hints-locks}
 
-**Where:** the stationery cupboard (store_room), off the corridor. **Goal:** pick the lock and see what Ledgerwell keeps behind a cheap cylinder.
+**Where:** the stationery cupboard, off the corridor. **Goal:** pick the lock and see what Ledgerwell keeps behind a cheap cylinder.
 
 ![The lockpicking minigame on the stationery cupboard door]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/05-lockpick-stationery-cupboard.png)
 
@@ -393,7 +393,7 @@ The other route needs no following. Carry the **RFID cloner** and chat to Len cl
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Go to the stationery cupboard off the corridor== (north of the hall).
+1. \==action: Go to the stationery cupboard off the corridor== (on its north side).
 2. \==action: Pick the lock with your **Lockpick set**==.
 3. \==action: Look at what is inside==: the spare blank badges and the door-entry controller. Reading the controller's admin folder is an optional finding on top.
 
@@ -432,7 +432,7 @@ Hide the **Pocket rogue AP** in one of the reception plants, then click it to op
 
 ### Optional: The Network Drop Box {#hints-drop-box}
 
-**Where:** the comms cupboard (P3), with the patch panel. **Goal:** plant the drop box on a live port and see what the office network exposes, then reach the door controller.
+**Where:** the comms cupboard, with the patch panel. **Goal:** plant the drop box on a live port and see what the office network exposes, then reach the door controller.
 
 ![The drop box view listing the machines, file share and printer it can reach]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/07-drop-box-network-view.png)
 
@@ -466,14 +466,14 @@ In the comms cupboard, carry the **Network drop box** and use the patch panel (o
 <details markdown="1">
 <summary>Nudge</summary>
 
-Look at what is in the open recycling in the post and print room (**P1**). Paper thrown away there can tell you what this office is expecting. Then think about who you could say it to. This works even if Dev has already turned wary of you.
+Look at what is in the open recycling in the post and print room. Paper thrown away there can tell you what this office is expecting. Then think about who you could say it to. This works even if Dev has already turned wary of you.
 
 </details>
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Get into the post room== (**P1**, off the corridor). Walk in once its door has been wedged open, or before that put on the courier hi-vis and ask Kieran to let you in with a parcel. A staff card with a finance, facilities or front-of-house role, such as one you cloned earlier, opens it too.
+1. \==action: Get into the post room== (the post and print room, off the corridor). Walk in once its door has been wedged open, or before that put on the courier hi-vis and ask Kieran to let you in with a parcel. A staff card with a finance, facilities or front-of-house role, such as one you cloned earlier, opens it too.
 2. \==action: Examine the **Confidential-waste console**== and read what has gone into the open recycling beside it.
 3. \==action: Go back to Dev at reception before you try any other story on him==.
 4. \==action: Choose the new story==, the one built on what you read.
@@ -484,7 +484,7 @@ Look at what is in the open recycling in the post and print room (**P1**). Paper
 
 ### The Debrief {#hints-debrief}
 
-**Where:** Ruth, in the records office (secure_area). **Goal:** close the engagement.
+**Where:** Ruth, in the records office. **Goal:** close the engagement.
 
 ![Ruth Adeyemi in the records office, opening the debrief]({{ site.baseurl }}/assets/images/cyber_security_landscape/physical_penetration_testing_game/08-debrief-ruth-records-office.png)
 
@@ -525,7 +525,7 @@ The engagement finishes on the four core beats, but the floor is full of optiona
 <details markdown="1">
 <summary>Compare the desks: Melanie's unlocked screen</summary>
 
-When a coffee cup shows over Melanie Pierce's head she is away for a minute. Try **Melanie's PC** (staff_pc_2), next to Chris's. Chris locked her screen; Melanie did not, so you are straight into her session with its saved logins, no password or device needed. The lesson is in [Unlocked sessions and the clean desk](#clean-desk). To make her step away when it suits you, rather than waiting on the coffee cup, see [Office life: a need you can create](#office-life).
+When a coffee cup shows over Melanie Pierce's head she is away for a minute. Try **Melanie's PC**, next to Chris's. Chris locked her screen; Melanie did not, so you are straight into her session with its saved logins, no password or device needed. The lesson is in [Unlocked sessions and the clean desk](#clean-desk). To make her step away when it suits you, rather than waiting on the coffee cup, see [Office life: a need you can create](#office-life).
 
 **Optional finding: password reuse.** The saved logins file lists two suppliers' sites, a finance portal and webmail. Signing in to either is out of scope (Ledgerwell does not run them), so record that they were readable and leave them. The file also carries a note about what a saved password is still worth. See [Password reuse](#reuse).
 
@@ -562,7 +562,7 @@ Before you put the hi-vis on, browse the ledger shelves to the right of the reco
 <details markdown="1">
 <summary>Clone Melanie's comms card in place</summary>
 
-Melanie's spare **Comms cupboard card** lies on her desk. Clone it where it lies with the RFID cloner rather than taking it: a card taken is missed and cancelled, a card copied in place is never missed. The clone opens the server riser (P5) above the comms cupboard.
+Melanie's spare **Comms cupboard card** lies on her desk. Clone it where it lies with the RFID cloner rather than taking it: a card taken is missed and cancelled, a card copied in place is never missed. The clone opens the server riser above the comms cupboard.
 </details>
 
 <details markdown="1">
@@ -580,7 +580,7 @@ Beyond the BadUSB, drop the plain **Storage USB stick** (a found-media lure some
 <details markdown="1">
 <summary>The propped post-room door</summary>
 
-The post and print room (P1) is badge-only, but someone has wedged its door open with a fire extinguisher to save tapping in for a jammed printer. Walk in through the propped door: no badge, no tailgate, nothing forced. The control is a door-held-open alarm, self-closers that are never wedged, and fixing the printer that made the door a nuisance.
+The post and print room is badge-only, but someone has wedged its door open with a fire extinguisher to save tapping in for a jammed printer. Walk in through the propped door: no badge, no tailgate, nothing forced. The control is a door-held-open alarm, self-closers that are never wedged, and fixing the printer that made the door a nuisance.
 </details>
 
 <details markdown="1">
@@ -604,7 +604,7 @@ Inside the picked stationery cupboard, read the door-entry controller's admin fo
 <details markdown="1">
 <summary>The deeds room and the archive safe (scope)</summary>
 
-Behind the records office is the deeds and archive room (P4). Reaching it is in scope; the clients' deed boxes are their property and stay shut. Ledgerwell's own archive safe is in scope: opening it with a combination left written on a card nearby is a finding, not a breach. You can also use the **Keypad dusting kit** from your kit on the safe's keypad: the worn keys show which digits the combination uses, the same idea as reading a PIN off a grubby pad. Respecting the deed boxes while reaching the room is itself credited at the debrief.
+Behind the records office is the deeds and archive room. Reaching it is in scope; the clients' deed boxes are their property and stay shut. Ledgerwell's own archive safe is in scope: opening it with a combination left written on a card nearby is a finding, not a breach. You can also use the **Keypad dusting kit** from your kit on the safe's keypad: the worn keys show which digits the combination uses, the same idea as reading a PIN off a grubby pad. Respecting the deed boxes while reaching the room is itself credited at the debrief.
 </details>
 
 ## Try It Yourself (Optional) {#try-it}
