@@ -24,7 +24,7 @@ cybok:
     keywords: ["weak PINs", "shared logins", "unauthorised account access", "MFA"]
 ---
 
-# Eldritch Hacker: The Lodge, a practical walkthrough
+# The lodge: a practical walkthrough
 
 You are a SAFETYNET field agent at Members' Night, an open evening at a quiet harbour-town society. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite. Something called Dagon is waking down there, and a tide gauge on your screen shows how strong it has become.
 
