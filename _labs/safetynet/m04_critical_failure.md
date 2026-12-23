@@ -495,7 +495,7 @@ The pushbutton opens in its own window, and it is wired to the plant, not the ne
 1. \==action: Flip the guard on the Emergency Shutdown Pushbutton== and press the button.
 2. \==action: Read Voltage's Operation Log, the marked blueprints and the ENTROPY Command Laptop== in the plant room. The laptop opens as text in the game window.
 3. \==action: Go east to the loading dock== and look at the **Abandoned Extraction Go-Bag**.
-4. Check nobody is still hunting you (the call-in refuses if Relay is on your tail), then \==action: open your phone and choose **[I'm done here. Bring me in.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. The warning lists what is still open, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
+4. Check nobody is still hunting you (the call-in refuses if Relay is on your tail), then \==action: open your phone and choose **[I'm done here. Call me.]**== when you are ready to leave. The phone rings HaX and she picks up; choose **[Bring me in.]**. If anything optional is still open, the game asks whether to end the mission now. The warning lists what is still open, such as Voltage's Operation Log on the plant-room bench or the go-bag card.
 
 </details>
 
@@ -538,7 +538,7 @@ To learn more in game, open your phone, choose **[Send me a field guide.]** then
 <details markdown="1">
 <summary>Nudge</summary>
 
-Open your phone and choose **[I'm done here. Bring me in.]** to start the debrief. HaX reads back what you did and who was safe, then takes you through what the cell got and how they got in. At the end she asks how much the public is told, and you choose one of three: full public disclosure, keep it classified, or say there was an incident and hold the details back. Each plays out differently in the credits. Nothing is scored right or wrong, and you can still read anything you have left before you ring.
+Open your phone and choose **[I'm done here. Call me.]** to start the debrief. HaX reads back what you did and who was safe, then takes you through what the cell got and how they got in. At the end she asks how much the public is told, and you choose one of three: full public disclosure, keep it classified, or say there was an incident and hold the details back. Each plays out differently in the credits. Nothing is scored right or wrong, and you can still read anything you have left before you ring.
 
 </details>
 
@@ -563,7 +563,7 @@ The disclosure choice comes at the debrief, after you have been brought in, so =
 <summary>Recipe</summary>
 
 1. \==action: Finish any reading you want to do== before you ring HaX. You do not come back.
-2. \==action: Open your phone and choose **[I'm done here. Bring me in.]**==, then **[Bring me in.]**. If the game asks about optional tasks that are still open, choose to keep going or to end the mission.
+2. \==action: Open your phone and choose **[I'm done here. Call me.]**==, then **[Bring me in.]**. If the game asks about optional tasks that are still open, choose to keep going or to end the mission.
 3. \==action: Work through the debrief with HaX==, choosing the questions you want answered.
 4. \==action: Choose the disclosure option you want==: full public disclosure, keep it classified, or an incident with the details held back.
 5. \==action: Say your goodbye to Vance if he is on your side==. The credits follow.
