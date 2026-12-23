@@ -114,7 +114,7 @@ Most of the hospital's people stay where the story needs them. Two night workers
 | Ernesto Bautista, night porter | Night Handover room (east table) | Waits there for radio calls. Breaks at the boiler, the water cooler and the microwave |
 | Hodan Warsame, night domestic | Night Handover room (centre table) | The same, and joins Ernesto at the boiler and the cooler |
 
-Ernesto and Hodan (until late in the night, on some routes) get up about two seconds after you walk into the Night Handover room, meet at the boiler on the north wall and talk for about fifty seconds, then go back to their seats. After that they take a break every few minutes of game time, or sooner when you come out of Dr. Kim's office or arrive from the ward. A pass through the room is only a few seconds, so stay a moment if you want to hear them. They talk only to each other, and only when you are in the room.
+Ernesto and Hodan get up shortly after you walk into the Night Handover room, meet at the boiler on the north wall and talk, then go back to their seats. After that they take a break every few minutes of game time, or sooner when you come out of Dr. Kim's office or arrive from the ward. A pass through the room is quick, so stay a moment if you want to hear them. They talk only to each other, and only when you are in the room. Late in the night, on some routes, Hodan is no longer there.
 
 ### Warm-up: Your First CyberChef Recipe {#warm-up}
 
@@ -258,9 +258,9 @@ To learn more in game, open your phone and choose **[Send me a field guide.]** t
 
 Somebody on the inside held the door open for the attack. Insiders are hard to find because they have a reason to be where they are. Tonight's clues are ordinary documents: a rota, a post log, a visitor book with a line struck through, a handover board, a security officer's notebook. None of them says "this is the person". Each says one small thing, and the answer comes from putting them next to each other.
 
-The reasoning is one you can check yourself. List every person who could have done it. Cross off anyone one fact rules out. Look for the one fact that points at somebody, and ask whether a second, independent source agrees. Here that means a rota that does not list the person, and a post log that does. A name that fits a hunch but not a document is not a finding.
+The reasoning is one you can check yourself. List every person who could have done it. Cross off anyone one fact rules out. Look for the one fact that points at somebody, and ask whether a second, independent source agrees. Here that means comparing what separate documents say about the same person. A name that fits a hunch but not a document is not a finding.
 
-> Question: Two different people in the hospital call themselves "security" tonight. What kind of evidence separates them, and why does a badge number carry more weight than "he is not on the rota"?
+> Question: Why does evidence that two documents agree on carry more weight than a feeling that someone does not belong?
 
 ### Devices on the Network {#devices}
 
@@ -367,7 +367,7 @@ Any red ransomware screen can be read. Reading one completes the optional task a
 <details markdown="1">
 <summary>Nudge: what they do and when</summary>
 
-They start a break about two seconds after you come in, and again every few minutes. The boiler break lasts about fifty seconds, the cooler break about half a minute, and Ernesto sometimes goes to the microwave alone. Nothing opens because they are away from their seats. The clues in the room (the **Night Handover Board**, the **Estates Audit Snag List**, the **Ward Clerk's Laptop** and the **Wrapped Contractor Lanyard**) are free to take and read whether they are sitting or standing at the counter.
+They start a break shortly after you come in, and again every few minutes. The breaks are short, and Ernesto sometimes goes to the microwave alone. Nothing opens because they are away from their seats. The clues in the room (the **Night Handover Board**, the **Estates Audit Snag List**, the **Ward Clerk's Laptop** and the **Wrapped Contractor Lanyard**) are free to take and read whether they are sitting or standing at the counter.
 
 Their talk is the sort a night shift has, about lab runs on foot and a bed list on the back of a menu. It holds no code and no clue. Two things are worth hearing. Once Gary has handed over the card, the radio says security want a visitor, which is the booking being pulled (the Val stage explains why that matters). Once Val has cleared you, the radio says the visitor checks out, and Hodan asks "Checks out with who, though?". Each of these plays once, only if you are in the room.
 
@@ -382,7 +382,7 @@ Late in the night, on every route except offline-keys-only, you may see Hodan so
 <details markdown="1">
 <summary>Spoiler: Hodan on the ward</summary>
 
-After the first patient in Bay B has died (paid, free keys or both key sets), the first time you are on the Patient Ward Hodan walks in from the ward hall carrying a bed pack, says "Bed pack for Bay B. Won't be long.", and walks out towards the Ward Approach. On the combined route that first death comes about half a minute after the restore aftermath. It happens once, only if you have not hurt her or the night staff and no Ward 3 emergency is live. From then she is no longer in the Night Handover room, and Ernesto and Hodan stop their exchanges there.
+After the first patient in Bay B has died (paid, free keys or both key sets), the first time you are on the Patient Ward Hodan walks in from the ward hall carrying a bed pack, says "Bed pack for Bay B. Won't be long.", and walks out towards the Ward Approach. On the combined route that first death comes shortly after the restore aftermath. It happens once, only if you have not hurt her or the night staff and no Ward 3 emergency is live. From then she is no longer in the Night Handover room, and Ernesto and Hodan stop their exchanges there.
 
 </details>
 
@@ -534,7 +534,7 @@ The Security Office is a key lock (easy). If Val sees the pick in your hands, sh
 <details markdown="1">
 <summary>Nudge</summary>
 
-This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen it, until you use it, name the insider, open the safe or enter the fourth flag at the lockbox. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
+This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behind the rack in the Server Room, take the cracker and bring it back here. Clamp it on and use the lights as in the emergency safe stage. Without the cracker, five wrong codes lock the pad (it closes; open it again for five more, and your earlier guesses are kept). With the cracker in your inventory the pad has no limit and shows the lights. HaX has an option for it (**[There's a keypad safe in Val's office. No code anywhere.]**) once you have seen the safe. The option stays until you use it, name the insider, open the safe or enter the fourth flag at the lockbox. Inside are a drill override form with one man's name on both overrides, and a stack of blank contractor passes.
 
 </details>
 
@@ -551,7 +551,7 @@ This is the PIN Cracker's other target. Pick the **Sealed Equipment Case** behin
 
 **Where:** the Server Room, west of the Security Office. **Goal:** get in and plug in your SAFETYNET Field Kit.
 
-> Hint: This door wants Gary's card, not a key and not a pick. Inside, the **Spare Network Port** is the only connection in the building that reaches the backup server, and your **SAFETYNET Field Kit** plugs into it. That sets up the Kali Console and the **SAFETYNET Drop-Site Terminal**. The room also holds the CyberChef Workstation, the Hospital Recovery Console and a rack with a lockbox in it.
+> Hint: This door wants a card, not a key and not a pick. Who holds the only one? Once inside, look for somewhere to plug in your kit.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -614,7 +614,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 <details markdown="1">
 <summary>Nudge</summary>
 
-The drop-site terminal takes only the first three flags. If you try the fourth there, it tells you the code is from Ghost's log and belongs to the lockbox in the rack. Enter it at the lockbox itself. Nothing in the hospital changes how it opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
+The drop-site terminal takes only the first three flags. The fourth belongs to something else in this room. Nothing in the hospital changes how that opens: it is the flag from the server work, and you can use it as soon as you have it, before or after you decide how the hospital recovers.
 
 Inside are three things: **Ghost's Key Drive** (the attacker's own key set, one of the two pieces of the combined recovery), **Ghost's Operational Manifesto** (Ghost's own account of why this hospital) and an **Affiliate Handling Note** (how ENTROPY treats its inside contact). HaX texts you about what you find. If you have not yet chosen a recovery route, taking the key drive gets a text about pairing it with the offline keys (it can wait until Ward 3 is quiet). HaX also texts you a badge number from Ghost's log: at once if the Ward 3 strike is not coming, and otherwise a little while after the ward emergency is over. That later text is left out if you have already read the Night Security Post Log; the number is still yours. Opening the lockbox starts the Ward 3 strike a few seconds later, unless you have already paid or already used Ghost's keys (see that stage), so be ready to go to the ward.
 
@@ -729,7 +729,7 @@ The badge number you compare against comes from Ghost's operational log. The fou
 <summary>Recipe</summary>
 
 1. \==action: Read the Night Handover Board==, then take Val's Pocket Notebook from Val.
-2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and a note in biro at the bottom says someone is still missing from it, although Estates have been asked.
+2. \==action: Read the Night Rota in the Security Office==. It lists Val and her badge, and a note in biro at the bottom says somebody is still missing from it and that Estates have been asked.
 3. \==action: Open the Boardroom keypad with the code in Dr. Kim's Desk Diary==, and read the Night Security Post Log. It names the badge standing the comms post.
 4. \==action: Match that badge to the number in Ghost's log==, which HaX texts you after the ENTROPY Lockbox opens (after the Ward 3 emergency, if there is one, unless you have already read the post log). Then check the rota: the person on the post is not on it.
 5. \==action: Open your phone and choose "I know whose badge ... is."== (it appears once the number is found), pick the name (it appears once you have met the person or read the rota or Val's notebook), then give the reason that the badge matches the one on the Night Security Post Log. Or go to the Boardroom and put it to him in person. That option needs the badge number and the Night Security Post Log; the rota or the drill form from Val's wall safe is not enough. Once you hold the badge number and have read the post log, the first time you walk into the Boardroom he opens the conversation himself.
@@ -762,20 +762,20 @@ If you are stuck, ask HaX **[Ghost says one of the Ward 3 pumps is theirs. Where
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Go to the Patient Ward at once==. The clock is 180 seconds.
+1. \==action: Go to the Patient Ward at once==. The clock is running and it is short.
 2. \==action: Read the Ward 3 Device Register==. Bed 2 is on noradrenaline (it holds blood pressure up), Bed 3 on heparin, Bed 4 is the ventilator, Bed 5 a PCA pump.
 3. \==action: Read the Bed 2 Bedside Monitor and the Bed 2 paper chart==. The local monitor shows blood pressure 84/48 and falling, against 118/70 on the chart. A pump pushing the noradrenaline rate down would do exactly that.
-4. \==action: Interact with the Bed 2 Pump Dock and choose "Pull the lead"==. Doyle resets the pump by hand about eight seconds later, and Mrs Hargreaves stabilises.
-5. If you pulled the Bed 3 pump first by mistake, Doyle is stuck silencing its alarm for about 45 seconds and takes about 8 more to reach Bed 2. Pull Bed 2's lead straight away and watch the clock.
-6. Alternative: \==action: Go to the IT Department, open the Comms Cabinet and pull the Port 17 Lead== (the grey, unlabelled one). Ghost loses every ward device, but the Bed 2 pump is still on Ghost's rate. Go back to the ward and point Doyle at the Bed 2 pump dock (it reads 0.02 where 0.2 is prescribed), or the nurses find it by hand after about 60 seconds.
-7. If the clock runs out, Mrs Hargreaves arrests. The crash team revive her about fifteen seconds later, and she is critical for the rest of the night. The credits record it. About a minute after the ward settles, the estates team restore the lights.
+4. \==action: Interact with the Bed 2 Pump Dock and choose "Pull the lead"==. Doyle then resets the pump by hand, and Mrs Hargreaves stabilises.
+5. If you pulled the Bed 3 pump first by mistake, Doyle is tied up silencing its alarm and is slow to reach Bed 2. Pull Bed 2's lead straight away and watch the clock.
+6. Alternative: \==action: Go to the IT Department, open the Comms Cabinet and pull the Port 17 Lead== (the grey, unlabelled one). Ghost loses every ward device, but the Bed 2 pump is still on Ghost's rate. Go back to the ward and point Doyle at the Bed 2 pump dock (it reads 0.02 where 0.2 is prescribed), or the nurses find it by hand after a while.
+7. If the clock runs out, Mrs Hargreaves arrests. The crash team revive her shortly afterwards, and she is critical for the rest of the night. The credits record it. A little after the ward settles, the estates team restore the lights.
 
 </details>
 
 <details markdown="1">
 <summary>Spoiler: what happens to Mrs Hargreaves afterwards</summary>
 
-On the offline-keys-only route, if she arrested on Ward 3 and you read the console's warning about her before you chose, she can die about twenty seconds after Bed 4's window closes. When she does, a **Drawn Curtain** appears at Bed 2 ("The curtain's drawn round Mrs Hargreaves. Her family's inside."), and it is still there after a reload. Sister Doyle says Mrs Hargreaves has died if you are on the ward. Ms Chen in Bed 5, if you talk to her after that and Mr Pryce is still alive, says Mrs Hargreaves was talking to her at midnight. The Bay B deaths on the paid, free-keys and combined routes are told by Doyle's barks, with no Drawn Curtain object at Bed 2. On the combined route the first of those deaths comes about half a minute after the restore aftermath.
+On the offline-keys-only route, if she arrested on Ward 3 and you read the console's warning about her before you chose, she can die shortly after Bed 4's window closes. When she does, a **Drawn Curtain** appears at Bed 2 ("The curtain's drawn round Mrs Hargreaves. Her family's inside."), and it is still there after a reload. Sister Doyle says Mrs Hargreaves has died if you are on the ward. Ms Chen in Bed 5, if you talk to her after that and Mr Pryce is still alive, says Mrs Hargreaves was talking to her at midnight. The Bay B deaths on the paid, free-keys and combined routes are told by Doyle's barks, with no Drawn Curtain object at Bed 2. On the combined route the first of those deaths comes shortly after the restore aftermath.
 
 </details>
 
@@ -792,7 +792,7 @@ On the offline-keys-only route, if she arrested on Ward 3 and you read the conso
 
 Pick up the device in the IT Department and Ghost starts talking to you on its text screen. If you take it late, Ghost greets you with "You found it at last. I've been sending you messages for a while."
 
-Ghost reaches you in several places. After the second flag a text arrives about nine seconds later, and after the third about sixteen seconds later, each of which you can open from your phone or the device. At the Hospital Recovery Console, the first time you touch it once you hold a verified restore manifest, a narrator line says "The recovery console rings. Ghost is calling.", then the terms play as a video call. Ghost's second pitch is the decision and its cost: send the board papers and Gary's warnings from the comms relay, and the keys leave Ghost a way back in. You can answer on the spot or say you need time. If you said you needed time, the next touch of the console asks again. After you choose how to recover, Ghost texts once more. On the paid route Ghost signs off with "That's all from me." On the other routes the sign-off is "Go and see to your ward." The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Emergency Comms Relay. Accepting the offer does not spare Ward 3 until those keys are used.
+Ghost reaches you in several places. A text arrives shortly after the second flag, and another after the third, each of which you can open from your phone or the device. At the Hospital Recovery Console, the first time you touch it once you hold a verified restore manifest, a narrator line says "The recovery console rings. Ghost is calling.", then the terms play as a video call. Ghost's second pitch sets out the deal and its cost: you send the board papers and Gary's warnings from the comms relay, and the keys leave Ghost a way back in. You can answer on the spot or say you need time. If you said you needed time, the next touch of the console asks again. After you choose how to recover, Ghost texts once more. On the paid route Ghost signs off with "That's all from me." On the other routes the sign-off is "Go and see to your ward." The offer is free keys in return for a promise to publish tonight's evidence. Whatever you say is remembered at the Emergency Comms Relay. Accepting the offer does not spare Ward 3 until those keys are used.
 
 The offer does not come during the Ward 3 emergency. It waits until the ward is safe.
 
@@ -830,7 +830,7 @@ Pick a route and the console shows what it costs before you confirm, so read the
 - **Both key sets.** About four hours, nothing paid, and it needs the offline keys and the attacker's key drive together. The console expects two deaths in Bay B.
 - **Ghost's keys.** The console tile is **Transmitted Keys (the Deal)** once the offer is accepted. Under an hour and free, but only if you took Ghost's offer. Ghost keeps a way into the network, the keys cannot be checked, and you owe them a publication. The console expects one death.
 
-Refusing to pay is whichever of the other routes you can actually reach. A short while after you decide, Ghost texts to say they want a word about it (about 12 seconds after a payment, about 36 seconds after any other route). If you accepted the offer and then paid, that paid text says so. Open the text to hear them out. About a minute later the wards report in. Sister Doyle says what the choice did to Bay B if you are on the ward (nobody speaks if you have knocked her out), and the ops board in the ward changes. On the combined route the first Bay B death comes about half a minute after that. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
+Refusing to pay is whichever of the other routes you can actually reach. A short while after you decide, Ghost texts to say they want a word about it (sooner after a payment than after any other route). If you accepted the offer and then paid, that paid text says so. Open the text to hear them out. A little later the wards report in. Sister Doyle says what the choice did to Bay B if you are on the ward (nobody speaks if you have knocked her out), and the ops board in the ward changes. On the combined route the first Bay B death comes shortly after that. After you choose, keep an eye on your phone: if the ward needs you, HaX tells you. HaX will not say which option is right.
 
 </details>
 
@@ -917,7 +917,7 @@ After you decide, ==action: finish anything you still want to read, then take th
 | The Security Office door does not open | Val has not opened it. Pass her, or pick it while she is walking away from it |
 | The server room reader refuses | You do not hold the Server Room Keycard. No key or pick works on that door |
 | Gary's Workstation rejects the password | An entry is mistyped or in the wrong case. Copy it exactly as it is written on the note |
-| The PIN-Locked Safe in Emergency Store rejects a code | The clue you used is about something else. Check the audit list and the plaque |
+| The PIN-Locked Safe in Emergency Store rejects a code | The clue you used is about something else. See [the safe stage](#hints-safe) |
 | The PIN Cracker shows amber but no green | The right digit is in the wrong slot. Move it |
 | CyberChef output is still gibberish after ROT13 | The text is not ROT13, or you ran it twice. Check the shape against the table |
 | Val says "Stay where you are" | Your cover has been pulled. Show her a pass, have Bernie vouch, or find another way |
@@ -1066,9 +1066,9 @@ Work through these after you finish. Use your own run: the server challenge was 
 
 ### 3. The Backup Server {#q-server}
 
-> Question: Gary's notes say the backup server held every clinical backup, ran a tampered release of its software from 2010, and used a shared admin login that had never been changed. For each of those three weaknesses, say what a defender could have changed and roughly what it would have cost.
+> Question: Pick three weaknesses you found on the backup server. For each, say what a defender could have changed and roughly what it would have cost.
 
-> Question: The hospital ran a trojaned release for fourteen years after a clean one was available. This is a supply-chain problem. How would a team find out that something they had installed was compromised, and what practices reduce the risk of installing it in the first place?
+> Question: Software can arrive already compromised. How would a team find out, and what practices reduce the risk of installing it in the first place?
 
 > Question: The same server was reachable from the one network segment you were patched into. What does that tell you about how a hospital should place the system that holds its recovery data?
 
