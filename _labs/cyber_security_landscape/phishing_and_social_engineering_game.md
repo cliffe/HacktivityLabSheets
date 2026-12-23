@@ -514,7 +514,7 @@ Open the **Remote Session** terminal once it appears (until the executable has r
 <details markdown="1">
 <summary>Nudge</summary>
 
-For the first question, look at what the tables actually count and ask which thing is missing from all of them. The line just above the question, "Email and page reports received: none", says why. For the second, think about what a "first send landed" column tells you that "landed in the end" does not: a target who fell to the first try had no warning, and every failed send was a chance to spot it.
+For the first question, look at what the tables actually count and ask which thing is missing from all of them. The line just above the question, about how staff can flag a suspect email, says why. For the second, think about what a "first send landed" column tells you that "landed in the end" does not: a target who fell to the first try had no warning, and every failed send was a chance to spot it.
 
 For each finding, some wrong causes sound reasonable (a spam filter, a careless member of staff) and some wrong controls sound sensible (training, SPF alone, password expiry, checking the padlock). Read why each is wrong before you pick again; the explanations are the lesson. A cause or control that blames a person is always a wrong one, because blame stops people owning up.
 
@@ -546,7 +546,7 @@ For each finding, some wrong causes sound reasonable (a spam filter, a careless 
 
 ![The triage inbox with header results]({{ site.baseurl }}/assets/images/cyber_security_landscape/phishing_and_social_engineering_game/10-triage-inbox.png)
 
-Two of these messages are your own earlier sends, and the headers give them away now. One genuine message fails SPF because a mailing list forwarded it, yet its DKIM signature still aligns, so it is real. Some phish pass every authentication check because a look-alike domain really sent them; the trick is in the address, not the headers. Read addresses letter by letter, and check for extra words. When you mark a message, a "What made you say that?" list may ask which signs you saw; tick only the ones you found, and scroll it to see every option. You need to clear the pass mark; if you fall short, **Try again** is offered and nothing is lost.
+Two of these messages are your own earlier sends, and the headers give them away now. One genuine message fails SPF because a mailing list forwarded it, yet its DKIM signature still aligns, so it is real. Some phish pass every authentication check because a look-alike domain really sent them; the trick is in the address, not the headers. Read addresses letter by letter, and check for extra words. When you mark a message, a "What made you say that?" list may ask which signs you saw; tick only the ones you found, and scroll it to see every option. Reporting everything won't pass: each genuine message you report is a false alarm and lowers the score. You need to clear the pass mark; if you fall short, **Try again** is offered and nothing is lost.
 
 </details>
 
