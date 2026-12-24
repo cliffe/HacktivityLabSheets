@@ -409,7 +409,7 @@ A second source comes either from Elena (if she opens up) or from a document the
 
 A wrong guess costs nothing; HaX says it does not match and the menu comes back.
 
-When the Architect rings, he gives you two ways to answer: **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. HaX is on that call. If you let it ring, HaX says you missed it, and the move is still on offer from her hub as **[Those numbers were understated. I want the team moved to Trojan Horse.]**. Once the window has shut, the same question becomes **[Can I still move the team to Trojan Horse?]** and the answer is no.
+When the Architect rings, he gives you two ways to answer: **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you have not read the schedule, there is a third: **[I want to read those numbers myself first.]**. HaX tells you where the file is, and you can message her to have the team moved until the window closes. HaX is on that call. If you let it ring, HaX says you missed it, and the move is still on offer from her hub as **[Those numbers were understated. I want the team moved to Trojan Horse.]**. Once the window has shut, the same question becomes **[Can I still move the team to Trojan Horse?]** and the answer is no.
 
 The window stays open for a limited time from your commit, and it shuts early the moment you submit the operator login flag at the relay, because that is also what starts the cascade clock. A countdown on screen shows it. Whether you use it is your decision.
 
@@ -423,7 +423,7 @@ The window stays open for a limited time from your commit, and it shuts early th
 1. \==action: Get a second source==, either from Elena if she opens up, or from the document the relay terminal hands you once you have put intelligence through it.
 2. \==action: Open your phone and choose **[Their schedule doesn't match our brief.]**==. HaX asks which operation and which field.
 3. \==action: Compare the two documents one operation at a time==, row by row. Look at how long it stays dormant and at what the supply list really contains. A wrong guess costs nothing.
-4. \==action: Answer when the Architect rings==. Choose **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you miss the call, the move is still on HaX's hub while the window is open.
+4. \==action: Answer when the Architect rings==. Choose **[Tell HaX: move the team to Austin]** or **[Tell HaX: hold them where they are]**. If you have not read the schedule, you can choose **[I want to read those numbers myself first.]** instead, read it, and message HaX before the window closes if you want the team moved. If you miss the call, the move is still on HaX's hub while the window is open.
 5. \==action: Decide==. The window stays open for a limited time (watch the countdown) and closes early once you submit the operator login flag at the relay. Neither answer is marked as wrong.
 
 ![Agent HaX's phone offering the option to move the team]({{ site.baseurl }}/assets/images/safetynet/m07_architects_gambit/12-hax-phone-redirect-option.png)

@@ -301,7 +301,7 @@ Read Step 4 of the IT New Starter Checklist. It gives the convention as two part
 
 **Learn it:** ==action: Write your best two candidates on paper== (word, then year, run together) and say out loud which part of each came from which document. Then try the stronger one.
 
-**To learn more in game:** open your phone, choose **[Any tips on their passwords?]**.
+**To learn more in game:** before you hold both clue documents, open your phone and choose **[Any tips on their passwords?]**. Once you hold both, it leaves the menu until you are through the door.
 
 </details>
 
@@ -496,7 +496,7 @@ Once you have found the fund, Kemal meets you with your badge on the door log an
 <details markdown="1">
 <summary>Nudge: Satoshi Nakamoto II</summary>
 
-His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing and watching both need the fund found first, and freezing also needs the recovery keys from the server work. "Not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. If you have not found the fund by then, the question waits: once you have, his menu offers **[About the fund. I'm ready to decide.]**. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** she gives her own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
+His office holds a manifesto, a signing case and a safe. When you confront him, his reaction depends on what you have found. With the fund in hand you can make him answer to the name on the authorisation line. If you arrest him without evidence, he resists. The money decision comes up in his conversation: the options are to freeze the fund, to watch it, or to say not yet. Freezing and watching both need the fund found first, and freezing also needs the recovery keys from the server work. "Not yet" lets you go and get what you are missing. If you knock him out, Agent HaX rings and asks the same money question. If you have not found the fund by then, the question waits: once you have, HaX's phone menu offers **[About the fund. I'm ready to decide.]**. After a talk-through freeze or watch, he is detained. The game explains what each choice costs in the debrief. You can also talk the fund through with HaX first: once you have read the allocation, open your phone and choose **[I've found The Architect's Fund.]**. HaX can set out what freezing the wallet would cost against watching it, and if you ask **[What do you recommend?]** she gives her own view while saying the call is yours. If you hang up early, the option stays on the menu and you can ring again.
 
 </details>
 

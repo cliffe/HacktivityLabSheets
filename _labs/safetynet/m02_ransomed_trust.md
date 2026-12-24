@@ -609,7 +609,7 @@ CyberChef's **Magic** operation will not crack this one. A fixed shift of the wh
 
 **Where:** the rack in the Server Room. **Lock:** the **ENTROPY Lockbox**, bolted inside the rack. **Lock wants:** the fourth flag from the backup server. **Goal:** open it and see what ENTROPY left in it.
 
-> Hint: The lockbox keypad wants a long code, not a PIN, and it is on no hospital asset list. The code is something you recover from the server, not something written on a note in the building.
+> Hint: The lockbox keypad wants a flag, not a PIN, and it is on no hospital asset list. The flag is something you recover from the server, not something written on a note in the building.
 
 <details markdown="1">
 <summary>Nudge</summary>
@@ -719,7 +719,7 @@ Once your booking has been pulled, go back to Bernie and ask whether anyone has 
 
 Two documents decide it. The **Night Rota** in the Security Office shows who is on the books for security and the badge number each carries. The **Night Security Post Log** shows who actually stood which post. The log is in the Boardroom. The Boardroom door is a four-digit keypad (medium), and Dr. Kim will not say the code, but her eyes go to her **Dr. Kim's Desk Diary**, and the Estates Audit Snag List says the same. If you try the keypad before you have the code, HaX sends a text, and the phone then offers **[Who'd have the boardroom code?]**.
 
-The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server is the code for the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe, and not at all if you have already read the post log, when the number shows in your phone choice instead), so you cannot finish this stage until the server work gets that far.
+The badge number you compare against comes from Ghost's operational log. The fourth flag from the backup server opens the **ENTROPY Lockbox** in the rack, and HaX texts you the badge number after it opens (if the Ward 3 strike follows, only a little while after the ward is safe, and not at all if you have already read the post log, when the number shows in your phone choice instead), so you cannot finish this stage until the server work gets that far.
 
 **Learn it:** ==action: Make a list of every name and number== you have found, and cross off anyone a document rules out. Then ask which document would be hardest for the person to have faked.
 
@@ -854,7 +854,7 @@ Refusing to pay is whichever of the other routes you can actually reach. A short
 
 ![The HQ debrief with Agent HaX after reporting in]({{ site.baseurl }}/assets/images/safetynet/m02_ransomed_trust/32-hq-debrief.png)
 
-> Hint: The terminal in the Boardroom decides what the public gets to read about tonight. It stays locked until the server work has given you both Ghost's deployment log (the second flag) and the lockbox code (the fourth). After that it holds while Ward 3 has an emergency, until the hospital has chosen how to recover, and for about a minute after the choice while the wards report in. Each hold shows INCIDENT STATEMENT ON HOLD and says why. The Boardroom door itself is a four-digit keypad. You may already have opened it for the post log. If you have not, someone in the building keeps a note of it. If you are lost, ask HaX **[Remind me where we are.]**
+> Hint: The terminal in the Boardroom decides what the public gets to read about tonight. It stays locked until the server work has given you both Ghost's deployment log (the second flag) and the lockbox flag (the fourth). After that it holds while Ward 3 has an emergency, until the hospital has chosen how to recover, and for about a minute after the choice while the wards report in. Each hold shows INCIDENT STATEMENT ON HOLD and says why. The Boardroom door itself is a four-digit keypad. You may already have opened it for the post log. If you have not, someone in the building keeps a note of it. If you are lost, ask HaX **[Remind me where we are.]**
 
 <details markdown="1">
 <summary>Nudge</summary>
