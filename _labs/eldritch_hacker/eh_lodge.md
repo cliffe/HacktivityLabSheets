@@ -564,7 +564,7 @@ Below, your objectives read **Stop the rite**: **Go down to the undercroft (the 
 1. \==action: Survive the rite==. Block his heavy swings, break off to strike, and step out of each ring before it lands.
 2. \==action: Put Dagon down==. The tide gate reads "NOT ARMED" and will not answer while he stands.
 3. \==action: Go to the tide gate and close it== once Dagon is down: lift the flap, then press the button.
-4. The credits roll on a quiet note. Nothing flashes "complete": that is deliberate.
+4. The credits roll on a quiet note. Nothing flashes "complete": that is deliberate. They name each member, say how the errands you took on turned out, and tell you how anyone you wrongly knocked down is with you now.
 
 </details>
 
