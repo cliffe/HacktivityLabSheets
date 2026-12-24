@@ -716,7 +716,7 @@ If the gas alarm ends the hold, Helen radios "Gas alarm in Hall 1. The dial was 
 <details markdown="1">
 <summary>Spoiler: what happens if nobody presses it</summary>
 
-The cells keep venting. About 25 minutes of play after Helen's briefing, the hydrogen in Hall 1 reaches 1.0% by volume. Helen radios: "Hydrogen alarm in Hall 1. One per cent and rising. Stay out of the hall and use the station by the door. I'm ringing the fire service." You can still press a station outside the hall, and the hall still survives.
+The cells keep venting. About 25 minutes of play after Helen's briefing, the hydrogen in Hall 1 reaches 1.0% by volume. The alarm that sounds is the hall's own gas detector, which is separate from the safety system and still set to 1.0%. Helen radios: "Hydrogen alarm in Hall 1. One per cent and rising. Stay out of the hall and use the station by the door. I'm ringing the fire service." You can still press a station outside the hall, and the hall still survives.
 
 About 43 minutes after the briefing, if nobody has pressed one, the hydrogen reaches 2.0% by volume. Helen evacuates everyone, presses the console station on the way out, and Hall 1 is lost to fire. Everyone gets out and is counted. That follows the site's own rule for that gas level (Incident Response Folder), and the game is not over: Priya S. arrives, and you can still isolate the attacker, send the notification and go through the debrief.
 
@@ -759,7 +759,7 @@ Jay Patel's handover sheet is on top of the **Duty Officer Desk**. It says where
 
 The log covers about ten days. Most sessions are short, in working hours, from the same few machines. Look for the one that does not fit. **[+ ADD FILTER]** narrows the list: try STATUS, TIME or SOURCE_IP. Click a row to see its **SESSION DETAIL**, then use **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]** to check where it came from and whose account it is. If you flag the wrong row, the terminal says "NOT THIS ONE" and nothing is escalated. See "Reading a Jump Server Log" in Concepts.
 
-Flagging the session is half of it. The workstation also has an **ENG TOOL HISTORY** tab: its own record of what its safety system tool did. The investigation completes when you have flagged the session and opened that tab, in either order.
+Flagging the session is half of it. The workstation also has an **ENG TOOL HISTORY** tab: its own record of what its safety system tool did. Do both, in either order. If you close the window after flagging, the find still counts, but the tab stays unread. Reopen the workstation and its banner points you to it.
 
 **Learn it:** ==action: Before you filter anything, run down the SOURCE_IP column and write down each different subnet you see==. Which one appears only once?
 
@@ -773,7 +773,7 @@ Flagging the session is half of it. The workstation also has an **ENG TOOL HISTO
 3. \==action: Press **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]**== and read both.
 4. \==action: Press **[FLAG SESSION]**, read **CONFIRM SESSION FLAG**, and press **[CONFIRM: FLAG ACTIVE SESSION]**==.
 5. The terminal says "Session flagged. Open the ENG TOOL HISTORY tab to see what that session did to the safety system." \==action: Press **[VIEW ENG TOOL HISTORY →]**== (or the **ENG TOOL HISTORY** tab) and read it.
-6. The log shows "✓ INVESTIGATION COMPLETE: Session flagged. Engineering tool history reviewed."
+6. The log shows "✓ INVESTIGATION COMPLETE: Session flagged. Engineering tool history reviewed." If you opened the tab last, the window stays open so you can read it: ==action: close it when you have finished==.
 
 ![Jump server access log with the unexpected session]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/07-jump-log-session-detail.png)
 
@@ -852,7 +852,7 @@ Get Marcus's sign-off first. Telling him about the session gives it. If you aske
 
 > Warning: Pull the cable before you have told Marcus about the session and he notes it ("tell me next time"), and it comes up again in the debrief. Message him first.
 
-When CastleTech have acted, the NETWORK STATUS lamp turns red. If the ESD is also in, Helen radios that the hall is safe and the attacker is out, the SAFE STATE lamp turns green, and Priya S. arrives.
+When CastleTech have acted, the NETWORK STATUS lamp turns red. If the ESD is also in, Helen radios that the hall is safe and CastleTech have cut the enterprise side, the SAFE STATE lamp turns green, and Priya S. arrives.
 
 ### The NIS Notification {#hints-nis}
 
@@ -976,7 +976,7 @@ The closing credits list what you decided at each point. ==action: Note them dow
 | "The start is before this time range: widen the range." | The step is off the left edge of the range: use 12h or 24h |
 | "Mark the moment on the chart first." and **[ANNOTATE FINDING]** locked | You have not marked the start of the flat part yet: click or tap it on the chart |
 | "NOT THIS ONE" on HMI-ENG-02 | The row you flagged is a normal session. Use **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]** |
-| "Session flagged. Open the ENG TOOL HISTORY tab to see what that session did to the safety system." | Half done. Open the **ENG TOOL HISTORY** tab |
+| "Session flagged. Open the ENG TOOL HISTORY tab to see what that session did to the safety system." | The session is recorded, but you have not read what it did. Open the **ENG TOOL HISTORY** tab |
 | "Retrieve the SIS certification document to unlock side-by-side comparison." | Read the **SIS Safety Requirements Specification (extract)** from the filing cabinet, then reopen the panel |
 | The register export says "Controller state: SHUTDOWN (ESD trip)." | The ESD went in before anyone read the export, and the shutdown routine has overwritten the registers. The historian still has what the screens showed |
 | Marcus: "Isolate on what? I'm not cutting the enterprise side off on a hunch." | You have no evidence yet. He tells you what he needs before he will sign |
@@ -1096,7 +1096,7 @@ Nothing that failed at Albion was new. In her closing, Priya names a commissioni
 
 > Question: Q8. Pressing the ESD makes the BMS run its shutdown routine, which overwrites what the attacker wrote. If you told Marcus you were about to shut Hall 1 down before the ESD went in, he asked for ten seconds to export the register table on HMI-OPS-01. The export was there whether or not he mentioned it, and if nobody read it in time, Priya told you what was lost. Did anyone save it? What does the historian still hold, and what is lost without the export? Where would you draw the line on delaying a safety action for evidence, and who should make that call on the night? (In SIS03, the missing register image is one of the gaps in the insurer's evidence.)
 
-> Question: Q9. The jump server log on HMI-ENG-02 showed c.ellison logged in since 01:47. Which details told you the session was not legitimate: the account, the source host, the time? The historian had gone flat at 23:12, before that login. What did Marcus conclude from that order of events, and why did it matter when you came to isolate?
+> Question: Q9. The jump server log on HMI-ENG-02 showed c.ellison logged in since 01:47. Which details told you the session was not legitimate: the account, the source host, the time? The historian had gone flat at 23:12, before that login. What did Marcus, or Priya in the debrief, conclude from that order of events, and why did it matter when you came to isolate?
 
 > Question: Q10. Pulling the jump server cable cut the RDP session but not the historian. Marcus offered three ways to go further: cut the historian's enterprise leg (losing the dispatch feed and NESO reporting for a day), leave it connected and watch it, or shut SCADA down (putting someone in Hall 2 every hour with a gas monitor). What did you choose? The scope was never decided before the night. What criteria should an incident plan use to choose it in advance? If you pulled the jump server cable before Marcus knew about the session, Priya said he should have been told first, because cutting a session mid-write can leave a safety controller half-configured. Was she right, and who should decide on the night? (See CLAIM-EN-010 in the information pack.)
 
@@ -1132,7 +1132,7 @@ The hazard chain at Albion was: **cyber attack → loss of a safety function →
 
 > Question: Q19. The patch is where security and safety requirements collide: the NCSC CAF and IEC 62443 say fix a known vulnerability, while IEC 61511's modification management says any change to a certified SIS needs impact analysis, retesting and sign-off, here eight weeks without the automatic trip. Compare CLAIM-EN-005 (patch, with compensating controls during recertification) with CLAIM-EN-006 (defer, with compensating cyber controls). Which is the stronger claim for Albion, and what would have to be true for the other to be the better choice? What do the eighteen months of deferral add to the argument?
 
-> Question: Q20. Helen, Marcus, Tom and Priya each used words like "safe", "isolated", "contained" and "authorised" in their own way. Find one moment in the game where that caused, or nearly caused, a wrong decision. For example, if you left the historian connected, compare Helen's radio, "them out of our network", with what Marcus says.
+> Question: Q20. Helen, Marcus, Tom and Priya each used words like "safe", "isolated", "contained" and "authorised" in their own way. Find one moment in the game where that caused, or nearly caused, a wrong decision. For example, if you left the historian connected, compare Helen's radio, "That's the hall safe, and CastleTech have cut the enterprise side", with what Marcus says.
 
 **Exercises**
 

@@ -287,7 +287,7 @@ Either route works:
 
 ![Inside Derek's office, with the computer, filing cabinet and safe in reach]({{ site.baseurl }}/assets/images/safetynet/m01_first_contact/06-dereks-office-player.png)
 
-> Hint: Nothing on the screen gives the password away. What does Kevin say Derek uses in all his passwords, and where might someone throw away a card about it?
+> Hint: The password box hints at the format, not the password itself. What does Kevin say Derek uses in all his passwords, and where might someone throw away a card about it?
 
 <details markdown="1">
 <summary>Nudge</summary>
