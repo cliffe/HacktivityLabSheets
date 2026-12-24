@@ -773,7 +773,7 @@ Flagging the session is half of it. The workstation also has an **ENG TOOL HISTO
 3. \==action: Press **[LOOK UP IP]** and **[INVESTIGATE ACCOUNT]**== and read both.
 4. \==action: Press **[FLAG SESSION]**, read **CONFIRM SESSION FLAG**, and press **[CONFIRM: FLAG ACTIVE SESSION]**==.
 5. The terminal says "Session flagged. Open the ENG TOOL HISTORY tab to see what that session did to the safety system." \==action: Press **[VIEW ENG TOOL HISTORY →]**== (or the **ENG TOOL HISTORY** tab) and read it.
-6. The log shows "✓ INVESTIGATION COMPLETE: Session flagged. Engineering tool history reviewed."
+6. The log shows "✓ INVESTIGATION COMPLETE: Session flagged. Engineering tool history reviewed." If you opened the tab last, the window stays open so you can read it: ==action: close it when you have finished==.
 
 ![Jump server access log with the unexpected session]({{ site.baseurl }}/assets/images/security_informed_safety/sis02_energy/07-jump-log-session-detail.png)
 
