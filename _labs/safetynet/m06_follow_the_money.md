@@ -523,7 +523,7 @@ None of these is scored as right or wrong by the game. They change who is safe a
 
 </details>
 
-After the money is decided, ==action: finish anything you still want to read, then open your phone and choose **[I'm done here. Bring me in.]**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out (if you ask again later, she says they are close now), so whatever you leave behind becomes their evidence. If you have not taken the file from the CEO's safe, HaX rings you first: choose **[Bring me in.]** to leave, or **[Not yet. I'm still looking.]** to stay and ring again later from the same menu. If you have the file, **[I'm done here. Bring me in.]** takes you straight out. Either way, if optional objectives are still open, the game lists them and asks whether to end the mission now.
+After the money is decided, ==action: finish anything you still want to read, then open your phone and choose the option that starts **"I'm done here."**== to hear the debrief. That option appears once the fund decision is made and the server work is complete. Dr Volkova's fate can still be open; HaX will say she is still yours to decide. HaX says the rest of the police are about twenty minutes out (if you ask again later, she says they are close now), so whatever you leave behind becomes their evidence. If you have not taken the file from the CEO's safe, it reads **[I'm done here. Call me.]** and HaX rings you first: choose **[Bring me in.]** to leave, or **[Not yet. I'm still looking.]** to stay and ring again later from the same menu. If you have the file, it reads **[I'm done here. Bring me in.]** and takes you straight out. Either way, if optional objectives are still open, the game lists them and asks whether to end the mission now.
 
 If you chose Watch, the debrief and credits count the tranches that were swept before you reached Satoshi and the ones that stayed tagged; a freeze reports what was left to hold. Neither is a failure.
 
@@ -536,7 +536,7 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 2. \==action: Read what you want from the CEO's office==: the manifesto, the signing case and the safe are optional.
 3. \==action: Confront Satoshi Nakamoto II in his office==. Put the authorisation line to him. Choose to freeze the fund, to watch it, or say not yet and go and get what you are missing. If you want to talk it through first, open your phone and choose **[I've found The Architect's Fund.]**.
 4. \==action: Go to Dr Volkova on the trading floor== and decide: turn her, detain her or leave her. To turn her you need her trust and proof that the money went through her mixer, such as Priya's write-up, the tracer matches or the settlement log.
-5. \==action: Finish anything you still want to read==, then open your phone and choose **[I'm done here. Bring me in.]**. If the game lists optional tasks that are still open, choose whether to end the mission now.
+5. \==action: Finish anything you still want to read==, then open your phone and choose **[I'm done here. Call me.]**, then **[Bring me in.]** when HaX rings (or **[I'm done here. Bring me in.]** if you already have the file from the CEO's safe). If the game lists optional tasks that are still open, choose whether to end the mission now.
 6. The debrief follows, then the credits.
 
 ![Confronting Satoshi Nakamoto II in his office]({{ site.baseurl }}/assets/images/safetynet/m06_follow_the_money/16-satoshi-confrontation.png)
@@ -556,7 +556,7 @@ If you chose Watch, the debrief and credits count the tranches that were swept b
 | Kemal will not take the FCA line | The fund is already found, your cover is strained, or he saw a pick. See the hints for Satoshi's Minder |
 | The executive wing reader refuses a card (before the fund, Agent HaX texts "Reader says no. Message me if you want the why.") | You emulated the wrong card. The wing wants the Executive Access Badge, not the CTO one. HaX's **[The executive wing reader won't take my badge.]** (once, before the fund is found) explains where the spare is |
 | The signing case reader stays red and says it is enrolled to one thumb | You have not lifted his print yet. Open the optional side content on the signing case |
-| **[I'm done here. Bring me in.]** is not on the menu | The fund decision is outstanding, or the server work is unfinished (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/)) |
+| The option that starts **"I'm done here."** is not on the menu | The fund decision is outstanding, or the server work is unfinished (see [VM Technical Steps](https://cliffe.github.io/HacktivityLabSheets/labs/safetynet/m06-follow-the-money-vm-technical-steps/)) |
 
 ## Optional Side Content {#optional}
 
