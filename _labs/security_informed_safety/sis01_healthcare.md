@@ -566,7 +566,7 @@ Read the pump's own screen as well. It shows the library range the pump is using
 <details markdown="1">
 <summary>Nudge: "something is wrong with Ms Okafor"</summary>
 
-If a wrong rate went in, Ms Okafor becomes drowsy and her breathing slows. Mrs Kowalski in Bed 5 will call out. Act quickly: talk to Mrs Kowalski and choose **[I'll get the nurse now.]**, or talk to Sarah, who offers you a way to raise the alarm once you have seen Ms Okafor yourself. Then tell Sarah what went into the pump.
+If a wrong rate went in, Ms Okafor becomes drowsy and her breathing slows. Mrs Kowalski in Bed 5 will call out. Act quickly: talk to Mrs Kowalski and choose **[I'll get the nurse now.]**, or talk to Sarah and choose **[I put a wrong rate into Bed 2's pump.]**. You can tell Sarah as soon as you know the rate was wrong. Entering the right rate afterwards doesn't undo the dose already given.
 
 </details>
 
@@ -730,6 +730,8 @@ The map will let you cut the link without both signatures. If you do, the box wa
 3. \==action: Read the confirmation box, including the authorisation status==.
 4. \==action: Click **YES — SEVER LINK**== when you are ready, or close the box with its **X** (or press Esc) to go and get a missing signature.
 5. \==action: Read the results, then close the map with the **X**==. The map stays open on the severed state until you do.
+
+![Sever confirmation box with both authorisations in place]({{ site.baseurl }}/assets/images/security_informed_safety/sis01_healthcare/08-sever-dual-authorisation.png)
 
 Several people react once the link is cut. Talk to them: new options appear. The "Restore Safe Clinical Operations" aim, with the backup, drug library and NCSC tasks, appears only after the sever.
 
