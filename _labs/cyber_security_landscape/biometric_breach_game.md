@@ -114,8 +114,10 @@ The kit offers three powders. Read each jar's label and the surface line at the 
 | Surface | Powder |
 |---|---|
 | Pale, smooth (a mug, a glazed tile) | Black granular |
-| Dark or shiny (a keyboard, a screen, a sensor glass) | Silver (aluminium) |
+| Dark or shiny (a computer, a screen) | Silver (aluminium) |
 | Textured plastic | Magnetic black, with the wand |
+
+Go by the surface line at the top of the kit, not by what you think the object is made of.
 
 The kit scores each lift as a percentage. The score rises with how clear the ridges are, how well the powder contrasts with the surface, and how well the tape was pressed down. Here is a made-up worked example, using the kit's own sum: quality = 0.25 + 0.75 x clarity x contrast x tape.
 
@@ -317,7 +319,7 @@ The Wall Safe both carries a print and takes one, so clicking it opens your kit.
 <summary>Steps</summary>
 
 1. \==action: Read the **Scribbled Note**==.
-2. \==action: Click the **Wall Safe**, choose **Dust for prints**==, and lift the print from the sensor.
+2. \==action: Click the **Wall Safe**, choose **Dust for prints**==, and lift the print from the sensor. The kit's surface line says pale and glossy here, so use black.
 3. \==action: Match it to the card of the person the clues point to==.
 4. \==action: Click the Wall Safe again, choose **Use normally**==, and present that lift (if the reader opens straight away, just present the lift).
 5. \==action: Take what is inside==, including the **Cabinet Key** and the **Escape Plan**.
