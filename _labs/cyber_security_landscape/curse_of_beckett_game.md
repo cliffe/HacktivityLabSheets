@@ -355,13 +355,15 @@ The safe's keypad shows how many digits it wants, for *d* and the unlocked value
 
 **Goal:** finish the night. **Where:** the Mayor's office.
 
-> Hint: Opening the safe ends the room. A closing card gives the counter-curse, then the credits list what you did.
+> Hint: The note in the safe is the counter-curse, and the Mayor sends one last text. The credits start by themselves once you have closed both.
 
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Read the closing card== when the safe opens.
-2. \==action: Watch the credits==, which list what you did.
+1. \==action: Take and read the note== in the safe.
+2. \==action: Read the Mayor's last text== on your phone.
+3. \==action: Close the note, the safe and the phone==, then wait a few seconds.
+4. \==action: Watch the credits==, which list what you did.
 
 </details>
 
