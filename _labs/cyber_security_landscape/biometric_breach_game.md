@@ -2,9 +2,9 @@
 title: "Biometric Breach (Break Escape)"
 author: ["Z. Cliffe Schreuders"]
 license: "CC BY-SA 4.0"
-description: "Play a browser-based investigation at a research facility where every door runs on a fingerprint reader: lift prints with a forensics kit, match them to staff cards, read worn keys on a keypad, follow the logs to an insider, and recover a stolen prototype before it leaves the building. Learn how fingerprint authentication and physical access controls fail, and how to defend them. All simulated, no virtual machine."
+description: "Play a browser-based investigation at a research facility where fingerprint readers guard the way in: lift prints with a forensics kit, match them to staff cards, read worn keys on a keypad, follow the logs to an insider, and recover a stolen prototype before it leaves the building. Learn how fingerprint authentication and physical access controls fail, and how to defend them. All simulated, no virtual machine."
 overview: |
-  It is 03:50 at a biometrics research facility. The Project Sentinel prototype has gone from the Director's cabinet, and the night guard, Sarah Mensah, thinks it is still in the building. Every internal door runs on a fingerprint reader. You have a forensics kit that lifts prints and holds the staff enrolment cards, a lockpick, and a phone with Sarah's number in it.
+  It is 03:50 at a biometrics research facility. The Project Sentinel prototype has gone from the Director's cabinet, and the night guard, Sarah Mensah, thinks it is still in the building. Its doors are locked with fingerprint readers, keys and a keypad. You have a forensics kit that lifts prints and holds the staff enrolment cards, a lockpick, and a phone with Sarah's number in it.
 
   The lab teaches fingerprint authentication from the attacker's side and the defender's side: why a reader checks a print and not a person, how a latent print is found, developed, lifted and compared, why the quality of a copy matters, what a change to a reader's enrolment means, and how worn keys on a keypad shrink a code. Along the way you read access logs and key registers to work out who the insider is. Every weakness you use is paired with the control that would have stopped it.
 
@@ -63,7 +63,7 @@ A first run takes about 40 to 60 minutes; the fingerprint kit takes a few tries 
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, doors and readers to interact with them. Items you pick up go to the inventory bar at the bottom of the screen. The **Objectives** panel lists the task you are on.
+You move with the arrow keys or by clicking. Click objects, doors and readers to interact with them. Items you pick up go to the inventory bar at the bottom of the screen. The **Objectives** panel lists your open tasks.
 
 The building runs south to north. **Reception** leads to the **Main Office**. North of the Main Office are the **Biometrics Lab** and the **Analysis Lab**. The **Director's Office** is beyond the Biometrics Lab, with the **Storage Closet** beyond that. The **Server Room** is beyond the Analysis Lab. The **Facility Map** in reception shows the same layout.
 
@@ -175,9 +175,9 @@ Keypads usually lock you out after a few wrong tries, so narrowing the list down
 
 ### Key control {#key-control}
 
-The mission has three kinds of mechanical lock. Some take a key or a lockpick. Some have no keyway a pick can work, so only the right key opens them. The weak point then is not the lock but where its keys are kept. A spare key in a safe is only as safe as the safe, and a key register only helps if someone reads it.
+The mission has two kinds of mechanical lock. Some take a key or a lockpick. Some have no keyway a pick can work, so only the right key opens them. The weak point then is not the lock but where its keys are kept. A spare key in a safe is only as safe as the safe, and a key register only helps if someone reads it.
 
-> Question: A contractor holds their own key to the server room. What would you put in place so that a key issued to a contractor cannot be used without anyone noticing?
+> Question: Several people hold keys to a sensitive room. How would you know whose key was used, and when?
 
 ### Insider threat and reading the logs {#insider}
 
@@ -198,7 +198,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 <details markdown="1">
 <summary>Nudge</summary>
 
-Read the **Biometric Security Notice**: it names the person this door is enrolled to. The **Desk Nameplate** confirms who works at the reception desk. People leave prints on the keys they type on. The reception computer's keyboard is a dark, shiny surface, so pick the powder for that.
+Read the **Biometric Security Notice**: it names the person this door is enrolled to. The **Desk Nameplate** confirms who works at the reception desk. People leave prints on the things they type on.
 
 **Learn it:** ==action: Before you pick a powder, read the surface line at the top of the kit== and match it to the table in [Latent prints and how to lift them](#lifting).
 
@@ -319,7 +319,7 @@ The Wall Safe both carries a print and takes one, so clicking it opens your kit.
 1. \==action: Read the **Scribbled Note**==.
 2. \==action: Click the **Wall Safe**, choose **Dust for prints**==, and lift the print from the sensor.
 3. \==action: Match it to the card of the person the clues point to==.
-4. \==action: Click the Wall Safe again, choose **Use normally**==, and present that lift.
+4. \==action: Click the Wall Safe again, choose **Use normally**==, and present that lift (if the reader opens straight away, just present the lift).
 5. \==action: Take what is inside==, including the **Cabinet Key** and the **Escape Plan**.
 
 </details>
@@ -365,7 +365,7 @@ The Wall Safe both carries a print and takes one, so clicking it opens your kit.
 <details markdown="1">
 <summary>Nudge</summary>
 
-The case says the tracker last pinged beside a piece of equipment fitted on a certain date. The **Maintenance Log** in the Analysis Lab says what was fitted on that date and where. In that room, look for something that has no business being there, next to that equipment. It has the same kind of lock as the Wall Safe, enrolled to the same person.
+The case says the tracker last pinged beside a piece of equipment fitted on a certain date. The **Maintenance Log** in the Analysis Lab says what was fitted on that date and where. In that room, look for something that has no business being there, next to that equipment.
 
 </details>
 
@@ -391,7 +391,7 @@ The case says the tracker last pinged beside a piece of equipment fitted on a ce
 <summary>Steps</summary>
 
 1. \==action: Step out of the Server Room into the Analysis Lab== with both items.
-2. \==action: Read Sarah's messages==, then close the phone. The mission ends a few seconds later.
+2. \==action: Read Sarah's message==, which opens by itself. Reply and read her answer, then close the phone. The credits follow a few seconds later. If you closed it early, open her messages and finish the conversation.
 
 </details>
 
@@ -402,7 +402,7 @@ The case says the tracker last pinged beside a piece of equipment fitted on a ce
 | "No match. This reader is enrolled to someone else." | Wrong person's print. Identify the lift against the cards, or lift a different surface |
 | "Partial read. This reader needs ...%" | Right person, poor copy. Dust again with a lighter touch or the right powder |
 | "This reader needs a fingerprint. You haven't lifted any prints yet." | Lift a print first |
-| Clicking a safe opens the fingerprint kit | The safe carries a print too. Choose **Use normally** to reach its reader |
+| Clicking the Wall Safe opens the fingerprint kit | The safe carries a print too. Choose **Use normally** to reach its reader |
 | "This lock has no keyway a pick can work" | This lock needs its own key; look for where it is kept |
 | "Dust shows the code uses: ... It does not show the order." | You have the digits; the order comes from another clue |
 | Lift button locked at a percentage | Brush more of the print before lifting |
@@ -413,14 +413,21 @@ The case says the tracker last pinged beside a piece of equipment fitted on a ce
 <details markdown="1">
 <summary>Who did it? (spoiler)</summary>
 
-The mission names the insider at the end, but you can work it out first. Build a timeline from the **Security Log**, the **Access Log**, the **Security Camera Log**, the **Fingerprint Comparison Report**, **Project Investors** and the **Director's Calendar**. Ask: whose account changed the data safe's enrolment, who signed the cabinet key out, whose credentials deleted the camera footage, and who had a past link to an investor.
+The mission names the insider at the end, but you can work it out first. Build a timeline from the **Security Log**, the **Access Log**, the **Security Camera Log** (the camera log is inside the Secure Data Safe in the Server Room), the **Fingerprint Comparison Report**, **Project Investors** and the **Director's Calendar**. Ask: whose account changed the data safe's enrolment, who signed the cabinet key out, whose credentials deleted the camera footage, and who had a past link to an investor.
 
 </details>
 
 <details markdown="1">
-<summary>The Secure Data Safe</summary>
+<summary>The Secure Data Safe (spoiler)</summary>
 
 The Server Room also holds a **Secure Data Safe**. Its screen says its enrolment changed in the night. The same print that opens the Suspicious Case opens it, and inside are the original research archive and the camera log. It is not needed to finish, but it shows what an enrolment change does: the safe now lets in the person who changed it, and not the staff it was meant for.
+
+</details>
+
+<details markdown="1">
+<summary>The Server Terminal</summary>
+
+The Server Room also has a **Server Terminal**. It is not needed to finish.
 
 </details>
 
@@ -445,7 +452,7 @@ The workstation in the Analysis Lab shows the prints you have collected, with th
 
 > Question: An admin account changed the enrolled print on the data safe at 02:16. What would a good alert on that event have looked like, and who should have received it?
 
-> Question: The insider passed every background check. What controls would limit the harm a trusted contractor can do, without treating every contractor as a suspect?
+> Question: The insider passed every background check. What controls would limit the harm a trusted person can do, without treating everyone as a suspect?
 
 > Action: Build the timeline of the night from the logs you found, as a table of time, event, source and person or account. Mark the first point at which an alert could have stopped the theft.
 
