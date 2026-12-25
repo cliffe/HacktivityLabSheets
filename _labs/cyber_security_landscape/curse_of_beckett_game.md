@@ -52,6 +52,8 @@ The hall has five rooms, and you open them in this order: the **foyer**, where y
 
 > Tip: To ask Mayor McFluffins for help, open your phone and choose his messages. He offers a hint for the step you are on (for example **I'm stuck on the briefcase.**). **Still stuck. How do I work it out?** gives the next layer, and **Just tell me what to do.** gives the last one. He explains the method and never gives you the answer.
 
+![The Mayor's messages on the phone, with the choice I'm stuck on the briefcase under them]({{ site.baseurl }}/assets/images/cyber_security_landscape/curse_of_beckett_game/00-mayor-hints.png)
+
 > Tip: In CyberChef, search for the operation, then tap it to add it, or double-click it with a mouse. Paste into the **Input** box; the answer appears in **Output**.
 
 > Tip: The room writes "the remainder after dividing by" as **MOD**, and "to the power of" as **^**. Every remainder sum on a phone calculator works the same way. Work out the product, divide it by the number you are taking the remainder by, keep only the whole number, multiply that back, and take it away from the product. For example, the remainder of 1331 divided by 203: 1331 ÷ 203 = 6.55..., keep 6, 6 × 203 = 1218, and 1331 − 1218 = **113**.
@@ -76,13 +78,15 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 > Hint: The Mayor tells you whose desk to look at first. Tim writes everything down.
 
+![The foyer: two desks on each side, the briefcase by the bookcase at the back, and Julie's postcard on the board to its right]({{ site.baseurl }}/assets/images/cyber_security_landscape/curse_of_beckett_game/01-foyer.png)
+
 <details markdown="1">
 <summary>Steps</summary>
 
 1. \==action: Read the Mayor's texts== on your phone to the end.
 2. \==action: Find Tim's desk==: the one on the right with a note on it. Read the sticky note.
 3. \==action: Tap Tim's computer== and open both files: **Town key exchange (Diffie-Hellman)** and **Chat with Julie**.
-4. \==action: Find Julie's postcard==, pinned to the noticeboard in the foyer, and read it.
+4. \==action: Find Julie's postcard==, pinned to the board at the back of the foyer, and read it.
 5. \==action: Tap the briefcase== to see what it wants.
 
 </details>
@@ -257,6 +261,8 @@ The slips are written in **hex**, so CyberChef first turns them back into raw by
 <summary>Nudge: every slip fails</summary>
 
 CyberChef's RSA Verify starts with **Message Digest Algorithm** set to SHA-1. These signatures were made with SHA-256, as the framed notice says, so with SHA-1 every slip says **Verification Failure**, including the real one. Change the setting.
+
+![CyberChef in the game with From Hex folded, RSA Verify below it and Message Digest Algorithm set to SHA-256, before any key, message or signature is pasted in]({{ site.baseurl }}/assets/images/cyber_security_landscape/curse_of_beckett_game/02-cyberchef-rsa-verify.png)
 
 </details>
 
