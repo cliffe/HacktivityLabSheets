@@ -189,13 +189,13 @@ Opening the keypad hides the plate. Open the plate first so it is in your Notepa
 
 ### Julie's Message {#hints-julie}
 
-**Clue:** Julie's message, on the computer on the middle desk in the server room, and Tim's private key. **Tool:** CyberChef on your Crypto Analysis Station. **Lock:** the closet door. **Lock wants:** a four-digit code, which is in the message.
+**Clue:** Julie's message, on the computer on the middle desk in the server room, and Tim's private key. **Tool:** CyberChef on your Crypto Analysis Station. **Lock:** the closet door. **Lock wants:** a code, which is in the message.
 
 > Hint: Julie locked the message with Tim's public key. So what reads it?
 
 **Why a written-down private key undoes everything.** Julie did her part right: she only needed Tim's public key, which anyone may have. Reading the message needs Tim's private key, and that is the one thing that must stay secret. Tim wrote his down, in two parts. Anyone who finds it can read every message ever sent to him, and the maths can't help. Look at the laminated **KEY POLICY** card on the server room wall.
 
-These keys are real-size RSA (2048 bits), so there is no hand sum here: CyberChef does the work.
+These keys are far too big for a hand sum: CyberChef does the work.
 
 <details markdown="1">
 <summary>Nudge: finding the message and the key</summary>
@@ -246,7 +246,7 @@ A made-up example with the toy key from earlier, (*n* = 203, *e* = 5), whose pri
   30 x 75 = 2250   remainder 203 =  17    <- matches the hash: the signature checks out
 ```
 
-If the words had been different, their hash would not be 17, and 75 would fail. Real signatures do the same with 2048-bit keys and a SHA-256 hash.
+If the words had been different, their hash would not be 17, and 75 would fail. Real signatures do the same with much bigger keys and a hash such as SHA-256.
 
 <details markdown="1">
 <summary>Nudge: which bits go where</summary>
