@@ -49,7 +49,7 @@ The building runs south to north. The **foyer** is south of the **common room**,
 
 ![The common room seen from above: Leah and the player stand by a table with a laptop on it. The Objectives list is at the top left, and the bar along the bottom holds Notes, the phone and the laptop]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/01-common-room.png)
 
-> Tip: In CyberChef, search for an operation in the **Operations** list then tap it to add it to the **Recipe**, or double-click it with a mouse. Put your text in **Input**; the result appears in **Output**.
+> Tip: In CyberChef, search for an operation in the **Operations** list, then tap it to add it to the **Recipe**, or double-click it with a mouse. Put your text in **Input**; the result appears in **Output**.
 
 > Tip: Long coded lines in your Notes have a **Copy** button. Tap it, tap CyberChef's Input box, and paste (Ctrl+V, or a long press and **Paste** on a phone).
 
