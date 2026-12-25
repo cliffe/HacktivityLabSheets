@@ -36,7 +36,7 @@ By the end of this room you should be able to:
 
 ## Getting Started {#getting-started}
 
-You are a detective, and Captain Meow is your sidekick. Tonight she went into Bark & Co. Pet Foods and didn't come home. Mrs Moo, the receptionist, is waiting for you in reception. You start with a **Crypto Workstation** (CyberChef, a free tool for working with data), a **Fingerprint Kit** and **Your Phone**.
+You are a detective, and Captain Meow is your sidekick. Tonight she went into Bark & Co. Pet Foods and didn't come home. Mrs Moo, the receptionist, is waiting for you in reception. You start with a **Crypto Workstation** (CyberChef, a free tool for working with data), a **Fingerprint Kit** and your phone.
 
 1. \==action: Start the Break Escape scenario **Captain Meow Disappearance**==, and choose an avatar when asked.
 2. \==action: Read the mission brief==, then listen to Mrs Moo. She tells you what happened and where to start.
@@ -52,7 +52,9 @@ The building runs south to north. **Reception** leads north into the **open-plan
 
 > Tip: Talk to Mrs Moo from the front of her desk. A tap on her from behind the back wall only walks you there.
 
-> Tip: To ask Mrs Moo for help, open your **Phone** and choose her messages. **I'm stuck. Any pointers?** gives a hint for the step you are on, **Can you tell me a bit more?** gives the next layer, and **Just tell me what to do.** gives the last one.
+> Tip: To ask Mrs Moo for help, open your phone and choose her messages. **I'm stuck. Any pointers?** gives a hint for the step you are on, **Can you tell me a bit more?** gives the next layer, and **Just tell me what to do.** gives the last one.
+
+![Mrs Moo's messages on the phone: her first hint, with "Can you tell me a bit more?" and "(Close.)" as the replies]({{ site.baseurl }}/assets/images/cyber_security_landscape/captain_meow_disappearance_game/00-mrs-moo-hints.png)
 
 > Tip: In CyberChef, search for an operation in the **Operations** list, then tap it to add it, or double-click it with a mouse. Type in the **Input** box; the answer appears in **Output**.
 
@@ -102,7 +104,9 @@ Prints stay on smooth things people hold. Look on the desks in the open-plan off
 
 When you sweep the torch, the print is the dotted patch. Hold the light over the middle of it: near the edge you get "Nothing there".
 
-**Learn it:** at the reader, ==action: read the **Quality** percentage on your lifted print==. A fingerprint reader takes a close match, because no two scans of a finger are ever exactly the same. Keep that in mind for the next stage, where only an exact match will do.
+![The Fingerprint kit's Find step, with the torch held over a dotted oval patch and fine ridges showing in its light]({{ site.baseurl }}/assets/images/cyber_security_landscape/captain_meow_disappearance_game/01-torch-on-print.png)
+
+**Learn it:** ==action: read the percentage on your lift== in the kit's last steps: it is never a perfect copy of the finger. A fingerprint reader takes a close match, because no two scans of a finger are ever exactly the same. Keep that in mind for the next stage, where only an exact match will do.
 
 </details>
 
@@ -151,7 +155,9 @@ Use CyberChef on your **Crypto Workstation**, not a copy opened in a new browser
 
 Search for **MD5** in Operations and tap it to add it, or double-click it with a mouse. Type one word in Input. Compare the Output with Bark's row (**pbark**) in the login list. A miss normally gives no message, just a different hash. When you get it right, a **Crypto Workstation** message says "Match. That's pbark's row. Logged for the audit."
 
-**Learn it:** ==action: Type `Turnip` into Input with MD5 in the Recipe== and check the Output against the table above. Then ==action: change the T to a small t== and watch every character of the Output change.
+**Learn it:** ==action: Type `Turnip` into Input with MD5 in the Recipe== and check the Output against the table above. Then ==action: change the T to a small t== and watch the whole Output change.
+
+![CyberChef in the Crypto Workstation, with MD5 in the Recipe, the made-up word Turnip in Input and its 32-character hash in Output]({{ site.baseurl }}/assets/images/cyber_security_landscape/captain_meow_disappearance_game/02-cyberchef-md5-turnip.png)
 
 </details>
 
