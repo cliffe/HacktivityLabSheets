@@ -36,7 +36,7 @@ By the end of this room you should be able to:
 
 ## Getting Started {#getting-started}
 
-You are a detective, and Captain Meow is your sidekick. Tonight she went into Bark & Co. Pet Foods and didn't come home. Mrs Moo, the receptionist, is waiting for you in reception. You start with a **Crypto Workstation** (CyberChef, a free tool for working with data), a fingerprint kit and your **Phone**.
+You are a detective, and Captain Meow is your sidekick. Tonight she went into Bark & Co. Pet Foods and didn't come home. Mrs Moo, the receptionist, is waiting for you in reception. You start with a **Crypto Workstation** (CyberChef, a free tool for working with data), a **Fingerprint Kit** and **Your Phone**.
 
 1. \==action: Start the Break Escape scenario **Captain Meow Disappearance**==, and choose an avatar when asked.
 2. \==action: Read the mission brief==, then listen to Mrs Moo. She tells you what happened and where to start.
@@ -46,9 +46,9 @@ A first run takes about 25 to 40 minutes, so the whole room fits in a 60-minute 
 
 ### How to Play {#how-to-play}
 
-Tap or click the floor to walk, and tap or click people, doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. The task list at the top tells you what to do next.
+Tap or click the floor to walk, and tap or click people, doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. The **Objectives** list at the top tells you what to do next.
 
-The building runs south to north. **Reception** leads north into the **open-plan office**. The open-plan office has two doors on its north side: the left one is **Professor Bark's office**, the right one leads to the **IT office**. The **server room** is north of the IT office.
+The building runs south to north. **Reception** leads north into the **open-plan office**. The open-plan office has two doors on its north side: the left one is **Professor Bark's office**, the right one leads to **Raj's IT office**. The **server room** is north of Raj's office.
 
 > Tip: Talk to Mrs Moo from the front of her desk. A tap on her from behind the back wall only walks you there.
 
@@ -60,9 +60,9 @@ The building runs south to north. **Reception** leads north into the **open-plan
 
 1. **Reception:** talk to Mrs Moo.
 2. **Professor Bark's office door** (fingerprint reader): lift Bark's print and present it.
-3. **IT office:** read Raj's notes and the old login list, then hash words from Bark's office in CyberChef until one matches Bark's row.
+3. **Raj's IT office:** read Raj's notes and the old login list, then hash words from Bark's office in CyberChef until one matches Bark's row.
 4. **Bark's laptop**, in his office: type the word that matched.
-5. **Server room keypad**, north of the IT office: type the code from the page open on the laptop.
+5. **Server room keypad**, north of Raj's office: type the code from the page open on the laptop.
 6. **Server room:** find Captain Meow.
 7. **Reception:** answer Mrs Moo's question about her email, then take Captain Meow home.
 
@@ -83,11 +83,11 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 1. \==action: Tap Mrs Moo== from the front of her desk and read her lines to the end.
 2. \==action: Read the courier's reply on her computer== if you want the detail. It has no code on it.
-3. \==action: Check your task list==: **Get into Professor Bark's office** and **Match Bark's password hash** are now open. You can start with either.
+3. \==action: Check your Objectives==: **Get into Professor Bark's office** and **Match Bark's password hash** are now open. You can start with either.
 
 </details>
 
-> Warning: If you close the chat early, the tasks don't appear. Talk to her again and she offers the story again.
+> Warning: If you close the chat early, the tasks don't appear. Talk to her again and choose **What happened tonight?**
 
 ### Professor Bark's Office Door {#hints-office}
 
@@ -102,7 +102,7 @@ Prints stay on smooth things people hold. Look on the desks in the open-plan off
 
 When you sweep the torch, the print is the dotted patch. Hold the light over the middle of it: near the edge you get "Nothing there".
 
-**Learn it:** when the reader accepts the print, ==action: read the percentage it gives==. A fingerprint reader takes a close match, because no two scans of a finger are ever exactly the same. Keep that in mind for the next stage, where only an exact match will do.
+**Learn it:** at the reader, ==action: read the **Quality** percentage on your lifted print==. A fingerprint reader takes a close match, because no two scans of a finger are ever exactly the same. Keep that in mind for the next stage, where only an exact match will do.
 
 </details>
 
@@ -110,14 +110,14 @@ When you sweep the torch, the print is the dotted patch. Hold the light over the
 <summary>Steps</summary>
 
 1. \==action: Find Bark's mug== on a desk in the open-plan office and tap it.
-2. \==action: Follow the kit's steps== to find, dust and lift the print.
+2. \==action: Choose **Dust for prints** and follow the kit's steps== to find, dust and lift the print, then **Log the print**.
 3. \==action: Tap the left-hand north door== of the open-plan office and present the print you lifted.
 
 </details>
 
 ### Matching Bark's Password Hash {#hints-hash}
 
-**Clue:** Raj's memo, the sticky note on his old PC and the **Old staff logins (MD5)** list, all in the IT office; and the things in Bark's office. **Tool:** CyberChef on your Crypto Workstation. **Lock wants:** a word whose MD5 hash is exactly Bark's row.
+**Clue:** **Raj's audit memo**, the sticky note on his **Old PC** and the **Old staff logins (MD5)** list, all in Raj's IT office; and the things in Bark's office. **Tool:** CyberChef on your Crypto Workstation. **Lock wants:** a word whose MD5 hash is exactly Bark's row.
 
 > Hint: You can't turn a hash back into the password. What can you do with a guess?
 
@@ -138,7 +138,7 @@ One capital or one extra letter, and the whole hash changes. The long sentence s
 <details markdown="1">
 <summary>Nudge: what to hash</summary>
 
-Raj's memo says Bark uses names written on things in his own office: one word, spelled as it is there. Go back into his office and read everything with writing on it, the pictures on the walls as well as the things on his desk. Some of them carry more than one name; hash each word on its own.
+Raj's audit memo says Bark uses names written on things in his own office: one word, spelled as it is there. Go back into his office and read everything with writing on it, the pictures on the walls as well as the things on his desk. Some of them carry more than one name; hash each word on its own.
 
 This is why a password made of things you like is easy to guess. Anyone who has seen your desk, your photos or your social media has a short list of likely words, and a short list is enough.
 
@@ -149,7 +149,7 @@ This is why a password made of things you like is easy to guess. Anyone who has 
 
 Use CyberChef on your **Crypto Workstation**, not a copy opened in a new browser tab: the workstation is on the office network, so its checks go into Raj's audit log, and that log is what ticks the task.
 
-Search for **MD5** in Operations and tap it to add it, or double-click it with a mouse. Type one word in Input. Compare the Output with Bark's row (**pbark**) in the login list. A miss gives no message, just a different hash. When you get it right, an **Analysis station** message says so.
+Search for **MD5** in Operations and tap it to add it, or double-click it with a mouse. Type one word in Input. Compare the Output with Bark's row (**pbark**) in the login list. A miss normally gives no message, just a different hash. When you get it right, a **Crypto Workstation** message says "Match. That's pbark's row. Logged for the audit."
 
 **Learn it:** ==action: Type `Turnip` into Input with MD5 in the Recipe== and check the Output against the table above. Then ==action: change the T to a small t== and watch every character of the Output change.
 
@@ -158,18 +158,18 @@ Search for **MD5** in Operations and tap it to add it, or double-click it with a
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Read Raj's memo, the sticky note on his old PC and the Old staff logins (MD5) list== in the IT office.
+1. \==action: Read Raj's audit memo, the sticky note on his Old PC and the Old staff logins (MD5) list== in Raj's IT office.
 2. \==action: Make a list of every name written on something in Bark's office==, one word per line, spelled with its capitals exactly as shown.
 3. \==action: Open your Crypto Workstation==, search **MD5** and add it.
 4. \==action: Type one word from your list into Input==, with no space or new line after it.
 5. \==action: Compare the Output with Bark's row==. If it differs, clear Input and try the next word.
-6. When the **Analysis station** message says you have matched his row, \==action: note that word==. It is Bark's password.
+6. When the message says "Match. That's pbark's row.", \==action: note that word==. It is Bark's password.
 
 </details>
 
 **Why MD5 is a poor way to store passwords.** You just cracked a password without breaking anything. MD5 is very fast, so a computer can try billions of guesses a second against a stolen list, with no login screen to slow it down. Nothing random (a **salt**) was mixed in, so the hashes of common words are already in public lookup tables. MD5 is also broken in other ways and should not be used for security at all. Passwords should be stored with a slow hash made for the job, such as Argon2id, scrypt or bcrypt, with a different random salt for each account.
 
-> Warning: Type each word exactly as it is written, capital first. If you get "Close. Capitals count: type it exactly as written.", you have the right word in the wrong case.
+> Warning: Type each word exactly as it is written, capital first. If you get "No match. Capitals count: one changed letter gives a completely different hash. Type it exactly as written.", you have the right word in the wrong case. That message only shows once.
 
 > Note: An empty Input still shows a hash: MD5 of nothing is `d41d8cd98f00b204e9800998ecf8427e`. If you see that, your Input box is empty.
 
@@ -197,7 +197,7 @@ The laptop gives you three tries, then locks you out for five minutes. Do the ha
 
 ### The Server Room Keypad {#hints-server}
 
-**Clue:** what you found on Bark's laptop. **Lock:** the keypad on the north door of the IT office. **Lock wants:** a code.
+**Clue:** what you found on Bark's laptop. **Lock:** the keypad on the north door of Raj's IT office. **Lock wants:** a code.
 
 > Hint: The courier needs a way into the server room. Who gave them one?
 
@@ -218,8 +218,8 @@ The laptop gives you three tries, then locks you out for five minutes. Do the ha
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Find the cat carrier== among the racks and tap it to take it.
-2. \==action: Read your task list==: two tasks are left, both with Mrs Moo.
+1. \==action: Find **Captain Meow's carrier**== among the racks and tap it to take it.
+2. \==action: Read your Objectives==: **Ask Mrs Moo how Bark used her email** and **Take Captain Meow home** are next.
 
 </details>
 
@@ -243,7 +243,8 @@ A wrong answer costs nothing. Mrs Moo explains why it doesn't fit and asks again
 
 1. \==action: Find the row in the list that matches Bark's==, character for character, and read whose it is.
 2. \==action: Take Captain Meow back to Mrs Moo== at reception and talk to her.
-3. \==action: Answer her questions== with what that row tells you.
+3. \==action: Choose **Here she is. Cold, cross and safe.**== and answer her questions with what that row tells you.
+4. \==action: Answer **So what do I do about it?**== You can also leave this one for later.
 
 </details>
 
@@ -256,7 +257,7 @@ A wrong answer costs nothing. Mrs Moo explains why it doesn't fit and asks again
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Tell Mrs Moo you are taking her home==. **Not yet** leaves the choice open for later.
+1. \==action: Choose **Yes. Time to take her home.**== when she asks. If you don't see the question, choose **Let's get her home.** first. **Not yet.** leaves the choice open for later.
 2. \==action: Read her last line==, then watch the credits, which list what you did.
 
 </details>
@@ -269,14 +270,15 @@ A wrong answer costs nothing. Mrs Moo explains why it doesn't fit and asks again
 |---|---|
 | The fingerprint kit's torch says "Nothing there" | The light is near the print, not on it. Centre it on the dotted patch |
 | A hash in Output, but no message | Your guess is wrong. Misses are silent; try the next word |
-| "Close. Capitals count: type it exactly as written." | Right word, wrong capitals |
+| "No match. Capitals count: one changed letter gives a completely different hash. Type it exactly as written." | Right word, wrong capitals |
 | A hash in Output before you have typed anything | Input is empty. That is the hash of nothing |
 | You pasted Bark's hash into Input and Mrs Moo texts you | A hash can't be decoded. Hash guesses instead |
 | You matched the row in a new browser tab and the task didn't tick | Only the Crypto Workstation writes to the audit log. Do the check there |
-| "Incorrect password. 2 attempts remaining." at the laptop | Wrong word, or a capital, space or new line out of place |
+| "Incorrect password. 2 attempts remaining." at the laptop | Wrong word, or an extra space |
+| "Incorrect password. Passwords are case-sensitive. 2 attempts remaining." | Right word, wrong capitals |
 | The laptop is locked for five minutes | Three wrong tries. Match the hash first, then come back |
 | The courier booking page stops mid-sentence | Scroll down, or add it to your Notepad |
-| "Find Captain Meow first." when you ask Mrs Moo about her email | Rescue the cat, then ask again |
+| "Find Captain Meow first. Then we'll work out how he did it." when you ask Mrs Moo about the courier booking | Rescue the cat, then ask again |
 | A tap on Mrs Moo only walks you | You are behind the reception wall. Go round to the front of her desk |
 
 ## What You Did {#what-you-did}
