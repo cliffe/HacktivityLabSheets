@@ -57,7 +57,7 @@ The building runs south to north. The **foyer** is south of the **common room**,
 
 > Tip: Stuck? Tap Leah and choose **I'm stuck. Any ideas?**, or open your phone and ask Sam **I'm stuck. Any tips?** Each time you ask, you get the next layer of help.
 
-![A conversation with Leah. Her words are at the bottom of the screen, above two replies to choose from: "I'm stuck. Any ideas?" and "Give me a minute."]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/02-ask-leah.png)
+![A conversation with Leah in the common room. Her words are at the bottom of the screen, above two replies to choose from: "I'm stuck. Any ideas?" and "Give me a minute."]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/02-ask-leah.png)
 
 ### How the Room Is Scored {#scoring}
 
