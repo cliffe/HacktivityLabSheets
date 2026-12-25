@@ -47,13 +47,17 @@ Tap or click the floor to walk, and tap or click people, doors and objects to us
 
 The building runs south to north. The **foyer** is south of the **common room**, where you start. North of the common room is a corridor, and **Lab 3** is at its north end.
 
-> Tip: In CyberChef, search for an operation in the **Operations** list and tap it once to add it to the **Recipe**. Put your text in **Input**; the result appears in **Output**.
+![The common room seen from above: Leah and the player stand by a table with a laptop on it. The Objectives list is at the top left, and the bar along the bottom holds Notes, the phone and the laptop]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/01-common-room.png)
+
+> Tip: In CyberChef, search for an operation in the **Operations** list then tap it to add it to the **Recipe**, or double-click it with a mouse. Put your text in **Input**; the result appears in **Output**.
 
 > Tip: Long coded lines in your Notes have a **Copy** button. Tap it, tap CyberChef's Input box, and paste (Ctrl+V, or a long press and **Paste** on a phone).
 
 > Tip: Do your decoding in the laptop's own CyberChef window, not in a new browser tab. Leah can only see what you do on the laptop, and that is what ticks your tasks.
 
 > Tip: Stuck? Tap Leah and choose **I'm stuck. Any ideas?**, or open your phone and ask Sam **I'm stuck. Any tips?** Each time you ask, you get the next layer of help.
+
+![A conversation with Leah. Her words are at the bottom of the screen, above two replies to choose from: "I'm stuck. Any ideas?" and "Give me a minute."]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/02-ask-leah.png)
 
 ### How the Room Is Scored {#scoring}
 
@@ -119,6 +123,8 @@ A long run of letters and digits, mixed case, maybe a `+` or `/`, ending in `=` 
 
 **Learn it:** ==action: Paste the made-up Base64 above into CyberChef's Input and add **From Base64**==. Check you get the sentence about the bike sheds. Then try the same on Leah's line.
 
+![CyberChef with From Base64 in the Recipe, the made-up Base64 line in Input, and the sentence about the bike sheds in Output]({{ site.baseurl }}/assets/images/cyber_security_landscape/mixed_messages_game/03-cyberchef-from-base64.png)
+
 </details>
 
 <details markdown="1">
@@ -126,7 +132,7 @@ A long run of letters and digits, mixed case, maybe a `+` or `/`, ending in `=` 
 
 1. \==action: Tap **Copy** beside Leah's line== in the chat screenshot.
 2. \==action: Open your laptop and paste into CyberChef's Input==.
-3. \==action: Search for **From Base64** and tap it to add it==.
+3. \==action: Search for **From Base64**, then tap it to add it, or double-click it with a mouse==.
 4. \==action: Read the whole Output==. A right result is plain English. The first part matches what the Confessions page quotes; the rest is the part the page left out. Keep it: it matters at the Lab 3 door.
 
 </details>
@@ -402,7 +408,7 @@ The choice is yours. Both endings are complete and both score 100. Telling someo
 
 | Message or symptom | Usual cause |
 |---|---|
-| CyberChef's Output is the same as Input | No operation in the Recipe yet. Tap an operation once to add it |
+| CyberChef's Output is the same as Input | No operation in the Recipe yet. Tap an operation to add it, or double-click it with a mouse |
 | From Base64 gives a jumble of odd symbols | Either the text isn't Base64 (try From Hex), or it's encrypted underneath |
 | You decoded something right but the task didn't tick | You used a new browser tab. Do it again in the laptop's own window |
 | AES Decrypt gives an error or nothing readable | Input isn't set to Raw, both of Sam's lines were pasted, or the key is cut short |
