@@ -36,7 +36,7 @@ By the end of this room you should be able to:
 
 ## Getting Started {#getting-started}
 
-You are locked inside Beckett Town Hall as the sun goes down. Tim and Julie, the town's two clerks, have put a curse on Beckett, and Mayor McFluffins is stuck outside in the square, texting you. You start with a **Crypto Analysis Station** (a laptop running CyberChef, a free tool for working with data) and your phone. A phone calculator, or pen and paper, helps with the sums.
+You are locked inside Beckett Town Hall. Tim and Julie, the council's two clerks, have put a curse on Beckett, and Mayor McFluffins is stuck outside in the square, texting you. You start with a **Crypto Analysis Station** (a laptop running CyberChef, a free tool for working with data; its window is headed **Crypto Workstation**) and your phone. A phone calculator, or pen and paper, helps with the sums.
 
 1. \==action: Start the Break Escape scenario **The Curse of Beckett**==, and choose an avatar when asked.
 2. \==action: Read the mission brief==, then open your phone and read the Mayor's texts. He tells you where to start.
@@ -50,11 +50,11 @@ Tap or click the floor to walk, and tap or click doors and objects to use them. 
 
 The hall has five rooms, and you open them in this order: the **foyer**, where you start, then the **office**, the **server room**, the **closet** and the **Mayor's office**. Each door opens with something you found or worked out in the room before it.
 
-> Tip: To ask Mayor McFluffins for help, open your phone and choose his messages. He offers a hint for the step you are on (for example **I'm stuck on the briefcase.**). **Still stuck. How do I work it out?** gives the next layer, and **Just tell me what to do.** gives the last one. He never gives you a number.
+> Tip: To ask Mayor McFluffins for help, open your phone and choose his messages. He offers a hint for the step you are on (for example **I'm stuck on the briefcase.**). **Still stuck. How do I work it out?** gives the next layer, and **Just tell me what to do.** gives the last one. He explains the method and never gives you the answer.
 
 > Tip: In CyberChef, search for the operation, then tap it to add it, or double-click it with a mouse. Paste into the **Input** box; the answer appears in **Output**.
 
-> Tip: Every "remainder" sum on a phone calculator works the same way. Work out the product, divide it by the number you are taking the remainder by, keep only the whole number, multiply that back, and take it away from the product. For example, the remainder of 1331 divided by 203: 1331 ÷ 203 = 6.55..., keep 6, 6 × 203 = 1218, and 1331 − 1218 = **113**.
+> Tip: The room writes "the remainder after dividing by" as **MOD**, and "to the power of" as **^**. Every remainder sum on a phone calculator works the same way. Work out the product, divide it by the number you are taking the remainder by, keep only the whole number, multiply that back, and take it away from the product. For example, the remainder of 1331 divided by 203: 1331 ÷ 203 = 6.55..., keep 6, 6 × 203 = 1218, and 1331 − 1218 = **113**.
 
 ## The Route at a Glance {#route}
 
@@ -81,8 +81,8 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 1. \==action: Read the Mayor's texts== on your phone to the end.
 2. \==action: Find Tim's desk==: the one on the right with a note on it. Read the sticky note.
-3. \==action: Tap Tim's computer== and open both files: the town's key exchange file and his chat with Julie.
-4. \==action: Find Julie's postcard==, pinned up in the foyer, and read it.
+3. \==action: Tap Tim's computer== and open both files: **Town key exchange (Diffie-Hellman)** and **Chat with Julie**.
+4. \==action: Find Julie's postcard==, pinned to the noticeboard in the foyer, and read it.
 5. \==action: Tap the briefcase== to see what it wants.
 
 </details>
@@ -118,7 +118,7 @@ Someone listening hears 19, 2, 13 and 14. To get the shared key they need a priv
 <details markdown="1">
 <summary>Nudge</summary>
 
-You are standing in for Julie's half of the sum, using Tim's private number. The chat says the shared key is "your private number on my public key, same sum". So you need two things: someone's **public** number and someone else's **private** number. One is on a postcard that anyone could read; the other is on a note that should never have been written.
+You are doing Tim's half of the sum, using Tim's private number. The chat says the shared key is "your private number on my public key, same sum". So you need two things: someone's **public** number and someone else's **private** number. One is on a postcard that anyone could read; the other is on a note that should never have been written.
 
 Work it one multiply at a time and take the remainder after each multiply, as in the example. That keeps every number small enough for a phone calculator.
 
@@ -141,7 +141,7 @@ Work it one multiply at a time and take the remainder after each multiply, as in
 
 ### The Server Room Keypad {#hints-keypad}
 
-**Clue:** the brass plate in the office, near the server room door, and the Mayor's old staff badge on a desk in the office. **Lock:** the keypad on the server room door. **Lock wants:** a number, the staff number locked with the door's public key.
+**Clue:** the brass plate in the office, near the server room door, and the Mayor's old staff badge, in a desk drawer in the office. **Lock:** the keypad on the server room door. **Lock wants:** a number, the staff number locked with the door's public key.
 
 > Hint: The plate tells you what the door wants: the Mayor's staff number, locked with the door's public key.
 
@@ -162,7 +162,7 @@ A made-up example (not the room's key): *n* = 203, *e* = 5. Lock the number 11:
 <details markdown="1">
 <summary>Nudge</summary>
 
-You need a number to lock, and the Mayor's texts tell you which: his staff number, from his old badge in the office. Then it is the same "multiply, take the remainder, repeat" as the briefcase, this time by *n*, using the staff number *e* times.
+You need a number to lock, and the Mayor's texts tell you which: his staff number, from his old badge in a desk drawer in the office. Then it is the same "multiply, take the remainder, repeat" as the briefcase, this time by *n*, using the staff number *e* times.
 
 Opening the keypad hides the plate. Open the plate first so it is in your Notepad, or write *n* and *e* down.
 
@@ -189,7 +189,7 @@ Opening the keypad hides the plate. Open the plate first so it is in your Notepa
 
 > Hint: Julie locked the message with Tim's public key. So what reads it?
 
-**Why a written-down private key undoes everything.** Julie did her part right: she only needed Tim's public key, which anyone may have. Reading the message needs Tim's private key, and that is the one thing that must stay secret. Tim wrote his down, in two parts. Anyone who finds it can read every message ever sent to him, and the maths can't help. Look at the **KEY POLICY** card on the server room wall.
+**Why a written-down private key undoes everything.** Julie did her part right: she only needed Tim's public key, which anyone may have. Reading the message needs Tim's private key, and that is the one thing that must stay secret. Tim wrote his down, in two parts. Anyone who finds it can read every message ever sent to him, and the maths can't help. Look at the laminated **KEY POLICY** card on the server room wall.
 
 These keys are real-size RSA (2048 bits), so there is no hand sum here: CyberChef does the work.
 
@@ -222,7 +222,7 @@ Use the **Copy** button on each file in the game, then paste into CyberChef.
 
 </details>
 
-> Warning: If the key box holds only part of Tim's key, CyberChef shows an error saying the key is not valid. The key isn't whole yet. On a phone held sideways, fold **From Base64** (the small ^ on it) to see RSA Decrypt's key box.
+> Warning: If the key box holds only part of Tim's key, CyberChef shows the error **Invalid PEM formatted message**. The key isn't whole yet. On a phone held sideways, fold **From Base64** (the small ^ on it) to see RSA Decrypt's key box.
 
 ### The Key Cabinet {#hints-cabinet}
 
@@ -323,7 +323,7 @@ Squaring again and again like this is how real RSA software raises numbers to hu
 
 Read the terminal first, then the Worked Example on the desk. It walks through the same steps with a different key: split *n*, then phi, then *d*, then unlock the value by repeated squaring.
 
-The safe's keypad shows how many digits it wants. That tells you whether your *d* has one digit or two, which is a check on your *d*.
+The safe's keypad shows how many digits it wants, for *d* and the unlocked value together. If your answer doesn't fill it exactly, check your working.
 
 **Learn it:** ==action: Check your *d*==: *e* × *d* should leave a remainder of 1 when divided by phi. In the example, 5 × 101 = 505, and 505 = 3 × 168 + 1.
 
@@ -332,11 +332,11 @@ The safe's keypad shows how many digits it wants. That tells you whether your *d
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Note *n*, *e* and the locked value== from the safe terminal (scroll past the MORE BELOW badge).
+1. \==action: Note *n*, *e* and the locked value== from the safe terminal (scroll down if it says MORE BELOW).
 2. \==action: Split *n*==: divide by 2, 3, 5, 7 and upwards until one goes in exactly. That prime and the answer are *p* and *q*.
 3. \==action: Work out phi==: (*p* − 1) × (*q* − 1).
 4. \==action: Work out *d*==: divide phi + 1 by *e*. Not a whole number? Try 2 × phi + 1, then 3 × phi + 1, and so on.
-5. \==action: Write *d* as a sum of 1, 2, 4, 8, 16==.
+5. \==action: Write *d* as a sum of powers of 2== (1, 2, 4, 8, 16 and so on).
 6. \==action: Square the locked value again and again==, remainder by *n* each time, up to the biggest power in your sum.
 7. \==action: Multiply together the results for the powers in your sum==, remainder by *n* each time.
 8. \==action: Type *d*, then that last remainder, into the safe==, with no spaces.
@@ -349,7 +349,7 @@ The safe's keypad shows how many digits it wants. That tells you whether your *d
 
 **Goal:** finish the night. **Where:** the Mayor's office.
 
-> Hint: Opening the safe ends the room. The counter-curse and the Mayor's last word appear before the credits.
+> Hint: Opening the safe ends the room. A closing card gives the counter-curse, then the credits list what you did.
 
 <details markdown="1">
 <summary>Steps</summary>
@@ -364,13 +364,15 @@ The safe's keypad shows how many digits it wants. That tells you whether your *d
 | Message or symptom | Usual cause |
 |---|---|
 | A tap only walks you somewhere | That object is scenery. Look for the ones the Mayor or a note names |
-| A keypad says the code is incorrect and shows attempts left | A slip in a hand sum. Check you took the remainder after every multiply |
-| CyberChef says the private key is not valid | The key in the box isn't whole yet. See the Recipe for Julie's message |
+| A keypad says **Incorrect PIN** and how many attempts remain | A slip in a hand sum. Check you took the remainder after every multiply |
+| A keypad says it **Needs** a number of digits | Your entry is too short. At the safe, type *d* and then the unlocked value |
+| CyberChef shows **Invalid PEM formatted message** | The key in the box isn't whole yet. See the Recipe for Julie's message |
 | You can't see RSA Decrypt's or RSA Verify's boxes on a phone | Fold the operation above it with its small ^ |
 | Every slip says **Verification Failure** | Message Digest Algorithm is still SHA-1. Set it to SHA-256 |
 | One slip says **Verified OK** | That is the real signature. Its first four characters open the cabinet |
 | "First check the signatures in CyberChef on your laptop, inside the game." | No check has passed in your station yet, or you checked in a new tab |
-| The cabinet says the password is case-sensitive | You typed capitals. Use lower case |
+| The cabinet says **Incorrect password** | Those aren't the first four characters of the slip that passed |
+| It adds **Passwords are case-sensitive** | You typed capitals. Use lower case |
 | The plate isn't on screen while the keypad is open | Open the plate first so it is in your Notepad |
 | A new task appears and the total goes up | Tasks show one at a time. There are five in all |
 
