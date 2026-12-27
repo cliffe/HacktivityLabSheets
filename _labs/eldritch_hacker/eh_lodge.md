@@ -26,7 +26,7 @@ cybok:
 
 # The lodge: a practical walkthrough
 
-You are a SAFETYNET field agent at Members' Night, an open evening at a quiet harbour-town society. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite. Something called Dagon is waking down there, and a tide gauge on your screen shows how strong it has become.
+You are a SAFETYNET field agent at Members' Night, an open evening at the Athenaeum of Maritime Antiquities, a harbour-town society of historians, oceanographers and collectors. Five members are under suspicion. The tide bell rang at 21:13 and the vestry door opened. Your job is to work the room, find out which of the five serve the circle, put them down, then go below and end the rite. Something called Dagon is waking down there, and a tide gauge on your screen shows how strong it has become.
 
 This is the walkthrough. It tells you what to do, where, and how, with only the ideas you need at each step. It never names a culprit and never prints an answer: who serves the circle changes from game to game, and you prove it yourself from what you can see and read.
 
