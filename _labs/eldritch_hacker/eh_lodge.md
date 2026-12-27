@@ -129,6 +129,7 @@ What moves it:
 - A signature trick (see its stage below) is free if the person already trusts you enough. If not, they answer with **Not yet** and **Try anyway**, and the button says what you risk ("refused for the night, and trust drops"). Trying anyway costs goodwill even when it works, and costs more when it fails. A failed trick shuts that route for the night, and some people go and warn someone else: a failed try on one member can send them to Gwen, and a failed try through Kwame can reach Ravi Menon. One member's trick is an exception: it has no price and no **Try anyway**, as long as that member has not gone Cold. Weigh a trick before you try it.
 - Asking for something sensitive before they trust you brings up **Not yet** and **Ask anyway**, with the same risk written on the button. Asking anyway is a gamble: if it fails you lose goodwill and that request stays shut for the evening; if it works you still pay some goodwill.
 - Getting **caught** costs goodwill: using the lockpick where the owner can see you, waiting at their post until they come back, or getting into their phone while they are at their post. Each costs one step of goodwill, at most once a minute and twice a night per person. A **Seen** note says who saw you, what you were doing and what it cost, for example "saw you picking a lock. Influence -20.", and the number rises over their head. A repeat that costs nothing only says who saw you. Being seen in a room, or examining something openly, is not a catch.
+- The first time someone would catch you with the lockpick, you only get a warning and it costs nothing. After that, if it would cost you goodwill, the game asks first: "... can see you. They'll stop you and trust you less. Try anyway?" **Leave it** costs nothing. **Try it** goes ahead, and if they are still watching you are caught.
 - Friends talk. When a member turns Burned, the one friend they have cools a little towards you as well. It does not chain on to anyone else, and Kwame the barman stays out of it.
 - Giving back a thing they lost, by dropping it on the floor near them, can thaw someone: once per person, one step, and only if they have cooled to Wary or Cold. It does not bring anyone back from Burned.
 - A wrong accusation does not burn the person, it wrongs them: they go silent for the rest of the night and the tide comes in.
@@ -149,7 +150,7 @@ Look around the lodge for something that belongs to them: lost property in the c
 
 ![The lost-property box, by the door in the cloakroom, after the fight there]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
 
-1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her errand, **The hatch card mail**), or use the lockpick. Gwen calls its door the cloak hatch.
+1. \==action: Find something that member lost==. Gwen Pryce the steward and Kwame the barman keep lost property; the cloakroom has the lost-property box. It is east of the foyer and locked: Gwen's brass key opens it (offer to mind her desk, or finish her errand on the Quests page, **Check the mail Gwen Pryce was sent about the cloakroom card system**), or use the lockpick. Gwen calls its door the cloak hatch.
 2. \==action: Drop their own item on the floor where they will see it, near them==, and let them pick it up. That thaws them one step, once per person, and only while they are Wary or Cold. A Friendly owner is unchanged.
 3. The lost-property box is different: it only takes items. Filing a lost item in it thaws Gwen alone, once, under the same conditions, and it uses the item up.
 4. A thaw shows as a short narrator note and a warmer greeting. Burned does not come back; use another route for that clue.
@@ -382,7 +383,7 @@ Luggage locks give to the lockpick, but not with the owner sitting right there. 
 
 1. \==action: Get an owner to leave their room==: drop something of theirs (lost property, or a thing they left lying about) well inside, near them, and step back. They go to put it away, and the bag is yours for a minute. Food from the fridge behind Kwame's bar, put out near where people are sitting, draws the peckish off too.
 2. \==action: Pick the luggage lock while they are gone== and read what is inside.
-3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish **The hatch card mail** for her), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
+3. \==action: Check the cloakroom coat pockets==. The cloakroom is east of the foyer and locked. Gwen's brass key opens it (offer to mind her desk, or finish her errand on the Quests page, **Check the mail Gwen Pryce was sent about the cloakroom card system**), or use the lockpick. Prof. Quayle's, Delphine Oduya's and Mei Lin Hargreaves's coats are there, and what is in them can fill the Bag slot as well.
 4. \==action: Confirm the slot on the board== before you count it.
 
 </details>
@@ -586,6 +587,8 @@ Below, your objectives read **Stop the rite**: **Go down to the undercroft (the 
 | "Someone has been at the evidence…" | A wrong accusation warned the circle, and evidence you had not found is gone. Your board shows what was lost. |
 | "Ready to hand over. You cannot take it back." | Both steps of an errand are done. Check the member's card before you decide. |
 | A member's greeting turns curt | Their mood dropped to Wary or Cold. Ease off and look for a favour. |
+| "About that favour..." in Gwen's choices | You told her "Never mind" earlier. Pick it to see her offers again. |
+| "Turn to face them" when you punch | Your target is behind you. Turn towards them and try again. |
 | A member stops giving you anything new | Cold. Drop their lost property near them to thaw them. Burned is final. A member you wrongly knocked down shows Wronged and stays silent. |
 | "NOT ARMED" at the tide gate | Dagon is still standing. Put him down, then the gate will close. |
 
