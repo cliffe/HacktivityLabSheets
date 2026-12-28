@@ -99,7 +99,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 </details>
 
-> Tip: Your Notes are kept in the **Notepad**, which you can open from the **Bag**. If you can't see the chat, page through it.
+> Tip: Your Notes are kept in the **Notepad**, which is always on the strip. If you can't see the chat, page through it.
 
 ### Leah's Line {#hints-leah-line}
 
