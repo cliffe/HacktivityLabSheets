@@ -45,10 +45,10 @@ By the end you should be able to:
 3. \==action: Talk to your handler on the quay==. They explain the signs to look for and hand you the **key**. Your casebook opens with it after the chat closes.
 4. \==action: Look around outside, then go north through the porch into the foyer==. The door bolts behind you.
 5. \==action: Choose a lesson or not==: **[Talk me through the first few clues.]** or **[I'll work it out myself.]**. If you say no, you can ask later in the handler's thread with **[Show me how the clues work.]**. In the lesson, open the thread when you have found something and you will be asked whether it matches a line of the key.
-6. \==action: Open the casebook== (the brown book at the top right, next to the menu) and read the key slowly.
-7. \==action: Say hello to the staff==: Gwen Pryce the steward, Kwame Mensah the barman and Siobhan Doyle the secretary. Then meet the five members.
+6. \==action: Open the casebook== (the brown book in the kit strip along the bottom) and read the key slowly.
+7. \==action: Say hello to the staff==: Gwen Pryce the steward, Kwame Mensah the barman and Siobhan Doyle the secretary. Then meet the five members. Siobhan works behind a card-locked door, so she may have to wait.
 
-![The lodge foyer on arrival]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/01-foyer.png)
+![Choosing a role: four kits, each with its own tools and technique notes]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/09-role-picker.png)
 
 > Note: PINs and passwords change every game, so a friend's won't work. Password boxes have a **Captured passwords** button that lists the ones you have captured; pick from the clues which one fits. **Password hints** in **Menu > Display** marks it for you.
 
@@ -68,7 +68,7 @@ By the end you should be able to:
 |---|---|---|
 | Forensic examiner | Lock picks, fingerprint kit | Luggage locks and other small locks, lifting prints, sessions people left open |
 | Technician | Two keyloggers, a drop box for a network socket | Catching passwords as they are typed, badly set-up equipment |
-| Con artist | Card copier, blank raffle card | Getting members to sign in for you, guessing passwords from what people say about themselves |
+| Con artist | Card copier, two blank raffle cards | Getting members to sign in for you, guessing passwords from what people say about themselves |
 | Private Eye | Revolver, fingerprint kit | Reading a scene |
 
 Everyone has a phone and an **Attack laptop**. The laptop holds your technique notes (**Notebook**), what you have captured (**Catches**), what members put online (**People**), a password **Cracker**, **Networks** and a **Page maker** for the sign-in page behind a raffle card. To reach other machines it needs a network: \==action: open **Networks** and join the guest Wi-Fi==.
@@ -77,7 +77,7 @@ If your role lacks a tool, the lodge often has one. Gwen keeps a pick set at the
 
 ## The casebook and the key
 
-The casebook has tabs for **Everyone**, **Key** and **Quests**, and a page for each person. Each member has five cards: where they were when the bell rang, two interests and two belongings.
+The casebook's left page lists all five members, with **the key** underneath (scroll down for it). The tabs on the right open a **Person**, the **Counts** (how many of the five have each clue) and your **Quests**. Each member has five cards: where they were when the bell rang, two interests and two belongings.
 
 The **key** has three lines. A member who matches any one whole line is in the circle:
 
@@ -131,8 +131,6 @@ Look for lost property: something dropped, left on a bench or filed in the cloak
 <details markdown="1">
 <summary>Recipe: warming someone up</summary>
 
-![The lost-property box, by the door in the cloakroom, after the fight there]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/05-lost-property.png)
-
 1. \==action: Find something of theirs== that they have lost.
 2. \==action: Drop it near them== and let them pick it up. This works once per person, one step.
 3. The lost-property box in the cloakroom is for Gwen: filing an item there thaws Gwen only.
@@ -144,7 +142,7 @@ Look for lost property: something dropped, left on a bench or filed in the cloak
 1. **Meet everyone.** Note who is friends with whom, and ask members if you can look out for anything.
 2. **Find clues.** Posts, coats, bags, devices and the door log. Hold each member against all three lines of the key.
 3. **Ask members about each other**, then check what they tell you.
-4. **Accuse** those who match a line, by knocking them down and searching them.
+4. **Accuse** those who match a line: punch them, choose **Accuse** and win the fight.
 5. **Go below** and stop the rite.
 
 ## Stuck? Hints, stage by stage
@@ -163,7 +161,7 @@ Staff are not suspects and give you no clues about members, but they know codes,
 <details markdown="1">
 <summary>Recipe</summary>
 
-1. \==action: Greet Gwen, Kwame and Siobhan==.
+1. \==action: Greet Gwen and Kwame==, and Siobhan once you can get into her office.
 2. \==action: Make small talk with each member== until they open up.
 3. \==action: Ask each member **Can I look out for anything for you tonight?**== and check the **Quests** tab.
 
@@ -240,6 +238,8 @@ The cloakroom is locked; once you are in, coats are in plain view. Bags and case
 
 A member answers only a few questions, so choose who and what. You can ask about them as well. A question you have asked drops off the list. Every answer is hearsay.
 
+![Asking a member about somebody else, with the number of answers they have left above the questions]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/10-member-questions.png)
+
 </details>
 
 <details markdown="1">
@@ -248,7 +248,7 @@ A member answers only a few questions, so choose who and what. You can ask about
 A failed try never shuts a person off for good: their errand and their bag still work.
 
 - **Quayle:** ask what is in the cuff pocket.
-- **Menon:** ask if you can look out for anything first. Then read the tab slip in the bar and try Kwame.
+- **Menon:** if **Ask about...** is still grey, ask if you can look out for anything first. Then read the tab slip in the bar and try Kwame.
 - **Oduya:** say you collect sea charts and ask for a name to message.
 - **Wrona:** ask to see the pipe tin.
 - **Hargreaves:** pick up the cloakroom ticket, ask Gwen how the night is going, then use the ticket to fetch Mei Lin's bag.
@@ -294,18 +294,18 @@ Gwen and Kwame have errands too. They pay in codes, keys or tools and lower the 
 <details markdown="1">
 <summary>Spoiler: trouble before the finale</summary>
 
-Something can come up out of the water before you ever go below, for instance in the cloakroom or out on the terrace. Members run for cover. Knock it down or keep clear; block the wind-up, then hit back.
+Something can come up out of the water before you ever go below, inside the lodge or out on the terrace. Members run for cover. Knock it down or keep clear; block the wind-up, then hit back.
 
 </details>
 
 ### Accusing {#hints-accuse}
 
-> Hint: One whole line of the key is enough. Part of a line is not.
+> Hint: One whole line of the key is enough. Part of a line is not. To accuse a member, punch them and choose **Accuse**.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-Staff are not suspects. An accusation is made face to face, by punching a member and choosing **Accuse**. The game asks you to confirm: they will fight, and their errand is off either way. If they are innocent, you have beaten an honest person.
+Staff are not suspects. An accusation is made face to face. The game asks you to confirm: they will fight, and their errand is off either way. If they are innocent, you have beaten an honest person. The casebook's footer repeats how to do it, and so does your handler: **[How do I accuse someone?]**.
 
 </details>
 
@@ -315,8 +315,8 @@ Staff are not suspects. An accusation is made face to face, by punching a member
 1. \==action: Go through each member's page== against all three lines, and check whether a medal matters.
 2. \==action: Check any pencilled line== you are relying on.
 3. \==action: Accuse, and win the fight==.
-4. \==action: Search them== once they are down. Tap once to walk over, again to search. That is when you learn whether you were right.
-5. **Private Eye:** pointing the revolver at anyone has you calling out everyone in the room. Search whoever goes down.
+4. \==action: Search them== once they are down. Tap once to walk over, again to search. The tide tells you whether you were right, and so does what they carry.
+5. **Private Eye:** aiming the revolver at someone brings up **Fire here?** and names who will take it as an accusation. Nothing happens until you choose **Fire**. After that, everyone it named has been accused. Search whoever goes down.
 
 </details>
 
@@ -327,7 +327,7 @@ Staff are not suspects. An accusation is made face to face, by punching a member
 <details markdown="1">
 <summary>Nudge: getting down</summary>
 
-The way opens when you finish an errand for an honest member, when last bell rings, or when the tide reaches the skull. You can also ask your handler: **[Go below]**, then **[Yes. I'm going down.]**. Any cultist you have not unmasked will be waiting.
+Once you have accused a member or finished an errand, you can ask your handler to go below whenever you like: **[Go below]**, then **[Yes. I'm going down.]**. The way also opens when last bell rings, or when the tide reaches the skull. Any cultist you have not unmasked will be waiting.
 
 A rite screen shows the tide, with **Go below** and **Restart**. Restart loses everything you found and changes the suspects. Take the vestry stair down.
 
@@ -335,8 +335,6 @@ A rite screen shows the tide, with **Go below** and **Restart**. Restart loses e
 
 <details markdown="1">
 <summary>Spoiler: what waits below</summary>
-
-![The undercroft below the lodge, with the last enemy at the centre, a ring warning on the floor and the tide gauge down the right edge]({{ site.baseurl }}/assets/images/eldritch_hacker/eh_lodge/06-finale.png)
 
 The thing below is Dagon. At low tide you face only his shadow; at full tide, all of him. Cultists you missed or helped stand with him, deep ones rise as the water climbs, and robed doormen may hold the foot of the stair (they do not follow you up).
 
@@ -347,7 +345,7 @@ The thing below is Dagon. At low tide you face only his shadow; at full tide, al
 
 1. \==action: Block the heavy swings== and step out of the water ring before it lands.
 2. \==action: Put the last enemy down==. Until then the tide gate reads **NOT ARMED**.
-3. \==action: Go to the tide gate==, lift the flap and press the button.
+3. \==action: Go to the tide gate==, lift the flap and press the button. The game asks once more before it closes.
 
 If you are knocked out you wake in the vestry, and the damage you did stays.
 
