@@ -63,7 +63,7 @@ A first run takes about 40 to 60 minutes; the fingerprint kit takes a few tries 
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, doors and readers to interact with them. Items you pick up go to the inventory bar at the bottom of the screen. The **Objectives** panel lists your open tasks.
+You move with the arrow keys or by clicking. Click objects, doors and readers to interact with them. Items you pick up go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. The **Objectives** panel lists your open tasks.
 
 The building runs south to north. **Reception** leads to the **Main Office**. North of the Main Office are the **Biometrics Lab** and the **Analysis Lab**. The **Director's Office** is beyond the Biometrics Lab, with the **Storage Closet** beyond that. The **Server Room** is beyond the Analysis Lab. The **Facility Map** in reception shows the same layout.
 

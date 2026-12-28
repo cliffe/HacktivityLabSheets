@@ -69,7 +69,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once you ha
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents you pick up or are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents you pick up or are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**. There is no PIN cracker this time.
 
@@ -81,7 +81,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 The map is a single office block. From the reception lobby, Patricia's office is east and the main corridor is north. The corridor leads west to the break room, east to the server hallway, and north to the open-plan office. Off the open-plan office are the research lab (west) and the suspect's office (north). Past the server hallway is the server room, and past that, the key vault.
 
-> Tip: Conversations carry the game. When a lock needs a person's help, such as a password or a spare card, the option to ask usually appears only after you have seen the lock or have something to say. If a menu looks thin, go and look at the problem first, then come back.
+> Tip: Conversations carry the game. When a lock needs a person's help, such as a password or a spare card, the option to ask usually appears only after you have seen the lock or have something to say. If a menu looks thin, go and look at the problem first, then come back. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Tip: The only fight the story may lead you into is at the finale, and only if you choose it. Press **F** (or right-click, or the Punch button on a touch screen) to punch, and keep pressing for a jab, a jab and then a harder cross. Hold **Q** (or the Block button) to block. Clicking and **E** still work on documents and terminals the rest of the time.
 

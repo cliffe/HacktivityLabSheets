@@ -46,7 +46,7 @@ A first run takes about 30 to 40 minutes, so the whole room fits in a 60-minute 
 
 ### How to Play {#how-to-play}
 
-Tap or click the floor to walk, and tap or click doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. Notes and files you open are saved to your **Notepad**, so you can read a number again while a keypad is open.
+Tap or click the floor to walk, and tap or click doors and objects to use them. A short strip shows a few of the items you carry, and the **Bag** button opens them all, sorted into tabs. To use one, open it from either and choose an action. Notes and files you open are saved to your **Notepad**, so you can read a number again while a keypad is open. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 The hall has five rooms, and you open them in this order: the **foyer**, where you start, then the **office**, the **server room**, the **closet** and the **Mayor's office**. Each door opens with something you found or worked out in the room before it.
 

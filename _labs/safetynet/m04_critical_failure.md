@@ -88,7 +88,7 @@ Optional along the way: Cipher in Hall 1, the night crew in Hall 2, and the pape
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents and field guides you are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is:
 

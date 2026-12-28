@@ -75,7 +75,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once you ha
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents and field guides you are handed open as readable pages you can reopen at any time.
 
 Agent HaX's phone is your help system. Open it and you will see options that appear only once you have reached the thing they explain:
 
@@ -83,7 +83,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 - **[What now?]**, which is always there. Agent HaX answers with the next step for where you are in the mission, so try it first when you are not sure where to go.
 - Field guides, the in-universe lab sheets. Each is offered by a phone message when you reach the relevant challenge, then handed over when you ask for it. The exact options are listed in the stages below.
 
-> Tip: The locks in the office want an exact value. A PIN is four digits. A password is case-sensitive, with no extra spaces or words. If you are sure you decoded something correctly and the lock still refuses it, check what you actually typed.
+> Tip: The locks in the office want an exact value. A PIN is four digits. A password is case-sensitive, with no extra spaces or words. If you are sure you decoded something correctly and the lock still refuses it, check what you actually typed. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Tip: Copy codes with a document's copy control or with the mouse rather than retyping. One wrong character gives a wrong answer with no explanation.
 

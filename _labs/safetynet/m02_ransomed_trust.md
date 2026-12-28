@@ -88,7 +88,7 @@ A first run takes about two hours, depending on how much you read and how much o
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time. The offline keys from the Emergency Store safe go into inventory as a USB drive. A toast that arrives while you are talking to someone waits until the conversation closes.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents and field guides you are handed open as readable pages you can reopen at any time. The offline keys from the Emergency Store safe go into inventory as a USB drive. A toast that arrives while you are talking to someone waits until the conversation closes.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit** and the **SAFETYNET Field Kit**, which you plug in later in the server room. There is no badge that works on anything, which is the point of the mission.
 
@@ -97,7 +97,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 - Contextual hints, such as **[Where do I start?]**, **[Any tips for getting into the server room?]**, **[How do I get Gary to cooperate?]**, **[My booking's been pulled. What are my options?]** and **[I need the offline backup keys]**. There is always **[Remind me where we are.]** for a read of where you are.
 - Field guides, the in-universe lab sheets. Choose **[Send me a field guide.]** and pick the one you want. The lockpicking guide is on offer from the start, the CyberChef guide after you have read a certain coded note, and the PIN oracle note once you find the device it explains. The exact options are listed in the stages below.
 
-> Tip: Lock types in this hospital are few. A **key lock** opens with a key or a pick. A **PIN pad** wants four digits. A **password** box is case-sensitive, with no extra spaces. The **server room reader** wants a card that already exists, and nothing else will do.
+> Tip: Lock types in this hospital are few. A **key lock** opens with a key or a pick. A **PIN pad** wants four digits. A **password** box is case-sensitive, with no extra spaces. The **server room reader** wants a card that already exists, and nothing else will do. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Warning: Walking past a problem is free, but hitting people is not. Anyone you knock out is recorded, it changes how some characters treat you, and it shows up in the debrief and credits. That includes the two night staff in the Night Handover room. No ending is a failure, but you should know what you are choosing.
 

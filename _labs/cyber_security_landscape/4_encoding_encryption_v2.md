@@ -65,7 +65,7 @@ The game takes about 75 to 90 minutes. In a 60-minute class, stop when the pigeo
 
 You move with the arrow keys or by clicking. Click objects, people and doors to interact. Every lock opens with something you work out in CyberChef: a word, a PIN or a password.
 
-Things you are handed often go into the **notepad** rather than onto the inventory bar at the bottom of the screen. If you have been given something and cannot see it, look in the notepad first.
+Things you are handed often go into the **notepad** rather than in with the items in your **Bag**. If you have been given something and cannot see it, look in the notepad first.
 
 Agent HaX's phone has two helpers you can use at any time. **[I'm stuck.]** gives a hint for the lock you are on; ask again for a stronger one. **[Send me that field note]** sends the notes for the last thing you met.
 
@@ -73,7 +73,7 @@ Agent HaX's phone has two helpers you can use at any time. **[I'm stuck.]** give
 
 > Tip: Copy codes with a file's **Copy** button when it has one, or with the mouse and Ctrl+C (Cmd+C on a Mac). Never retype a long code by hand: one wrong character gives a wrong answer with no explanation.
 
-> Warning: Passwords are exact. A capital letter, a full stop, a space or an extra word makes the lock refuse them. It tells you if only the capitals are wrong, but otherwise it does not say why. If you think you have decoded something correctly and it will not open, check what you actually typed.
+> Warning: Passwords are exact. A capital letter, a full stop, a space or an extra word makes the lock refuse them. It tells you if only the capitals are wrong, but otherwise it does not say why. If you think you have decoded something correctly and it will not open, check what you actually typed. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Tip: Use the pencil on a notepad page to write down anything you will need later. Some values are used several rooms after you find them.
 
@@ -269,7 +269,7 @@ Find the lock you are on. Read the hint, then go back and try. If you are still 
 <details markdown="1">
 <summary>Nudge: "I can't find the clue for the lockbox"</summary>
 
-Jordan, at the CryptoSecure stand, gives you the Keyholder Leaflet. It goes into your **notepad**, not the inventory bar. Open the notepad and page through to it.
+Jordan, at the CryptoSecure stand, gives you the Keyholder Leaflet. It goes into your **notepad**, not in with your items. Open the notepad and page through to it.
 
 </details>
 

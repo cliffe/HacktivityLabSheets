@@ -85,7 +85,7 @@ The mission takes about 75 to 90 minutes. In a 60-minute class, stop once the da
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents and field guides you are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), an **RFID cloner**, and a **lock pick kit**. There is no PIN cracker this time.
 
@@ -97,7 +97,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Tip: The RFID flow is always the same three steps: read the card, crack the keys, then emulate the saved card at the reader. If a door will not open, check you emulated the right saved card for that reader.
 
-> Tip: The office computer and the wall safe each want an exact value. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
+> Tip: The office computer and the wall safe each want an exact value. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Warning: Save the cloned card. The read is not kept until you press Save in the cloner; close it early and you have to read the card again.
 

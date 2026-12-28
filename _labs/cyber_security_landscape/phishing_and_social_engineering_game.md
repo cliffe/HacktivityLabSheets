@@ -68,7 +68,7 @@ A first run takes about 60 to 90 minutes, depending on how much you read and how
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people, doors and workstations to interact. Keys you collect go to the inventory bar at the bottom of the screen. Each workstation runs one tool as a small on-screen app. The people are voiced, including on the phone, so turn your sound on; every line is also shown as text.
+You move with the arrow keys or by clicking. Click objects, people, doors and workstations to interact. Keys you collect go into your inventory: a short strip shows a few items, and the **Bag** button opens them all, sorted into tabs. Each workstation runs one tool as a small on-screen app. The people are voiced, including on the phone, so turn your sound on; every line is also shown as text.
 
 The engagement runs through four rooms in all: the Engagement Office, and three rooms off it. You unlock the **Recon Room**, the **Operations Room** and the **Blue Team Room** in turn, each with a key Ruth hands you when the stage before it is done.
 
@@ -80,7 +80,7 @@ The engagement runs through four rooms in all: the Engagement Office, and three 
 
 > Warning: Watch the people you are dealing with as well as the machines. A friendly person on the phone will get suspicious if you push too hard, stop helping, and report your call. That is realistic, and it is recoverable, but they will not take another call from you for about two minutes.
 
-> Tip: There is an optional **Escalate** objective. After the main campaign you can push a test program onto a staff machine under pressure, take a foothold, and see how far one reused password reaches. The engagement finishes without it, so treat it as the harder, hands-on part if you want it.
+> Tip: There is an optional **Escalate** objective. After the main campaign you can push a test program onto a staff machine under pressure, take a foothold, and see how far one reused password reaches. The engagement finishes without it, so treat it as the harder, hands-on part if you want it. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 ## Concepts {#concepts}
 

@@ -93,7 +93,7 @@ Several things run on a clock: the Architect's calls to your phone, Park's cut, 
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents you are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner**, a **Fingerprint Kit** and the **Threat Desk Summary**. There is no PIN cracker this time, and the Fingerprint Kit has no job in this building.
 
@@ -106,7 +106,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Tip: The four locked doors and the console in this building are each locked a different way. Before you try anything, ask what the lock is made of: a card, a key, a PIN, a password or a flag. Each wants a different kind of clue.
 
-> Tip: A PIN is digits only. A password is case-sensitive, with no extra spaces. Copy values exactly as the clue gives them.
+> Tip: A PIN is digits only. A password is case-sensitive, with no extra spaces. Copy values exactly as the clue gives them. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Warning: Some people here can be knocked out, and the game records it. Nothing in this sheet tells you whether to fight. The error table lists what each route costs you.
 

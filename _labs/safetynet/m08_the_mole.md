@@ -89,7 +89,7 @@ The mission takes about 70 minutes. Your progress, evidence and unlocked rooms a
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents you pick up open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents you pick up open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**. There is no PIN cracker this time. The Director adds the **Leak Inquiry file** to your inventory during the briefing (see the naming stage).
 
@@ -102,7 +102,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Tip: Combat is real but rarely needed. To fight, press **F** (or the Punch button) to punch, and keep pressing for a harder hit. Hold **Q** (or the Block button) to block. HaX reminds you of both the first time you strike someone. Anyone you knock out stays down and will not talk to you again, and you cannot undo it.
 
-> Tip: The locks in this building want exact values. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it.
+> Tip: The locks in this building want exact values. A password is case-sensitive, with no extra spaces. A PIN is four digits. Copy decoded text with the mouse rather than retyping it. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Warning: The Director wants this done quietly. Accusing someone out loud, being seen picking a locker, knocking out a bystander (including the night-duty officers on the Operations Floor), or getting a second name wrong with no server evidence in hand gets round the floor, and the person you are hunting hears it. Some of these warn you first and give you a few minutes, others act at once. After that, the leak tidies up: a USB stick is wiped and a bag is emptied. The stages below say where. None of it locks you out of finishing the mission.
 
@@ -460,7 +460,7 @@ Once the case is closed with the Director, he gives you the code for the interro
 
 **Where:** the Server Room, east of the Operations Floor. **Lock:** an RFID card reader. **Goal:** get in.
 
-![The Server Room, reached with the Printed Server-Zone Badge now in the inventory bar; the night-duty officers stand at the cooler on the Operations Floor]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/07-server-room-entry.png)
+![The Server Room, reached with the Printed Server-Zone Badge now carried; the night-duty officers stand at the cooler on the Operations Floor]({{ site.baseurl }}/assets/images/safetynet/m08_the_mole/07-server-room-entry.png)
 
 > Hint: The reader wants a card that opens the server zone. The Director has one, and he is not going to hand it over. There is also a quieter route from the lobby that someone left out in the open.
 

@@ -43,7 +43,7 @@ A first run takes about 35 minutes, a little longer on a phone, so the whole roo
 
 ### How to Play {#how-to-play}
 
-Tap or click the floor to walk, and tap or click people, doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. The **Objectives** list tells you what to do next.
+Tap or click the floor to walk, and tap or click people, doors and objects to use them. A short strip shows a few of the items you carry, and the **Bag** button opens them all, sorted into tabs. To use one, open it from either and choose an action. The **Objectives** list tells you what to do next. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 The building runs south to north. The **foyer** is south of the **common room**, where you start. North of the common room is a corridor, and **Lab 3** is at its north end.
 
@@ -99,7 +99,7 @@ Find the stage you are on. Read the hint, then go back and try. If you are still
 
 </details>
 
-> Tip: Your Notes are kept in the **Notepad** in the item bar. If you can't see the chat, page through it.
+> Tip: Your Notes are kept in the **Notepad**, which you can open from the **Bag**. If you can't see the chat, page through it.
 
 ### Leah's Line {#hints-leah-line}
 
@@ -203,7 +203,7 @@ If you haven't decoded Sam's second line yet, choose **Hang on, let me try the s
 
 ### Reading Sam's Message with Leah's Key {#hints-key}
 
-**Clue:** **Leah's key** (it goes in your item bar) and Sam's second line. **Tool:** CyberChef. **Goal:** read what Sam wrote.
+**Clue:** **Leah's key** (it goes in your **Bag**) and Sam's second line. **Tool:** CyberChef. **Goal:** read what Sam wrote.
 
 > Hint: First take off the wrapper you already know about. Then use the key on what is left.
 
@@ -396,7 +396,7 @@ The choice is yours. Both endings are complete and both score 100. Telling someo
 <details markdown="1">
 <summary>Steps</summary>
 
-1. \==action: Walk to the bottom of the common room== and go through the south door. On a phone, the door can sit behind the item bar until you walk closer.
+1. \==action: Walk to the bottom of the common room== and go through the south door. On a phone, the door can sit behind the item strip until you walk closer.
 2. \==action: Talk to Leah and Sam== and read to the end.
 3. \==action: Watch the credits==. They list what you did and what your answers led to.
 

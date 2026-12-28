@@ -46,7 +46,7 @@ A first run takes about 25 to 40 minutes, so the whole room fits in a 60-minute 
 
 ### How to Play {#how-to-play}
 
-Tap or click the floor to walk, and tap or click people, doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. The **Objectives** list at the top tells you what to do next.
+Tap or click the floor to walk, and tap or click people, doors and objects to use them. A short strip shows a few of the items you carry, and the **Bag** button opens them all, sorted into tabs. To use one, open it from either and choose an action. The **Objectives** list at the top tells you what to do next. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 The building runs south to north. **Reception** leads north into the **open-plan office**. The open-plan office has two doors on its north side: the left one is **Professor Bark's office**, the right one leads to **Raj's IT office**. The **server room** is north of Raj's office.
 

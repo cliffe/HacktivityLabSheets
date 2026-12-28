@@ -71,11 +71,11 @@ A first run takes about 60 to 90 minutes, depending on how much you explore the 
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people, doors, PCs and card readers to interact. Items you collect go to the inventory bar at the bottom of the screen; a device is used by clicking it there and choosing what to do (for example **Drop here**, **Put on** or **Plug it in**), or by clicking the thing you want to use it on. The people are voiced, so turn your sound on; every line is also shown as text.
+You move with the arrow keys or by clicking. Click objects, people, doors, PCs and card readers to interact. Items you collect go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. A device is used by opening it from the strip or the Bag and choosing what to do (for example **Drop here**, **Put on** or **Plug it in**), or by clicking the thing you want to use it on. The people are voiced, so turn your sound on; every line is also shown as text.
 
 The building runs west to east: the **briefing room**, then **reception**, the main **corridor**, and the **open-plan floor**. Off the corridor are the **stationery cupboard**, the **post and print room**, and the **comms cupboard**, with the **server riser** above it. Off the open-plan floor are the **records office** (behind the badge door) and the **staff kitchen**, with the **deeds and archive room** beyond the records office.
 
-> Tip: Captured secrets go to the **Harvested Credentials** tablet in your kit. Whenever the game says it recorded a password or a PIN, that is where you read it. In the report those same values are shown masked; your tablet shows them in full, because it is your evidence.
+> Tip: Captured secrets go to the **Harvested Credentials** tablet in your kit. Whenever the game says it recorded a password or a PIN, that is where you read it. In the report those same values are shown masked; your tablet shows them in full, because it is your evidence. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Tip: Nearly everything on the floor can be examined. Read a device, a PC or a reader before you use it: the observation text usually tells you what it is for and what would stop it. That is where the defensive lesson lives.
 

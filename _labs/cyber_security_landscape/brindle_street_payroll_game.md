@@ -50,7 +50,7 @@ Nothing in the room is timed. Meera and the bank talk about a two o'clock cut-of
 
 ### How to Play {#how-to-play}
 
-Tap or click the floor to walk, and tap or click people, doors and objects to use them. Items you carry sit in the bar at the bottom of the screen; tap one to use it. Papers you pick up also go into your **Notes**. The **Objectives** list at the top tells you what is still to do. Most tasks can be done in any order.
+Tap or click the floor to walk, and tap or click people, doors and objects to use them. A short strip shows a few of the items you carry, and the **Bag** button opens them all, sorted into tabs. To use one, open it from either and choose an action. Papers you pick up also go into your **Notes**. The **Objectives** list at the top tells you what is still to do. Most tasks can be done in any order. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 There are three rooms. You start on the **payroll floor**, with Callum, Joan's PC and Joan's send tool. The door to the north leads to the **records room**. The door on the right, to the east, leads to **Meera's office**, with her PC and the **payment portal laptop** on her desk.
 

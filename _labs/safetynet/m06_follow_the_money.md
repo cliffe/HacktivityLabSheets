@@ -75,7 +75,7 @@ Plan on a full session. For a 60-minute class, stop once you are through the ser
 
 ### How to Play {#how-to-play}
 
-You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go to the inventory bar at the bottom of the screen; documents and field guides you are handed open as readable pages you can reopen at any time.
+You move with the arrow keys or by clicking. Click objects, people and doors to interact. Items you take go into your inventory: a short strip shows a few, and the **Bag** button opens them all, sorted into tabs. Open an item from either and choose an action. Documents and field guides you are handed open as readable pages you can reopen at any time.
 
 Your kit at the start is the phone (Agent HaX), a **Lock Pick Kit**, an **RFID Cloner** and a **Fingerprint Kit**.
 
@@ -86,7 +86,7 @@ Agent HaX's phone is your help system. Open it and you will see options that app
 
 > Tip: Each lock in this mission wants a different kind of answer. The trading-floor door is a key lock, so you pick it or talk your way past. The server room door is a typed passphrase. The data centre door is a four-digit PIN. On the trading floor, Agent HaX says one door is on RFID: Dr Volkova's office. The executive wing reader is beyond the data centre. Check what a lock wants before you hunt for the answer.
 
-> Tip: A password or PIN lock compares exactly what you type. Case matters and so do spaces. Copy values from a document rather than retyping them from memory.
+> Tip: A password or PIN lock compares exactly what you type. Case matters and so do spaces. Copy values from a document rather than retyping them from memory. Password boxes have a **Captured passwords** button that lists the ones you have captured so far; it doesn't say which fits unless you turn on **Password hints** in **Menu > Display**.
 
 > Warning: Your cover can be strained for the rest of the night. A guard who sees your picks, a staff member you knock out, a bad first impression with Dr Volkova and a second wrong slot at the custody console all do it. A strained cover is never a fail state, but doors that opened with a word stop opening with a word, and the debrief records it.
 
