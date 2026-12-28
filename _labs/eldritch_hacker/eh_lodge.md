@@ -54,7 +54,7 @@ By the end you should be able to:
 
 > Tip: Allow about an hour. Sixty minutes after the evening starts, last bell rings and the way below opens, ready or not.
 
-### How to play
+### How to Play
 
 - **Moving and talking.** Tap or click where you want to go. Walk up to a person or object to talk, examine or pick up. **Skip** (Space) moves on a line; **Skip all** (Shift+Space) runs to the next choice.
 - **Doors.** Opening a door does not walk you through it. Tap it again, or tap a spot in the next room.
@@ -62,7 +62,7 @@ By the end you should be able to:
 - **Computers.** A PC opens as a desktop with apps. Closing an app takes you back to the desktop. **Add Postit** on a login screen saves a note.
 - **Phone.** Your handler is on speed dial. The thread keeps earlier lines, so you can scroll back.
 
-### Your role and kit
+### Your kit
 
 | Role | Kit | Good at |
 |---|---|---|
@@ -137,7 +137,7 @@ Look for lost property: something dropped, left on a bench or filed in the cloak
 
 </details>
 
-## The route at a glance
+## The Route at a Glance
 
 1. **Meet everyone.** Note who is friends with whom, and ask members if you can look out for anything.
 2. **Find clues.** Posts, coats, bags, devices and the door log. Hold each member against all three lines of the key.
@@ -145,7 +145,7 @@ Look for lost property: something dropped, left on a bench or filed in the cloak
 4. **Accuse** those who match a line: punch them, choose **Accuse** and win the fight.
 5. **Go below** and stop the rite.
 
-## Stuck? Hints, stage by stage
+## Stuck? Hints, Stage by Stage
 
 ### Working the room {#hints-room}
 
@@ -180,15 +180,7 @@ Staff are not suspects and give you no clues about members, but they know codes,
 
 </details>
 
-<details markdown="1">
-<summary>Recipe: posts and sign-ins</summary>
-
-1. \==action: Sign in to a member's account== on the portal PC in the foyer and read their post. The library catalogue PC has the public forum.
-2. To get a sign-in, use a **raffle card**: make or get one in their name and leave it well inside their room, never in a doorway. They take it to the drum, scan it, and your laptop catches what they type. Gwen will put a name on a card for you.
-3. A **keylogger** behind a keyboard, while its owner is away, catches a password too.
-4. \==action: Read **Catches** on your laptop==.
-
-</details>
+For posts and sign-ins, see [Posts and sign-ins](#hints-online).
 
 <details markdown="1">
 <summary>Recipe: the door log</summary>
@@ -204,6 +196,62 @@ The door log shows **one** name. The other entries are then sealed, on every ter
 <summary>Recipe: devices and cupboards</summary>
 
 Each member keeps a note of where they were: a calendar in the lectern cupboard, messages on a laptop, a draft post on a phone, location history on a tablet, photos on a phone. Phones want a PIN, and people use dates they care about. Some post those dates on Tidings, on the library catalogue PC. A fingerprint kit shows which keys get pressed.
+
+</details>
+
+### A trick for each person {#hints-tricks}
+
+> Hint: Listen first. A trick usually appears after the right bit of small talk or the right find.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+- **Members:** a trick mostly wins the right to **Ask about...** others. It does not hand you a clue card.
+- **Staff:** a trick or favour can win a key, a card, a tool, or a way to one member.
+- A choice marked **Not yet** needs more trust. **Try anyway** or **Ask anyway** can cost trust even when it works.
+- A failed try is usually refused for the night and costs trust. It never shuts a person off for good: their errand and their bag still work.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: members (the five openers)</summary>
+
+- **Quayle:** ask what is in the cuff pocket.
+- **Menon:** work through Kwame. If **Ask about...** is still grey, read the tab slip in the bar, ask Kwame **Anything here worth a closer look?**, then offer to put a whisky on Ravi's tab.
+- **Oduya:** ask **How's the book trade?**, then say you collect sea charts and ask for a name to message.
+- **Wrona:** ask to see the pipe tin.
+- **Hargreaves:** pick up the cloakroom ticket, ask Gwen how the night is going, then use the ticket to fetch Mei Lin's bag.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: staff</summary>
+
+- **Siobhan's badge:** you need a card copier, and you must have tried the office door log. Ask whether it is a busy night for the office, then ask to borrow her card. If it works, save the copy. If she says no, she puts the badge away for good.
+- **Gwen:** ask if she could do you a favour. The favours use technique notes you pick up by talking to staff, and can get you into the cloakroom or get you the spare office card. She does one favour per person, and asking for a second costs trust. She can also help you open things, make a raffle card and search lost property.
+- **Kwame:** with the cover story technique note, tell him you are from the alarm firm to get his keylogger.
+
+</details>
+
+### Posts and sign-ins {#hints-online}
+
+> Hint: Reading a post is not the same as noting it.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Open **People** on your attack laptop, or use the catalogue PC in the library. You will find the forum, Tidings and the members' portal. Read them without signing in. Press a dashed block marked **Note this** to keep what it says. A member's sign-in is a separate prize, for their profile and sometimes their own computer.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+1. \==action: Read each member's post on the members' portal== and note it. That is where you can read about their interests.
+2. \==action: Read Tidings== for dates that some members care about.
+3. To capture a sign-in, use a **raffle card**. Use your own blank, ask Gwen, or print one once your laptop is into the raffle printer. Put a member's name on it and \==action: leave it well inside their room==, never in a doorway. They scan it at the drum and your laptop catches what they type.
+4. Or clip a **keylogger** to Menon's AV laptop or to the office PC while the owner is away. It records the password when they come back and unlock. The Technician brings keyloggers, and Kwame has one.
+5. \==action: Read **Catches** on your laptop==, then sign in on the members' portal PC in the foyer. The profile can tell you which device they keep.
 
 </details>
 
@@ -242,18 +290,7 @@ A member answers only a few questions, so choose who and what. You can ask about
 
 </details>
 
-<details markdown="1">
-<summary>Recipe: the five openers</summary>
-
-A failed try never shuts a person off for good: their errand and their bag still work.
-
-- **Quayle:** ask what is in the cuff pocket.
-- **Menon:** if **Ask about...** is still grey, ask if you can look out for anything first. Then read the tab slip in the bar and try Kwame.
-- **Oduya:** say you collect sea charts and ask for a name to message.
-- **Wrona:** ask to see the pipe tin.
-- **Hargreaves:** pick up the cloakroom ticket, ask Gwen how the night is going, then use the ticket to fetch Mei Lin's bag.
-
-</details>
+How to get that right from each member is under [A trick for each person](#hints-tricks).
 
 ### Errands {#hints-quests}
 
@@ -275,6 +312,67 @@ Gwen and Kwame have errands too. They pay in codes, keys or tools and lower the 
 2. \==action: Search the lodge's containers==: the display case in the hall, the store in the foyer, the robing chest in the vestry, the unclaimed box in the cloakroom, the office desk drawer and Gwen's drawer. Some are locked: try keys, picks, or ask Gwen for a code.
 3. \==action: Check the member's casebook page== before you hand anything over.
 4. \==action: Choose **[Hand it over]** or **[Keep it for now]**==.
+
+</details>
+
+### Mail, passwords and the reset call {#hints-mail}
+
+> Hint: Some things give you a limited number of goes. Read everything before you commit.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+- Some logs ask you to flag a row. The **Mail link log** on the Front-desk PC takes one flag, and a wrong row locks it. The logs in the mail relay cabinet and on the Forum admin PC let you try again.
+- Gwen's hatch card errand needs you to have read the Mail link log. It does not need a flag.
+- A member's messages sit behind a password or a PIN. See [Posts and sign-ins](#hints-online) and [Where to find clues](#hints-where).
+- Professor Quayle's password can be reset by phone. No clue card depends on it.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: passwords and PINs</summary>
+
+1. At a password box, \==action: press **Captured passwords**== and pick the one that fits. Many members use one password in several places.
+2. A PIN pad allows three tries, then shows **Locked out**. Your guesses are kept. Find a better date or a written note, then open the pad again.
+3. Not every PIN is a date. For Wrona's tablet, look at its case.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: the reset call</summary>
+
+Siobhan will reset a password only for the account holder, ringing her on the desk line. So you ring as the Professor, and the helpdesk checks you with questions. This is vishing: phishing by voice.
+
+1. \==action: Gather what you can about Quayle== before you ring.
+2. \==action: Ring from the lodge desk phone== and answer the questions.
+3. You get three tries. After the second wrong answer the call warns you. A third burns the reset for the night.
+4. Success opens her mail.
+
+</details>
+
+### When a lead has closed {#hints-out-of-reach}
+
+> Hint: There is usually another way to the same thing.
+
+<details markdown="1">
+<summary>Nudge</summary>
+
+Name what you are still missing: a fact about where someone was, something they like or carry, or the right to ask them. Then look for a different source. Another member may also know.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe</summary>
+
+- **Door log used on somebody else:** find the note on the member's own device or cupboard, or ask another member.
+- **Break-in used:** get the owner out of the way and open the bag, check the coats, or ask another member.
+- **Questions used up:** each member has their own allowance, so ask someone else. Then check the answer yourself.
+- **A member refused your trick:** find the note in their bag, or finish their errand.
+- **Gwen or Kwame refused your trick:** go to that member's bag or errand.
+- **Siobhan kept her badge:** use the vestry reader with a lifted print, or the spare card from the key safe.
+- **Mail link log locked, or reset call burned:** carry on. Gwen's errand still counts the log you read, and no card depends on the reset.
+- **PIN pad locked out:** come back with a better date or note.
+- **Someone has gone cold:** return lost property. See [How people treat you](#how-people-treat-you).
 
 </details>
 
@@ -360,7 +458,7 @@ A mistake is an honest member you knocked down, a cultist you never caught, or a
 
 The end screen gives a score out of 100 for calling each member right, stopping every cultist and winning the night. Errands do not count towards it.
 
-## What the tools and locks are telling you
+## What the Tools and Locks Are Telling You
 
 | What you see | What it means |
 |---|---|
@@ -369,7 +467,7 @@ The end screen gives a score out of 100 for calling each member right, stopping 
 | "... will answer 1 more." | Choose your last question with care. |
 | "... has nothing more to tell you." | You have used your questions with them. |
 | **Already known** at the door log | You have that fact, and your one pick is still free. |
-| "Nothing here you don't already know." | Look somewhere else. |
+| "Nothing here you don't already have." | Look somewhere else. |
 | "About that favour..." from Gwen | You can go back to Gwen's offer. |
 | "Turn to face them" | Your target is behind you. |
 | **NOT ARMED** | Beat the last enemy first. |
