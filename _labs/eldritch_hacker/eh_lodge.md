@@ -66,14 +66,18 @@ By the end you should be able to:
 
 | Role | Kit | Good at |
 |---|---|---|
-| Forensic examiner | Lock picks, fingerprint kit | Luggage locks and other small locks, lifting prints, sessions people left open |
-| Technician | Two keyloggers, a drop box for a network socket | Catching passwords as they are typed, badly set-up equipment |
+| Forensic examiner | Lock picks, fingerprint kit, PIN cracker | Luggage locks and other small locks, lifting prints, PINs, sessions people left open |
+| Hacker | Two keyloggers, a drop box for a network socket, a pocket access point, extra hacking tools on the laptop | Catching passwords as people type them, badly set-up equipment |
 | Con artist | Card copier, two blank raffle cards | Getting members to sign in for you, guessing passwords from what people say about themselves |
 | Private Eye | Revolver, fingerprint kit | Reading a scene |
 
 Everyone has a phone and an **Attack laptop**. The laptop holds your technique notes (**Notebook**), what you have captured (**Catches**), what members put online (**People**), a password **Cracker**, **Networks** and a **Page maker** for the sign-in page behind a raffle card. To reach other machines it needs a network: \==action: open **Networks** and join the guest Wi-Fi==.
 
-If your role lacks a tool, the lodge often has one. Gwen keeps a pick set at the front desk, there is a keylogger behind the bar, and a fingerprint kit can turn up in the cloakroom's unclaimed box.
+If your role lacks a tool, the lodge often has one. Gwen keeps a pick set at the front desk and there is a keylogger behind the bar. A fingerprint kit or a pocket access point can turn up in the cloakroom's unclaimed box. Doing a favour can earn you a tool too.
+
+A wrong attack or a wrong pick never locks a way in. Read what it tells you and try again.
+
+**Mythos tokens.** Every role starts with some, The Hacker starts with more, and you can find a few. They pay for the Mythos assistant, which works on some of the machines around the lodge and shows its price before you spend. You can always do the job by hand instead.
 
 ## The casebook and the key
 
@@ -81,7 +85,7 @@ The casebook's left page lists all five members, with **the key** underneath (sc
 
 The **key** has three lines. A member who matches any one whole line is in the circle:
 
-1. Anyone with a pale-gold pendant.
+1. Anyone with a small gold idol.
 2. Anyone down at the quay steps and into the drowned bells, unless they hold a lifeboat medal.
 3. Anyone with any three of: the quay steps, drowned bells, drowned towns, wave tattoo.
 
@@ -249,9 +253,21 @@ Open **People** on your attack laptop, or use the catalogue PC in the library. Y
 
 1. \==action: Read each member's post on the members' portal== and note it. That is where you can read about their interests.
 2. \==action: Read Tidings== for dates that some members care about.
-3. To capture a sign-in, use a **raffle card**. Use your own blank, ask Gwen, or print one once your laptop is into the raffle printer. Put a member's name on it and \==action: leave it well inside their room==, never in a doorway. They scan it at the drum and your laptop catches what they type.
-4. Or clip a **keylogger** to Menon's AV laptop or to the office PC while the owner is away. It records the password when they come back and unlock. The Technician brings keyloggers, and Kwame has one.
-5. \==action: Read **Catches** on your laptop==, then sign in on the members' portal PC in the foyer. The profile can tell you which device they keep.
+3. To capture a sign-in by **phishing**, use a **raffle card**. Use your own blank, ask Gwen, or print one once your laptop is into the raffle printer. Put a member's name on it and \==action: leave it well inside their room==, never in a doorway. They scan it at the drum and your laptop catches what they type.
+4. Or fit a **keylogger**. With one in your bag, \==action: tap a computer and choose **Fit the keylogger**==, if it is offered. It records what is typed there. Menon's AV laptop and the office PC have to be fitted while the owner is away. Tap again later to **Take the keylogger back**. The Hacker brings two, and other roles can get one in the lodge.
+5. Or use a **pocket access point**. \==action: Hide it in a plant== where people sit with their phones, open it and copy the lodge's guest Wi-Fi, which is the only network in scope. Anyone who signs in on your copy gives you their login.
+6. A **drop box** plugged into a wall socket lets your laptop into that part of the network.
+7. \==action: Read **Catches** on your laptop==, then sign in on the members' portal PC in the foyer. The profile can tell you which device they keep.
+
+</details>
+
+<details markdown="1">
+<summary>Recipe: using what people post</summary>
+
+1. \==action: Press **Note this**== on a fact in someone's own posts, or in a mail left where guests can read it.
+2. \==action: Talk to that person==. With some guests a new thing to say appears. Not everyone likes that you know.
+
+In real life, strangers can use what you post to win your trust or guess your passwords. Check who can see your posts, and keep dates, plans and personal details to people you know.
 
 </details>
 
@@ -299,7 +315,9 @@ How to get that right from each member is under [A trick for each person](#hints
 <details markdown="1">
 <summary>Nudge</summary>
 
-Each member asks you to find one object, somewhere in the lodge. Finding it is safe. Handing it over is a choice: it vouches for them. An honest member thanks you, the tide falls, and the way below opens. Helping a cultist raises the tide. Either way you get a card filled in and something useful, such as a key, a tool or a tip.
+Each member asks a favour in two parts: a small job around the lodge, which earns a tool, and one object to find. The **Quests** tab shows both from the start, with the reward beside the job, so you know what you get before you say yes. You can say no and change your mind later. Saying yes has a cost: the job leaves something behind in the lodge that you can see, until it is put right. Handing over the object without doing the job still counts, and you only miss the tool.
+
+Finding the object is safe. Handing it over is a choice: it vouches for them. An honest member thanks you, the tide falls, and the way below opens. Helping a cultist raises the tide. Either way you get a card filled in.
 
 Gwen and Kwame have errands too. They pay in codes, keys or tools and lower the tide a little.
 
@@ -317,12 +335,12 @@ Gwen and Kwame have errands too. They pay in codes, keys or tools and lower the 
 
 ### Mail, passwords and the reset call {#hints-mail}
 
-> Hint: Some things give you a limited number of goes. Read everything before you commit.
+> Hint: Read everything first. A wrong answer is a chance to look again.
 
 <details markdown="1">
 <summary>Nudge</summary>
 
-- Some logs ask you to flag a row. The **Mail link log** on the Front-desk PC takes one flag, and a wrong row locks it. The logs in the mail relay cabinet and on the Forum admin PC let you try again.
+- Some logs ask you to flag a row. The **Mail link log** on the Front-desk PC has six rows to compare. A wrong flag there, or in the logs in the mail relay cabinet and on the Forum admin PC, says what was wrong and lets you try again.
 - Gwen's hatch card errand needs you to have read the Mail link log. It does not need a flag.
 - A member's messages sit behind a password or a PIN. See [Posts and sign-ins](#hints-online) and [Where to find clues](#hints-where).
 - Professor Quayle's password can be reset by phone. No clue card depends on it.
@@ -345,7 +363,7 @@ Siobhan will reset a password only for the account holder, ringing her on the de
 
 1. \==action: Gather what you can about Quayle== before you ring.
 2. \==action: Ring from the lodge desk phone== and answer the questions.
-3. You get three tries. After the second wrong answer the call warns you. A third burns the reset for the night.
+3. If you answer wrongly, the desk says what was wrong and you can try again.
 4. Success opens her mail.
 
 </details>
@@ -370,7 +388,6 @@ Name what you are still missing: a fact about where someone was, something they 
 - **A member refused your trick:** find the note in their bag, or finish their errand.
 - **Gwen or Kwame refused your trick:** go to that member's bag or errand.
 - **Siobhan kept her badge:** use the vestry reader with a lifted print, or the spare card from the key safe.
-- **Mail link log locked, or reset call burned:** carry on. Gwen's errand still counts the log you read, and no card depends on the reset.
 - **PIN pad locked out:** come back with a better date or note.
 - **Someone has gone cold:** return lost property. See [How people treat you](#how-people-treat-you).
 
@@ -476,8 +493,15 @@ The end screen gives a score out of 100 for calling each member right, stopping 
 
 - **Elicitation.** You got people to volunteer what they knew by being easy to talk to.
 - **Pretexting.** Your cover, and stories such as a collector's enquiry, got you answers a stranger would not.
-- **Phishing.** The raffle card is a QR code lure that collects a sign-in.
-- **Account and physical attacks.** Depending on your role: keyloggers, a fake sign-in page, picked locks, lifted prints, copied cards.
+- **Phishing.** The raffle card is a QR code lure that collects a sign-in. In real life a message or code leads you to a copy of a page you trust.
+- **Account, network and physical attacks.** Which ones you used depends on your role and what you found:
+  - **Keylogger:** a small plug between keyboard and computer records passwords as they are typed.
+  - **Rogue access point:** a copy of a trusted Wi-Fi network collects logins from people who join it.
+  - **Drop box:** a device left in a network socket gives an outsider a way in.
+  - **Card cloning:** a door card is read and copied, and the copy opens the same door.
+  - **Fingerprint spoofing:** a print lifted from a glass is used to fool a reader.
+  - **Lock picking:** a simple lock is opened without its key.
+  - **PIN cracking:** weak or predictable PINs are found quickly.
 - **Weighing evidence.** You separated what you saw from what you were told before acting on it.
 
 ### For defenders
