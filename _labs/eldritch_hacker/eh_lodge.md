@@ -60,7 +60,13 @@ By the end you should be able to:
 - **Doors.** Opening a door does not walk you through it. Tap it again, or tap a spot in the next room.
 - **Bag.** A strip shows some of what you carry. The **Bag** button opens all of it, in tabs. Open an item and choose what to do with it.
 - **Computers.** A PC opens as a desktop with apps. Closing an app takes you back to the desktop. **Add Postit** on a login screen saves a note.
-- **Phone.** Your handler is on speed dial. The thread keeps earlier lines, so you can scroll back.
+- **Phone.** Your handler is on speed dial. The thread keeps earlier lines, so you can scroll back. You can ring people too.
+
+### Ringing people
+
+You can ring the guests and the barman from your in-game phone, as your handler texts early on. A call gets you no more than face to face would: no codes, items or doors. Anyone busy, or able to see you, won't pick up, and the game says why. If someone is annoyed, the short answer says what bothers them. Put it right in person.
+
+Some replies stay grey until you've read their posts. That is open-source research (OSINT) before a pretext call (vishing). A guest may take down a post you mention, which is no sign of guilt. Your note stays in your casebook. Real targets delete things too, so save evidence when you find it.
 
 ### Your kit
 
